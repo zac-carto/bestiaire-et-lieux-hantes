@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestiaire de France, carte des créatures du folklore</title>
+<meta name="description" content="Carte interactive des dragons, lutins, fées, géants et revenants du folklore de France métropolitaine.">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside id="panneau">
+  <div id="accueil">
+    <header>
+      <h1>Bestiaire<br>de France</h1>
+      <p>Dragons, lutins, fées et revenants du folklore, là où on les raconte.</p>
+    </header>
+    <div class="outils">
+      <label class="invisible" for="recherche">Chercher une créature ou un lieu</label>
+      <input id="recherche" type="search" placeholder="Créature ou lieu" autocomplete="off">
+      <button id="hasard" type="button">Au hasard</button>
+    </div>
+    <section aria-label="Légende et filtres">
+      <h2>Familles <button id="toutes" type="button" hidden>Tout afficher</button></h2>
+      <div id="familles"></div>
+      <div class="cle">
+        <span><i class="rond"></i> Lieu cité par la légende</span>
+        <span><i class="rond tirets"></i> Repère indicatif, pour une créature connue dans toute une région</span>
+      </div>
+    </section>
+    <h2 id="compte" aria-live="polite"></h2>
+    <ul id="liste"></ul>
+    <footer>
+      <p>Zacharie Bonnin, géomaticien-cartographe, 2026.</p>
+      <p>Textes d'après Wikipédia et les sources citées dans chaque fiche. Fonds : IGN Plan IGN, Natural Earth, france-geojson. Pictogrammes : game-icons.net (CC BY 3.0).</p>
+    </footer>
+  </div>
+  <article id="fiche" hidden tabindex="-1"></article>
+</aside>
+<main id="carte" aria-label="Carte des créatures"></main>
+<script src="lib/maplibre-gl.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/carte.js"></script>
+</body>
+</html>

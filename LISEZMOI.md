@@ -1,0 +1,50 @@
+# Bestiaire de France : webmap des créatures du folklore
+
+Carte web de 70 créatures du folklore de France métropolitaine, Corse comprise.
+**Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé de l'IGN, qui apparaît quand on zoome.
+
+## Organisation
+
+| Élément | Rôle |
+|---|---|
+| `index.html`, `css/style.css`, `js/carte.js` | La page, son habillage, le code de la carte |
+| `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
+| `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
+| `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
+| `donnees/icones.json` | Pictogrammes |
+| `construire_donnees.py` | Regénère `creatures.geojson` et `js/donnees.js` depuis le CSV |
+| `js/donnees.js` | Fichier généré, à ne pas modifier |
+| `lib/`, `polices/` | MapLibre GL JS 5.24.2, Abril Fatface et Alegreya (OFL) |
+
+## Ajouter ou corriger une créature
+
+1. Modifier `donnees/creatures.csv`.
+2. Lancer `python construire_donnees.py`, ou dans la console Python de QGIS :
+```python
+exec(open('C:/Users/zakk4/Documents/Creatures_folklore_francais/construire_donnees.py', encoding='utf8').read())
+```
+3. Recharger la page.
+
+Familles admises : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `spectre`. L'icône doit exister dans `icones.json`.
+
+## Choix cartographiques
+
+- **Précision** (`precision`) : `site` = lieu exact ; `commune` = centre de la commune citée ; `indicatif` = créature connue dans toute une région, le point n'est qu'un repère (cercle pointillé sur la carte).
+- **Médaillons écartés** : quand deux créatures se touchent, elles s'écartent et un filet les relie à leur vrai point.
+- **Noms** : l'eau est en bleu italique, les noms de cours d'eau suivent le tracé, aucun nom ne recouvre un médaillon.
+- **Deux fonds** : un fond dessiné pour la vue d'ensemble, puis les tuiles vectorielles Plan IGN restylées à partir du zoom 8.
+- La carte n'est pas un inventaire : la densité dépend des sources consultées (Bretagne, Ardennes et Pays basque sont bien documentés).
+
+## Mettre en ligne
+
+Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Pages > branche `main`, dossier racine. Chaque créature a son adresse, par exemple `index.html#tarasque`.
+
+## Sources et licences
+
+- Légendes : textes réécrits d'après Wikipédia et les pages listées dans la colonne `sources`. Ce sont des synthèses : remonter aux collectes d'origine (Sébillot, Le Braz, Luzel, Sand...) avant tout usage savant.
+- Positions : service de géocodage de la Géoplateforme IGN.
+- Fonds : IGN Plan IGN, Natural Earth (domaine public), france-geojson de Grégoire David.
+- Pictogrammes : game-icons.net, CC BY 3.0 (mention à conserver).
+- MapLibre GL JS, licence BSD 3 clauses.
+
+Zacharie Bonnin, géomaticien-cartographe, 2026.

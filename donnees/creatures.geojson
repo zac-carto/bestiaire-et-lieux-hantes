@@ -1,0 +1,1895 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tarasque",
+    "nom": "La Tarasque",
+    "autres_noms": "Tarasca",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Tarascon",
+    "commune": "Tarascon",
+    "code_insee": "13108",
+    "departement": "Bouches-du-Rhône",
+    "code_dep": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "precision": "commune",
+    "attestation": "XIIIe siècle (Légende dorée)",
+    "texte": "Six pattes d'ours, une carapace hérissée d'épines, une tête de lion : elle guettait les voyageurs du Rhône depuis le rocher du château. Sainte Marthe la dompta, et la ville la promène encore pendant ses fêtes, inscrites au patrimoine immatériel de l'UNESCO.",
+    "sources": "https://fr.wikipedia.org/wiki/Tarasque"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.69324,
+     43.78809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "graoully",
+    "nom": "Le Graoully",
+    "autres_noms": "Graouli, Graouilly",
+    "famille": "dragon",
+    "icone": "dragon-head",
+    "lieu": "Metz, amphithéâtre",
+    "commune": "Metz",
+    "code_insee": "57463",
+    "departement": "Moselle",
+    "code_dep": "57",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "VIIIe siècle (Paul Diacre)",
+    "texte": "Des serpents empoisonnaient l'air de l'amphithéâtre romain. Saint Clément, premier évêque de Metz, passa son étole au cou du plus grand et le mena jusqu'à la Seille. Au fil des siècles, ce serpent est devenu un dragon.",
+    "sources": "https://fr.wikipedia.org/wiki/Graoully"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.19489,
+     49.10838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gargouille",
+    "nom": "La Gargouille de Rouen",
+    "autres_noms": "Le dragon de saint Romain",
+    "famille": "dragon",
+    "icone": "sea-dragon",
+    "lieu": "Rouen, rive gauche",
+    "commune": "Rouen",
+    "code_insee": "76540",
+    "departement": "Seine-Maritime",
+    "code_dep": "76",
+    "region": "Normandie",
+    "precision": "commune",
+    "attestation": "1394 (premier texte)",
+    "texte": "Un énorme serpent dévorait bêtes et gens dans les marais de la Seine. Seul un condamné à mort accepta d'aider saint Romain. En souvenir, le chapitre de la cathédrale pouvait gracier un prisonnier chaque année.",
+    "sources": "https://fr.wikipedia.org/wiki/Romain_de_Rouen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.09391,
+     49.44005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "grandgoule",
+    "nom": "La Grand'Goule",
+    "autres_noms": "Bonne sainte Vermine",
+    "famille": "dragon",
+    "icone": "wyvern",
+    "lieu": "Poitiers",
+    "commune": "Poitiers",
+    "code_insee": "86194",
+    "departement": "Vienne",
+    "code_dep": "86",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "1677 (effigie en bois)",
+    "texte": "Tapie au fond du Clain, elle remontait par les caves de l'abbaye Sainte-Croix pour dévorer les religieuses. Sainte Radegonde la fit disparaître d'une prière et d'un peu d'eau bénite. Son effigie de bois est conservée au musée Sainte-Croix.",
+    "sources": "https://fr.wikipedia.org/wiki/Grand'Goule"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.35668,
+     46.58658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "drac",
+    "nom": "Le Drac de Beaucaire",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "lizardman",
+    "lieu": "Beaucaire, bords du Rhône",
+    "commune": "Beaucaire",
+    "code_insee": "30032",
+    "departement": "Gard",
+    "code_dep": "30",
+    "region": "Occitanie",
+    "precision": "commune",
+    "attestation": "XIIIe siècle (Gervais de Tilbury)",
+    "texte": "Il faisait flotter des coupes d'or et des anneaux sur le Rhône, puis entraînait au fond ceux qui se penchaient. Une lavandière enlevée ainsi serait revenue le raconter. La Tarasque habite juste en face, sur l'autre rive.",
+    "sources": "https://fr.wikipedia.org/wiki/Drac_(d%C3%A9mon)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6016,
+     43.78632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chairsalee",
+    "nom": "La Chair-Salée",
+    "autres_noms": "Le dragon de saint Loup",
+    "famille": "dragon",
+    "icone": "dragon-spiral",
+    "lieu": "Troyes",
+    "commune": "Troyes",
+    "code_insee": "10387",
+    "departement": "Aube",
+    "code_dep": "10",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "XVIe siècle (premier témoignage)",
+    "texte": "Vaincu par l'évêque Loup, le dragon fut mis au sel pour être conservé. Aux Rogations, on promenait trois jours son effigie de bronze ; le dernier jour, on lui rabattait la tête et la queue en signe de défaite.",
+    "sources": "https://fr.wikipedia.org/wiki/Loup_de_Troyes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.07515,
+     48.29282
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "coulobre",
+    "nom": "Le Coulobre",
+    "autres_noms": "Couloubre",
+    "famille": "dragon",
+    "icone": "salamander",
+    "lieu": "Fontaine-de-Vaucluse",
+    "commune": "Fontaine-de-Vaucluse",
+    "code_insee": "84139",
+    "departement": "Vaucluse",
+    "code_dep": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Cette bête ailée vivait dans le gouffre d'où jaillit la Sorgue et y élevait seule ses petites salamandres noires et or. Chassée par saint Véran, elle s'envola mourir dans les Alpes, là où se trouve le village de Saint-Véran.",
+    "sources": "https://fr.wikipedia.org/wiki/Coulobre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.12075,
+     43.92063
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "babau",
+    "nom": "Le Babau",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "sea-creature",
+    "lieu": "Rivesaltes",
+    "commune": "Rivesaltes",
+    "code_insee": "66164",
+    "departement": "Pyrénées-Orientales",
+    "code_dep": "66",
+    "region": "Occitanie",
+    "precision": "commune",
+    "attestation": "2 février 1290 (selon la légende)",
+    "texte": "En une nuit, six nourrissons disparurent. Le monstre sortait de l'Agly et passait par une brèche des remparts. On suspendit des cochons aux murailles pour l'attirer et l'abattre ; Rivesaltes en fait une fête chaque été.",
+    "sources": "https://www.grandsudinsolite.fr/155--.html"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.88311,
+     42.77962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "velue",
+    "nom": "La Velue",
+    "autres_noms": "La Peluda",
+    "famille": "dragon",
+    "icone": "porcupine",
+    "lieu": "La Ferté-Bernard, bords de l'Huisne",
+    "commune": "La Ferté-Bernard",
+    "code_insee": "72132",
+    "departement": "Sarthe",
+    "code_dep": "72",
+    "region": "Pays de la Loire",
+    "precision": "commune",
+    "attestation": "Moyen Âge",
+    "texte": "Grosse comme un bœuf et couverte de dards venimeux, elle aurait survécu au Déluge dans une grotte, sans être admise sur l'Arche. Un jeune homme dont elle avait tué la fiancée la vainquit en lui tranchant la queue, son seul point faible.",
+    "sources": "https://fr.wikipedia.org/wiki/Velue"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.63966,
+     48.18012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vivre",
+    "nom": "La Vivre de Couches",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "snake-tongue",
+    "lieu": "Couches",
+    "commune": "Couches",
+    "code_insee": "71149",
+    "departement": "Saône-et-Loire",
+    "code_dep": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "precision": "commune",
+    "attestation": "1328 (selon la légende)",
+    "texte": "Le monstre serait apparu un hiver au lieu-dit Les Breux. Depuis 1888, le bourg le célèbre tous les vingt ans. La prochaine fête est attendue en 2028, sept siècles après l'apparition.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.57823,
+     46.8638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vouivre",
+    "nom": "La Vouivre",
+    "autres_noms": "Guivre, Wivre",
+    "famille": "dragon",
+    "icone": "snake-spiral",
+    "lieu": "Avoudrey",
+    "commune": "Avoudrey",
+    "code_insee": "25039",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Serpent ailé portant une escarboucle au front. À Avoudrey, elle vient boire à la fontaine du village la nuit de Noël et pose alors son joyau sur la margelle. Marcel Aymé s'en serait inspiré pour son roman.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.43733,
+     47.13656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "draguignan",
+    "nom": "Le Dragon de Draguignan",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "double-dragon",
+    "lieu": "Draguignan, chapelle Saint-Hermentaire",
+    "commune": "Draguignan",
+    "code_insee": "83050",
+    "departement": "Var",
+    "code_dep": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Saint Hermentaire l'aurait tué à l'endroit où s'élève aujourd'hui sa chapelle. Le dragon figure sur les armes de la ville et la légende lui attribue même son nom, ce que les linguistes contestent.",
+    "sources": "https://fr.wikipedia.org/wiki/Chapelle_Saint-Hermentaire"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.45464,
+     43.52896
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "batz",
+    "nom": "Le Serpent de l'île de Batz",
+    "autres_noms": "Toull-ar-Sarpant",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Île de Batz",
+    "commune": "Île-de-Batz",
+    "code_insee": "29082",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "commune",
+    "attestation": "884 (Vie de saint Paul Aurélien)",
+    "texte": "Plus de trente-cinq mètres de long, selon le moine Wrmonoc. Saint Paul Aurélien lui noua son étole au cou, le conduisit à la pointe nord de l'île et lui ordonna de disparaître dans la mer.",
+    "sources": "https://fr.wikipedia.org/wiki/Paul_Aur%C3%A9lien"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.01297,
+     48.74549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "isabit",
+    "nom": "L'Isabit",
+    "autres_noms": "Serpent d'Isaby",
+    "famille": "dragon",
+    "icone": "snake",
+    "lieu": "Lac d'Isaby",
+    "commune": "Beaucens",
+    "code_insee": "65077",
+    "departement": "Hautes-Pyrénées",
+    "code_dep": "65",
+    "region": "Occitanie",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Ce serpent aspirait d'un seul souffle troupeaux, chiens et bergers. Un forgeron d'Arbouix lui fit avaler une enclume chauffée à blanc. Assoiffée, la bête but tous les torrents, éclata, et l'eau forma le lac.",
+    "sources": "https://fr.wikipedia.org/wiki/Isabit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.02268,
+     42.9515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "herensuge",
+    "nom": "Herensuge",
+    "autres_noms": "Le serpent aux sept têtes",
+    "famille": "dragon",
+    "icone": "hydra",
+    "lieu": "Montagne d'Ahusquy",
+    "commune": "Aussurucq",
+    "code_insee": "64081",
+    "departement": "Pyrénées-Atlantiques",
+    "code_dep": "64",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Ce dragon basque à sept têtes logeait dans les gouffres et avalait les troupeaux en aspirant l'air. Empoisonné, il prit feu et fila vers l'océan, fauchant de sa queue les hêtres des Arbailles.",
+    "sources": "https://fr.wikipedia.org/wiki/Herensuge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.93327,
+     43.14973
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "peutebete",
+    "nom": "La Peute-Bête",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "dragon-breath",
+    "lieu": "Aujeurres",
+    "commune": "Aujeurres",
+    "code_insee": "52027",
+    "departement": "Haute-Marne",
+    "code_dep": "52",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "Moyen Âge",
+    "texte": "Elle troublait l'eau et dévorait le bétail comme les villageoises. Saint Georges lui transperça la gueule. Figée dans la pierre, elle crache toujours l'eau de la fontaine du village.",
+    "sources": "https://www.routard.com/fr/mag/dossier/a/ou-voir-des-monstres-en-france"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.18328,
+     47.74118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "basilic",
+    "nom": "Le Basilic",
+    "autres_noms": "Basilicoq",
+    "famille": "dragon",
+    "icone": "rooster",
+    "lieu": "Bournand",
+    "commune": "Bournand",
+    "code_insee": "86036",
+    "departement": "Vienne",
+    "code_dep": "86",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Mi-serpent mi-coq, il tuait d'un seul regard dans les bois proches de Bournand. Le remède est connu : lui tendre un miroir, car il ne supporte pas son propre reflet.",
+    "sources": "https://www.routard.com/fr/mag/dossier/a/ou-voir-des-monstres-en-france ; https://fr.wikipedia.org/wiki/Basilic_(mythologie)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.07755,
+     47.08082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gevaudan",
+    "nom": "La Bête du Gévaudan",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "direwolf",
+    "lieu": "La Besseyre-Saint-Mary",
+    "commune": "La Besseyre-Saint-Mary",
+    "code_insee": "43029",
+    "departement": "Haute-Loire",
+    "code_dep": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "commune",
+    "attestation": "1764-1767",
+    "texte": "Entre 88 et 124 morts selon les sources : ici, la légende part de faits réels. La carte situe le lieu où Jean Chastel abattit le second animal en juin 1767. La plupart des historiens accusent plusieurs loups.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.41653,
+     44.97294
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vosges",
+    "nom": "La Bête des Vosges",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "wolf-head",
+    "lieu": "Rambervillers",
+    "commune": "Rambervillers",
+    "code_insee": "88367",
+    "departement": "Vosges",
+    "code_dep": "88",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "1977-1978",
+    "texte": "Des dizaines de moutons égorgés, des battues avec la gendarmerie, un préfet qui écrit au ministre : la bête est entrée dans la légende sans avoir jamais été prise. C'est l'un des monstres les plus récents de la carte.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_des_Vosges"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6436,
+     48.34669
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "faramine",
+    "nom": "La Bête Faramine",
+    "autres_noms": "Le Peteu de Vergisson",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Vergisson, roches de Vergisson et Solutré",
+    "commune": "Vergisson",
+    "code_insee": "71567",
+    "departement": "Saône-et-Loire",
+    "code_dep": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "precision": "commune",
+    "attestation": "1888 (publication)",
+    "texte": "L'oiseau géant planait d'une roche à l'autre et enlevait ses proies. Les chasseurs du village l'abattirent enfin et le plumèrent : dessous, il n'était pas plus gros qu'un poulet.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre ; https://abookofcreatures.com/2016/01/29/peteu/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.71201,
+     46.30999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "malebete",
+    "nom": "La Malebête d'Angles",
+    "autres_noms": "Bête d'Angles",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Angles",
+    "commune": "Angles",
+    "code_insee": "85004",
+    "departement": "Vendée",
+    "code_dep": "85",
+    "region": "Pays de la Loire",
+    "precision": "commune",
+    "attestation": "XIXe siècle (Benjamin Fillon)",
+    "texte": "Un ours géant qui se baignait dans le Troussepoil avant de dévorer la jeunesse du bourg. L'ermite Martin lui passa un chapelet au cou et la changea en pierre, au sommet de l'église, où on la voit encore.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_d'Angles"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.40431,
+     46.39402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "carcolh",
+    "nom": "Lou Carcolh",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "snail",
+    "lieu": "Hastingues",
+    "commune": "Hastingues",
+    "code_insee": "40120",
+    "departement": "Landes",
+    "code_dep": "40",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "Début du XXe siècle",
+    "texte": "Un escargot monstrueux loge sous la colline de la bastide, dont le relief rappelle une coquille. Il attrape les chercheurs de trésor trop curieux. Les textes qui en parlent ne sont pas antérieurs au XXe siècle.",
+    "sources": "https://fr.wikipedia.org/wiki/Carcolh"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.12919,
+     43.5241
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ganipote",
+    "nom": "La Ganipote",
+    "autres_noms": "Galipote",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Saintonge",
+    "commune": "Saintes",
+    "code_insee": "17415",
+    "departement": "Charente-Maritime",
+    "code_dep": "17",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Un humain changé en loup, en mouton ou en chien, selon ses talents de sorcier. Elle saute sur le dos des passants et pèse de plus en plus lourd. On la connaît aussi en Poitou, en Guyenne et en Auvergne.",
+    "sources": "https://fr.wikipedia.org/wiki/Ganipote"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.64722,
+     45.7488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "voirloup",
+    "nom": "Le Voirloup",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "wolf-howl",
+    "lieu": "Maraye-en-Othe, pays d'Othe",
+    "commune": "Maraye-en-Othe",
+    "code_insee": "10222",
+    "departement": "Aube",
+    "code_dep": "10",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "1713 (« voileloup »)",
+    "texte": "Cousin du loup-garou, il peut prendre la forme d'autres bêtes. Le mot apparaît presque tel quel en 1713, dans l'acte de sépulture d'une enfant dévorée à Isle-Aumont.",
+    "sources": "https://fr.wikipedia.org/wiki/Voirloup"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.8775,
+     48.16465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "raimbaud",
+    "nom": "Raimbaud, loup-garou d'Auvergne",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "wolf-trap",
+    "lieu": "Saint-Julien-Chapteuil",
+    "commune": "Saint-Julien-Chapteuil",
+    "code_insee": "43200",
+    "departement": "Haute-Loire",
+    "code_dep": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "indicatif",
+    "attestation": "1212 (Gervais de Tilbury)",
+    "texte": "Déshérité par le seigneur Ponce de Chapteuil, ce soldat s'enfuit dans les bois et devint loup. Un bûcheron lui trancha un pied : il redevint homme aussitôt, et l'en remercia. Le point marque le fief de Chapteuil.",
+    "sources": "https://fr.wikipedia.org/wiki/Lycanthrope"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.07822,
+     45.02773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mourioche",
+    "nom": "Le Mourioche",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "jester-hat",
+    "lieu": "Langrolay-sur-Rance, étang de Beauchêne",
+    "commune": "Langrolay-sur-Rance",
+    "code_insee": "22103",
+    "departement": "Côtes-d'Armor",
+    "code_dep": "22",
+    "region": "Bretagne",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "D'ordinaire, c'est un diablotin farceur et invisible. À Beauchêne, il devient un monstre d'étang mangeur d'enfants, tué par le jeune seigneur Jehan, qui mourut dans le combat.",
+    "sources": "https://fr.wikipedia.org/wiki/Mourioche"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.013,
+     48.55316
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dahu",
+    "nom": "Le Dahu",
+    "autres_noms": "Daru, darou, dairi",
+    "famille": "bete",
+    "icone": "goat",
+    "lieu": "Les Échelles",
+    "commune": "Les Échelles",
+    "code_insee": "73105",
+    "departement": "Savoie",
+    "code_dep": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Ses pattes sont plus courtes d'un côté, idéales pour tourner autour d'une montagne, toujours dans le même sens. Sa vraie fonction : envoyer un naïf l'attendre toute une nuit, un sac à la main.",
+    "sources": "https://fr.wikipedia.org/wiki/Dahu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.74324,
+     45.45232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bitard",
+    "nom": "Le Bitard",
+    "autres_noms": "Outarde",
+    "famille": "bete",
+    "icone": "kiwi-bird",
+    "lieu": "Forêt de Ligugé",
+    "commune": "Ligugé",
+    "code_insee": "86133",
+    "departement": "Vienne",
+    "code_dep": "86",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Tête de fouine, corps de carpe, pattes de lièvre et plumes de paon. Cette chimère sert de patron à une confrérie étudiante poitevine, qui organise des chasses au Bitard : plutôt un canular rituel qu'une croyance.",
+    "sources": "https://fr.wikipedia.org/wiki/Bitard"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.28556,
+     46.52178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "matagot",
+    "nom": "Le Matagot",
+    "autres_noms": "Chat d'argent, mandragot",
+    "famille": "bete",
+    "icone": "feline",
+    "lieu": "Gascogne",
+    "commune": "Auch",
+    "code_insee": "32013",
+    "departement": "Gers",
+    "code_dep": "32",
+    "region": "Occitanie",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Un chat noir qui rapporte des louis d'or à son maître chaque matin, à condition d'être bien traité. Un sorcier gascon enrichi, qui avait délaissé les siens, serait mort étranglé par ses chats. On le connaît aussi en Provence et en Bretagne.",
+    "sources": "https://fr.wikipedia.org/wiki/Chat_d'argent"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.57098,
+     43.65685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mallet",
+    "nom": "Le Cheval Mallet",
+    "autres_noms": "",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Saint-Lumine-de-Coutais, lac de Grand-Lieu",
+    "commune": "Saint-Lumine-de-Coutais",
+    "code_insee": "44174",
+    "departement": "Loire-Atlantique",
+    "code_dep": "44",
+    "region": "Pays de la Loire",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Sellé et bridé, il attend la nuit le voyageur fatigué près du lac de Grand-Lieu. Celui qui monte ne redescend pas vivant. Le groupe Tri Yann en a tiré une chanson, située à Saint-Lumine.",
+    "sources": "https://fr.wikipedia.org/wiki/Cheval_Mallet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.72446,
+     47.05011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bayard",
+    "nom": "Le Cheval Bayard",
+    "autres_noms": "",
+    "famille": "cheval",
+    "icone": "chess-knight",
+    "lieu": "Bogny-sur-Meuse",
+    "commune": "Bogny-sur-Meuse",
+    "code_insee": "08081",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "XIIe siècle (chansons de geste)",
+    "texte": "Fils d'un dragon et d'une serpente, il porte sur son dos les quatre fils Aymon. Au-dessus de la Meuse, quatre pics rocheux figurent encore les cavaliers.",
+    "sources": "https://fr.wikipedia.org/wiki/Bayard_(cheval)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.74663,
+     49.85851
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "blanque",
+    "nom": "La Blanque Jument",
+    "autres_noms": "",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Samer, Boulonnais",
+    "commune": "Samer",
+    "code_insee": "62773",
+    "departement": "Pas-de-Calais",
+    "code_dep": "62",
+    "region": "Hauts-de-France",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Les nuits de pleine lune, son dos s'allonge pour accueillir jusqu'à sept cavaliers. Elle les mène ensuite tout droit à l'eau et s'en débarrasse.",
+    "sources": "https://fr.wikipedia.org/wiki/Chevaux_l%C3%A9gendaires_du_Pas-de-Calais"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.75639,
+     50.63531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "drape",
+    "nom": "Lou Drapé",
+    "autres_noms": "",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Aigues-Mortes, remparts",
+    "commune": "Aigues-Mortes",
+    "code_insee": "30003",
+    "departement": "Gard",
+    "code_dep": "30",
+    "region": "Occitanie",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Un grand cheval blanc tourne la nuit autour des remparts. Les enfants l'entendent, sortent sans bruit et montent sur son dos : aucun n'est jamais revenu.",
+    "sources": "https://fr.wikipedia.org/wiki/Drap%C3%A9_(l%C3%A9gende)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.19172,
+     43.57085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gauvin",
+    "nom": "Le Cheval Gauvin",
+    "autres_noms": "Gauvain",
+    "famille": "cheval",
+    "icone": "horseshoe",
+    "lieu": "Chamblay, val de Loue",
+    "commune": "Chamblay",
+    "code_insee": "39093",
+    "departement": "Jura",
+    "code_dep": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "precision": "commune",
+    "attestation": "1854 (Désiré Monnier)",
+    "texte": "Il suit les ruisseaux à la nuit tombée et noie ceux qui l'enfourchent, ou les laisse tomber sur les rochers. Une femme disait l'avoir croisé dans le cimetière de Chamblay.",
+    "sources": "https://fr.wikipedia.org/wiki/Cheval_Gauvin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.70498,
+     46.99395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "korrigan",
+    "nom": "Les Korrigans",
+    "autres_noms": "Poulpiquets",
+    "famille": "lutin",
+    "icone": "dolmen",
+    "lieu": "Carnac",
+    "commune": "Carnac",
+    "code_insee": "56034",
+    "departement": "Morbihan",
+    "code_dep": "56",
+    "region": "Bretagne",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Petits, velus, les yeux rouges, ils habitent grottes, tumulus et dolmens de toute la Bretagne. Généreux avec les uns, ils se vengent cruellement des autres. Carnac, terre de mégalithes, sert ici de repère.",
+    "sources": "https://fr.wikipedia.org/wiki/Korrigan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.06607,
+     47.60215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fradet",
+    "nom": "Les Farfadets",
+    "autres_noms": "Fradets",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Bocage vendéen",
+    "commune": "Pouzauges",
+    "code_insee": "85182",
+    "departement": "Vendée",
+    "code_dep": "85",
+    "region": "Pays de la Loire",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Espiègles et sournois, ces petits êtres s'appellent fradets en Vendée et en Poitou. Les fadets de Provence portent un nom voisin : tous descendent du mot provençal pour « fée ».",
+    "sources": "https://fr.wikipedia.org/wiki/Farfadet_(cr%C3%A9ature)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.82485,
+     46.78236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fols",
+    "nom": "Les Fols de l'Allier",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "dwarf-king",
+    "lieu": "Nonette, bords de l'Allier",
+    "commune": "Nonette-Orsonnette",
+    "code_insee": "63255",
+    "departement": "Puy-de-Dôme",
+    "code_dep": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Cousins auvergnats du farfadet, ils surveillent les passages de la rivière. On leur laissait des noix ou des pommes avant de traverser. Leur trésor dort sous une dalle qui ne se soulève qu'à la messe de minuit.",
+    "sources": "https://fr.wikipedia.org/wiki/Farfadet_(cr%C3%A9ature)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.29086,
+     45.47565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nuton",
+    "nom": "Les Nutons",
+    "autres_noms": "Lûtons",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "Vallée de la Meuse",
+    "commune": "Revin",
+    "code_insee": "08363",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "region": "Grand Est",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Proches des lutins par le nom, ils s'en distinguent par leur logis : des cavernes, comme les nains germaniques. Ils peuplent l'Ardenne des deux côtés de la frontière.",
+    "sources": "https://fr.wikipedia.org/wiki/Nuton"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.65206,
+     49.92873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sotre",
+    "nom": "Le Sotré",
+    "autres_noms": "Sottai",
+    "famille": "lutin",
+    "icone": "spinning-wheel",
+    "lieu": "Gérardmer, Hautes Vosges",
+    "commune": "Gérardmer",
+    "code_insee": "88196",
+    "departement": "Vosges",
+    "code_dep": "88",
+    "region": "Grand Est",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Il soigne le bétail, change la litière et donne aux vaches le meilleur fourrage. Mieux vaut ne pas se moquer de son allure. Quand un tourbillon soulève le foin, les Vosgiens disent : « voilà le sotré ».",
+    "sources": "https://fr.wikipedia.org/wiki/Sottai"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8392,
+     48.07193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "servan",
+    "nom": "Le Servan",
+    "autres_noms": "Sarvant",
+    "famille": "lutin",
+    "icone": "elf-helmet",
+    "lieu": "Chambéry et les Bauges",
+    "commune": "Chambéry",
+    "code_insee": "73065",
+    "departement": "Savoie",
+    "code_dep": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Gardien de la ferme et de l'alpage savoyards, il veille sur les bêtes en échange de lait, de pain et de fromage. On le croise aussi aux cols et sur les ponts.",
+    "sources": "https://fr.wikipedia.org/wiki/Servan_(folklore)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9093,
+     45.58322
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jetins",
+    "nom": "Les Jetins",
+    "autres_noms": "J'tins",
+    "famille": "lutin",
+    "icone": "stone-pile",
+    "lieu": "Côte de Saint-Malo",
+    "commune": "Saint-Malo",
+    "code_insee": "35288",
+    "departement": "Ille-et-Vilaine",
+    "code_dep": "35",
+    "region": "Bretagne",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle (Paul Sébillot)",
+    "texte": "Minuscules mais d'une force inouïe, ils lancent d'énormes rochers depuis les grottes du rivage. On les redoutait surtout parce qu'ils échangeaient les beaux bébés contre leurs vieux changelins.",
+    "sources": "https://fr.wikipedia.org/wiki/Jetins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.988,
+     48.64231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gobelin",
+    "nom": "Le Gobelin d'Évreux",
+    "autres_noms": "Goublin",
+    "famille": "lutin",
+    "icone": "goblin-head",
+    "lieu": "Évreux",
+    "commune": "Évreux",
+    "code_insee": "27229",
+    "departement": "Eure",
+    "code_dep": "27",
+    "region": "Normandie",
+    "precision": "commune",
+    "attestation": "Avant 1141 (Orderic Vital)",
+    "texte": "C'est ici que le mot apparaît pour la première fois : un moine rapporte que les habitants appellent « gobelin » le démon qui hante la région. Dans le Cotentin, on dit goublin.",
+    "sources": "https://fr.wikipedia.org/wiki/Gobelin_(folklore)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.1469,
+     49.0206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "annequin",
+    "nom": "Les Annequins",
+    "autres_noms": "Hannequets",
+    "famille": "lutin",
+    "icone": "candle-flame",
+    "lieu": "Bois de Puilly",
+    "commune": "Puilly-et-Charbeaux",
+    "code_insee": "08347",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Lutins ou feux follets, ils attirent les hommes vers les marécages où ils se noient. Leur nom les rattache à la mesnie Hellequin, comme celui d'Arlequin.",
+    "sources": "https://fr.wikipedia.org/wiki/Annequin_(folklore)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.26605,
+     49.6344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "laminak",
+    "nom": "Les Laminak",
+    "autres_noms": "Lamina, lamiña",
+    "famille": "lutin",
+    "icone": "stone-bridge",
+    "lieu": "Licq-Athérey, pont",
+    "commune": "Licq-Athérey",
+    "code_insee": "64342",
+    "departement": "Pyrénées-Atlantiques",
+    "code_dep": "64",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Ces génies bâtissent en une nuit. Pour le pont de Licq, ils exigeaient la plus belle fille du village et furent joués au moment de poser la dernière pierre.",
+    "sources": "https://fr.wikipedia.org/wiki/Lamina_(mythologie)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.87612,
+     43.06879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "melusine",
+    "nom": "Mélusine",
+    "autres_noms": "Mère Lusigne",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Lusignan",
+    "commune": "Lusignan",
+    "code_insee": "86139",
+    "departement": "Vienne",
+    "code_dep": "86",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "commune",
+    "attestation": "Fin du XIVe siècle (Jean d'Arras)",
+    "texte": "Fée bâtisseuse et mère des Lusignan, elle devient mi-serpente chaque samedi. Son époux Raymondin avait juré de ne pas chercher à la voir ce jour-là.",
+    "sources": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.11313,
+     46.43941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "morganes",
+    "nom": "Les Marie-Morganes",
+    "autres_noms": "Morganed",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Ouessant",
+    "commune": "Ouessant",
+    "code_insee": "29155",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "commune",
+    "attestation": "1873 (François-Marie Luzel)",
+    "texte": "Un peuple d'une grande beauté vit sous la mer, autour du palais de son roi, et vient jouer sur la grève au clair de lune. À la fin du XIXe siècle, on y croyait encore à Ouessant.",
+    "sources": "https://fr.wikipedia.org/wiki/Marie_Morgane"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.09008,
+     48.45951
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "groach",
+    "nom": "La Groac'h de l'île du Loc'h",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "fish-monster",
+    "lieu": "Île du Loc'h, archipel des Glénan",
+    "commune": "Fouesnant",
+    "code_insee": "29058",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "site",
+    "attestation": "XIXe siècle (Émile Souvestre)",
+    "texte": "Riche comme tous les rois réunis, cette fée reçoit ses prétendants dans son lac, les change en poissons et les sert à dîner aux suivants. Le conte doit beaucoup à la plume de Souvestre.",
+    "sources": "https://fr.wikipedia.org/wiki/Groac'h"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.99575,
+     47.70523
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "grouette",
+    "nom": "Marie Grouette",
+    "autres_noms": "Marie Groët",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Marais de Saint-Omer",
+    "commune": "Saint-Omer",
+    "code_insee": "62765",
+    "departement": "Pas-de-Calais",
+    "code_dep": "62",
+    "region": "Hauts-de-France",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Elle guette les enfants au bord des canaux de l'Audomarois et tire à l'eau ceux qui s'approchent trop. Un croque-mitaine bien utile en pays de marais.",
+    "sources": "https://fr.wikipedia.org/wiki/Croque-mitaine"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.27552,
+     50.76342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gayant",
+    "nom": "Gayant",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "visored-helm",
+    "lieu": "Douai",
+    "commune": "Douai",
+    "code_insee": "59178",
+    "departement": "Nord",
+    "code_dep": "59",
+    "region": "Hauts-de-France",
+    "precision": "commune",
+    "attestation": "1530",
+    "texte": "Géant d'osier de plus de huit mètres, promené avec sa femme Marie Cagenon et leurs trois enfants. On l'associe à Jehan Gelon, colosse venu défendre la ville, mais beaucoup d'historiens rejettent cette origine.",
+    "sources": "https://fr.wikipedia.org/wiki/Gayant_(folklore)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.0949,
+     50.3799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "reuze",
+    "nom": "Le Reuze",
+    "autres_noms": "Allowyn",
+    "famille": "geant",
+    "icone": "viking-helmet",
+    "lieu": "Dunkerque",
+    "commune": "Dunkerque",
+    "code_insee": "59183",
+    "departement": "Nord",
+    "code_dep": "59",
+    "region": "Hauts-de-France",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Chef d'une bande de géants venus de Scandinavie, Allowyn fut laissé pour mort sur la plage. Converti par saint Éloi, il aida les pêcheurs à fortifier leur bourgade. Il sort chaque année au carnaval.",
+    "sources": "https://fr.wikipedia.org/wiki/Reuze"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.34653,
+     51.02826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "phinaert",
+    "nom": "Phinaert",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Lille",
+    "commune": "Lille",
+    "code_insee": "59350",
+    "departement": "Nord",
+    "code_dep": "59",
+    "region": "Hauts-de-France",
+    "precision": "commune",
+    "attestation": "1578 (Corneille Martin)",
+    "texte": "Ce géant assassina le prince de Dijon vers l'an 620. L'enfant de la victime, nourri au lait de biche par un ermite, grandit, le tua en duel et fonda Lille : c'était Lydéric.",
+    "sources": "https://fr.wikipedia.org/wiki/Lyd%C3%A9ric_et_Phinaert"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.04539,
+     50.63095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tartaro",
+    "nom": "Tartaro",
+    "autres_noms": "Tartalo, Torto",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Mauléon, pays de Soule",
+    "commune": "Mauléon-Licharre",
+    "code_insee": "64371",
+    "departement": "Pyrénées-Atlantiques",
+    "code_dep": "64",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Cyclope mangeur d'hommes et éleveur de moutons, il finit l'œil crevé, comme Polyphème. Son adversaire favori est un gamin rusé, Mattin Ttipi, le Petit Martin.",
+    "sources": "https://fr.wikipedia.org/wiki/Tartalo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.89023,
+     43.22229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "becut",
+    "nom": "Le Bécut",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "jawless-cyclop",
+    "lieu": "Bigorre",
+    "commune": "Bagnères-de-Bigorre",
+    "code_insee": "65059",
+    "departement": "Hautes-Pyrénées",
+    "code_dep": "65",
+    "region": "Occitanie",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle (Jean-François Bladé)",
+    "texte": "Le cyclope gascon mesurerait sept toises, soit plus de douze mètres. Dans les contes de Bigorre et de Béarn, ce glouton se fait toujours berner.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%A9cut"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.12861,
+     42.99935
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "basajaun",
+    "nom": "Le Basajaun",
+    "autres_noms": "Le seigneur sauvage",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Forêt d'Iraty",
+    "commune": "Larrau",
+    "code_insee": "64316",
+    "departement": "Pyrénées-Atlantiques",
+    "code_dep": "64",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Grand homme velu des bois basques, il entre parfois dans les bergeries se servir à table, et personne n'ose l'en empêcher. En 1776, un ingénieur de la Marine signale en forêt d'Iraty un homme poilu comme un ours.",
+    "sources": "https://fr.wikipedia.org/wiki/Basajaun"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.06861,
+     43.01922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "houeran",
+    "nom": "Le Houéran",
+    "autres_noms": "Houéron",
+    "famille": "geant",
+    "icone": "ram-profile",
+    "lieu": "Haut du Roc",
+    "commune": "Basse-sur-le-Rupt",
+    "code_insee": "88037",
+    "departement": "Vosges",
+    "code_dep": "88",
+    "region": "Grand Est",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Géant aux jambes de bouc coiffé d'un grand chapeau noir. Il repère de loin les feux des voleurs de bois et les fait fuir par ses cris. Malgré son air de diable, il protège la forêt.",
+    "sources": "https://fr.wikipedia.org/wiki/Hou%C3%A9ran"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.77688,
+     47.97894
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gallery",
+    "nom": "La Chasse-Gallery",
+    "autres_noms": "Chasse-galerie",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Talmondais",
+    "commune": "Talmont-Saint-Hilaire",
+    "code_insee": "85288",
+    "departement": "Vendée",
+    "code_dep": "85",
+    "region": "Pays de la Loire",
+    "precision": "indicatif",
+    "attestation": "1848 (ballade publiée)",
+    "texte": "Le seigneur Gallery poursuivit un cerf jusque dans la grotte d'un ermite. Depuis, il chevauche chaque nuit dans le ciel, à la tête d'une meute infernale. La légende a traversé l'Atlantique jusqu'au Québec.",
+    "sources": "https://fr.wikipedia.org/wiki/Chasse-galerie"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.56575,
+     46.46278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ankou",
+    "nom": "L'Ankou",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "grim-reaper",
+    "lieu": "La Martyre",
+    "commune": "La Martyre",
+    "code_insee": "29144",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Serviteur de la mort, il passe avec sa charrette grinçante et une faux emmanchée à l'envers. Selon les paroisses, le rôle revient au premier ou au dernier mort de l'année. L'église de La Martyre en garde une sculpture.",
+    "sources": "https://fr.wikipedia.org/wiki/Ankou"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.16598,
+     48.43585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "youdig",
+    "nom": "Les chiens noirs du Youdig",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hound",
+    "lieu": "Yeun Elez, monts d'Arrée",
+    "commune": "Brennilis",
+    "code_insee": "29018",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Au cœur des tourbières s'ouvrait une porte des enfers. Les prêtres enfermaient les démons dans le corps de chiens noirs, puis les précipitaient dans cette vase. Un lac artificiel recouvre l'endroit depuis 1937.",
+    "sources": "https://fr.wikipedia.org/wiki/Yeun_Elez"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.921,
+     48.354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yangant",
+    "nom": "Yan-gant-y-tan",
+    "autres_noms": "Jean avec son feu",
+    "famille": "spectre",
+    "icone": "flame-claws",
+    "lieu": "Finistère",
+    "commune": "Châteaulin",
+    "code_insee": "29026",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle (Collin de Plancy)",
+    "texte": "Il erre la nuit, une chandelle allumée à chaque doigt, en faisant tourner sa main comme une roue de feu. Un peu d'or laissé près d'un poteau suffit à l'éloigner.",
+    "sources": "https://fr.wikipedia.org/wiki/Yan-gant-y-tan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.07646,
+     48.20798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lavandieres",
+    "nom": "Les Lavandières de nuit",
+    "autres_noms": "Kannerezed-noz",
+    "famille": "spectre",
+    "icone": "clothesline",
+    "lieu": "Pays de Morlaix",
+    "commune": "Morlaix",
+    "code_insee": "29151",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle (Jacques Cambry)",
+    "texte": "Ces revenantes lavent leur linge au clair de lune et sont de fort mauvaise rencontre. George Sand en racontait d'autres dans le Berry, où l'on y voyait des mères maudites.",
+    "sources": "https://fr.wikipedia.org/wiki/Lavandi%C3%A8re_de_nuit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.8202,
+     48.59515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bugulnoz",
+    "nom": "Le Bugul-noz",
+    "autres_noms": "Berger de la nuit",
+    "famille": "spectre",
+    "icone": "outback-hat",
+    "lieu": "Pays de Vannes",
+    "commune": "Vannes",
+    "code_insee": "56260",
+    "departement": "Morbihan",
+    "code_dep": "56",
+    "region": "Bretagne",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "Un berger solitaire, si laid qu'il crie pour prévenir de son approche. Aux enfants dehors après le coucher du soleil, on promettait qu'il les emporterait dans son immense chapeau.",
+    "sources": "https://fr.wikipedia.org/wiki/Bugul-noz"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.75692,
+     47.65932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hommerouge",
+    "nom": "Le Petit Homme rouge",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "meat-cleaver",
+    "lieu": "Jardin des Tuileries",
+    "commune": "Paris",
+    "code_insee": "75056",
+    "departement": "Paris",
+    "code_dep": "75",
+    "region": "Île-de-France",
+    "precision": "site",
+    "attestation": "1564 (selon la légende)",
+    "texte": "Boucher expulsé puis tué pour construire le palais de Catherine de Médicis, il revient couvert de sang annoncer les malheurs des souverains. Le palais a brûlé en 1871, le jardin a gardé l'histoire.",
+    "sources": "https://www.paris.fr/pages/oserez-vous-visiter-ces-lieux-hantes-de-paris-25204"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.327,
+     48.8635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "birette",
+    "nom": "La Birette",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Sancerrois, Berry",
+    "commune": "Sancerre",
+    "code_insee": "18241",
+    "departement": "Cher",
+    "code_dep": "18",
+    "region": "Centre-Val de Loire",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Fantôme, lutin farceur ou sorcière selon les villages, elle court les chemins du Berry à la nuit tombée. Les fêtes locales la montrent en drap blanc, un masque de mort sur le visage.",
+    "sources": "https://www.completefrance.com/travel/halloween-witches-festival-loire-valley-france-8439656/ ; https://fr.wikipedia.org/wiki/Birette"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.82741,
+     47.33505
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "meneur",
+    "nom": "Le Meneur de loups",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "La Châtre, Berry",
+    "commune": "La Châtre",
+    "code_insee": "36046",
+    "departement": "Indre",
+    "code_dep": "36",
+    "region": "Centre-Val de Loire",
+    "precision": "indicatif",
+    "attestation": "1858 (George Sand)",
+    "texte": "Il parle aux loups et les conduit comme un troupeau. Dans le Berry, des montreurs hirsutes faisaient réellement la quête avec des loups apprivoisés, ce qui a pu nourrir la légende.",
+    "sources": "https://fr.wikipedia.org/wiki/Meneur_de_loups"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.99195,
+     46.57354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "damepalavas",
+    "nom": "La Dame blanche de Palavas",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Palavas-les-Flots",
+    "commune": "Palavas-les-Flots",
+    "code_insee": "34192",
+    "departement": "Hérault",
+    "code_dep": "34",
+    "region": "Occitanie",
+    "precision": "commune",
+    "attestation": "20 mai 1981",
+    "texte": "Quatre jeunes gens prennent en stop une femme en blanc. Au virage du pont Vert, elle crie de faire attention, puis disparaît de la voiture. Ils font une déposition à la gendarmerie.",
+    "sources": "https://fr.wikipedia.org/wiki/Dame_blanche_(l%C3%A9gende)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.93631,
+     43.53246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "karnabo",
+    "nom": "Le Karnabo",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "elephant-head",
+    "lieu": "Regniowez, plateau de Rocroi",
+    "commune": "Regniowez",
+    "code_insee": "08355",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Il vit dans une ardoisière. Son visage est presque humain, mais il porte une trompe d'où sortent un sifflement strident et une haleine mortelle. Une jeune fille partie lui demander un remède n'est jamais revenue.",
+    "sources": "https://fr.wikipedia.org/wiki/Karnabo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.41771,
+     49.93791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "camacruse",
+    "nom": "La Came-Cruse",
+    "autres_noms": "Cambacrusa",
+    "famille": "spectre",
+    "icone": "leg",
+    "lieu": "Landes de Gascogne",
+    "commune": "Mont-de-Marsan",
+    "code_insee": "40192",
+    "departement": "Landes",
+    "code_dep": "40",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Une jambe seule, parfois avec un œil au genou, surgit de la nuit pour emporter et dévorer les imprudents.",
+    "sources": "https://fr.wikipedia.org/wiki/Croque-mitaine"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.50018,
+     43.89136
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hanstrapp",
+    "nom": "Hans Trapp",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "beard",
+    "lieu": "Wissembourg",
+    "commune": "Wissembourg",
+    "code_insee": "67544",
+    "departement": "Bas-Rhin",
+    "code_dep": "67",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Barbu, sale et bruyant, il accompagne saint Nicolas et menace les enfants de son bâton. Derrière lui se cache un vrai chevalier, Hans von Trotha. Il défile à Wissembourg au dernier dimanche de l'Avent.",
+    "sources": "https://fr.wikipedia.org/wiki/Compagnons_de_saint_Nicolas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.95312,
+     49.01526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fouettard",
+    "nom": "Le Père Fouettard",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "whip",
+    "lieu": "Metz",
+    "commune": "Metz",
+    "code_insee": "57463",
+    "departement": "Moselle",
+    "code_dep": "57",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "1552 (selon la légende)",
+    "texte": "Pendant le siège de Metz par Charles Quint, les habitants promenèrent puis brûlèrent un mannequin de l'empereur. Le compagnon noirci de saint Nicolas en serait né.",
+    "sources": "https://fr.wikipedia.org/wiki/Compagnons_de_saint_Nicolas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.19489,
+     49.10838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mazzeru",
+    "nom": "Le Mazzeru",
+    "autres_noms": "Culpadore, acciaccatore",
+    "famille": "spectre",
+    "icone": "hunting-horn",
+    "lieu": "Sartenais",
+    "commune": "Sartène",
+    "code_insee": "2A272",
+    "departement": "Corse-du-Sud",
+    "code_dep": "2A",
+    "region": "Corse",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "En rêve, ce chasseur d'âmes part tuer une bête et reconnaît en elle quelqu'un du village : la personne mourra bientôt. Ce n'est pas un monstre, mais un voisin qui n'a pas choisi son don.",
+    "sources": "https://fr.wikipedia.org/wiki/Mazz%C3%A9risme"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.9146,
+     41.55765
+    ]
+   }
+  }
+ ]
+}
