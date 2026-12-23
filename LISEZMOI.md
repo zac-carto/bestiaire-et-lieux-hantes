@@ -17,6 +17,8 @@ Carte web de 70 créatures du folklore de France métropolitaine, Corse comprise
 | `portraits/` | Une œuvre par créature (`id.webp`, 832 × 1024) et sa carte de profondeur (`id_profondeur.webp`), qui sert à donner le relief |
 | `donnees/vignettes.json` | Le détail de l'œuvre affiché dans les médaillons |
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
+| `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture, modifiable avec les boutons en haut de la carte) |
+| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi 32 questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
 

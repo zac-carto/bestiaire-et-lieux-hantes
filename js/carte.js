@@ -24,8 +24,15 @@ const actives = new Set(Object.keys(FAMILLES));
 let carte, touteLaFrance, pretes = false;
 let selection = null, visibles = creatures;
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const mobile = () => matchMedia('(max-width: 820px)').matches;
-const MARGES = mobile() ? 24 : { top: 44, right: 66, bottom: 44, left: 84 }; // place pour les noms de Bretagne et de Corse
+const mobile = () => Version.tel();
+const couche = () => matchMedia('(max-height: 520px)').matches; // téléphone tenu à l'horizontale
+// Partie de la carte que le volet et les boutons laissent libre
+function marges() {
+  if (!mobile()) return { top: 44, right: 66, bottom: 44, left: 84 }; // place pour les noms de Bretagne et de Corse
+  const b = document.body;
+  if (couche()) return { top: 10, right: 12, bottom: 10, left: b.clientWidth * 0.44 + 12 };
+  return { top: 58, right: 8, bottom: selection ? 8 : 200, left: 8 };
+}
 
 /* ---------- Pictogrammes ---------- */
 function medaillon(icone, couleur) { // pictogramme d'une famille
@@ -209,7 +216,8 @@ const PRECISIONS = {
 let defilement = 0;
 function ouvrir(id, bouger = true) {
   const c = parId.get(id); if (!c) return;
-  if (!selection) defilement = mobile() ? scrollY : $('#panneau').scrollTop;
+  const deja = selection;
+  if (!selection) defilement = $('#panneau').scrollTop;
   selection = id;
   if (!visibles.includes(c)) { Object.keys(FAMILLES).forEach(k => actives.add(k)); $('#recherche').value = ''; filtrer(); }
   const f = FAMILLES[c.famille];
@@ -244,23 +252,57 @@ function ouvrir(id, bouger = true) {
   }));
   document.body.classList.add('lecture');
   $('#accueil').hidden = true; $('#fiche').hidden = false;
-  if (mobile()) scrollTo({ top: 0 }); else $('#panneau').scrollTop = 0;
+  deplier(false);
+  $('#panneau').scrollTop = 0;
   $('#fiche').focus({ preventScroll: true });
-  history.replaceState(null, '', '#' + id);
+  // Au téléphone, la touche « retour » referme la fiche au lieu de quitter le site
+  if (mobile() && !deja && location.hash !== '#' + id) history.pushState({ fiche: true }, '', '#' + id);
+  else history.replaceState(history.state, '', '#' + id);
   dessiner();
-  if (bouger) carte.flyTo({ center: c.lngLat, zoom: Math.max(carte.getZoom(), 8.6), animate: !calme, duration: 1400 });
+  if (mobile()) carte.resize();
+  if (bouger) viser(c);
+}
+function viser(c) {
+  const m = marges(), offset = mobile() ? [(m.left - m.right) / 2, (m.top - m.bottom) / 2] : [0, 0];
+  carte.flyTo({ center: c.lngLat, offset, zoom: Math.max(carte.getZoom(), 8.6), animate: !calme, duration: 1400 });
 }
 function fermer() {
   if (!selection) return;
   selection = null;
   Portrait.arreter(); document.body.classList.remove('lecture');
   $('#fiche').hidden = true; $('#accueil').hidden = false;
-  if (mobile()) scrollTo({ top: defilement }); else $('#panneau').scrollTop = defilement;
-  history.replaceState(null, '', location.pathname + location.search);
+  deplier(false);
+  $('#panneau').scrollTop = mobile() ? 0 : defilement;
+  if (history.state?.fiche && location.hash) history.back();
+  else history.replaceState(null, '', location.pathname + location.search);
+  if (mobile()) carte.resize();
   dessiner();
 }
 addEventListener('keydown', e => { if (e.key !== 'Escape') return; const p = $('.portrait.plein'); if (p) $('#agrandir').click(); else fermer(); });
-const depuisAdresse = () => { const id = decodeURIComponent(location.hash.slice(1)); if (parId.has(id)) ouvrir(id); };
+const depuisAdresse = () => { const id = decodeURIComponent(location.hash.slice(1)); if (parId.has(id)) { if (id !== selection) ouvrir(id); } else if (selection) fermer(); };
+
+/* ---------- Volet du téléphone ---------- */
+function deplier(oui) {
+  document.body.classList.toggle('deplie', oui);
+  $('#poignee').setAttribute('aria-expanded', oui);
+  if (!oui) $('#panneau').scrollTop = 0;
+}
+{
+  const p = $('#poignee'); let y0 = null, glisse = false;
+  p.onpointerdown = e => { y0 = e.clientY; glisse = false; p.setPointerCapture(e.pointerId); };
+  p.onpointermove = e => { if (y0 !== null && Math.abs(e.clientY - y0) > 12) glisse = true; };
+  p.onpointerup = e => {
+    const d = e.clientY - y0; y0 = null;
+    if (!glisse) return;
+    if (d < 0) deplier(true); else if (document.body.classList.contains('deplie')) deplier(false); else fermer();
+  };
+  p.onclick = () => { if (!glisse) deplier(!document.body.classList.contains('deplie')); glisse = false; };
+  $('#panneau').addEventListener('scroll', () => { // lire la suite d'une fiche l'agrandit
+    if (mobile() && selection && $('#panneau').scrollTop > 24 && !document.body.classList.contains('deplie')) { document.body.classList.add('deplie'); p.setAttribute('aria-expanded', true); }
+  }, { passive: true });
+  $('#recherche').addEventListener('focus', () => { if (mobile()) deplier(true); });
+  $('#recherche').addEventListener('keydown', e => { if (e.key === 'Enter') e.target.blur(); });
+}
 addEventListener('hashchange', depuisAdresse);
 filtrer();
 
@@ -279,8 +321,8 @@ async function demarrer() {
   // MapLibre dessine les étiquettes avec les polices de la page : elles doivent être prêtes avant lui.
   await Promise.all(['700 16px "Carte Bold"', '500 16px "Carte Medium"', 'italic 16px "Eau Italic"'].map(f => document.fonts.load(f, 'éàœ')));
 carte = new maplibregl.Map({
-  container: 'carte', style, bounds: VUE_FRANCE, fitBoundsOptions: { padding: MARGES },
-  minZoom: 4, maxZoom: 16, maxBounds: [[-16, 37], [20, 55.5]], dragRotate: false, pitchWithRotate: false, touchPitch: false,
+  container: 'carte', style, bounds: VUE_FRANCE, fitBoundsOptions: { padding: marges() },
+  minZoom: 3.6, maxZoom: 16, maxBounds: [[-34, 16], [38, 68]], dragRotate: false, pitchWithRotate: false, touchPitch: false,
   attributionControl: { compact: true },
   locale: { 'NavigationControl.ZoomIn': 'Zoomer', 'NavigationControl.ZoomOut': 'Dézoomer', 'AttributionControl.ToggleAttribution': 'Sources du fond' },
 });
@@ -296,7 +338,7 @@ carte.addControl({ // retour à la France entière
   }, onRemove() {},
 }, 'top-right');
 carte.addControl(new maplibregl.ScaleControl({ maxWidth: 130 }), 'bottom-left');
-touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: MARGES, animate: !calme });
+touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: marges(), animate: !calme });
 
 /* ---------- Couches des créatures ---------- */
 carte.on('load', async () => {
@@ -329,9 +371,15 @@ carte.on('load', async () => {
   carte.on('mousemove', 'creatures', () => { carte.getCanvas().style.cursor = 'pointer'; });
   carte.on('mouseleave', 'creatures', () => { carte.getCanvas().style.cursor = ''; });
   carte.on('click', e => {
-    const m = 4, f = carte.queryRenderedFeatures([[e.point.x - m, e.point.y - m], [e.point.x + m, e.point.y + m]], { layers: ['creatures', 'noms'] })[0];
+    const m = mobile() ? 20 : 4; // un doigt est moins précis qu'une souris : on prend le médaillon le plus proche
+    const ecart = f => { const p = carte.project(f.geometry.coordinates); return Math.hypot(p.x - e.point.x, p.y - e.point.y); };
+    const trouve = carte.queryRenderedFeatures([[e.point.x - m, e.point.y - m], [e.point.x + m, e.point.y + m]], { layers: ['creatures', 'noms'] });
+    const f = mobile() ? trouve.sort((a, b) => ecart(a) - ecart(b))[0] : trouve[0];
     if (f) ouvrir(f.properties.id); else if (selection) fermer();
   });
+  const recadrer = () => { carte.resize(); const c = parId.get(selection); if (c) viser(c); else touteLaFrance(); };
+  addEventListener('version', () => { deplier(false); setTimeout(recadrer, 60); });
+  matchMedia('(orientation: portrait)').addEventListener('change', () => { if (mobile()) setTimeout(recadrer, 250); });
   depuisAdresse();
   document.body.dataset.pret = '1';
 });
