@@ -1,0 +1,4073 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-fafnir",
+    "nom": "Fafnir",
+    "autres_noms": "Le Dragon de Siegfried",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Drachenfels, Siebengebirge",
+    "commune": "Königswinter",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "Il avait été un homme, un peu. Puis il s'est couché sur un tas d'or, et l'or a fait le reste. Il ne sortait que pour boire. Siegfried a creusé une fosse sur le chemin de l'eau, il s'est accroupi dedans, et il a levé l'épée quand le ventre est passé au-dessus de lui. Il s'est baigné dans le sang, et sa peau est devenue dure comme de la corne. Une feuille de tilleul était collée entre ses épaules. Personne ne lui a rien dit.",
+    "survie": "Vérifier son dos après le bain.",
+    "verite": "Le Drachenfels, « rocher du dragon », domine le Rhin. La légende y a logé la grotte du monstre, mais le nom vient peut-être du trachyte qu'on y taillait depuis les Romains.",
+    "sources": "https://de.wikipedia.org/wiki/Drachenfels_(Siebengebirge) ; https://de.wikipedia.org/wiki/Fafnir",
+    "oeuvre": "Fafner",
+    "artiste": "Arnold Böcklin",
+    "annee": "1886",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fafner-von-B%C3%B6cklin.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.2097,
+     50.6653
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-furth",
+    "nom": "Le Dragon de Furth",
+    "autres_noms": "Further Drache",
+    "famille": "dragon",
+    "icone": "dragon-breath",
+    "lieu": "Furth im Wald",
+    "commune": "Furth im Wald",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1590",
+    "texte": "Il descend de la forêt de Bohême chaque fois que la guerre approche. Il lui faut une fille, et la châtelaine a dit que ce serait elle. Un chevalier plante sa lance dans la gueule, et le sang coule sur la place. Les gens se pressaient avec des mouchoirs. Ils les posaient ensuite dans les champs de lin, pour la récolte. Depuis, le dragon revient tous les ans, au mois d'août. Il crache du vrai feu. Il a quatre pattes, il pèse onze tonnes, et il a un moteur.",
+    "survie": "Prévoir un mouchoir.",
+    "verite": "Le Drachenstich passe pour le plus vieux spectacle populaire d'Allemagne. Il est né d'une procession de la Fête-Dieu. Le dragon actuel est un robot marcheur.",
+    "sources": "https://de.wikipedia.org/wiki/Further_Drachenstich",
+    "oeuvre": "Le Drachenstich de Furth, photographie",
+    "artiste": "photo Christl Stef",
+    "annee": "2006",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Further_Drachenstich_Gestochener_Drache.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.8442,
+     49.3083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-tatzelwurm",
+    "nom": "Le Tatzelwurm",
+    "autres_noms": "Stollenwurm, Bergstutzen",
+    "famille": "dragon",
+    "icone": "gecko",
+    "lieu": "Alpes bavaroises, repère à Oberaudorf",
+    "commune": "Oberaudorf",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "C'est un serpent court et gras, avec une tête de chat et deux pattes devant. Derrière, on ne sait pas. Personne n'est resté assez longtemps pour compter. Il dort dans les éboulis, et il souffle. L'haleine suffit. En 1779, un paysan en a vu deux d'un coup. Il a couru jusque chez lui, il a raconté, puis il est tombé mort de peur. On a peint la scène sur une planche, près de l'endroit.",
+    "survie": "Regarder où l'on pose les mains en grimpant.",
+    "verite": "C'est le cousin bavarois et autrichien de l'Arassas du Dauphiné. Une photo de 1934 a fait le tour des journaux : c'était sans doute un poisson en céramique.",
+    "sources": "https://de.wikipedia.org/wiki/Tatzelwurm_(Fabeltier)",
+    "oeuvre": "Dragon à crête, Itinera alpina",
+    "artiste": "Johann Jakob Scheuchzer",
+    "annee": "1723",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Scheuchzer%281723%29-vol2-p378b-crested-dragon.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0847,
+     47.6724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-schlangenkoenig",
+    "nom": "Le Roi des serpents",
+    "autres_noms": "Wužowy kral",
+    "famille": "dragon",
+    "icone": "snake",
+    "lieu": "Burg, Spreewald",
+    "commune": "Burg (Spreewald)",
+    "code_insee": "",
+    "departement": "Brandebourg",
+    "code_dep": "BB",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Il porte une petite couronne d'or. Les jours de soleil, il la pose sur ce qu'il trouve de plus blanc, et il va jouer avec les siens. Un comte a étendu un drap dans la prairie. Quand la couronne a brillé dessus, il a tout attrapé et il a lancé son cheval. Derrière lui, l'herbe s'est mise à siffler. Tous les serpents de la Spree venaient. Il a sauté un mur, et le mur l'a sauvé. Il est devenu très riche. Il n'a plus jamais marché pieds nus.",
+    "survie": "Ne pas laisser traîner de linge blanc.",
+    "verite": "Dans le Spreewald, deux têtes de serpent couronnées se croisent encore au pignon des maisons. Les Sorabes y voyaient un esprit protecteur du foyer. La couleuvre à collier porte vraiment deux taches jaunes.",
+    "sources": "https://de.wikipedia.org/wiki/Schlangenk%C3%B6nig",
+    "oeuvre": "Couleuvre à collier, photographie",
+    "artiste": "photo Darkone",
+    "annee": "2005",
+    "licence": "CC BY-SA 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ringelnatter_%28Natrix_natrix%29_head.jpg",
+    "equivalent": "la couleuvre qui a inspiré le roi des serpents",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.145,
+     51.835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-wolpertinger",
+    "nom": "Le Wolpertinger",
+    "autres_noms": "Wolpi",
+    "famille": "bete",
+    "icone": "kiwi-bird",
+    "lieu": "Forêts de Bavière",
+    "commune": "Mittenwald",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Un lièvre, d'abord. Puis des bois de chevreuil, des ailes de canard, des crocs. Chaque bête est différente, parce que dans cette forêt personne ne regarde avec qui il s'accouple. On le chasse la nuit de pleine lune. Il faut une bougie, un sac, une pelle, et une jolie fille. Le chasseur attend dans le noir. Il attend longtemps. Au village, les autres ont déjà commandé à boire.",
+    "survie": "Demander d'abord qui paie la tournée.",
+    "verite": "Les empailleurs du XIXe siècle en vendaient aux voyageurs. Le musée de la Chasse de Munich en expose plusieurs. Le lièvre à cornes, lui, figure déjà dans des livres du XVIe siècle.",
+    "sources": "https://de.wikipedia.org/wiki/Wolpertinger",
+    "oeuvre": "Wolpertinger, d’après le lièvre de Dürer",
+    "artiste": "Rainer Zenz",
+    "annee": "2005",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wolpertinger.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.262,
+     47.442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rasselbock",
+    "nom": "Le Rasselbock",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "goat",
+    "lieu": "Forêt de Thuringe, repère à la Schmücke",
+    "commune": "Gehlberg",
+    "code_insee": "",
+    "departement": "Thuringe",
+    "code_dep": "TH",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "On l'entend avant de le voir. Ses bois cognent dans les branches basses, et cela fait un bruit de clés. Il a une tête de lièvre et une ramure de chevreuil. Les gens d'ici en ont toujours un, cloué au mur de l'auberge. Ils vous diront où il gîte. Ils vous prêteront même une lanterne. Au matin, vous aurez des empreintes, de la boue jusqu'aux genoux, et une réputation.",
+    "survie": "Refuser poliment la lanterne.",
+    "verite": "C'est le Wolpertinger de Thuringe et du Harz. Chez les lapins, un virus provoque de vraies excroissances cornées sur la tête. Elles ont pu nourrir l'histoire.",
+    "sources": "https://de.wikipedia.org/wiki/Rasselbock",
+    "oeuvre": "Rasselbock naturalisé, photographie",
+    "artiste": "photo Thomas J.",
+    "annee": "XXIe siècle",
+    "licence": "Libre d’utilisation",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rasselbock.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7737,
+     50.6546
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-elwetritsch",
+    "nom": "L'Elwetritsch",
+    "autres_noms": "Bestia palatinensis",
+    "famille": "bete",
+    "icone": "rooster",
+    "lieu": "Forêt du Palatinat, repère à Neustadt",
+    "commune": "Neustadt an der Weinstraße",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Des poules se sont enfuies dans la forêt et elles ont épousé des lutins. Voilà ce qui en est sorti : un oiseau à long bec, parfois à ramure, qui court mieux qu'il ne vole et qui aime le vin nouveau. On l'attrape avec un sac et une lanterne. L'invité tient le sac. Les rabatteurs partent dans le noir en criant « tritsch, tritsch ». Les cris s'éloignent. Puis il n'y a plus de cris du tout.",
+    "survie": "Ne jamais accepter de tenir le sac.",
+    "verite": "Neustadt lui a élevé une fontaine, où elles crachent sur les passants. Le nom garderait le souvenir des « Elbentrötsch », des elfes nocturnes qui pesaient sur les dormeurs.",
+    "sources": "https://de.wikipedia.org/wiki/Elwetritsch",
+    "oeuvre": "Fontaine des Elwetritsche, Neustadt",
+    "artiste": "photo Immanuel Giel",
+    "annee": "2006",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Elwetritschen-Brunnen_in_Neustadt_09.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.139,
+     49.351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-bahkauv",
+    "nom": "Le Bahkauv",
+    "autres_noms": "Bachkalb, le veau du ruisseau",
+    "famille": "bete",
+    "icone": "cow",
+    "lieu": "Fontaine du Büchel, Aix-la-Chapelle",
+    "commune": "Aix-la-Chapelle",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il habite l'égout des sources chaudes. Un gros veau à poil long, des dents pointues, des pattes d'ours, une queue d'écailles qui traîne derrière. Le jour, on entend ses chaînes sous la rue. La nuit, il attend les ivrognes. Il leur saute sur les épaules et se fait porter jusqu'à la maison. Priez, et il devient plus lourd. Jurez, et il s'allège un peu. À Aix, on a donc beaucoup juré.",
+    "survie": "Rentrer sobre. Sinon, jurer fort.",
+    "verite": "Une fontaine de bronze le montre au Büchel, à l'endroit de son égout. Les femmes et les enfants ne risquaient rien. Les maris disaient aussi que c'était lui qui avait vidé leur bourse.",
+    "sources": "https://de.wikipedia.org/wiki/Bahkauv",
+    "oeuvre": "Fontaine du Bahkauv, Aix-la-Chapelle",
+    "artiste": "photo Sascha Faber",
+    "annee": "2023",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Neuer_Bahkauvbrunnen_Seitenansicht_links.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0866,
+     50.7762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-stump",
+    "nom": "Peter Stump",
+    "autres_noms": "Le Loup-garou de Bedburg",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Bedburg",
+    "commune": "Bedburg",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1589",
+    "texte": "Il saluait tout le monde. Il avait une ferme, des enfants, une bonne place à l'église. Le soir, il mettait une ceinture, et il n'avait plus de mains. Il a dit que le Diable la lui avait donnée quand il avait douze ans. Il a tout dit, sur la roue, et même davantage. On a cherché la ceinture dans la vallée où il l'avait jetée. On ne l'a pas trouvée. Les juges ont conclu que le Diable était repassé la prendre.",
+    "survie": "Se méfier des ceintures trouvées dans les fossés.",
+    "verite": "Le procès a eu lieu, et l'homme a été exécuté le 31 octobre 1589. Une brochure anglaise l'a rendu célèbre l'année suivante. Il avait avoué sous la torture : on ignore ce qu'il avait vraiment fait.",
+    "sources": "https://de.wikipedia.org/wiki/Peter_Stump",
+    "oeuvre": "Le Loup-garou",
+    "artiste": "Lucas Cranach l’Ancien",
+    "annee": "vers 1512",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Werewolf_or_the_Cannibal_MET_MM61725.jpg",
+    "equivalent": "un loup-garou allemand, plus ancien que Stump",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5768,
+     50.9972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-morbach",
+    "nom": "Le Monstre de Morbach",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "wolf-howl",
+    "lieu": "Wenigerath, près de Morbach",
+    "commune": "Morbach",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1988",
+    "texte": "Au bord de la route, il y a une petite chapelle, et dans la chapelle une bougie. Tant qu'elle brûle, le loup reste mort. Une nuit de 1988, des soldats américains rentraient à leur poste. La bougie était éteinte. Ils ont trouvé cela très drôle. Plus tard, l'alarme du grillage a sonné. Une bête s'est dressée sur ses pattes arrière, plus haute qu'un homme. Elle a regardé les gardes, puis elle a sauté la clôture. Trois mètres. Le chien n'a pas voulu suivre.",
+    "survie": "Avoir toujours un briquet sur soi.",
+    "verite": "L'histoire vient des soldats de la base aérienne de Hahn. Un folkloriste l'a recueillie en ligne dans les années 1990. Les gens du pays, eux, la connaissaient à peine.",
+    "sources": "https://sites.pitt.edu/ ; https://de.wikipedia.org/wiki/dash/werewolf.html",
+    "oeuvre": "The Werewolf Howls, Weird Tales",
+    "artiste": "Mont Sudbury",
+    "annee": "1941",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:WeirdTalesv36n2pg038_The_Werewolf_Howls.png",
+    "equivalent": "un loup-garou de magazine américain",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.1225,
+     49.812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-ansbach",
+    "nom": "Le Loup d'Ansbach",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "wolf-trap",
+    "lieu": "Wolframs-Eschenbach, pays d'Ansbach",
+    "commune": "Wolframs-Eschenbach",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1685",
+    "texte": "Il prenait des enfants. Il n'avait pas l'air d'un loup, il avait l'air de quelqu'un. Les gens ont fini par le reconnaître : c'était l'intendant, mort depuis peu, un voleur que personne ne pleurait. On l'avait vu regarder passer son propre enterrement. Un coq a couru vers un puits couvert de branches. Le loup a suivi le coq. On l'a tué en bas, on lui a rasé le museau, et on lui a mis une perruque et un masque. Puis on l'a pendu, habillé.",
+    "survie": "Laisser passer le coq.",
+    "verite": "Un vrai loup a tué plusieurs enfants en 1685. L'intendant s'appelait Michael Leicht. Une gravure de l'époque montre la bête pendue en costume.",
+    "sources": "https://de.wikipedia.org/wiki/Wolf_von_Ansbach",
+    "oeuvre": "Rencontre dans la maison, le loup-garou de Neuses",
+    "artiste": "anonyme",
+    "annee": "vers 1685",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Begegnung_im_Haus_%28Werwolf_von_Neuses%29.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7259,
+     49.2265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-habergeiss",
+    "nom": "L'Habergeiß",
+    "autres_noms": "La Chèvre d'avoine",
+    "famille": "bete",
+    "icone": "ram-profile",
+    "lieu": "Alpes bavaroises",
+    "commune": "Berchtesgaden",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Trois pattes, un cri de chèvre, et cela vient d'en haut. Certains ont vu un oiseau, d'autres un bouc avec des sabots de cheval. Tous ont entendu le même rire. Elle tourne autour des granges au moment des foins et de l'avoine. Celui qui l'imite pour rire la trouve à sa porte le soir même. Au matin, il reste une empreinte sanglante sur le bois. Certaines nuits d'hiver, elle marche avec les Perchten, et elle claque du bec.",
+    "survie": "Ne pas répondre quand ça bêle dans le ciel.",
+    "verite": "En vol, la bécassine des marais fait vibrer ses plumes et produit un vrai chevrotement. Dans les défilés de décembre, un homme porte encore sa tête de bois à mâchoire articulée.",
+    "sources": "https://de.wikipedia.org/wiki/Habergei%C3%9F",
+    "oeuvre": "Tête de Habergeiß, musée de Zwiesel",
+    "artiste": "photo Wolfgang Sauber",
+    "annee": "2020",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Zwiesel_Waldmuseum_-_Hobergoas.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0,
+     47.632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-nachtkrabb",
+    "nom": "Le Nachtkrabb",
+    "autres_noms": "Nachtkrapp, le corbeau de nuit",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Souabe et Forêt-Noire",
+    "commune": "Stuttgart",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Un corbeau, grand comme un veau. Il passe après la dernière cloche. Il ramasse ce qui traîne encore dehors : une balle, un cerceau, un enfant. Il les emporte si loin que les parents ne retrouvent rien. On dit aussi qu'il a des trous à la place des yeux, et que regarder dedans suffit. Les vieux en parlaient sans lever la voix, en fermant les volets. Les petits rentraient tout seuls.",
+    "survie": "Rentrer quand on vous appelle. La première fois.",
+    "verite": "C'est l'épouvantail à enfants du sud de l'Allemagne. Le mot « corbeau de nuit » a aussi désigné des hiboux et un héron nocturne.",
+    "sources": "https://de.wikipedia.org/wiki/Nachtkrabb",
+    "oeuvre": "Grand corbeau, photographie",
+    "artiste": "photo Frank Schulenburg",
+    "annee": "2018",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg",
+    "equivalent": "un grand corbeau",
+    "zone": "BW"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.18,
+     48.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-salzsau",
+    "nom": "La Truie au sel",
+    "autres_noms": "Salzsau",
+    "famille": "bete",
+    "icone": "porcupine",
+    "lieu": "Hôtel de ville, Lüneburg",
+    "commune": "Lunebourg",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "Un chasseur suivait une laie. Elle s'est roulée dans une mare, puis elle s'est couchée au soleil. Il a tiré. En approchant, il a vu que ses soies étaient blanches. Il a goûté. C'était du sel. La mare a donné une ville, des églises, des bateaux pleins jusqu'au Nord, et des gens si riches qu'ils ne savaient plus quoi dorer. De la laie, ils ont gardé un os. Il est à l'hôtel de ville, dans une lanterne de verre. Au moins, elle a eu un salaire.",
+    "survie": "Goûter avec modération.",
+    "verite": "La saline a tourné plus de mille ans et n'a fermé qu'en 1980. À force de vider le sous-sol, une partie de la vieille ville s'enfonce encore, et des maisons penchent.",
+    "sources": "https://de.wikipedia.org/wiki/L%C3%BCneburg",
+    "oeuvre": "Hercule et le sanglier d’Érymanthe",
+    "artiste": "Antonio Tempesta",
+    "annee": "1608",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hercules_and_the_Boar_of_Erymanthus_LACMA_65.37.10.jpg",
+    "equivalent": "le sanglier d’Érymanthe, dans la mythologie grecque",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4073,
+     53.2503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rabe",
+    "nom": "Le Corbeau de Mersebourg",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Cour du château de Mersebourg",
+    "commune": "Mersebourg",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Fin du XVe siècle",
+    "texte": "L'évêque avait un anneau. Il l'a posé près de la fenêtre, et l'anneau a disparu. Il avait aussi un vieux serviteur, qui n'avait jamais menti. L'évêque l'a fait décapiter. On raconte que les bras se sont levés tout seuls vers le ciel, une fois la tête tombée. Des années plus tard, le vent a jeté bas un nid de corbeau. L'anneau était dedans. Depuis, il y a une cage dans la cour, et un corbeau dans la cage. Il paie.",
+    "survie": "Chercher deux fois avant d'accuser.",
+    "verite": "L'évêque Thilo von Trotha a vraiment existé, et ses armes portaient déjà un corbeau à l'anneau. La légende explique le blason. La volière est toujours habitée.",
+    "sources": "https://de.wikipedia.org/wiki/Merseburg",
+    "oeuvre": "Grand corbeau, photographie",
+    "artiste": "photo Alan Vernon",
+    "annee": "2011",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Corvus_corax_head_profile.jpg",
+    "equivalent": "un grand corbeau",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0006,
+     51.359
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-aufhocker",
+    "nom": "Le Huckup",
+    "autres_noms": "Aufhocker",
+    "famille": "bete",
+    "icone": "imp-laugh",
+    "lieu": "Hildesheim",
+    "commune": "Hildesheim",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Vous marchez seul, il est tard, et quelque chose vous saute sur le dos. Ne vous retournez pas. Cela pèse un enfant, puis un homme, puis un cheval. Vous avancez plié en deux. Les genoux lâchent près de la croix, ou à la première cloche. Le matin, on vous retrouve couché devant votre porte, gris. À Hildesheim, il a choisi les voleurs de pommes. Il a sa statue, assis sur un garçon qui n'a pas l'air de s'amuser.",
+    "survie": "Laisser les pommes sur l'arbre.",
+    "verite": "Le monument de 1905 porte sa morale en bas allemand : « Garçon, laisse les pommes, sinon le Huckup t'attrape ». Les savants y voient l'angoisse et la fatigue des marcheurs de nuit.",
+    "sources": "https://de.wikipedia.org/wiki/Aufhocker",
+    "oeuvre": "Monument du Huckup, Hildesheim",
+    "artiste": "sculpture de Carl Roeder, photographie",
+    "annee": "1905",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hildesheim-Hoher.Weg.Huckup.02.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.951,
+     52.1536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-stadtmusikanten",
+    "nom": "Les Musiciens de Brême",
+    "autres_noms": "Die Bremer Stadtmusikanten",
+    "famille": "bete",
+    "icone": "donkey",
+    "lieu": "Hôtel de ville de Brême",
+    "commune": "Brême",
+    "code_insee": "",
+    "departement": "Brême",
+    "code_dep": "HB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1819",
+    "texte": "Un âne, un chien, un chat, un coq. Trop vieux, tous les quatre, et leurs maîtres avaient déjà affûté le couteau. « Quelque chose de mieux que la mort, on en trouve partout », a dit l'âne. Le soir, ils ont vu une lumière dans la forêt. Des voleurs mangeaient. Ils sont montés l'un sur l'autre devant la fenêtre et ils ont chanté. Les voleurs ont cru à un spectre. Un seul est revenu voir, dans le noir. Il a raconté une sorcière, un géant et un juge.",
+    "survie": "Bien traiter les vieux animaux. Ils savent compter.",
+    "verite": "Dans le conte des Grimm, ils n'arrivent jamais à Brême. La statue de bronze est de 1951. On tient les pattes de l'âne à deux mains pour faire un vœu. À une main, dit-on, c'est l'âne qui salue l'âne.",
+    "sources": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
+    "oeuvre": "Les Musiciens de Brême",
+    "artiste": "Paul Hey",
+    "annee": "1939",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hey_M%C3%A4rchen_065.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.8075,
+     53.0762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-schimmel",
+    "nom": "L'Homme au cheval blanc",
+    "autres_noms": "Der Schimmelreiter",
+    "famille": "cheval",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Digues de Frise du Nord",
+    "commune": "Hattstedtermarsch",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1888",
+    "texte": "On voit d'abord le manteau. Il vole sur la digue, sans bruit de sabots. Le cheval est blanc et trop maigre, ses yeux brûlent. C'est Hauke Haien, le maître des digues. Il en avait bâti une neuve, solide, et les gens voulaient y enterrer quelque chose de vivant pour qu'elle tienne. Il avait refusé, même pour un chien. Une nuit de tempête, l'ancienne digue a lâché. Il a vu sa femme et sa fille dans l'eau. Il a éperonné. Quand il repasse, la mer n'est pas loin.",
+    "survie": "S'il galope vers vous, montez au grenier.",
+    "verite": "C'est une nouvelle de Theodor Storm, sa dernière. Il s'est inspiré d'un fantôme de la Vistule, près de Dantzig, et l'a ramené chez lui, en Frise.",
+    "sources": "https://de.wikipedia.org/wiki/Der_Schimmelreiter",
+    "oeuvre": "L’Homme au cheval blanc",
+    "artiste": "Franz Karl Basler-Kopp",
+    "annee": "début du XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Basler-Kopp_Schimmelreiter_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.95,
+     54.54
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-richmodis",
+    "nom": "Les Chevaux de Richmodis",
+    "autres_noms": "",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Neumarkt, Cologne",
+    "commune": "Cologne",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1357",
+    "texte": "La peste avait pris Richmodis, la femme du chevalier Mengis. On l'a enterrée vite, avec son anneau. Le fossoyeur est revenu pour l'anneau. Elle s'est assise. Il a couru sans sa lanterne. Alors elle l'a prise, et elle est rentrée à pied. Son mari a regardé par la fenêtre. « Je croirais plutôt mes chevaux capables de monter au grenier », a-t-il dit. On a entendu des sabots dans l'escalier. Ils ont passé la tête par la lucarne. Il a ouvert la porte.",
+    "survie": "Enterrer ses morts sans bijoux.",
+    "verite": "Deux têtes de chevaux blancs dépassent toujours de la tour du Neumarkt. L'histoire de la morte réveillée par un voleur se raconte dans toute l'Europe, mais Cologne a gardé les chevaux.",
+    "sources": "https://de.wikipedia.org/wiki/Richmodis-Sage",
+    "oeuvre": "Tour de Richmodis, Cologne",
+    "artiste": "photo Raimond Spekking",
+    "annee": "2010",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Richmodisturm_K%C3%B6ln_%283615-17%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9476,
+     50.9371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rosstrappe",
+    "nom": "Le Saut du Rosstrappe",
+    "autres_noms": "Roßtrappe",
+    "famille": "cheval",
+    "icone": "horseshoe",
+    "lieu": "Rosstrappe, gorge de la Bode",
+    "commune": "Thale",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1800",
+    "texte": "Bodo était un géant, et il voulait la fille d'un roi. Elle a sauté en selle. Il l'a suivie d'une montagne à l'autre. Au bord du gouffre, elle n'a pas freiné. Son cheval est passé. Il a frappé le rocher d'en face si fort que le sabot y est resté marqué. La couronne est tombée dans la rivière. Bodo a sauté aussi. Il était plus lourd. Il est au fond, changé en chien noir, et il garde la couronne. Un plongeur est descendu la chercher. À la troisième fois, l'eau est remontée rouge.",
+    "survie": "Ne plonger que deux fois.",
+    "verite": "Le creux du rocher ressemble bien à un sabot géant. La rivière s'appelle Bode. La légende était déjà imprimée en 1800, avec une princesse Emma, devenue Brunehilde ensuite.",
+    "sources": "https://de.wikipedia.org/wiki/Ro%C3%9Ftrappe",
+    "oeuvre": "L’empreinte du Rosstrappe",
+    "artiste": "photo Wolfgang Armbrüster",
+    "annee": "2003",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rosstrappe%281%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0178,
+     51.735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-heinzel",
+    "nom": "Les Heinzelmännchen",
+    "autres_noms": "Les Petits Hommes de Cologne",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Fontaine des Heinzelmännchen, Cologne",
+    "commune": "Cologne",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1826",
+    "texte": "À Cologne, autrefois, on pouvait dormir. La nuit, ils venaient. Ils pétrissaient, ils sciaient, ils cousaient, ils vidaient le cochon. Le matin, tout était fait. La femme du tailleur a voulu voir. Elle a semé des pois secs dans l'escalier et elle a attendu avec une lampe. Ils ont glissé, ils sont tombés, il y a eu des petits cris. Elle a levé la lumière. Ils sont partis cette nuit-là, tous. Depuis, les gens de Cologne travaillent eux-mêmes. Ils ne se sont pas remis.",
+    "survie": "Ne rien vouloir savoir.",
+    "verite": "L'histoire vient de la région de Siegburg. Un poème d'August Kopisch, en 1836, l'a installée à Cologne pour de bon. Sur la fontaine, la femme du tailleur tient toujours sa lanterne.",
+    "sources": "https://de.wikipedia.org/wiki/Heinzelm%C3%A4nnchen",
+    "oeuvre": "Le Roi Heinzelmann et Anna dans la cuisine",
+    "artiste": "d’après Theodor Mintrop, Die Gartenlaube",
+    "annee": "1875",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_%281875%29_b_145.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9573,
+     50.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-klabauter",
+    "nom": "Le Klabautermann",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "Port de Hambourg",
+    "commune": "Hambourg",
+    "code_insee": "",
+    "departement": "Hambourg",
+    "code_dep": "HH",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Tant qu'il cogne, tout va bien. Il tape dans la coque, il calfate, il range la cargaison derrière vous. Un petit bonhomme en suroît, la pipe aux dents, le marteau à la ceinture. L'équipage lui laisse un peu de lait. Personne ne dit l'avoir vu. Car on ne le voit qu'une fois. Il grimpe tout en haut du mât, il regarde la mer, et il s'en va. Alors il reste au bateau une heure ou deux.",
+    "survie": "Aimer le bruit.",
+    "verite": "Son esprit viendrait de l'arbre dont on a fait le mât. Le mot est proche de « klabastern », faire du vacarme, et de « calfater ».",
+    "sources": "https://de.wikipedia.org/wiki/Klabautermann",
+    "oeuvre": "Klabautermann",
+    "artiste": "Anton von Werner",
+    "annee": "1885",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Klabautermann_on_ship.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.9711,
+     53.5462
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hinzelmann",
+    "nom": "Hinzelmann",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "goblin-head",
+    "lieu": "Château de Hudemühlen, Hodenhagen",
+    "commune": "Hodenhagen",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1584-1588",
+    "texte": "Une petite voix, dans les murs. Elle chantait, elle riait, elle savait qui avait volé la cuillère. Le seigneur est parti à Hanovre pour s'en débarrasser. Une plume blanche volait à côté du carrosse. « J'étais là aussi », a dit la voix le soir. Une servante voulait absolument le voir. Il a refusé longtemps. Un matin, il lui a donné rendez-vous à la cave, avec deux seaux d'eau. Dans un baquet, il y avait un enfant de trois ans, nu, deux couteaux croisés dans le cœur. Les seaux étaient pour la ranimer.",
+    "survie": "Ne pas insister pour voir.",
+    "verite": "Un pasteur a publié tout un livre sur lui en 1704, et les Grimm l'ont repris. Il est parti de lui-même en 1588, en laissant trois cadeaux.",
+    "sources": "https://de.wikipedia.org/wiki/Hinzelmann",
+    "oeuvre": "Gravure de Die Gartenlaube",
+    "artiste": "anonyme",
+    "annee": "1898",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_%281898%29_b_0545.jpg",
+    "equivalent": "un jeune homme effrayé par des lutins",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5886,
+     52.7632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hoedekin",
+    "nom": "Hödeken",
+    "autres_noms": "Petit Chapeau",
+    "famille": "lutin",
+    "icone": "jester-hat",
+    "lieu": "Château de Winzenburg",
+    "commune": "Winzenburg",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "XIIe siècle",
+    "texte": "Il porte un chapeau de feutre enfoncé si bas qu'on ne voit pas sa figure. Il rend service, il porte les messages entre Winzenburg et Hildesheim plus vite qu'un cheval. Un marmiton lui jetait de l'eau sale. Hödeken s'est plaint au cuisinier. « Tu as peur d'un gamin ? » a dit le cuisinier. « Puisque tu ne le punis pas, dans quelques jours tu verras si j'ai peur. » Le garçon dormait près du feu. Hödeken l'a étranglé, découpé, et mis à cuire. Puis il a demandé au cuisinier si c'était prêt.",
+    "survie": "Prendre les plaintes du personnel au sérieux.",
+    "verite": "L'histoire est notée dès la fin du XVe siècle par l'abbé Trithemius. Un sentier, le Rennstieg, suit encore sa course à travers les collines.",
+    "sources": "https://de.wikipedia.org/wiki/H%C3%B6deken",
+    "oeuvre": "Kobold",
+    "artiste": "JNL",
+    "annee": "XXIe siècle",
+    "licence": "Licence Art Libre",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kobold_artlibre_jnl.jpg",
+    "equivalent": "un kobold",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.9372,
+     51.9381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-lutki",
+    "nom": "Les Lutki",
+    "autres_noms": "Ludki, le petit peuple de Lusace",
+    "famille": "lutin",
+    "icone": "dwarf-king",
+    "lieu": "Basse-Lusace, repère à Burg",
+    "commune": "Burg (Spreewald)",
+    "code_insee": "",
+    "departement": "Brandebourg",
+    "code_dep": "BB",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils vivaient sous les buttes. Ils avaient de petits pots, un petit pain, et ils parlaient à l'envers : « Nous voudrions ne pas emprunter votre pétrin. » Il fallait comprendre. Ils le rendaient toujours, avec un pain dedans. Puis on a bâti des églises, et on a mis des cloches dans les églises. Le bruit leur entrait dans la tête. Un soir, ils sont tous partis, en file, avec leurs pots. Certains se sont couchés sous la butte et ils ont fermé la porte.",
+    "survie": "Prêter son pétrin sans discuter.",
+    "verite": "Lutki veut dire « petites gens » en sorabe. En Lusace, on montrait comme leur vaisselle les urnes funéraires de l'âge du bronze trouvées dans les tertres.",
+    "sources": "https://de.wikipedia.org/wiki/Lutki",
+    "oeuvre": "Farce de gnomes",
+    "artiste": "Heinrich Schlitt",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heinrich_Schlitt_Gnomenstreich.jpg",
+    "equivalent": "des nains du folklore allemand",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.22,
+     51.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-nispuk",
+    "nom": "Nis Puk",
+    "autres_noms": "Niskepuk",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Lindewitt, près de Flensbourg",
+    "commune": "Lindewitt",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Il loge au grenier, sous un bonnet rouge. Les vaches donnent, le grain ne pourrit pas. En échange, il veut une écuelle de bouillie, le soir de Noël, avec un morceau de beurre. Un valet a mis le beurre au fond, pour rire. Nis Puk n'a pas vu de beurre. Il est descendu à l'étable et il a tordu le cou de la meilleure vache. Puis il a mangé la bouillie, et il a trouvé le beurre. Il a marché toute la nuit pour en ramener une pareille.",
+    "survie": "Le beurre sur le dessus. Toujours.",
+    "verite": "Il vit des deux côtés de la frontière danoise. Dans certaines fermes, on lui gardait une lucarne ouverte sous le toit.",
+    "sources": "https://de.wikipedia.org/wiki/Nis_Puk",
+    "oeuvre": "Carroll and Brooks Readers",
+    "artiste": "anonyme",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Carroll_and_Brooks_readers_-_a_reader_for_the_fifth_grade_%281911%29_%2814760624426%29.jpg",
+    "equivalent": "un roi des nains et son trésor",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.1951,
+     54.6973
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-petermaennchen",
+    "nom": "Le Petermännchen",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "dwarf-king",
+    "lieu": "Château de Schwerin",
+    "commune": "Schwerin",
+    "code_insee": "",
+    "departement": "Mecklembourg-Poméranie",
+    "code_dep": "MV",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Il n'est pas plus haut qu'une chaise. Il a une collerette, de grandes bottes, un chapeau à plume, une lanterne et beaucoup de clés. La nuit, il fait sa ronde. Il réveille les sentinelles endormies avant l'officier. Il pince les voleurs. Quand Wallenstein a dormi au château, il lui a tiré ses couvertures jusqu'à ce qu'il s'en aille. S'il est vêtu de gris, tout va bien. En noir, quelqu'un va mourir. En rouge, on n'a pas eu le temps de demander.",
+    "survie": "Regarder la couleur de l'habit.",
+    "verite": "C'est l'esprit du château, qui abrite aujourd'hui le parlement régional. Sa statue est dans la cour. Il figure aussi sur le blason d'une commune voisine.",
+    "sources": "https://de.wikipedia.org/wiki/Peterm%C3%A4nnchen_(Schwerin)",
+    "oeuvre": "Le Petermännchen",
+    "artiste": "Louis Fischer",
+    "annee": "vers 1823",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Louis_Fischer_-_Petermaennchen_1%2C_um_1823.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4182,
+     53.6245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-erdmaennlein",
+    "nom": "Les Erdmännlein de Hasel",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "stalagtite",
+    "lieu": "Erdmannshöhle, Hasel",
+    "commune": "Hasel",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Ils sortaient de la grotte à la nuit, pour aider aux champs et garder les enfants. Ils avaient de longs manteaux et ils demandaient qu'on ne regarde pas leurs pieds. Quelqu'un a semé de la cendre devant la porte. Au matin, il y avait des pattes d'oie. Les gens ont ri, tout le village a ri. Le soir, personne n'est venu. Dans la grotte, on montre leur salle, leurs meubles et leur tombeau. Tout est en pierre maintenant.",
+    "survie": "Ne pas regarder les pieds.",
+    "verite": "La grotte est l'une des plus vieilles grottes aménagées d'Allemagne. Une de ses colonnes mesure plus de quatre mètres. Les pieds d'oie reviennent chez beaucoup de nains de la Forêt-Noire et de Suisse.",
+    "sources": "https://de.wikipedia.org/wiki/Erdmannsh%C3%B6hle",
+    "oeuvre": "Erdmannshöhle, photographie",
+    "artiste": "photo Rainer Lippert",
+    "annee": "2014",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Erdmannsh%C3%B6hle.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.8959,
+     47.6492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-moosleute",
+    "nom": "Les Gens de la mousse",
+    "autres_noms": "Moosleute",
+    "famille": "lutin",
+    "icone": "willow-tree",
+    "lieu": "Forêts de la Saale, repère à Saalfeld",
+    "commune": "Saalfeld",
+    "code_insee": "",
+    "departement": "Thuringe",
+    "code_dep": "TH",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "1816",
+    "texte": "Une petite femme grise, vêtue de mousse, le visage comme une écorce. Elle demande un morceau de pain. Donnez-le, mais sans cumin, elle n'aime pas cela. Elle vous paiera en copeaux. Gardez les copeaux, c'est de l'or au matin. Elle est pressée. Derrière elle, il y a les chiens. La Chasse sauvage ne poursuit qu'elle, toutes les nuits, à travers le bois. Elle n'est en sûreté qu'assise sur une souche où un bûcheron a taillé trois croix.",
+    "survie": "Tailler trois croix en trois coups de hache. Cela ne coûte rien.",
+    "verite": "Les Grimm ont recueilli l'histoire près de Saalfeld. Des bûcherons ont marqué leurs souches ainsi jusqu'au XIXe siècle.",
+    "sources": "https://de.wikipedia.org/wiki/Moosleute",
+    "oeuvre": "Dame et homme sauvage, tapisserie de Bâle",
+    "artiste": "anonyme",
+    "annee": "vers 1470",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tugendreiche_Dame_z%C3%A4hmt_Wildmann.png",
+    "equivalent": "un homme sauvage des forêts",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.36,
+     50.645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-loreley",
+    "nom": "La Loreley",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Rocher de la Loreley, Sankt Goarshausen",
+    "commune": "Sankt Goarshausen",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1801",
+    "texte": "Elle est assise tout en haut et elle se peigne. Le peigne est en or, les cheveux aussi. Elle chante quelque chose, et le batelier lève la tête. C'est tout ce qu'elle fait. En bas, le Rhin tourne à angle droit entre deux récifs. Il ne regarde plus les récifs. Avant, elle avait aimé un homme qui n'est pas revenu. On l'emmenait au couvent. Elle a demandé à voir le fleuve une dernière fois, d'en haut. Elle a cru reconnaître une barque.",
+    "survie": "Regarder l'eau. Seulement l'eau.",
+    "verite": "Clemens Brentano a inventé la femme en 1801, et le poème de Heine l'a rendue immortelle en 1824. Le rocher, lui, avait déjà un écho fameux, attribué à des nains. Des bateaux y coulent encore.",
+    "sources": "https://de.wikipedia.org/wiki/Loreley",
+    "oeuvre": "Muse",
+    "artiste": "Clemens Bewer",
+    "annee": "1867",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bewer-Muse.jpg",
+    "equivalent": "une muse à la harpe",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7287,
+     50.1394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-schoenelau",
+    "nom": "La Belle Lau",
+    "autres_noms": "Die schöne Lau",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Blautopf, Blaubeuren",
+    "commune": "Blaubeuren",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1853",
+    "texte": "Elle venait de la mer Noire et elle n'avait jamais ri. Son mari l'a renvoyée au fond du Blautopf : elle reviendrait quand elle aurait ri cinq fois. L'eau est si bleue qu'on croit qu'on y verse de l'encre. Elle s'est liée avec l'aubergiste d'à côté. Un enfant assis sur son pot, un vieux rêve, un mot impossible à prononcer sans se tromper. Une fois, deux fois. À la cinquième, l'eau est montée dans la rue, et son mari était dedans.",
+    "survie": "Raconter une blague, et reculer.",
+    "verite": "C'est un conte d'Eduard Mörike. Le mot imprononçable, « Klötzle Blei », existe et fait encore trébucher. Sous la source, des plongeurs explorent des kilomètres de galeries noyées.",
+    "sources": "https://de.wikipedia.org/wiki/Blautopf",
+    "oeuvre": "La Belle Lau, Blaubeuren",
+    "artiste": "photo Freak-Line-Community",
+    "annee": "2010",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6ne_Lau.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7839,
+     48.4161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-mummelsee",
+    "nom": "Les Nixes du Mummelsee",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "drowning",
+    "lieu": "Mummelsee, Hornisgrinde",
+    "commune": "Seebach",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Il n'y a pas un poisson. Il y a un roi, au fond, et ses filles. Le soir, elles descendaient au village danser et filer avec les jeunes gens. Elles repartaient avant minuit, sans dire pourquoi. Un garçon a retardé l'horloge. La plus belle a dansé une heure de trop. Quand elle a compris, elle a couru. Il l'a suivie jusqu'au bord. Elle a dit : « Si l'eau devient laiteuse, tout va bien. » L'eau s'est ouverte, puis refermée. Elle est devenue rouge.",
+    "survie": "Ne pas toucher à l'horloge.",
+    "verite": "Le lac est glaciaire, profond de dix-huit mètres, trop acide pour les poissons. Grimmelshausen y faisait déjà descendre son héros jusqu'au centre de la Terre, au XVIIe siècle.",
+    "sources": "https://de.wikipedia.org/wiki/Mummelsee",
+    "oeuvre": "Le Mummelsee, fresque de Baden-Baden",
+    "artiste": "Jakob Götzenberger",
+    "annee": "1844",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Trinkhalle-Fresko02-Der_Mummelsee2-gje.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.2011,
+     48.5975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-holle",
+    "nom": "Dame Holle",
+    "autres_noms": "Frau Holle",
+    "famille": "fee",
+    "icone": "spinning-wheel",
+    "lieu": "Étang de Dame Holle, Hoher Meißner",
+    "commune": "Meißner",
+    "code_insee": "",
+    "departement": "Hesse",
+    "code_dep": "HE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1812",
+    "texte": "Quand elle secoue ses édredons, il neige. Elle habite au fond du puits, et l'étang est la porte. Une fille y est tombée en cherchant son fuseau. Elle a sorti le pain du four, elle a secoué l'arbre, elle a fait le lit. Elle est rentrée couverte d'or. Sa sœur a sauté exprès. Elle n'a rien secoué du tout. Elle est rentrée aussi. C'était de la poix. Cela n'est jamais parti.",
+    "survie": "Faire le lit. Bien.",
+    "verite": "Avant le conte des Grimm, on racontait déjà au Meißner que les bébés sortaient de son étang. Des chercheurs y voient le souvenir d'une déesse. Une sculpture de bois l'attend au bord de l'eau.",
+    "sources": "https://de.wikipedia.org/wiki/Frau_Holle",
+    "oeuvre": "Dame Holle",
+    "artiste": "Jenny Nyström",
+    "annee": "1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:50_sm%C3%A5historier_-_Fru_Holle.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8698,
+     51.2189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-perchta",
+    "nom": "Perchta",
+    "autres_noms": "Frau Percht",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Alpes bavaroises",
+    "commune": "Garmisch-Partenkirchen",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "Moyen Âge",
+    "texte": "Elle passe pendant les douze nuits, entre Noël et les Rois. Elle regarde si la laine est filée, si la maison est propre, si l'on a mangé ce qu'il faut ce soir-là : du poisson et de la bouillie. Elle a un pied d'oie et un couteau sous sa jupe. Si tout est bien, elle laisse une pièce d'argent dans le seau. Sinon, elle ouvre le ventre, elle le vide, et elle met de la paille à la place. Puis elle recoud. Elle recoud très bien.",
+    "survie": "Finir sa bouillie.",
+    "verite": "Des sermons du XVe siècle interdisaient déjà de lui laisser à manger. Les Perchten masqués défilent toujours, les beaux et les laids.",
+    "sources": "https://de.wikipedia.org/wiki/Perchta",
+    "oeuvre": "Masque de diable de Mittersill",
+    "artiste": "Marie Andree-Eysn",
+    "annee": "1904",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Andree-Eysn%281910%29-p168-fig131-Teufelmaske-aus-Mittersill.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.095,
+     47.495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-mittagsfrau",
+    "nom": "La Dame de midi",
+    "autres_noms": "Připołdnica, Mittagsfrau",
+    "famille": "fee",
+    "icone": "outback-hat",
+    "lieu": "Champs de Lusace, repère à Schleife",
+    "commune": "Schleife",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "À midi, on ne reste pas au champ. L'air tremble au-dessus du lin, et elle est debout dedans, tout en blanc, la faucille à la main. Elle pose des questions. Sur le lin : comment on le sème, comment on l'arrache, comment on le file, comment on le tisse. Il faut répondre sans s'arrêter jusqu'à une heure. Une paysanne a parlé si lentement qu'elle a tenu. À une heure, l'autre a dit : « Le Diable t'a appris cela », et elle a disparu. Ceux qui n'ont rien à dire perdent la tête. Au sens propre.",
+    "survie": "Connaître un sujet dont on peut parler une heure.",
+    "verite": "C'est la légende la plus connue des Sorabes de Lusace. On y reconnaît sans peine l'insolation. Elle tenait les enfants loin des blés, et les adultes à l'ombre.",
+    "sources": "https://de.wikipedia.org/wiki/Mittagsfrau",
+    "oeuvre": "Au matin",
+    "artiste": "Adam Ciemniewski",
+    "annee": "1894",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Adam_Kazimierz_Ciemniewski_-_O_poranku_1894.jpg",
+    "equivalent": "une paysanne de Pologne",
+    "zone": "SN,BB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.53,
+     51.545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-ilse",
+    "nom": "La Princesse Ilse",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Ilsestein, Ilsenburg",
+    "commune": "Ilsenbourg",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1816",
+    "texte": "Le château s'est effondré dans la montagne, et elle avec. Chaque matin, au premier rayon, elle sort du rocher pour se baigner dans la rivière qui porte son nom. Un charbonnier l'a saluée poliment. Elle lui a pris son sac, elle l'a rempli, et elle a dit : « Ne l'ouvre pas avant d'être chez toi. » C'était lourd. Sur le pont, il a regardé. Des glands et des pommes de pin. Il a tout vidé dans l'eau, et cela a tinté comme de l'or. Il en restait trois au fond du sac.",
+    "survie": "Attendre d'être chez soi.",
+    "verite": "L'Ilsestein est une falaise de granit du Harz. Heine y est monté en 1824. Il raconte qu'il s'est tenu à la croix du sommet, pris de vertige en rêvant à la princesse.",
+    "sources": "https://de.wikipedia.org/wiki/Ilsestein",
+    "oeuvre": "L’Ilsestein, photochrome",
+    "artiste": "anonyme",
+    "annee": "vers 1900",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:General_view_Ilsestein_Hartz_Germany.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6617,
+     51.8467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-sibylle",
+    "nom": "La Sibylle de la Teck",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "cave-entrance",
+    "lieu": "Sibyllenloch, château de Teck",
+    "commune": "Owen",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Elle savait tout, et elle donnait. Au fond de sa grotte, elle avait un palais plein d'or, et les pauvres montaient la voir. Elle avait aussi trois fils. Chacun s'est bâti un château en face, et ils ont pillé la vallée. Elle a eu honte. Un soir, elle est partie dans les airs, sur un char de feu tiré par deux chats sauvages, les cheveux rouges dans le couchant. Personne ne sait où. Là où les roues ont touché terre, le blé pousse plus haut.",
+    "survie": "Suivre la trace verte dans les champs.",
+    "verite": "La trace existe : une bande de blé plus dru, longue de plusieurs centaines de mètres. En 1982, des archéologues y ont trouvé un fossé romain. La grotte, elle, était pleine d'os d'ours et de lions des cavernes.",
+    "sources": "https://de.wikipedia.org/wiki/Burg_Teck ; https://de.wikipedia.org/wiki/Sibyllenspur",
+    "oeuvre": "Sibylle",
+    "artiste": "Ugo da Carpi, d’après Raphaël",
+    "annee": "vers 1518",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%22Sybil%22_%28after_Raphael%29_MET_DP832210.jpg",
+    "equivalent": "une sibylle antique",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4699,
+     48.5891
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-nekkepenn",
+    "nom": "Ekke Nekkepenn",
+    "autres_noms": "Le Triton de Sylt",
+    "famille": "fee",
+    "icone": "fish-monster",
+    "lieu": "Plage de Rantum, Sylt",
+    "commune": "Sylt",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1858",
+    "texte": "Sa femme Rahn était devenue vieille. Il a trouvé que ce n'était pas juste, pour lui. Il a dit à Rahn de moudre du sel au fond de la mer. La meule a creusé un tourbillon, et le navire de Rantum est descendu dedans. Il voulait la veuve. Il a rencontré la fille. Il lui a passé un anneau d'or à chaque doigt. « Trouve mon nom avant demain soir, et tu es libre. » Le lendemain, il dansait tout seul derrière une dune, en chantant son propre nom.",
+    "survie": "Écouter derrière les dunes.",
+    "verite": "L'instituteur C. P. Hansen a réuni ces récits en 1858. On reconnaît le conte du nain Tracassin. La meule de Rahn explique pourquoi la mer est salée.",
+    "sources": "https://de.wikipedia.org/wiki/Ekke_Nekkepenn",
+    "oeuvre": "A Crowned Merman",
+    "artiste": "Arthur Rackham",
+    "annee": "vers 1909",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_Crowned_Merman_-_Arthur_Rackham.jpg",
+    "equivalent": "un homme de la mer couronné",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.293,
+     54.8479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-staufenberg",
+    "nom": "La Fée de Staufenberg",
+    "autres_noms": "La Mélusine de l'Ortenau",
+    "famille": "fee",
+    "icone": "leg",
+    "lieu": "Château de Staufenberg, Durbach",
+    "commune": "Durbach",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Vers 1310",
+    "texte": "Elle l'attendait assise sur une pierre. Elle l'avait protégé dans toutes ses batailles, disait-elle, et il pouvait l'avoir chaque fois qu'il la voudrait. Une seule règle : ne jamais épouser une autre. Sinon, il mourrait en trois jours. Le chevalier Pierre a juré. Puis le roi lui a offert sa nièce, et les évêques lui ont expliqué que son amie était le Diable. Au banquet, un pied nu a traversé le plafond. Le plus beau pied du monde. Il s'est mis au lit. Il y est resté trois jours.",
+    "survie": "Lire le contrat en entier.",
+    "verite": "Le poème date des environs de 1310. C'est l'une des plus vieilles histoires de ce genre, bien avant la Mélusine de Lusignan. Le château produit aujourd'hui du vin.",
+    "sources": "https://de.wikipedia.org/wiki/Schloss_Staufenberg_(Durbach) ; https://de.wikisource.org/wiki/Deutsche_Sagen_(Br%C3%BCder_Grimm,_Band_2)",
+    "oeuvre": "Mélusine, nymphe de l’Alzette",
+    "artiste": "Michel Heiter",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Michel_Heiter_-_M%C3%A9lusine%2C_Nymphe_de_l%27Alzette.jpg",
+    "equivalent": "la Mélusine de Luxembourg",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0278,
+     48.5012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-dubberworth",
+    "nom": "La Géante du Dubberworth",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Dubberworth, Sagard, île de Rügen",
+    "commune": "Sagard",
+    "code_insee": "",
+    "departement": "Mecklembourg-Poméranie",
+    "code_dep": "MV",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Elle aimait le prince de Rügen. Il ne voulait pas d'elle, il trouvait qu'elle prenait de la place. Elle a décidé de venir quand même, avec une armée. Il y avait un bras de mer. Elle a rempli son tablier de terre pour le combler. Près de Sagard, le tablier s'est troué. Une colline est tombée. Elle a serré le trou et elle a continué, puis le cordon a lâché, et tout le reste est tombé aussi. Elle est morte de colère sur place. La colline est toujours là.",
+    "survie": "Vérifier son tablier avant de partir en guerre.",
+    "verite": "C'est l'un des plus grands tumulus d'Allemagne du Nord : quinze mètres de haut, de l'âge du bronze. D'autres disent que des nains vivent dessous, et qu'ils prêtent leur vaisselle.",
+    "sources": "https://de.wikipedia.org/wiki/Dobberworth",
+    "oeuvre": "Le Dubberworth, photographie",
+    "artiste": "photo Skäpperöd",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dobberworth.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5473,
+     54.5197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-drusus",
+    "nom": "La Géante de l'Elbe",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Bords de l'Elbe, repère à Barby",
+    "commune": "Barby",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "9 avant J.-C.",
+    "texte": "Drusus avait traversé toute la Germanie. Il ne restait que le fleuve. Il allait faire passer les légions quand une femme est sortie de l'autre rive. Elle était plus haute qu'une femme. Elle a parlé en latin : « Jusqu'où iras-tu, Drusus l'insatiable ? Tu ne verras pas tout cela. Va-t'en. La fin de tes actes et de ta vie est proche. » Il a fait demi-tour. Il a galopé. Le cheval est tombé sur sa jambe. Il a mis trente jours à mourir.",
+    "survie": "Quand un fleuve vous parle latin, rentrer.",
+    "verite": "L'historien Dion Cassius raconte la scène. Drusus est bien mort d'une chute de cheval, en 9 avant notre ère. On ne sait pas exactement où il a touché l'Elbe.",
+    "sources": "https://de.wikipedia.org/wiki/Nero_Claudius_Drusus",
+    "oeuvre": "Veleda, prophétesse des Germains",
+    "artiste": "Germania, de Johannes Scherr",
+    "annee": "1882",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Germania%2C_1882_%22Veleda%2C_profetisa_de_los_germanos%22._%284358472779%29.jpg",
+    "equivalent": "la prophétesse Veleda",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.88,
+     51.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-eppstein",
+    "nom": "Le Géant d'Eppstein",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Château d'Eppstein",
+    "commune": "Eppstein",
+    "code_insee": "",
+    "departement": "Hesse",
+    "code_dep": "HE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Eppo s'était perdu à la chasse. Il a entendu chanter derrière un mur de ronces. Une fille était là, Bertha. Un géant avait tué sa famille et il la gardait. « Il dort à midi », a-t-elle dit. Elle avait un filet de fer, prévu pour les ours. Ils l'ont étendu, et le géant s'est couché dedans. Au réveil, il a tiré si fort que le rocher a bougé. Ils l'ont poussé dans le vide. Avec le rocher, ils ont fait un château. Avec Bertha, Eppo a fait des enfants.",
+    "survie": "Se renseigner sur l'heure de la sieste.",
+    "verite": "Longtemps, des côtes de géant ont pendu sous la porte. Elles étaient bien géantes : c'étaient des os fossiles, sans doute de baleine ou de mammouth.",
+    "sources": "https://de.wikipedia.org/wiki/Burg_Eppstein",
+    "oeuvre": "Château d’Eppstein, photographie",
+    "artiste": "photo Johannes Robalotoff",
+    "annee": "2002",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Burg_Eppstein-JR-F-8-B-28a-2002-06-02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.394,
+     50.141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-weissefrau",
+    "nom": "La Dame blanche de la Plassenburg",
+    "autres_noms": "Kunigunde d'Orlamünde",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Plassenburg, Kulmbach",
+    "commune": "Kulmbach",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Elle était veuve, elle avait deux enfants, et elle voulait épouser Albert le Beau. Il a dit : « Je le ferais, sans ces quatre yeux. » Il pensait à ses parents. Elle a pensé aux petits. Elle a pris une longue épingle d'or. Quand il a su, il est parti. Elle est allée jusqu'au couvent à genoux, et elle n'est pas arrivée. Depuis, elle suit la famille. Berlin, Bayreuth, Ansbach. Quand elle traverse le couloir, un Hohenzollern va mourir.",
+    "survie": "Dire les choses clairement.",
+    "verite": "La vraie Kunigunde n'a pas eu d'enfants. Mais des soldats de Napoléon et Napoléon lui-même, dit-on, se sont plaints du fantôme de Bayreuth.",
+    "sources": "https://de.wikipedia.org/wiki/Wei%C3%9Fe_Frau",
+    "oeuvre": "La Dame blanche, opéra de Boieldieu",
+    "artiste": "Émile Vernier",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dame_blanche_op%C3%A9ra.jpg",
+    "equivalent": "la dame blanche de l’opéra",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4639,
+     50.1082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hackelberg",
+    "nom": "Hackelberg, le Chasseur sauvage",
+    "autres_noms": "Hackelbernd",
+    "famille": "spectre",
+    "icone": "hunting-horn",
+    "lieu": "Solling et Harz, repère à Neuhaus",
+    "commune": "Holzminden",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XVIe siècle",
+    "texte": "Il a rêvé qu'un sanglier le tuait. Ses amis l'ont laissé à la maison. Le soir, le sanglier était mort, étalé dans la cour. Il a pris la hure à deux mains et il a ri : « C'est donc toi. » Une défense lui est entrée dans le pied. Il a mis quelques jours à mourir. Il n'a pas voulu du ciel. Il a demandé à chasser jusqu'au Jugement dernier. On l'a pris au mot. Une chouette vole devant. Si vous criez avec les chiens, une cuisse de cheval tombera par votre cheminée.",
+    "survie": "Se coucher à plat ventre et ne rien crier.",
+    "verite": "Sa tombe se visite près de Goslar. Il aurait vécu de 1521 à 1581 et servi le duc de Brunswick. La chouette s'appelle Tutursel : une nonne qui chantait faux.",
+    "sources": "https://de.wikipedia.org/wiki/Hanns_von_Hackelberg",
+    "oeuvre": "La Chasse sauvage d’Odin",
+    "artiste": "Peter Nicolai Arbo",
+    "annee": "1872",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_caza_salvaje_de_Od%C3%ADn%2C_por_Peter_Nicolai_Arbo.jpg",
+    "equivalent": "la chasse d’Odin, en Norvège",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5213,
+     51.7554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-erlkoenig",
+    "nom": "Le Roi des aulnes",
+    "autres_noms": "Erlkönig",
+    "famille": "spectre",
+    "icone": "evil-tree",
+    "lieu": "Prairies de la Saale, entre Iéna et Kunitz",
+    "commune": "Iéna",
+    "code_insee": "",
+    "departement": "Thuringe",
+    "code_dep": "TH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1782",
+    "texte": "Un père galope dans la nuit avec son enfant contre lui. L'enfant voit quelqu'un. Le père voit du brouillard. L'enfant entend qu'on lui promet des jeux, des fleurs, des filles qui dansent. Le père entend les feuilles. Puis l'enfant dit qu'on lui a fait mal. Le père ne répond plus, il pousse le cheval. Il arrive à la ferme. Il a tenu bon tout le long, il n'a pas lâché. Dans ses bras, l'enfant est mort.",
+    "survie": "Croire les enfants.",
+    "verite": "On dit que Goethe a entendu ici l'histoire d'un paysan de Kunitz qui portait son fils malade au médecin. Le nom vient d'une erreur : Herder a pris le « roi des elfes » danois pour un roi des aulnes.",
+    "sources": "https://de.wikipedia.org/wiki/Erlk%C3%B6nig_(Jena)",
+    "oeuvre": "Le Roi des aulnes",
+    "artiste": "Albert Edward Sterner",
+    "annee": "1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Erl_king_sterner.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.6153,
+     50.9416
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-krampus",
+    "nom": "Le Krampus",
+    "autres_noms": "Kramperl, Gankerl",
+    "famille": "spectre",
+    "icone": "devil-mask",
+    "lieu": "Pays de Berchtesgaden",
+    "commune": "Berchtesgaden",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Saint Nicolas entre le premier. Il a un livre, il lit ce que vous avez fait. Derrière lui, il y a les cloches. De grosses cloches de vache, attachées aux reins de quelque chose qui a des cornes et une langue rouge. Il tient des verges de bouleau et il a une hotte sur le dos. La hotte est vide. Pour l'instant. Saint Nicolas tourne une page. Le Krampus respire fort sous le masque, et il connaît votre prénom.",
+    "survie": "Avoir été sage. Il est un peu tard.",
+    "verite": "Les 5 et 6 décembre, les masques sortent toujours. Autour de Berchtesgaden, ils accompagnent des hommes de paille, les Buttnmandl. L'Église, puis plusieurs polices, ont essayé de les interdire.",
+    "sources": "https://de.wikipedia.org/wiki/Krampus",
+    "oeuvre": "Krampus, carte postale",
+    "artiste": "anonyme",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Krampus_1900s_3.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0036,
+     47.6306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rodenstein",
+    "nom": "Le Rodensteiner",
+    "autres_noms": "L'Esprit du Schnellert",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Château de Rodenstein, Odenwald",
+    "commune": "Fränkisch-Crumbach",
+    "code_insee": "",
+    "departement": "Hesse",
+    "code_dep": "HE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1742",
+    "texte": "Il a laissé sa femme enceinte pour aller se battre. Elle s'est accrochée à lui, il l'a repoussée. Elle est morte le soir, avec l'enfant. Son fantôme lui a dit : « Tu annonceras les guerres. » Alors il les annonce. Des chariots, des chevaux, des chiens et des trompettes sortent de la ruine du Schnellert, traversent la grange d'une ferme et montent à Rodenstein par les airs. On n'y voit rien. On entend seulement. Quand la paix revient, il rentre sans bruit.",
+    "survie": "Laisser la grange ouverte des deux côtés.",
+    "verite": "Le comte d'Erbach a fait interroger les témoins sous serment dès 1742. Les procès-verbaux existent. On l'a encore entendu, paraît-il, avant 1914 et avant 1939.",
+    "sources": "https://de.wikipedia.org/wiki/Rodensteiner",
+    "oeuvre": "Rodenstein et Schnellerts",
+    "artiste": "anonyme",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ritter_von_Rodenstein_und_Schnellart.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.8131,
+     49.7314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-kahlbutz",
+    "nom": "Le Chevalier Kahlbutz",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "croc-sword",
+    "lieu": "Église de Kampehl",
+    "commune": "Neustadt (Dosse)",
+    "code_insee": "",
+    "departement": "Brandebourg",
+    "code_dep": "BB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1702",
+    "texte": "La servante a dit que c'était lui. Il avait tué son fiancé, un berger, parce qu'elle avait refusé de monter dans sa chambre. Le chevalier a juré devant le tribunal : « Si c'est moi, que Dieu fasse que mon corps ne pourrisse jamais. » On l'a acquitté. Il est mort dans son lit, en 1702. Longtemps après, on a refait l'église et ouvert les cercueils. Tous étaient en poussière. Sauf un. Il a encore ses dents, ses ongles et son air vexé.",
+    "survie": "Ne pas jurer sur son cadavre.",
+    "verite": "La momie est toujours exposée. Plusieurs médecins l'ont examinée, sans trouver d'embaumement. Un corps sec et maigre, dans un double cercueil, peut se conserver seul.",
+    "sources": "https://de.wikipedia.org/wiki/Christian_Friedrich_von_Kahlbutz",
+    "oeuvre": "Le chevalier Kahlbutz, photographie",
+    "artiste": "photo Rolf Dietrich Brecher",
+    "annee": "2017",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ritter_Kahlbutz_%2833983159000%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4589,
+     52.8659
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-bergmoench",
+    "nom": "Le Moine de la mine",
+    "autres_noms": "Bergmönch",
+    "famille": "spectre",
+    "icone": "candle-flame",
+    "lieu": "Mines du Harz, Clausthal",
+    "commune": "Clausthal-Zellerfeld",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "1816",
+    "texte": "Deux mineurs ont vu que leurs lampes baissaient. Ils ont entendu marcher. Un moine arrivait dans la galerie, plus grand qu'une galerie, avec une lampe grande comme un chaudron. Il a versé de l'huile dans les leurs. Puis il a pris le pic, et il a fait en une heure le travail d'une semaine. « Ne dites rien. » Les lampes ont brûlé des années sans qu'on les remplisse. Un soir, à l'auberge, ils ont raconté. Le lendemain matin, il a fallu acheter de l'huile.",
+    "survie": "Se taire, et économiser l'huile.",
+    "verite": "Les Grimm l'ont publié en 1816. Il aurait été maître mineur, et aurait demandé à Dieu de surveiller sa mine jusqu'à la fin des temps. Dans presque toutes les mines, il y a quelqu'un comme lui.",
+    "sources": "https://de.wikipedia.org/wiki/Berggeist",
+    "oeuvre": "Dans le vieux puits, Facing Death",
+    "artiste": "Gordon Browne",
+    "annee": "1882",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:02_In_the_old_shaft_-_will_he_be_saved-Illustration_by_Gordon_Browne_for_Facing_Death_by_G_A_Henty.jpg",
+    "equivalent": "un mineur anglais",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3364,
+     51.807
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-gonger",
+    "nom": "Le Gonger",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Île de Sylt",
+    "commune": "Sylt",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il vient le soir où il s'est noyé, avant la lettre. Il entre dans ses vêtements de mer. Il ne parle pas. Il souffle la lampe, il se couche sur votre couverture, il pèse, et il est froid. Au matin, il y a une flaque d'eau salée sur le plancher et des traces jusqu'à la porte. Il ne va pas chez sa femme ni chez ses parents, pour ne pas leur faire de peine. Il va chez un cousin au troisième degré. Si vous l'êtes, vous êtes prévenu.",
+    "survie": "Garder le contact avec ses cousins marins.",
+    "verite": "Le mot veut dire « celui qui revient ». Sur Sylt et Amrum, on ajoutait qu'il ne faut pas lui tendre la main : elle brûle et devient noire.",
+    "sources": "https://de.wikipedia.org/wiki/Gonger",
+    "oeuvre": "Le Naufrage du Sceptre",
+    "artiste": "anonyme",
+    "annee": "1806",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:N.N._%281806%29_p006_LOSS_OF_THE_SCEPTRE.jpg",
+    "equivalent": "un naufrage au Cap",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.3007,
+     54.9058
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-margret",
+    "nom": "Margot la Noire",
+    "autres_noms": "Schwarze Margret",
+    "famille": "spectre",
+    "icone": "visored-helm",
+    "lieu": "Rempart du Danewerk",
+    "commune": "Dannewerk",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "Une reine du Danemark, et une sorcière. Elle a voulu fermer son pays aux Allemands, d'une mer à l'autre. Le Diable a bâti le mur en une nuit. Son salaire : le premier être vivant qui passerait la porte. Il a eu un chien, dit-on, ou une chèvre. Elle a fait bien d'autres choses, dont on ne parle qu'à voix basse. Elle n'a pas le droit de dormir. Chaque nuit, elle selle son cheval blanc derrière une étable en ruine, et elle fait le tour de son mur.",
+    "survie": "Se tenir du bon côté du mur.",
+    "verite": "Marguerite Sambiria, reine de Danemark, est morte en 1282. Le Danewerk a été commencé des siècles avant elle. Il est au patrimoine mondial avec le port viking de Haithabu.",
+    "sources": "https://de.wikipedia.org/wiki/Danewerk ; https://projekt-gutenberg.org/authors/ludwig-bechstein/books/deutsches-sagenbuch/chapter/187",
+    "oeuvre": "Marguerite Sambiria, Rostock",
+    "artiste": "anonyme, photo Peter Schmelzle",
+    "annee": "XVIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Margarete-daenemark-rostock.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5018,
+     54.4851
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-nachtgiger",
+    "nom": "Le Nachtgiger",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Vieille ville de Nuremberg",
+    "commune": "Nuremberg",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Personne ne sait à quoi il ressemble. C'est grand, c'est noir, c'est assis sur le toit d'en face. Peut-être un oiseau. Peut-être un homme avec un manteau. Les enfants de Franconie qui ne dorment pas entendent un frottement contre la gouttière. Il emporte ceux qui sont encore debout. Où, on ne sait pas non plus. Les parents baissent la lampe et disent seulement : « Il est déjà passé chez les voisins. » On n'entend plus les voisins.",
+    "survie": "Fermer les yeux. Respirer comme quelqu'un qui dort.",
+    "verite": "C'est le croque-mitaine de Franconie, cousin du Nachtkrabb souabe. On appelle aussi « Nachtgiger » les adultes qui rentrent à quatre heures du matin.",
+    "sources": "https://de.wikipedia.org/wiki/Nachtgiger",
+    "oeuvre": "Que viene el Coco (Voici le croquemitaine)",
+    "artiste": "Francisco de Goya",
+    "annee": "1797-1798",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Here_Comes_the_Bogey-Man_%28Que_viene_el_Coco%29_-_Francisco_de_Goya_y_Lucientes_crop.jpg",
+    "equivalent": "le croquemitaine espagnol",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0766,
+     49.4576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-maldix",
+    "nom": "Le Cavalier Maldix",
+    "autres_noms": "Maltitz, Maldiß",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Litermont, Nalbach",
+    "commune": "Nalbach",
+    "code_insee": "",
+    "departement": "Sarre",
+    "code_dep": "SL",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "C'était un matin de fête, et les cloches sonnaient. Les paysans voulaient aller à l'église. Le Maldix avait besoin d'eux pour rabattre le gibier. Il a ri, il a levé l'épieu sur un vieux. Un cerf est sorti du bois, énorme. Il a galopé derrière, jusqu'en haut du Litermont, et la falaise était là. Le cerf s'est évaporé. Lui, non. Les nuits de tempête, on l'entend repasser avec ses chiens. Il crie toujours. Il est toujours en retard d'une longueur.",
+    "survie": "Laisser les gens aller à la messe.",
+    "verite": "C'est la Chasse sauvage, version sarroise. Son nom change de vallée en vallée. Une croix et un sentier rappellent le saut, sur le Litermont.",
+    "sources": "https://de.wikipedia.org/wiki/Saarl%C3%A4ndische_Sagen_und_Legenden",
+    "oeuvre": "La Chasse sauvage",
+    "artiste": "Johann Wilhelm Cordes",
+    "annee": "1856-1857",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:CordesWildeJagd.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7865,
+     49.4011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-jagenteufel",
+    "nom": "Hans Jagenteufel",
+    "autres_noms": "Le Cavalier sans tête de Dresde",
+    "famille": "spectre",
+    "icone": "horned-helm",
+    "lieu": "Lande de Dresde",
+    "commune": "Dresde",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "1644",
+    "texte": "Une femme ramassait des glands, un dimanche, pendant l'office. Elle a entendu un cor. Puis un choc sourd, comme un arbre qui tombe. Un homme est passé sur un cheval gris, en long manteau gris, avec des bottes et des éperons. Il n'avait pas de tête. Neuf jours plus tard, elle pelait une pomme. « Votre sac est plein ? » a dit une voix. Cette fois, il tenait sa tête. Il avait été forestier, il avait fait payer les pauvres. Cent trente ans que cela durait.",
+    "survie": "Partager ses glands.",
+    "verite": "L'histoire est datée : 13 octobre 1644. Les Grimm l'ont reprise. Le cavalier s'y nomme et demande qu'on fasse pénitence. Il a presque deux siècles d'avance sur celui de Sleepy Hollow.",
+    "sources": "https://de.wikisource.org/wiki/Hans_Jagenteufel",
+    "oeuvre": "Le Cavalier sans tête poursuivant Ichabod Crane",
+    "artiste": "John Quidor",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_Quidor_-_Headless_Horseman_Pursuing_Ichabod_Crane_-_Smithsonian.jpg",
+    "equivalent": "le cavalier de Sleepy Hollow",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.83,
+     51.09
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rattenfaenger",
+    "nom": "Le Joueur de flûte de Hamelin",
+    "autres_noms": "Rattenfänger von Hameln",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Hamelin",
+    "commune": "Hamelin",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1284",
+    "texte": "Il portait un habit de toutes les couleurs. Il a joué, et les rats sont sortis des caves, des lits, des berceaux. Ils l'ont suivi jusque dans la Weser. La ville a trouvé que c'était cher, pour un air de flûte. Il est revenu un dimanche. Les parents étaient à l'église. Il a joué autre chose. Cent trente enfants l'ont suivi jusqu'à la colline, et la colline s'est refermée. Un petit boiteux est arrivé trop tard. Un aveugle et un muet sont rentrés aussi. L'un a pu raconter, l'autre a pu montrer.",
+    "survie": "Payer les artistes.",
+    "verite": "Une vieille chronique note bien le départ de cent trente enfants en 1284. Les rats n'apparaissent qu'au XVIe siècle. Peut-être des jeunes gens partis coloniser l'Est. Dans la rue « sans tambour », on ne joue toujours pas de musique.",
+    "sources": "https://de.wikipedia.org/wiki/Rattenf%C3%A4nger_von_Hameln",
+    "oeuvre": "Le Joueur de flûte de Hamelin",
+    "artiste": "Augustin von Moersperg",
+    "annee": "1592",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pied_piper.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.3607,
+     52.1041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-faust",
+    "nom": "Le Docteur Faust",
+    "autres_noms": "Johann Georg Faust",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Auberge du Lion, Staufen",
+    "commune": "Staufen im Breisgau",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Vers 1541",
+    "texte": "Il a tout su pendant vingt-quatre ans. C'était le délai. L'aubergiste du Lion lui avait donné la chambre du haut. Il cherchait de l'or pour le seigneur, il payait en retard, il avait un chien noir qui ne mangeait pas. Une nuit, il y a eu un bruit terrible. On est monté au matin. Il était par terre, la figure tournée du côté du dos. On l'a remis à l'endroit. Il s'est remis à l'envers. L'aubergiste montre encore la chambre.",
+    "survie": "Noter la date d'échéance.",
+    "verite": "Un charlatan de ce nom a bien voyagé en Allemagne vers 1500. Il serait mort ici, sans doute d'une explosion. Le livre populaire de 1587, puis Marlowe et Goethe, ont fait le reste.",
+    "sources": "https://de.wikipedia.org/wiki/Johann_Georg_Faust",
+    "oeuvre": "Le Docteur Faust",
+    "artiste": "anonyme",
+    "annee": "XVIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Doktor_faust.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7315,
+     47.8818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-stoertebeker",
+    "nom": "Störtebeker",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "croc-sword",
+    "lieu": "Grasbrook, port de Hambourg",
+    "commune": "Hambourg",
+    "code_insee": "",
+    "departement": "Hambourg",
+    "code_dep": "HH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1400",
+    "texte": "Son nom veut dire « vide-gobelet » : quatre litres d'un trait. Il pillait les gros bateaux et il partageait tout à parts égales. On l'a pris parce qu'un traître avait coulé du plomb dans son gouvernail. À Hambourg, il a demandé une faveur. Qu'on épargne tous les hommes devant lesquels il passerait après qu'on lui aurait coupé la tête. Le maire a trouvé cela amusant. Le corps s'est levé. Il en a dépassé onze. Le bourreau lui a fait un croche-pied.",
+    "survie": "Avoir une bonne place dans la file.",
+    "verite": "Un crâne traversé d'un clou, trouvé en 1878, est montré comme le sien au musée. Il a été volé en 2010 et retrouvé l'année suivante. Le vrai pirate s'appelait peut-être Johann.",
+    "sources": "https://de.wikipedia.org/wiki/Klaus_St%C3%B6rtebeker",
+    "oeuvre": "Crâne doré, photographie",
+    "artiste": "photo Michail Jungierek",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sch%C3%A4del_Hingerichteter_Hamburg.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.9958,
+     53.5429
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-eppelein",
+    "nom": "Eppelein de Gailingen",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "horseshoe",
+    "lieu": "Château impérial de Nuremberg",
+    "commune": "Nuremberg",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1381",
+    "texte": "Il volait les marchands de Nuremberg, et ils l'avaient enfin. La corde était prête. Il a demandé à monter son cheval une dernière fois. Cela ne se refuse pas. Il a fait un tour de cour, au pas. Puis deux, au trot. Puis il a sauté le mur, et le fossé derrière. Un homme de garde s'est penché. En bas, il y avait un cavalier mouillé qui saluait. Depuis, on dit que les gens de Nuremberg ne pendent personne, à moins de le tenir.",
+    "survie": "Ne jamais accorder de dernier tour de cheval.",
+    "verite": "On montre deux empreintes de sabots sur le parapet. Le vrai brigand a été repris et exécuté sur la roue à Neumarkt, le 15 mai 1381.",
+    "sources": "https://de.wikipedia.org/wiki/Eppelein_von_Gailingen",
+    "oeuvre": "Le Saut d’Eppelein",
+    "artiste": "Anton Muttenthaler",
+    "annee": "1852",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Eppelein_Sprung.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0757,
+     49.458
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-krabat",
+    "nom": "Krabat",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Moulin de Schwarzkollm",
+    "commune": "Hoyerswerda",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Douze garçons au moulin noir, et le maître est le treizième. La nuit, ils ne moulent pas du blé. Ils apprennent dans un livre attaché avec une chaîne. Ils deviennent corbeaux, ils deviennent bœufs, on les vend à la foire et ils reviennent. Chaque année, il en faut un pour le Diable. La mère de Krabat est venue le réclamer. Douze corbeaux sur une perche, tous pareils. « Lequel est ton fils ? » Un seul se grattait sous l'aile gauche. Il avait peur pour elle.",
+    "survie": "Apprendre à reconnaître ses enfants de dos.",
+    "verite": "Derrière le sorcier, il y a un colonel croate, Johann Schadowitz, mort en 1704. Les Sorabes en ont fait leur héros. Le roman d'Otfried Preußler l'a rendu célèbre partout, en 1971.",
+    "sources": "https://de.wikipedia.org/wiki/Krabat_(Sage)",
+    "oeuvre": "Corbeau de Krabat, Schwarzkollm",
+    "artiste": "photo Bernd Gross",
+    "annee": "2015",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Krabat_Rabe_in_Schwarzkollm.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1403,
+     51.4328
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-pumphut",
+    "nom": "Pumphut",
+    "autres_noms": "Martin Pumphut",
+    "famille": "figure",
+    "icone": "pointy-hat",
+    "lieu": "Spohla, Lusace",
+    "commune": "Wittichenau",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "XVIIIe siècle",
+    "texte": "Un garçon meunier maigre, avec un chapeau pointu trop grand. Il demande du travail et une soupe. Soyez poli. Un meunier l'a servi en dernier, avec le fond de la marmite. Les ailes du moulin se sont arrêtées, en plein vent. Il a mangé sans se presser. Il a remercié. Il est reparti, et tout a redémarré à l'envers. Un autre avait un arbre de moulin trop court. Pumphut a tiré dessus, comme sur de la pâte. Celui-là lui avait donné du lard.",
+    "survie": "Donner le lard.",
+    "verite": "Il serait né à Spohla. Une dizaine de moulins, de la Saxe à la Bohême, se vantaient de l'avoir reçu. Son chapeau servait aussi, dit-on, de barque pour passer l'Elbe.",
+    "sources": "https://de.wikipedia.org/wiki/Martin_Pumphut",
+    "oeuvre": "Pumphut, Mockrehna",
+    "artiste": "photo Radler59",
+    "annee": "2016",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mockrehna_Pumphut-02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2701,
+     51.4051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-eulenspiegel",
+    "nom": "Till l'Espiègle",
+    "autres_noms": "Till Eulenspiegel",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Mölln",
+    "commune": "Mölln",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1350",
+    "texte": "Il faisait exactement ce qu'on lui disait. C'est comme cela qu'il a ruiné la moitié des patrons d'Allemagne. « Fais des chouettes, si tu veux », a dit le boulanger. Il a fait des chouettes. Il est mort de la peste à Mölln, en laissant un coffre lourd et des héritiers très attentionnés. Le coffre était plein de cailloux. À l'enterrement, une corde a cassé, et le cercueil est tombé debout. « Laissez-le, a dit quelqu'un. Il voulait déjà tout faire de travers. »",
+    "survie": "Bien préciser les consignes.",
+    "verite": "Le livre a paru vers 1510. À Mölln, on frotte le pouce et le soulier de sa statue pour avoir de la chance. Ils brillent.",
+    "sources": "https://de.wikipedia.org/wiki/Till_Eulenspiegel",
+    "oeuvre": "Fontaine de Till l’Espiègle, Brunswick",
+    "artiste": "photo Brunswyk",
+    "annee": "2005",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Braunschweig_Till-Eulenspiegel-Brunnen_Detail.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6907,
+     53.6287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-muenchhausen",
+    "nom": "Le Baron de Münchhausen",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "croc-sword",
+    "lieu": "Bodenwerder",
+    "commune": "Bodenwerder",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1785",
+    "texte": "Il recevait bien, dans son pavillon, après la chasse. On remplissait les verres et il commençait. Son cheval attaché à un clocher. L'autre, coupé en deux par une herse, qui buvait sans jamais se remplir. Le boulet sur lequel il était parti, et celui sur lequel il était revenu. Il se tirait d'un marais par sa propre natte, avec le cheval entre les genoux. Un jour, il a découvert que tout était imprimé. Il n'a plus reçu personne.",
+    "survie": "Vérifier qui prend des notes.",
+    "verite": "L'homme a vraiment existé, de 1720 à 1797, et vraiment servi en Russie. Raspe a publié ses histoires à Londres en 1785. Le baron ne lui a jamais pardonné.",
+    "sources": "https://de.wikipedia.org/wiki/Hieronymus_Carl_Friedrich_von_M%C3%BCnchhausen",
+    "oeuvre": "Münchhausen sur son boulet",
+    "artiste": "August von Wille",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchhausen-AWille.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5183,
+     51.9527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hauser",
+    "nom": "Kaspar Hauser",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "duality-mask",
+    "lieu": "Jardin de la cour, Ansbach",
+    "commune": "Ansbach",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1833",
+    "texte": "Il est apparu un lundi de Pentecôte, sur une place de Nuremberg, en 1828. Seize ans, peut-être. Il marchait mal. Il tenait une lettre, il savait écrire son nom et dire une phrase. Il n'avait connu qu'une cave, du pain, de l'eau et un cheval de bois. On l'a étudié, montré, dorloté. Cinq ans plus tard, un inconnu lui a donné une bourse dans le parc, et un coup de couteau. Dans la bourse, un billet, écrit à l'envers. Il disait qu'il venait de la frontière.",
+    "survie": "Lire le billet dans un miroir.",
+    "verite": "Prince volé ou menteur, on ne sait pas. En 2024, des analyses d'ADN ont écarté la maison de Bade. Sur la pierre du parc : « Ici, un inconnu fut tué par un inconnu. »",
+    "sources": "https://de.wikipedia.org/wiki/Kaspar_Hauser",
+    "oeuvre": "Kaspar Hauser",
+    "artiste": "Johann Georg Laminit",
+    "annee": "1828-1829",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kaspar_hauser.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5814,
+     49.3014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-schinderhannes",
+    "nom": "Schinderhannes",
+    "autres_noms": "Johannes Bückler",
+    "famille": "figure",
+    "icone": "meat-cleaver",
+    "lieu": "Tour de Schinderhannes, Simmern",
+    "commune": "Simmern",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1803",
+    "texte": "Le bourreau de Simmern l'avait enfermé tout au fond de la tour. Il en est sorti par une fenêtre, avec un barreau et une jambe cassée. Il volait des chevaux, puis il revendait le même cheval à son propriétaire. On l'aimait bien, sauf ceux qu'il visitait. À Mayence, ils sont montés à vingt sur l'échafaud. Toute la ville regardait. La guillotine a mis vingt-quatre minutes pour les vingt. Quelqu'un avait une montre.",
+    "survie": "Fermer l'écurie.",
+    "verite": "La légende en a fait un Robin des bois. Les dossiers montrent un racketteur violent, souvent contre des Juifs. Les Français l'ont exécuté le 21 novembre 1803. Des médecins attendaient les corps pour leurs expériences.",
+    "sources": "https://de.wikipedia.org/wiki/Johannes_B%C3%BCckler",
+    "oeuvre": "Johannes Bückler",
+    "artiste": "Karl Matthias Ernst",
+    "annee": "1803",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Johannes_Bueckler.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.5253,
+     49.984
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-nosferatu",
+    "nom": "Nosferatu",
+    "autres_noms": "Le Comte Orlok",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Porte de l'Eau, Wismar",
+    "commune": "Wismar",
+    "code_insee": "",
+    "departement": "Mecklembourg-Poméranie",
+    "code_dep": "MV",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1922",
+    "texte": "Le bateau est entré tout seul dans le port. Le capitaine était attaché à la barre. Les autres, on ne les a pas trouvés. Dans la cale, il y avait des caisses de terre, et des rats. La nuit venue, quelqu'un a traversé la ville avec son cercueil sous le bras, sans se presser. Il est passé sous la porte. Il a loué la maison d'en face. Il se tenait à la fenêtre, une main contre la vitre. On a cru que c'était la peste. C'était plus grave.",
+    "survie": "Vérifier qui loue en face.",
+    "verite": "Murnau a tourné ici à l'été 1921. La veuve de Bram Stoker a gagné son procès, et toutes les copies devaient être détruites. Une plaque marque l'endroit sur le port.",
+    "sources": "https://de.wikipedia.org/wiki/Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens",
+    "oeuvre": "Nosferatu, image du film de Murnau",
+    "artiste": "anonyme",
+    "annee": "1921",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Film_Nosferatu_%28van_F%2C_SFA008003709.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4614,
+     53.8964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-gottfried",
+    "nom": "Gesche Gottfried",
+    "autres_noms": "L'Ange de Brême",
+    "famille": "figure",
+    "icone": "gluttonous-smile",
+    "lieu": "Pierre aux crachats, Domshof, Brême",
+    "commune": "Brême",
+    "code_insee": "",
+    "departement": "Brême",
+    "code_dep": "HB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1831",
+    "texte": "Elle soignait si bien. Les parents, le mari, les enfants, un second mari, le frère, la voisine. Elle leur portait la soupe, elle leur tenait la main, elle pleurait à l'enterrement. Les gens disaient : quelle patience, avec tant de malheurs. Un jour, un charron a remarqué des petits grains blancs sur son lard. Il l'a porté au médecin. C'était de la mort-aux-rats dans du beurre. Quinze personnes en quinze ans. À l'endroit de l'échafaud, on a mis une pierre. Les gens crachent dessus.",
+    "survie": "Regarder le lard.",
+    "verite": "Ce n'est pas une légende. Elle a été décapitée le 21 avril 1831, dernière exécution publique de la ville. On ignore toujours pourquoi elle a tué.",
+    "sources": "https://de.wikipedia.org/wiki/Gesche_Gottfried",
+    "oeuvre": "Masque de Gesche Gottfried, Focke-Museum",
+    "artiste": "photo Jürgen Howaldt",
+    "annee": "2008",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:FockeMuseum-07-5.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.8091,
+     53.0757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-abelke",
+    "nom": "Abelke Bleken",
+    "autres_noms": "La Sorcière d'Ochsenwerder",
+    "famille": "figure",
+    "icone": "burning-tree",
+    "lieu": "Ochsenwerder, Hambourg",
+    "commune": "Hambourg",
+    "code_insee": "",
+    "departement": "Hambourg",
+    "code_dep": "HH",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1583",
+    "texte": "Elle avait une ferme et neuf hectares, et elle vivait seule. La digue a cédé. Celui qui ne pouvait pas réparer sa digue perdait sa terre. Un conseiller l'a prise. Peu après, les bœufs du bailli sont morts. On s'est souvenu qu'elle était en colère. Sous la torture, elle a donné des recettes : des poils, des ongles, un nœud, le nom du Diable. On l'a brûlée. Sur la digue, les soirs de brume, il y a parfois une femme qui regarde ses champs.",
+    "survie": "Demander qui a récupéré la ferme.",
+    "verite": "Le procès et la condamnation de 1583 sont réels. Une rue d'Ochsenwerder porte son nom depuis quelques années. La femme sur la digue est notre ajout.",
+    "sources": "https://de.wikipedia.org/wiki/Abelke_Bleken",
+    "oeuvre": "Le Procès des sorcières de Mora",
+    "artiste": "anonyme",
+    "annee": "1670",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:H%C3%A4xprocess_Mora_1670.jpg",
+    "equivalent": "les sorcières de Mora, en Suède",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0811,
+     53.4752
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-barbarossa",
+    "nom": "Barberousse au Kyffhäuser",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "beard",
+    "lieu": "Kyffhäuser",
+    "commune": "Kyffhäuserland",
+    "code_insee": "",
+    "departement": "Thuringe",
+    "code_dep": "TH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Il n'est pas mort. Il est assis sous la montagne, devant une table de marbre, et il dort. Sa barbe a poussé à travers la table. Elle en a déjà fait deux fois le tour. Tous les cent ans, il cligne des yeux et il demande à un nain : « Les corbeaux volent-ils encore ? » Le nain monte voir. Ils volent. « Alors il faut que je dorme encore cent ans. » Au troisième tour de barbe, il se lèvera. Personne n'a jamais vu le nain mentir.",
+    "survie": "Ne pas chasser les corbeaux.",
+    "verite": "Frédéric Ier s'est noyé en Turquie, en 1190. L'histoire parlait d'abord de son petit-fils, Frédéric II. Le monument géant de 1896 le montre qui s'éveille.",
+    "sources": "https://de.wikipedia.org/wiki/Kyffh%C3%A4user",
+    "oeuvre": "Barberousse, monument du Kyffhäuser",
+    "artiste": "photo Holger Eberle",
+    "annee": "2011",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4userdenkmal_05.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.1094,
+     51.4133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-genoveva",
+    "nom": "Geneviève de Brabant",
+    "autres_noms": "Genoveva",
+    "famille": "figure",
+    "icone": "cave-entrance",
+    "lieu": "Fraukirch, Thür",
+    "commune": "Thür",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "Son mari était à la guerre. L'intendant Golo la voulait, elle l'a giflé. Il a écrit au mari qu'elle le trompait avec le cuisinier. Ordre de la noyer, elle et l'enfant. Les serviteurs n'ont pas pu. Ils ont rapporté les yeux d'un chien. Elle a vécu six ans dans une grotte. Une biche nourrissait le petit. Un jour, le mari a poursuivi la biche. Elle a couru se cacher derrière une femme nue qui a demandé un manteau. Golo a été attaché à quatre bœufs.",
+    "survie": "Se méfier de l'intendant.",
+    "verite": "Rien ne prouve qu'elle ait existé. L'église de Fraukirch passe pour celle que son mari fit bâtir, et on montre une grotte non loin. Schumann en a tiré un opéra.",
+    "sources": "https://de.wikipedia.org/wiki/Genoveva_von_Brabant",
+    "oeuvre": "Geneviève dans la solitude de la forêt",
+    "artiste": "Ludwig Richter",
+    "annee": "1841",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ludwig_Richter_-_Genoveva_in_der_Waldeinsamkeit_%281841%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.3131,
+     50.3522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hagen",
+    "nom": "Hagen et l'or du Rhin",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "viking-helmet",
+    "lieu": "Rive du Rhin, Worms",
+    "commune": "Worms",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Vers 1200",
+    "texte": "Il avait déjà tué Siegfried, d'un coup d'épieu entre les épaules. Restait la veuve, et l'or. Elle en donnait à trop de gens. Hagen a pris les clés. Il a fallu douze chariots, quatre jours et quatre nuits. Il a tout jeté dans le fleuve, et il a juré avec ses rois que personne ne dirait l'endroit tant que l'un d'eux vivrait. Kriemhild les a fait tuer, un par un. Il a souri quand il est resté seul. « Maintenant, il n'y a plus que Dieu et moi. »",
+    "survie": "Jeter un œil au fond, quand l'eau est basse.",
+    "verite": "C'est la Chanson des Nibelungen, écrite vers 1200. Sur la rive, Hagen en bronze jette toujours l'or. Le Rhin a changé de lit bien des fois, et des gens cherchent encore.",
+    "sources": "https://de.wikipedia.org/wiki/Nibelungenhort",
+    "oeuvre": "Hagen jetant le trésor, Worms",
+    "artiste": "photo EPei",
+    "annee": "2010",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Worms_8_Hagen_Nibelungenschatz.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.3745,
+     49.6312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-perkeo",
+    "nom": "Perkeo",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "gluttony",
+    "lieu": "Château de Heidelberg",
+    "commune": "Heidelberg",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Il mesurait un mètre et il pesait cent kilos. Le prince lui a demandé s'il pourrait boire tout le grand tonneau. « Perché no ? » a-t-il répondu. Pourquoi pas ? C'est devenu son nom. Il gardait la cave, il avait toutes les clés, il buvait ses quinze bouteilles par jour et il n'avait jamais été malade. À quatre-vingts ans, il a eu mal au ventre. Un médecin lui a conseillé un verre d'eau. Il l'a bu. On l'a enterré le lendemain.",
+    "survie": "Changer de médecin.",
+    "verite": "Clemens Pankert, un Tyrolien, était bouffon à la cour vers 1720. Sa statue surveille toujours le tonneau, qui contient plus de 200 000 litres. À côté, une fausse horloge vous envoie une queue de renard à la figure.",
+    "sources": "https://de.wikipedia.org/wiki/Perkeo",
+    "oeuvre": "Perkeo",
+    "artiste": "Johann Georg Dathan",
+    "annee": "XVIIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Perkeo_Johann_Georg_Dathan.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7152,
+     49.4105
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-maeuseturm",
+    "nom": "La Tour aux souris",
+    "autres_noms": "Mäuseturm",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Île du Rhin, Bingen",
+    "commune": "Bingen",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "C'était la famine, et l'évêque Hatto avait des greniers pleins. Les pauvres sont venus demander. Il les a fait entrer dans une grange, il a fermé, il a mis le feu. « Écoutez siffler mes souris. » Les vraies souris sont arrivées le soir. Elles sont montées sur la table, dans le lit. Il a fui jusqu'à cette tour, au milieu du fleuve. Elles savent nager. Au matin, les gardes ont trouvé un squelette propre, et le nom de l'évêque rongé partout, même sur les tapisseries.",
+    "survie": "Ouvrir les greniers.",
+    "verite": "La tour servait à surveiller les bateaux et le péage. « Maus » viendrait de « Maut », la taxe. Hatto a vécu trois siècles avant elle, et rien ne dit qu'il fut cruel.",
+    "sources": "https://de.wikipedia.org/wiki/Binger_M%C3%A4useturm",
+    "oeuvre": "La Tour aux souris, photographie",
+    "artiste": "photo Gary Bembridge",
+    "annee": "2017",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Toll_Tower_Mauseturm_-_Rudesheim_-_Rhine_River_Gorge_-_Germany_%283_of_3%29_%2838526104612%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.8808,
+     49.9719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-frankenstein",
+    "nom": "Le Château de Frankenstein",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Mühltal, près de Darmstadt",
+    "commune": "Mühltal",
+    "code_insee": "",
+    "departement": "Hesse",
+    "code_dep": "HE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "Le chevalier Georges a tué ici un dragon qui mangeait une fille par an. La queue l'a piqué au genou, dans le défaut de l'armure. Ils sont morts tous les deux. Puis, en 1673, un enfant est né au château. Johann Dippel. Il a étudié les corps. Il cuisait des os, du sang, des cornes, et il en tirait une huile noire qui prolongeait la vie. On dit qu'il allait au cimetière la nuit. On dit beaucoup de choses. On l'a retrouvé mort dans son lit, tout bleu.",
+    "survie": "Protéger ses genoux.",
+    "verite": "Dippel a bien inventé une huile animale, et participé à la découverte du bleu de Prusse. Rien ne prouve que Mary Shelley ait connu l'endroit. Des soldats américains y ont lancé une grande fête d'Halloween dans les années 1970.",
+    "sources": "https://de.wikipedia.org/wiki/Burg_Frankenstein_(Odenwald)",
+    "oeuvre": "Château de Frankenstein, photographie",
+    "artiste": "photo Geraldstiehler",
+    "annee": "2004",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Burg_Frankenstein_Bergstra%C3%9Fe_Hauptturm_nacht.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.6682,
+     49.7932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-wolfsegg",
+    "nom": "Le Château de Wolfsegg",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Wolfsegg, près de Ratisbonne",
+    "commune": "Wolfsegg",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Klara avait un amant, le maître des forges d'en bas. Son mari a payé deux paysans pour la tuer. Puis il est mort à son tour, d'un coup, avec ses fils. Personne n'a cherché plus loin. Il y a une dame claire qui monte l'escalier. Il y a surtout le trou, sous le château. Une nuit, des jeunes gens y ont entendu grogner. Ils sont entrés avec une lampe. Des cadavres de bêtes, partout, et rien qui les ait mangées.",
+    "survie": "Ne pas entrer dans le trou.",
+    "verite": "Les archives montrent que Klara a survécu à son mari, sans meurtre. Le trou servait de cache aux braconniers. Un chasseur de fantômes de New York est venu avec une médium en 1968.",
+    "sources": "https://de.wikipedia.org/wiki/Burg_Wolfsegg",
+    "oeuvre": "Château de Wolfsegg, photographie",
+    "artiste": "photo Ludwig1991",
+    "annee": "2006",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Burg_Wolfsegg01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9764,
+     49.1068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-tegel",
+    "nom": "Le Fantôme de Tegel",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "spooky-house",
+    "lieu": "Tegel, Berlin",
+    "commune": "Berlin",
+    "code_insee": "",
+    "departement": "Berlin",
+    "code_dep": "BE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1797",
+    "texte": "Des coups dans le mur, des pas, un poids qu'on traîne. Toute la maison du forestier en tremblait. Berlin est venu écouter, en 1797, en voiture, avec des paniers. L'Académie a envoyé des savants. Le fantôme n'a rien fait. Un second groupe est revenu sans prévenir, et il a frappé. Ils ont couru dans le noir et ils ont trouvé deux trous, un passage, et rien dedans. Au siècle des Lumières, cela a beaucoup vexé les gens intelligents.",
+    "survie": "Venir sans prévenir.",
+    "verite": "Goethe s'en est moqué dans Faust : « Nous sommes si savants, et pourtant il y a des fantômes à Tegel. » Le château voisin est celui des frères Humboldt. Une auberge garde le souvenir du forestier.",
+    "sources": "https://de.wikipedia.org/wiki/Schloss_Tegel",
+    "oeuvre": "Château de Tegel, photographie",
+    "artiste": "photo Lienhard Schulz",
+    "annee": "2005",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Schloss_Tegel1.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2764,
+     52.595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-grunewald",
+    "nom": "Le Pavillon de Grunewald",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Lac de Grunewald, Berlin",
+    "commune": "Berlin",
+    "code_insee": "",
+    "departement": "Berlin",
+    "code_dep": "BE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Anna Sydow était la femme du fondeur de canons, et l'amie du prince. On l'appelait la Belle Fondeuse. Le prince avait fait jurer à son fils de la protéger. Il est mort un soir de janvier. Le fils a tenu parole jusqu'au matin. On l'a emmenée. Depuis, on dit qu'elle est murée ici, debout, derrière une porte qui ne mène nulle part, sous l'escalier. À minuit, les chaises bougent dans la salle. Elle cherche le prince, ou le fils.",
+    "survie": "Ne pas demander où mène la porte.",
+    "verite": "Elle est morte en 1575 à la citadelle de Spandau. Pendant des travaux, on a bien trouvé un petit escalier caché, vide. C'est le plus vieux château de Berlin.",
+    "sources": "https://de.wikipedia.org/wiki/Jagdschloss_Grunewald",
+    "oeuvre": "Pavillon de Grunewald, photographie",
+    "artiste": "photo Karl-Heinz Meurer",
+    "annee": "2009",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jagdschloss_Grunewald_HDR.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2614,
+     52.4674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-sababurg",
+    "nom": "Le Château de la Belle au bois dormant",
+    "autres_noms": "Sababurg",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Reinhardswald, Hofgeismar",
+    "commune": "Hofgeismar",
+    "code_insee": "",
+    "departement": "Hesse",
+    "code_dep": "HE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1812",
+    "texte": "Une piqûre, et tout s'est arrêté. Le cuisinier avait la main levée sur le marmiton. Les mouches dormaient au mur. Autour, les ronces ont monté. Des fils de roi ont essayé de passer. Elles se refermaient comme des mains, et ils y restaient. Ils y sont restés longtemps. Au bout de cent ans, un autre est venu, et les épines ont donné des fleurs. Il n'avait aucun mérite, c'était juste la bonne date.",
+    "survie": "Se renseigner sur la date.",
+    "verite": "En 1571, on a planté ici cinq kilomètres de haie d'épines, pour garder le gibier. Les gens ont fait le rapprochement avec le conte des Grimm. La ruine est au milieu d'une forêt de chênes énormes.",
+    "sources": "https://de.wikipedia.org/wiki/Sababurg",
+    "oeuvre": "Tour de la Sababurg, photographie",
+    "artiste": "photo Nils E.",
+    "annee": "2005",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Turm_Sababurg.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5375,
+     51.5436
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-wartburg",
+    "nom": "La Tache d'encre de la Wartburg",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Chambre de Luther, Wartburg",
+    "commune": "Eisenach",
+    "code_insee": "",
+    "departement": "Thuringe",
+    "code_dep": "TH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1521",
+    "texte": "Luther se cachait là sous un faux nom, avec une barbe. Il traduisait la Bible, et cela énervait quelqu'un. La nuit, des noix sautaient au plafond. Des tonneaux roulaient dans l'escalier. Un chien noir dormait dans son lit, et il n'y avait pas de chien au château. Un soir, le Diable s'est assis au-dessus du poêle et il a ricané. Luther a pris l'encrier et il l'a lancé de toutes ses forces. Il a raté. La tache est restée au mur.",
+    "survie": "Avoir un encrier de rechange.",
+    "verite": "Luther parle bien des noix et du bruit, mais pas de l'encrier. Les visiteurs grattaient la tache pour l'emporter, et on la repeignait. Aujourd'hui il ne reste qu'un trou dans le plâtre.",
+    "sources": "https://de.wikipedia.org/wiki/Wartburg",
+    "oeuvre": "Chambre de Luther, Wartburg",
+    "artiste": "photo FrDr",
+    "annee": "2024",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wartburg_Eisenach_78.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3064,
+     50.9661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-heidelberg",
+    "nom": "La Morsure de la sorcière",
+    "autres_noms": "Hexenbiss",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Porte du château de Heidelberg",
+    "commune": "Heidelberg",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Un anneau de fer pend à la grande porte. Le prince avait promis son château à qui le couperait avec les dents. Des soldats ont essayé, des étudiants, un forgeron. Puis une vieille est venue, sans se presser. Elle a mis l'anneau dans sa bouche. Cela a fait un bruit. Elle a recraché une dent et elle est partie en jurant. On voit l'endroit où elle a mordu. Le lendemain ou cent ans plus tard, les Français ont fait sauter la tour.",
+    "survie": "Garder ses dents.",
+    "verite": "C'est une petite encoche dans le fer. Les soldats de Louis XIV ont brûlé et miné le château en 1689 et 1693. La foudre a fini le travail en 1764.",
+    "sources": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+    "oeuvre": "Château de Heidelberg, photographie",
+    "artiste": "photo Motatcho",
+    "annee": "2023",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7158,
+     49.4102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-teufelstritt",
+    "nom": "Le Pas du Diable",
+    "autres_noms": "Teufelstritt",
+    "famille": "sacre",
+    "icone": "devil-mask",
+    "lieu": "Frauenkirche, Munich",
+    "commune": "Munich",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Le Diable a aidé à bâtir l'église, à condition qu'elle n'ait pas de fenêtres. Le jour venu, il est entré et il a regardé. À gauche, des piliers. À droite, des piliers. Pas une fenêtre. Il a ri si fort qu'il a tapé du pied, et l'empreinte est restée dans la dalle. Puis il a fait un pas de plus. Il y avait des fenêtres partout. Il s'est changé en vent. C'est pour cela que ça souffle toujours, autour des tours.",
+    "survie": "Faire toujours le pas suivant.",
+    "verite": "Mettez-vous dans l'empreinte : au XVIIe siècle, le grand autel cachait la seule fenêtre visible. On distingue même un petit éperon au talon.",
+    "sources": "https://de.wikipedia.org/wiki/Frauenkirche_(M%C3%BCnchen)",
+    "oeuvre": "Le Pas du Diable, photographie",
+    "artiste": "photo AuHaidhausen",
+    "annee": "2023",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Teufelstritt_in_2023.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.5739,
+     48.1386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-aachen",
+    "nom": "La Porte du loup d'Aix",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "wolf-head",
+    "lieu": "Cathédrale, Aix-la-Chapelle",
+    "commune": "Aix-la-Chapelle",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "La ville n'avait plus d'argent pour finir sa cathédrale. Un monsieur élégant a tout avancé. Il voulait la première âme qui entrerait. Le jour de la fête, personne ne bougeait. Un moine a eu une idée. On a lâché un loup. Le Diable s'est jeté dessus, il lui a arraché l'âme, puis il a vu ce que c'était. Il est sorti en claquant la porte de bronze. Son pouce est resté dans la tête de lion. Mettez-y le doigt : on le sent encore.",
+    "survie": "Lire « première âme » deux fois.",
+    "verite": "La louve de bronze, à l'entrée, est peut-être une ourse antique. Elle a un trou dans la poitrine, là où l'âme serait sortie. La pomme de pin d'à côté serait l'âme elle-même.",
+    "sources": "https://de.wikipedia.org/wiki/Aachener_Dom",
+    "oeuvre": "Cathédrale d’Aix-la-Chapelle, photographie",
+    "artiste": "photo Uwe Aranas",
+    "annee": "2014",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0839,
+     50.7747
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-koeln",
+    "nom": "L'Architecte de la cathédrale de Cologne",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "castle",
+    "lieu": "Cathédrale, Cologne",
+    "commune": "Cologne",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1248",
+    "texte": "Maître Gérard était sûr de lui. Il a parié avec le Diable : la cathédrale serait finie avant qu'on puisse amener l'eau de Trèves par un canal. Le Diable a creusé. L'eau ne venait pas, et Gérard savait pourquoi. Il l'a dit à sa femme. Elle l'a dit. Un matin, du haut de l'échafaudage, il a vu une rivière, et un canard dessus. Il a sauté. Son chien a sauté après lui. Les plans ont brûlé, et pendant trois cents ans, plus personne n'a su continuer.",
+    "survie": "Garder ses secrets de chantier.",
+    "verite": "Le chantier s'est arrêté vers 1530, une grue en haut de la tour. Il a repris en 1842 et fini en 1880. Un aqueduc romain amenait vraiment l'eau de l'Eifel, pas de Trèves.",
+    "sources": "https://de.wikipedia.org/wiki/K%C3%B6lner_Dom",
+    "oeuvre": "Cathédrale de Cologne, photographie",
+    "artiste": "photo Thomas Wolf, www.foto-tw.de",
+    "annee": "2013",
+    "licence": "CC BY-SA 3.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9582,
+     50.9413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-luebeck",
+    "nom": "La Pierre du Diable de Lübeck",
+    "autres_noms": "Teufelsstein",
+    "famille": "sacre",
+    "icone": "devil-mask",
+    "lieu": "Église Sainte-Marie, Lübeck",
+    "commune": "Lübeck",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "On lui avait dit que c'était une taverne. Alors le Diable a porté des pierres, il a gâché le mortier, il sifflait. Il aimait beaucoup cette idée de taverne. Puis les murs ont monté, et il a vu la forme que cela prenait. Il a attrapé le plus gros bloc pour tout écraser. « Du calme, a dit un apprenti. On t'en construit une, juste à côté. » Il a lâché la pierre près du mur. Elle y est encore, avec les marques de ses griffes. Et en face, il y a la cave à vin.",
+    "survie": "Prévoir la taverne dans le devis.",
+    "verite": "Le Ratskeller est bien voisin de l'église. Un petit diable de bronze est assis sur le bloc depuis 1999. Il a l'air content, et les gens lui caressent les cornes.",
+    "sources": "https://de.wikipedia.org/wiki/Marienkirche_(L%C3%BCbeck)",
+    "oeuvre": "Sainte-Marie de Lübeck, photographie",
+    "artiste": "photo Mylius",
+    "annee": "2010",
+    "licence": "Licence Art Libre",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Luebeck-St_Marien_vom_Turm_von_St_Petri_aus_gesehen-20100905.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6849,
+     53.868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-bleikeller",
+    "nom": "La Cave au plomb",
+    "autres_noms": "Bleikeller",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Cathédrale Saint-Pierre, Brême",
+    "commune": "Brême",
+    "code_insee": "",
+    "departement": "Brême",
+    "code_dep": "HB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1698",
+    "texte": "Des ouvriers de l'orgue ont ouvert un cercueil, par curiosité. L'homme les regardait presque. La peau était brune et dure, il avait sa barbe et sa bouche ouverte. Un couvreur, a-t-on dit, tombé du toit au Moyen Âge. On en a trouvé d'autres : une comtesse suédoise, un général, un étudiant tué en duel. On les a rangés côte à côte. Pour voir si la cave le faisait vraiment, on y a pendu un chat, et un singe. Ils y sont restés longtemps.",
+    "survie": "Ne pas ouvrir les cercueils par curiosité.",
+    "verite": "Ce n'est pas le plomb qui les a séchés, mais l'air. Des radios ont montré que le « couvreur » avait une balle dans le dos. Le chat et le singe sont partis dormir au musée.",
+    "sources": "https://de.wikipedia.org/wiki/Bleikeller",
+    "oeuvre": "La Cave au plomb, carte postale",
+    "artiste": "anonyme",
+    "annee": "vers 1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bremen_Dom_Bleikeller_ca_1910_-_color.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.8086,
+     53.0753
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-lehnin",
+    "nom": "Le Moine de Lehnin",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Abbaye de Lehnin",
+    "commune": "Kloster Lehnin",
+    "code_insee": "",
+    "departement": "Brandebourg",
+    "code_dep": "BB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1180",
+    "texte": "Le margrave s'est endormi sous un chêne, et un cerf l'a attaqué en rêve. Il a bâti une abbaye à cet endroit. L'abbé Sibold est allé au village voisin. En le voyant, les enfants se sont cachés sous un baquet. L'abbé s'est assis dessus, pour se reposer. Une mère a crié qu'il voulait lui prendre son petit. Les pêcheurs sont arrivés. Il est monté dans un arbre, mais son trousseau de clés brillait. Les moines ont voulu fuir. La nuit, il est revenu les en empêcher.",
+    "survie": "Regarder sous le baquet avant de s'asseoir.",
+    "verite": "Deux tableaux de l'église racontent le meurtre. Un morceau de chêne est scellé dans les marches du chœur. Une fausse prophétie, dite de Lehnin, a longtemps inquiété la Prusse.",
+    "sources": "https://de.wikipedia.org/wiki/Kloster_Lehnin",
+    "oeuvre": "Le Meurtre de l’abbé Sibold",
+    "artiste": "anonyme",
+    "annee": "XVe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lehnin_Sibolderschlagung.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.7439,
+     52.3203
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-wolfsschlucht",
+    "nom": "La Gorge aux loups",
+    "autres_noms": "Wolfsschlucht",
+    "famille": "foret",
+    "icone": "wolf-howl",
+    "lieu": "Hockstein, Suisse saxonne",
+    "commune": "Hohnstein",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1821",
+    "texte": "À minuit, on trace un cercle avec des pierres noires. Il faut du plomb, du verre pilé pris aux vitraux d'une église brisée, trois balles qui ont déjà touché, et l'œil droit d'une huppe. On coule sept balles. À chacune, quelque chose passe : des oiseaux, un sanglier, des roues de feu sans chariot. Six iront où vous voulez. La septième ira où il veut, lui. On la reconnaît seulement quand elle est partie.",
+    "survie": "Tirer six fois.",
+    "verite": "C'est la grande scène du Freischütz, l'opéra de Weber, créé en 1821. La région de Rathen revendique le décor et l'a longtemps joué en plein air. En 1710, un vrai procès de Bohême avait jugé un fondeur de balles magiques.",
+    "sources": "https://de.wikipedia.org/wiki/Der_Freisch%C3%BCtz ; https://de.wikipedia.org/wiki/Wolfsschlucht",
+    "oeuvre": "La Chasse sauvage, Der Freischütz",
+    "artiste": "Johann Heinrich Ramberg",
+    "annee": "1824",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ramberg_Freischuetz_wildes_Heer.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1012,
+     50.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-kaltesherz",
+    "nom": "La Forêt du cœur froid",
+    "autres_noms": "Das kalte Herz",
+    "famille": "foret",
+    "icone": "evil-tree",
+    "lieu": "Forêt-Noire, repère à Bad Wildbad",
+    "commune": "Bad Wildbad",
+    "code_insee": "",
+    "departement": "Bade-Wurtemberg",
+    "code_dep": "BW",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "1827",
+    "texte": "Pierre brûlait du charbon et il en avait assez. Dans la forêt, il y a deux personnes à qui demander. Le petit homme de verre donne des conseils, et cela rapporte peu. Michel le Hollandais, lui, est un géant, il fait flotter des sapins jusqu'au Rhin, et il achète les cœurs. Il en a tout un rayon, dans des bocaux, avec des étiquettes. Le bailli, le curé, le marchand de blé. À la place, il met une pierre. On ne sent plus rien. C'est très pratique. Pierre a frappé sa femme.",
+    "survie": "Garder son cœur, même s'il fait mal.",
+    "verite": "Le conte est de Wilhelm Hauff, mort à vingt-quatre ans en 1827. Les flotteurs de bois ont vraiment vendu la forêt à la Hollande : Amsterdam est bâtie sur des sapins d'ici.",
+    "sources": "https://de.wikipedia.org/wiki/Das_kalte_Herz",
+    "oeuvre": "Pierre et Michel le Hollandais",
+    "artiste": "Bertall",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bertall_-_Peter_Munk_und_der_Hollaender-Michel.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5505,
+     48.7503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-spessart",
+    "nom": "L'Auberge du Spessart",
+    "autres_noms": "",
+    "famille": "foret",
+    "icone": "spooky-house",
+    "lieu": "Rohrbrunn, forêt du Spessart",
+    "commune": "Weibersbrunn",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "1828",
+    "texte": "Il faut traverser la forêt, et la nuit tombe toujours au milieu. Une lumière. Une patronne trop aimable. Elle insiste pour que chacun ait sa propre chambre. Les voyageurs ont décidé de rester ensemble, en bas, et de se raconter des histoires pour ne pas dormir. Vers minuit, le chien a cessé d'aboyer. Il y avait des pas dans la cour, beaucoup de pas, et des pas qui faisaient attention.",
+    "survie": "Rester groupés. Raconter lentement.",
+    "verite": "Hauff s'est servi d'une vraie auberge, démolie en 1959 pour l'autoroute. Des bandes entières vivaient dans cette forêt vers 1800. Beaucoup de leurs membres étaient surtout affamés.",
+    "sources": "https://de.wikipedia.org/wiki/Das_Wirtshaus_im_Spessart",
+    "oeuvre": "L’Auberge du Spessart",
+    "artiste": "Bertall ou Carl Offterdinger",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Das_Wirthshaus_im_Spessart_-_Zirkelschmied_und_Goldarbeiter_II.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.397,
+     49.893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-siegfried",
+    "nom": "La Fontaine de Siegfried",
+    "autres_noms": "Siegfriedbrunnen",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Odenwald, Grasellenbach",
+    "commune": "Grasellenbach",
+    "code_insee": "",
+    "departement": "Hesse",
+    "code_dep": "HE",
+    "region": "Allemagne",
+    "precision": "commune",
+    "attestation": "Vers 1200",
+    "texte": "Il faisait chaud et le vin n'était pas arrivé. Hagen a dit qu'il connaissait une source. « On fait la course ? » Siegfried a gagné, avec ses armes sur le dos. Il a attendu, par politesse, que le roi boive d'abord. Puis il s'est penché. Sa femme avait cousu une petite croix sur sa chemise, juste entre les épaules, à l'endroit de la feuille. Elle l'avait dit à Hagen, pour qu'il le protège. Hagen a pris l'épieu. Les fleurs sont devenues rouges.",
+    "survie": "Ne jamais dire où cela fait mal.",
+    "verite": "Six ou sept communes de l'Odenwald ont chacune la vraie fontaine, et chacune a des preuves. Celle de Grasellenbach a une croix de pierre et une belle forêt. C'est une bonne preuve.",
+    "sources": "https://de.wikipedia.org/wiki/Siegfriedbrunnen",
+    "oeuvre": "La Chanson des Nibelungen, manuscrit k",
+    "artiste": "anonyme",
+    "annee": "vers 1480-1490",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nibelungenlied_manuscript-k.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.847,
+     49.632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-vineta",
+    "nom": "Vineta",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Lagune de Barth, mer Baltique",
+    "commune": "Barth",
+    "code_insee": "",
+    "departement": "Mecklembourg-Poméranie",
+    "code_dep": "MV",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XIIe siècle",
+    "texte": "Les cochons mangeaient dans des auges d'argent. Les enfants jouaient aux palets avec des pièces. On bouchait les trous des murs avec du pain. Un matin, la ville s'est vue dans le ciel, à l'envers : c'était l'avertissement. La mer est venue. À Pâques, elle remonte. Un petit berger est entré dans les rues. Les marchands lui tendaient des étoffes, sans un mot, de plus en plus vite. Il aurait suffi qu'il achète quelque chose, pour un sou. Il n'avait pas de sou.",
+    "survie": "Avoir toujours un sou sur soi.",
+    "verite": "Des voyageurs du Xe siècle décrivent une très grande ville slave sur la Baltique. On la cherche à Wolin, à Usedom, à Barth. Barth a déposé le nom.",
+    "sources": "https://de.wikipedia.org/wiki/Vineta",
+    "oeuvre": "Eaux de Wolin, photographie",
+    "artiste": "photo Chron-Paul",
+    "annee": "2001",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:011012-Wollin-020.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.7259,
+     54.3691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rungholt",
+    "nom": "Rungholt",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Vasière de Südfall, Nordstrand",
+    "commune": "Pellworm",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1362",
+    "texte": "Ils étaient riches et ils s'ennuyaient. À l'auberge, ils ont couché une truie dans un lit, avec un bonnet, et ils ont appelé le curé pour les derniers sacrements. Il a refusé. Ils ont versé de la bière dans son ciboire. Il a prié toute la nuit. Une voix lui a dit de partir. Derrière lui, le vent s'est levé. En une nuit, il n'y avait plus rien. Par temps calme, à marée basse, on entend une cloche. Elle vient de sous vos pieds.",
+    "survie": "Regarder l'heure de la marée.",
+    "verite": "La grande noyade du 16 janvier 1362 est réelle. On a retrouvé dans la vase des puits, des digues et des traces de charrue. En 2023, des géophysiciens ont repéré une église de quarante mètres.",
+    "sources": "https://de.wikipedia.org/wiki/Rungholt",
+    "oeuvre": "La vasière de Rungholt, photographie",
+    "artiste": "photo Ralf Roletschek",
+    "annee": "2013",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:13-09-29-Rungholt-RalfR-N3S_9038.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7167,
+     54.4667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-herthasee",
+    "nom": "Le Lac de Hertha",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Stubnitz, île de Rügen",
+    "commune": "Sassnitz",
+    "code_insee": "",
+    "departement": "Mecklembourg-Poméranie",
+    "code_dep": "MV",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "98",
+    "texte": "La déesse voyage dans un chariot couvert, tiré par des vaches. Personne ne la voit. Partout où elle passe, on range les armes. Quand elle est lasse des gens, on la ramène ici, et on lave le chariot, les étoffes, et la déesse aussi. Des esclaves font ce travail. Ensuite, le lac les prend. C'est ainsi que personne ne peut dire à quoi elle ressemble. Par clair de lune, une dame sort du bois avec ses servantes et entre dans l'eau. Ne restez pas pour voir.",
+    "survie": "Refuser de laver le chariot.",
+    "verite": "Tacite raconte ce culte de Nerthus en l'an 98, sur une île de l'Océan. On l'a placé ici au XVIIe siècle, sans preuve. Le rempart voisin est slave. L'eau est vraiment noire, à cause de la tourbe.",
+    "sources": "https://de.wikipedia.org/wiki/Herthasee_(R%C3%BCgen)",
+    "oeuvre": "Le Herthasee, carte postale",
+    "artiste": "Brück & Sohn",
+    "annee": "1900",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:01461-Stubbenkammer-1900-Herthasee-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6478,
+     54.5692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-stechlin",
+    "nom": "Le Grand Stechlin",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Neuglobsow",
+    "commune": "Stechlin",
+    "code_insee": "",
+    "departement": "Brandebourg",
+    "code_dep": "BB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "L'eau est si claire qu'on voit trop loin. Il est profond, il est froid, et il est relié à tout. Quand Lisbonne a tremblé, en 1755, il a bouillonné. Un coq rouge habite au fond. Un pêcheur nommé Minack se moquait de lui et tendait ses filets là où il ne fallait pas. Le filet s'est mis à tirer. La barque a tourné sur elle-même, et l'eau est montée comme une colonne. Le coq était dessus. Il battait des ailes, et il a chanté.",
+    "survie": "Demander au coq avant de pêcher.",
+    "verite": "Theodor Fontane en a fait son dernier roman. Le lac descend à soixante-dix mètres. Une petite corégone vit ici et nulle part ailleurs. Une centrale nucléaire s'est installée au bord en 1966. Le coq n'a rien dit.",
+    "sources": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Stechlinsee",
+    "oeuvre": "Le Stechlin, photographie",
+    "artiste": "photo « Vater von Oktaeder »",
+    "annee": "2004",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stechlinsee.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0262,
+     53.1516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-teufelssee",
+    "nom": "Le Lac du Diable de Köpenick",
+    "autres_noms": "Teufelssee",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Müggelberge, Berlin",
+    "commune": "Berlin",
+    "code_insee": "",
+    "departement": "Berlin",
+    "code_dep": "BE",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Une princesse avait un château sur la colline. Il s'est enfoncé, avec elle, et le trou s'est rempli d'eau noire. On ne trouve pas le fond avec une corde. Certaines nuits, elle sort. Elle demande qu'on la porte autour de l'église de Köpenick, trois fois, sans se retourner et sans dire un mot. Un garçon l'a prise sur son dos. Au deuxième tour, des crapauds et des serpents le suivaient. Au troisième, il a cru que la ville brûlait. Il a crié. Elle a pleuré, et le poids a disparu.",
+    "survie": "Laisser brûler la ville.",
+    "verite": "C'est une petite tourbière de deux mètres et demi de profondeur. Fontane a noté la légende au XIXe siècle. Un sentier de planches en fait le tour. Une seule fois suffit.",
+    "sources": "https://de.wikipedia.org/wiki/Teufelssee_(Berlin-K%C3%B6penick)",
+    "oeuvre": "Le Lac du Diable, photographie",
+    "artiste": "photo Ephar19",
+    "annee": "2018",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Baumst%C3%A4mme_Teufelssee.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6298,
+     52.4197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-laachersee",
+    "nom": "Le Lac de Laach",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "drowning",
+    "lieu": "Maria Laach, Eifel",
+    "commune": "Glees",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Au milieu, il y avait une île, et sur l'île un comte. Il faisait fouetter les gens pour passer le temps. Un soir d'orage, l'eau a monté des deux côtés, et l'île est descendue, avec les lumières encore allumées. On voit les tours quand le vent tombe. Il y a autre chose. Au bord, à l'est, des bulles sortent du fond, toujours au même endroit. Quelqu'un respire, en dessous. Il respire depuis treize mille ans.",
+    "survie": "Ne pas compter les bulles.",
+    "verite": "C'est un volcan. Il a explosé il y a environ 13 000 ans et couvert l'Europe de cendres jusqu'en Suède. Les bulles sont du gaz carbonique. Il dort, disent les géologues. Friedrich Schlegel a mis le château en vers.",
+    "sources": "https://de.wikipedia.org/wiki/Laacher_See",
+    "oeuvre": "Hiver au lac de Laach, photographie",
+    "artiste": "photo Seesinn",
+    "annee": "2018",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Winter_am_Laacher_See.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.2697,
+     50.4103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-teufelsmoor",
+    "nom": "Le Marais du Diable",
+    "autres_noms": "Teufelsmoor",
+    "famille": "eau",
+    "icone": "candle-flame",
+    "lieu": "Worpswede",
+    "commune": "Worpswede",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Une lanterne, devant vous, à hauteur d'homme. Elle avance quand vous avancez. Quelqu'un rentre, pensez-vous, il connaît le chemin. L'eau est noire et plate, on dirait un plancher. Les premiers colons vivaient dans des huttes de tourbe, et la tourbe tremblait sous le lit. « Aux premiers la mort, aux seconds la misère, aux troisièmes le pain. » La lanterne s'est arrêtée. Elle vous attend. Elle est au-dessus du plus profond.",
+    "survie": "Ne suivre que son propre pas.",
+    "verite": "Le nom viendrait de « doofes Moor », le marais stérile, et pas du Diable. Autour de 1890, des peintres s'y sont installés. Ils ont peint surtout le ciel. On extrait encore des morts de l'âge du fer des tourbières voisines.",
+    "sources": "https://de.wikipedia.org/wiki/Teufelsmoor ; https://de.wikipedia.org/wiki/Irrlicht",
+    "oeuvre": "Canal dans le marais",
+    "artiste": "Paula Modersohn-Becker",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Paula_Modersohn-Becker_014.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.9565,
+     53.2592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-brocken",
+    "nom": "Le Brocken",
+    "autres_noms": "Blocksberg",
+    "famille": "pierre",
+    "icone": "witch-face",
+    "lieu": "Sommet du Harz",
+    "commune": "Wernigerode",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1540",
+    "texte": "La nuit du 30 avril, elles arrivent de partout. À balai, à bouc, sur une fourche, sur une truie. Le Diable est assis sur une pierre et il reçoit. Il faut embrasser ce qu'il présente. On danse dos à dos, on mange sans sel, et la neige fond sous les pieds. Au matin, il ne reste que l'herbe foulée. Un randonneur est monté seul. Dans le brouillard, un géant se tenait en face de lui, une auréole autour de la tête. Il a levé la main. Le géant aussi.",
+    "survie": "Ne pas saluer le géant.",
+    "verite": "Le géant est votre ombre sur la brume : on l'appelle le spectre de Brocken. Il y a du brouillard ici trois cents jours par an. Goethe y a conduit Faust. Sous la RDA, le sommet était interdit, et entouré d'un mur.",
+    "sources": "https://de.wikipedia.org/wiki/Brocken",
+    "oeuvre": "Nuit de Walpurgis, d’après Ramberg",
+    "artiste": "Wilhelm Jury",
+    "annee": "1829",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Walpurgisnacht.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6156,
+     51.7991
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hexentanzplatz",
+    "nom": "La Place où dansent les sorcières",
+    "autres_noms": "Hexentanzplatz",
+    "famille": "pierre",
+    "icone": "witch-face",
+    "lieu": "Thale",
+    "commune": "Thale",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "C'est la salle d'attente. Elles se retrouvent ici pour s'échauffer, avant de partir ensemble au Brocken. Avant elles, il y avait les Saxons, qui montaient honorer leurs déesses. Charlemagne a interdit la montagne et il a mis des soldats. Les Saxons se sont noirci la figure, ils ont pris des balais, et ils ont chargé en hurlant dans la nuit. Les soldats ont couru jusqu'en bas. Ils ont raconté qu'ils avaient vu voler des femmes.",
+    "survie": "Prendre un balai. On vous laissera passer.",
+    "verite": "Les légendes de balais et de soldats datent du XIXe siècle. Un très vieux mur ferme bien le plateau. Tous les ans, le 30 avril, des milliers de diables et de sorcières y mangent des saucisses.",
+    "sources": "https://de.wikipedia.org/wiki/Hexentanzplatz_(Harz)",
+    "oeuvre": "Le Diable du Hexentanzplatz",
+    "artiste": "photo Matthias Süßen",
+    "annee": "2017",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hexentanzplatz_Thale_msu2017-0331.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0286,
+     51.7342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-teufelsmauer",
+    "nom": "Le Mur du Diable",
+    "autres_noms": "Teufelsmauer",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Weddersleben, avant-pays du Harz",
+    "commune": "Thale",
+    "code_insee": "",
+    "departement": "Saxe-Anhalt",
+    "code_dep": "ST",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Dieu et le Diable partageaient le monde. Le Diable aurait tout ce qu'il pourrait enclore d'un mur, en une nuit, avant le chant du coq. Il a bien travaillé. Il ne manquait qu'une pierre. Une fermière allait au marché avec un coq dans son panier. Elle a trébuché. Le coq a eu peur, et il a chanté. Le Diable a cru que c'était l'aube. Il a jeté la dernière pierre contre son mur et tout a croulé. La fermière a continué. Elle a vendu le coq.",
+    "survie": "Voyager avec un coq.",
+    "verite": "C'est une lame de grès dur, redressée à la verticale quand le Harz s'est soulevé. On y prenait des pierres à bâtir. Un préfet l'a protégée dès 1833, l'une des premières protections de la nature en Allemagne.",
+    "sources": "https://de.wikipedia.org/wiki/Teufelsmauer_(Harz)",
+    "oeuvre": "Le Mur du Diable, photographie",
+    "artiste": "photo Matthias Süßen",
+    "annee": "2018",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Teufelsmauer_Weddersleben_msu2017-0668.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0831,
+     51.7575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-externsteine",
+    "nom": "Les Externsteine",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Forêt de Teutobourg, Horn-Bad Meinberg",
+    "commune": "Horn-Bad Meinberg",
+    "code_insee": "",
+    "departement": "Rhénanie-du-Nord-Westphalie",
+    "code_dep": "NW",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1564",
+    "texte": "Des moines ont creusé une chapelle dans ces rochers. Le Diable a pris un bloc et l'a lancé pour les écraser. Trop court. Le bloc est resté en équilibre là-haut, et il attend. Il tombera sur une femme infidèle, dit-on. Beaucoup de femmes passent dessous, et beaucoup de maris regardent en l'air. Tout en haut, il y a une pièce sans toit, avec un autel et un trou rond. Le matin du solstice d'été, le soleil entre par le trou. Personne ne sait qui attendait quoi.",
+    "survie": "Passer vite, l'air innocent.",
+    "verite": "Les fouilles n'ont rien trouvé d'un temple païen, malgré les efforts des nazis. Le bas-relief de la Descente de croix est du XIIe siècle. Le bloc qui balance est fixé par des crochets de fer.",
+    "sources": "https://de.wikipedia.org/wiki/Externsteine",
+    "oeuvre": "Les Externsteine, photographie",
+    "artiste": "photo Sebastian Rittau",
+    "annee": "2016",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:20160312_0004_Externsteine.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.9175,
+     51.8689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-teufelstisch",
+    "nom": "La Table du Diable",
+    "autres_noms": "Teufelstisch",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Hinterweidenthal, Palatinat",
+    "commune": "Hinterweidenthal",
+    "code_insee": "",
+    "departement": "Rhénanie-Palatinat",
+    "code_dep": "RP",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il marchait dans la forêt et il a eu faim. Il n'y avait pas de table. Il en a fait une, avec deux rochers et une dalle, et il a mangé jusqu'au matin. Les gens d'en bas n'ont pas osé regarder. Un seul a dit : « Moi, je dînerai avec lui. » Il est monté la nuit suivante. On a entendu un cri. On a retrouvé son chapeau, et la table desservie. Elle est toujours mise. La dalle et son pied pèsent près de trois cents tonnes. Il n'y a qu'une place.",
+    "survie": "Avoir déjà dîné.",
+    "verite": "Le grès tendre du pied s'use plus vite que la plaque dure du dessus. Il y a plus de vingt tables semblables dans la forêt du Palatinat. Celle-ci mesure quatorze mètres.",
+    "sources": "https://de.wikipedia.org/wiki/Teufelstisch_(Hinterweidenthal)",
+    "oeuvre": "La Table du Diable, photographie",
+    "artiste": "photo Friedrich Haag",
+    "annee": "2015",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:031_2015_12_29_Wiki_Loves_Earth_2016.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7439,
+     49.195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-visbek",
+    "nom": "La Mariée de Visbek",
+    "autres_noms": "Visbeker Braut",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Lande d'Ahlhorn, Wildeshausen",
+    "commune": "Wildeshausen",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Son père avait choisi, et ce n'était pas celui qu'elle aimait. Le cortège est parti quand même. Elle marchait devant, avec les musiciens et les cousines. De loin, elle a vu le clocher de Visbek, et la noce de l'autre qui venait. « J'aimerais mieux être changée en pierre », a-t-elle dit. Le vent s'est arrêté. Tout le monde s'est arrêté. Elle est là, avec ses invités, en deux rangs. Le marié est à quatre kilomètres. Il a attendu aussi.",
+    "survie": "Demander son avis à la mariée.",
+    "verite": "Ce sont deux tombes géantes de plus de cinq mille ans. La Mariée mesure quatre-vingts mètres, le Marié plus de cent. En Corse, la Sposata a mal fini de la même façon.",
+    "sources": "https://de.wikipedia.org/wiki/Visbeker_Braut",
+    "oeuvre": "La Mariée de Visbek",
+    "artiste": "Ludwig Philipp Strack",
+    "annee": "1827",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Strack_Visbeker_Braut_%28cropped%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.3244,
+     52.8919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-karlsteine",
+    "nom": "Les Pierres de Charlemagne",
+    "autres_noms": "Karlsteine",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Hone, Osnabrück",
+    "commune": "Osnabrück",
+    "code_insee": "",
+    "departement": "Basse-Saxe",
+    "code_dep": "NI",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Charlemagne se battait contre les Saxons depuis des années, et ils recommençaient toujours. Il s'est arrêté devant leur autel, une dalle énorme. « Autant briser cette pierre que ces gens-là », a-t-il dit. Et il l'a frappée de sa cravache. La pierre s'est fendue en trois. Il a regardé sa cravache. Les Saxons ont regardé la pierre. Widukind, leur chef, s'est fait baptiser peu après. On n'a jamais su lequel des deux avait eu le plus peur.",
+    "survie": "Frapper doucement.",
+    "verite": "C'est une tombe mégalithique, et la dalle est bien cassée. Widukind a vraiment été baptisé, en 785, mais en France, à Attigny. Le coup de cravache se raconte aussi pour d'autres pierres de la région.",
+    "sources": "https://de.wikipedia.org/wiki/Karlsteine",
+    "oeuvre": "Dolmen près d’Osnabrück",
+    "artiste": "Hans Peter Feddersen",
+    "annee": "1870",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hans_Peter_Feddersen_-_H%C3%BCnengrab_bei_Osnabr%C3%BCck.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0383,
+     52.317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-barbarine",
+    "nom": "La Barbarine",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Pfaffenstein, Suisse saxonne",
+    "commune": "Königstein",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Sa mère l'avait envoyée à la messe. Il faisait beau. Barbara a pris le chemin du Pfaffenstein, parce qu'il y avait des myrtilles. Sa mère est montée la chercher, et elle l'a trouvée la bouche bleue. « Je voudrais que tu sois changée en pierre ! » C'est le genre de choses qu'on dit. La fille n'a pas répondu. Elle est debout, toute droite, à côté de la montagne. De loin, on voit bien la robe et le cou. La mère est redescendue. Elle n'avait plus personne à gronder.",
+    "survie": "S'essuyer la bouche.",
+    "verite": "C'est la plus haute aiguille isolée de la Suisse saxonne : quarante-trois mètres. La foudre lui a abîmé la tête. On n'a plus le droit de l'escalader depuis 1975, et on l'a imperméabilisée.",
+    "sources": "https://de.wikipedia.org/wiki/Barbarine",
+    "oeuvre": "La Barbarine, carte postale",
+    "artiste": "Max Köhler, Dresde",
+    "annee": "1906",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Barbarine_belebt.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.0819,
+     50.8986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hoerselberg",
+    "nom": "La Montagne de Vénus",
+    "autres_noms": "Venusberg, Hörselberg",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Hörselberge, près d'Eisenach",
+    "commune": "Hörselberg-Hainich",
+    "code_insee": "",
+    "departement": "Thuringe",
+    "code_dep": "TH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Le chevalier Tannhäuser cherchait autre chose que des tournois. Une femme se tenait à l'entrée d'une grotte. Il y est resté un an, ou sept. Un matin, il a eu envie de pluie, de froid et de tristesse. Il est allé demander pardon au pape. « Quand mon bâton fleurira », a dit le pape. Tannhäuser est retourné chez Vénus. Trois jours plus tard, le bâton avait des feuilles. On a envoyé des messagers partout. Devant la grotte, un vieux barbu a dit qu'il était trop tard.",
+    "survie": "Attendre trois jours de plus.",
+    "verite": "Le fidèle Eckart se tient toujours là pour avertir les passants. Wagner a vu la montagne en 1842 et a écrit l'opéra. On l'appelait avant la montagne aux âmes : le vent y gémit dans une fissure.",
+    "sources": "https://de.wikipedia.org/wiki/H%C3%B6rselberge",
+    "oeuvre": "Tannhäuser, Codex Manesse",
+    "artiste": "anonyme",
+    "annee": "vers 1305-1315",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Tannh%C3%A4user.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4537,
+     50.9567
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-brennenderberg",
+    "nom": "La Montagne qui brûle",
+    "autres_noms": "Brennender Berg",
+    "famille": "pierre",
+    "icone": "flame-claws",
+    "lieu": "Dudweiler, près de Sarrebruck",
+    "commune": "Sarrebruck",
+    "code_insee": "",
+    "departement": "Sarre",
+    "code_dep": "SL",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1668",
+    "texte": "Un berger avait froid. Il a fait un petit feu contre une souche, puis il est rentré avec ses bêtes. La souche avait des racines, et les racines descendaient dans le charbon. Le feu les a suivies. C'était vers 1668. Il n'est jamais ressorti. De la fumée passe entre les pierres, le rocher est chaud sous la main, et la neige ne tient pas. Certains ont dit que c'était la cheminée de l'Enfer, et qu'il y avait un berger dessous qui cherchait son feu.",
+    "survie": "Éteindre derrière soi.",
+    "verite": "La veine de charbon couve toujours. Des écoliers y ont fait cuire des œufs pendant des générations. Goethe est venu en 1770 et a noté l'odeur de soufre et ses semelles chaudes. Le berger sous terre est notre ajout.",
+    "sources": "https://de.wikipedia.org/wiki/Brennender_Berg",
+    "oeuvre": "La Montagne qui brûle, photographie",
+    "artiste": "photo Dguendel",
+    "annee": "2009",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dudweiler_%28Saarbr%C3%BCcken%29%2C_on_the_burning_mountain%2C_image_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.0558,
+     49.2836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-hunnenring",
+    "nom": "Le Rempart des Huns",
+    "autres_noms": "Hunnenring",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Otzenhausen, Nonnweiler",
+    "commune": "Nonnweiler",
+    "code_insee": "",
+    "departement": "Sarre",
+    "code_dep": "SL",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Ier siècle avant J.-C.",
+    "texte": "Un mur sans mortier, haut comme une maison, autour d'une forêt. Au milieu, un puits comblé, et dans le puits un carrosse d'or. Deux hommes ont creusé. Il ne fallait pas parler, c'était la règle. À minuit, la pelle a tinté. Ils voyaient déjà la roue. Un cavalier est arrivé, sans tête, sur un cheval à trois pattes. « Vous allez où ? » leur a-t-il demandé poliment. L'un a répondu. Le carrosse est redescendu, avec un bruit de tonnerre. On entend encore un peu la roue.",
+    "survie": "Ne pas répondre aux gens polis.",
+    "verite": "Aucun Hun n'est venu ici. C'est une forteresse des Trévires, un peuple celte, abandonnée vers 50 avant notre ère. Le cavalier trop poli est notre ajout ; le carrosse, lui, est dans les recueils.",
+    "sources": "https://de.wikipedia.org/wiki/Saarl%C3%A4ndische_Sagen_und_Legenden",
+    "oeuvre": "Le Hunnenring, photographie",
+    "artiste": "photo LoKiLeCh",
+    "annee": "2014",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hunnenring_%2812%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.0017,
+     49.6172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-haubarg",
+    "nom": "Le Haubarg rouge",
+    "autres_noms": "Roter Haubarg",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Witzwort, Eiderstedt",
+    "commune": "Witzwort",
+    "code_insee": "",
+    "departement": "Schleswig-Holstein",
+    "code_dep": "SH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Il aimait la fille du riche, et il n'avait qu'une cabane. Le Diable a dit : « Une ferme avec cent fenêtres, cette nuit, avant le coq. Et toi après. » Les murs montaient tout seuls. Quatre-vingt-dix, quatre-vingt-quinze. Le garçon a couru réveiller la fille, et la fille a réveillé sa mère. Quatre-vingt-dix-neuf. La mère est allée au poulailler et elle a secoué le coq. Il a chanté. Le Diable est sorti par la dernière fenêtre. Il en manque une, et on n'a jamais pu la garder vitrée.",
+    "survie": "Avoir une belle-mère qui se lève tôt.",
+    "verite": "La ferme est là, blanche, énorme, sous son toit de chaume. Pourquoi « rouge », on ne le sait plus : un toit de tuiles, peut-être. Elle abrite un petit musée et une auberge. Elle a bien 99 fenêtres.",
+    "sources": "https://de.wikipedia.org/wiki/Roter_Haubarg",
+    "oeuvre": "Le Haubarg rouge, photographie",
+    "artiste": "photo Matthias Süßen",
+    "annee": "2020",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Roter_Haubarg-msu-2020-9-5-7-2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.967,
+     54.4251
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-regensburg",
+    "nom": "Le Pont du Diable de Ratisbonne",
+    "autres_noms": "Steinerne Brücke",
+    "famille": "ville",
+    "icone": "stone-bridge",
+    "lieu": "Pont de pierre, Ratisbonne",
+    "commune": "Ratisbonne",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1146",
+    "texte": "Le maître du pont et le maître de la cathédrale avaient parié. Le premier perdait. Le Diable s'est mis au travail contre les trois premières âmes qui passeraient. Le pont a été fini d'un coup. Le jour de l'ouverture, on a fait passer un coq, une poule et un chien. Le Diable les a mis en morceaux. Puis il s'est glissé sous le pont et il a poussé pour le soulever. Le milieu est resté bossu. Le maître de la cathédrale, lui, a sauté de sa tour.",
+    "survie": "Compter ses poules avant l'inauguration.",
+    "verite": "Le pont date de 1135 à 1146. La cathédrale n'a été commencée qu'en 1273, ce qui fausse un peu le pari. Un petit homme de pierre, sur le parapet, se protège les yeux et regarde où en sont les tours.",
+    "sources": "https://de.wikipedia.org/wiki/Steinerne_Br%C3%BCcke",
+    "oeuvre": "Le petit homme du pont, Ratisbonne",
+    "artiste": "photo Grizurgbg",
+    "annee": "2006",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Regensburg_Bruckmanndl_07_2006.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0972,
+     49.0226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-rosenheim",
+    "nom": "Le Poltergeist de Rosenheim",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Königstraße, Rosenheim",
+    "commune": "Rosenheim",
+    "code_insee": "",
+    "departement": "Bavière",
+    "code_dep": "BY",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1967",
+    "texte": "Chez l'avocat, les quatre téléphones sonnaient en même temps, et il n'y avait personne. La compagnie a envoyé la facture : on avait appelé l'horloge parlante quarante fois en une heure. Les néons se dévissaient. Les lampes se balançaient quand la jeune employée passait dans le couloir. Un tableau a fait un tour complet sur son clou, devant témoins. Des physiciens sont venus de Munich avec des appareils. Les appareils ont dévié. Elle est partie. Tout s'est arrêté.",
+    "survie": "Raccrocher.",
+    "verite": "La police, les techniciens et le parapsychologue Hans Bender ont enquêté pendant l'hiver 1967. D'autres ont parlé de fils de nylon et d'une fraude jamais prouvée. L'horloge parlante n'a pas fait de commentaire.",
+    "sources": "https://de.wikipedia.org/wiki/Spuk_von_Rosenheim",
+    "oeuvre": "Téléphone des années 1960",
+    "artiste": "photo Diamondmagna",
+    "annee": "2012",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:1960s_Ericsson_Etelphone_706_Diakon_Black_Rotary_Dial_Wall_Telephone.JPG",
+    "equivalent": "un téléphone de l’époque",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1298,
+     47.8542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-beelitz",
+    "nom": "Les Sanatoriums de Beelitz",
+    "autres_noms": "Beelitz-Heilstätten",
+    "famille": "ville",
+    "icone": "tombstone",
+    "lieu": "Beelitz",
+    "commune": "Beelitz",
+    "code_insee": "",
+    "departement": "Brandebourg",
+    "code_dep": "BB",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1902",
+    "texte": "Soixante pavillons dans les pins, pour les tuberculeux de Berlin. Les hommes d'un côté du chemin, les femmes de l'autre. On les couchait dehors, en rang, sous des couvertures, et ils regardaient les arbres. Beaucoup ne regardaient plus. Puis deux guerres, puis l'armée soviétique, puis plus personne. Les arbres sont entrés par les toits. Des gens montent la nuit avec une lampe. Ils disent qu'ils entendent tousser, au deuxième étage, là où il n'y a plus de plancher.",
+    "survie": "Regarder où l'on marche.",
+    "verite": "L'hôpital date de 1898 à 1930. Honecker s'y est réfugié en 1990. Une passerelle permet de voir les ruines d'en haut, sans risque. Une partie est de nouveau habitée. La toux est notre ajout.",
+    "sources": "https://de.wikipedia.org/wiki/Beelitz-Heilst%C3%A4tten",
+    "oeuvre": "Beelitz, photographie",
+    "artiste": "photo Lindaglinda",
+    "annee": "2011",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Beelitz.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.9246,
+     52.2619
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-auerbach",
+    "nom": "La Cave d'Auerbach",
+    "autres_noms": "Auerbachs Keller",
+    "famille": "ville",
+    "icone": "gluttony",
+    "lieu": "Grimmaische Straße, Leipzig",
+    "commune": "Leipzig",
+    "code_insee": "",
+    "departement": "Saxe",
+    "code_dep": "SN",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "1525",
+    "texte": "Les tonneliers n'arrivaient pas à sortir un tonneau plein de l'escalier. Faust passait. « Celui qui le sort sur son dos peut le garder », a dit le patron, pour rire. Faust s'est assis dessus, comme sur un cheval. Le tonneau a monté les marches et il est sorti dans la rue. Les étudiants ont bu à sa santé. Un autre soir, son ami a percé des trous dans la table, et chacun a eu son vin préféré. Il ne fallait pas en renverser. Celui qui est tombé par terre a pris feu.",
+    "survie": "Ne rien parier avec un client.",
+    "verite": "Deux panneaux peints, dans la cave, datent l'histoire de 1525. Ils ont un siècle de moins. Goethe, étudiant, buvait en face d'eux, et il a mis la scène dans Faust. On touche le pied de la statue pour revenir.",
+    "sources": "https://de.wikipedia.org/wiki/Auerbachs_Keller",
+    "oeuvre": "Peinture de l’Auerbachs Keller",
+    "artiste": "photo KuehleweinE",
+    "annee": "2012",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:2012_08_15_018058_Auerbachs_Keller.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3754,
+     51.3394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "de-teufelsbrueck",
+    "nom": "Teufelsbrück",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "stone-bridge",
+    "lieu": "Klein Flottbek, Hambourg",
+    "commune": "Hambourg",
+    "code_insee": "",
+    "departement": "Hambourg",
+    "code_dep": "HH",
+    "region": "Allemagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Les charrettes cassaient toujours leurs roues au même endroit. Un charpentier a fait venir le Diable, qui s'y connaissait. Prix habituel : la première âme sur le pont. Le jour de la bénédiction, le pasteur a levé la main et il allait avancer. Le charpentier était tout pâle. La foule a fait du bruit, et un lièvre est sorti du fossé. Il a traversé ventre à terre. Le Diable a regardé le lièvre. Il a regardé le pasteur. Il est descendu sous le pont, et on ne l'a pas revu.",
+    "survie": "Laisser passer le lièvre.",
+    "verite": "Une statue du Diable tenait le lièvre au bord de l'eau. On l'a volée, refaite, abîmée, volée encore. Elle a souvent changé de visage. Le bac pour Finkenwerder part juste à côté.",
+    "sources": "https://de.wikipedia.org/wiki/Teufelsbr%C3%BCck",
+    "oeuvre": "Le Diable et le lièvre, Teufelsbrück",
+    "artiste": "photo Wahrerwattwurm",
+    "annee": "2005",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:D%C3%BCvel_un_Karnickel.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8639,
+     53.5475
+    ]
+   }
+  }
+ ]
+}

@@ -1,13 +1,20 @@
-# Bestiaire et lieux hantés de France
+# Bestiaire et lieux hantés
 
-Carte web de 157 créatures du folklore et 60 lieux hantés ou magiques de France métropolitaine, Corse comprise. Chaque département a au moins deux légendes.
-**Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé de l'IGN, qui apparaît quand on zoome.
+Une seule carte, un seul lien, plusieurs pays :
+
+- **France** : 157 créatures et 60 lieux, Corse comprise, en six langues. Chaque département a au moins deux légendes.
+- **Allemagne** : 71 créatures et 42 lieux, en français et en anglais. Chaque Land a au moins trois légendes.
+
+**Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé (OpenStreetMap), qui apparaît quand on zoome.
 
 ## Organisation
 
 | Élément | Rôle |
 |---|---|
 | `index.html`, `css/style.css`, `js/carte.js` | La page, son habillage, le code de la carte |
+| `js/pays.js`, `js/monde.js` | La liste des pays et le volet « Continent et pays ». Au départ, la page ne charge que les données d'un pays |
+| `js/monde-fond.js` | Le fond mondial (généré par `construire_monde.py`) |
+| `pays/de.js`, `donnees/de/` | L'Allemagne : fichier généré, et ses sources (CSV, textes anglais, quiz, fonds) |
 | `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
 | `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
 | `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
@@ -17,6 +24,8 @@ Carte web de 157 créatures du folklore et 60 lieux hantés ou magiques de Franc
 | `donnees/icones.json` | Pictogrammes |
 | `construire_donnees.py` | Regénère `creatures.geojson` et `js/donnees.js` depuis le CSV |
 | `js/donnees.js` | Fichier généré, à ne pas modifier |
+| `portraits/planche-xx.webp` | Tous les médaillons d'un pays dans une seule image (`construire_atlas.py`) ; `de-relief.webp` fait de même pour le relief |
+| `donnees/allege/` | Fonds simplifiés, lus par `construire_donnees.py` |
 | `portraits/` | Une œuvre par créature (`id.webp`, 832 × 1024) et sa carte de profondeur (`id_profondeur.webp`), qui sert à donner le relief |
 | `donnees/vignettes.json` | Le détail de l'œuvre affiché dans les médaillons |
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
@@ -26,7 +35,7 @@ Carte web de 157 créatures du folklore et 60 lieux hantés ou magiques de Franc
 | `js/reglages.js` | Le bouton Paramètres : langue, affichage ordinateur ou téléphone, musique, bruitages, tutoriel, menu de départ |
 | `js/langues.js`, `langues/` | Français, anglais, espagnol, allemand, breton, chinois. Les fichiers de `langues/` sont générés |
 | `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt`. Puis lancer `python construire_langues.py` |
-| `js/tutoriel.js` | Le petit tutoriel fléché : 4 étapes, 13 secondes, à la première visite ; les Paramètres le relancent |
+| `js/tutoriel.js` | Le petit tutoriel fléché : 5 étapes, à la première visite ; les Paramètres le relancent |
 | `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture, modifiable dans les Paramètres) |
 | `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
@@ -47,6 +56,17 @@ Colonnes de la fiche : `texte` (récit), `survie` (« Si vous le croisez »), `v
 
 Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page montre un simple zoom lent : l'animation complète a besoin du site en ligne.
 
+## Ajouter un pays
+
+1. Une ligne dans `LISTE`, en tête de `js/pays.js` : nom, continent, langues, cadre, silhouette.
+2. Un dossier `donnees/xx/` sur le modèle de `donnees/de/` : `creatures.csv` (identifiants `xx-nom`), `anglais.txt`, `quiz_fr.txt`, `quiz_en.txt`, `pays.json` (mots propres au pays, couleurs, sons) et les fonds, préparés par `preparer_fonds.py`.
+3. Les images dans `portraits/`, puis `python construire_atlas.py xx` et `python construire_pays.py xx`, qui signale ce qui manque.
+4. `python construire_monde.py` si le pays a besoin d'un contour plus fin sur le fond mondial.
+
+Adresses : `#tarasque` ouvre une fiche de France, `#pays-de` l'Allemagne, `#de-loreley` une fiche d'Allemagne. Sans adresse, la carte s'ouvre sur le pays du visiteur, déduit du fuseau horaire de son appareil (rien n'est envoyé) ; si ce pays n'a pas de légendes, sur le plus proche qui en a.
+
+## Familles et icônes
+
 Familles du bestiaire : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `spectre`, `figure`. Familles de lieux : `chateau`, `sacre`, `foret`, `eau`, `pierre`, `ville`. Un lieu a un médaillon carré. L'icône doit exister dans `icones.json`.
 
 ## Choix cartographiques
@@ -56,7 +76,8 @@ Familles du bestiaire : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `sp
 - **Fond « Départements »** : la teinte donne le nombre de créatures racontées dans le département, créatures régionales comprises. Une créature régionale compte donc dans chacun de ses départements, et le total dépasse le nombre de fiches. Dans un département, une créature régionale dont le repère est ailleurs est placée au centre.
 - **Médaillons écartés** : quand deux créatures se touchent, elles s'écartent et un filet les relie à leur vrai point.
 - **Noms** : l'eau est en bleu italique, les noms de cours d'eau suivent le tracé, aucun nom ne recouvre un médaillon.
-- **Deux fonds** : un fond dessiné pour la vue d'ensemble, puis les tuiles vectorielles Plan IGN restylées à partir du zoom 8.
+- **Deux fonds** : un fond dessiné, mondial, pour la vue d'ensemble, puis les tuiles vectorielles OpenFreeMap (OpenStreetMap) restylées à partir du zoom 8.
+- **Vue Monde** : sous un certain zoom, les médaillons laissent la place aux noms des pays. Un clic sur un pays qui a des légendes l'ouvre.
 - La carte n'est pas un inventaire : la densité dépend des sources consultées (Bretagne, Ardennes et Pays basque sont bien documentés).
 
 ## Mettre en ligne
@@ -69,8 +90,8 @@ Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Page
 - Images : œuvres de Wikimedia Commons, domaine public ou licences Creative Commons et Art Libre. Titre, auteur, licence et lien sont dans le CSV et sous chaque image. Elles ont été recadrées, assombries et parfois teintées en parchemin. Celle de l'Ankou (gravure d'Alfred Rethel, 1849) a été recolorée en nuit, avec un ciel, une lune et une brume ajoutés. Les versions tirées d'œuvres CC BY-SA ou Art Libre restent sous la même licence.
 - Quand aucune image libre du sujet n'existe, une image équivalente la remplace (hydre grecque, Krampus autrichien, trolls de Kittelsen...) et la fiche le dit. Les photos de lieux prises de jour ont été assombries en nuit de lune.
 - Récits : mise en scène assumée, détails inventés compris ; la partie « Ce qu'on en sait » donne ce que disent les sources.
-- Positions : service de géocodage de la Géoplateforme IGN.
-- Fonds : IGN Plan IGN, Natural Earth (domaine public), france-geojson de Grégoire David.
+- Positions : service de géocodage de la Géoplateforme IGN (France), coordonnées des articles de Wikipédia (Allemagne).
+- Fonds : OpenFreeMap et OpenMapTiles, © contributeurs OpenStreetMap, Natural Earth (domaine public), france-geojson de Grégoire David, deutschlandGeoJSON pour les Länder.
 - Pictogrammes : game-icons.net, CC BY 3.0 (mention à conserver).
 - Cris et sons des lieux : montages sous CC BY-SA 4.0, sources dans `sons/CREDITS.txt`.
 - MapLibre GL JS, licence BSD 3 clauses.

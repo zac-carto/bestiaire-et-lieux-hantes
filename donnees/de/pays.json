@@ -1,0 +1,299 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>d’Allemagne</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>d’Allemagne</span></small>",
+   "Tous les départements": "Tous les Länder",
+   "Choisissez un département": "Choisissez un Land",
+   "Aucun département ne correspond.": "Aucun Land ne correspond.",
+   "Département, créature, lieu": "Land, créature, lieu",
+   "Départements": "Länder",
+   "Département": "Land",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par Land : créatures (régionales comprises) et lieux",
+   "Créature régionale : la zone éclairée montre les départements où on la raconte": "Créature régionale : la zone éclairée montre les Länder où on la raconte",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Länder » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Germany</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Germany</span></small>",
+   "Tous les départements": "All states",
+   "Choisissez un département": "Choose a state",
+   "Aucun département ne correspond.": "No state matches.",
+   "Département, créature, lieu": "State, creature, place",
+   "Départements": "States",
+   "Département": "State",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per state: creatures (regional ones included) and places",
+   "Créature régionale : la zone éclairée montre les départements où on la raconte": "Regional creature: the lit area shows the states where it is told",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“States”: pick one, and night falls on the others.",
+   "Bavière": "Bavaria",
+   "Saxe": "Saxony",
+   "Basse-Saxe": "Lower Saxony",
+   "Bade-Wurtemberg": "Baden-Württemberg",
+   "Brême": "Bremen",
+   "Hambourg": "Hamburg",
+   "Hesse": "Hesse",
+   "Rhénanie-du-Nord-Westphalie": "North Rhine-Westphalia",
+   "Rhénanie-Palatinat": "Rhineland-Palatinate",
+   "Sarre": "Saarland",
+   "Saxe-Anhalt": "Saxony-Anhalt",
+   "Schleswig-Holstein": "Schleswig-Holstein",
+   "Thuringe": "Thuringia",
+   "Berlin": "Berlin",
+   "Brandebourg": "Brandenburg",
+   "1 à 4": "1 to 4",
+   "5 à 7": "5 to 7",
+   "8 à 10": "8 to 10",
+   "11 et plus": "11 and more",
+   "Mecklembourg-Poméranie": "Mecklenburg-Western Pomerania"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#3d2a21",
+   "1 à 4"
+  ],
+  [
+   5,
+   "#6b3825",
+   "5 à 7"
+  ],
+  [
+   8,
+   "#a5482a",
+   "8 à 10"
+  ],
+  [
+   11,
+   "#e2602c",
+   "11 et plus"
+  ]
+ ],
+ "cris": {
+  "de-tatzelwurm": [
+   "serpent1",
+   "serpent3",
+   "serpent2"
+  ],
+  "de-schlangenkoenig": [
+   "serpent1",
+   "serpent3",
+   "serpent2"
+  ],
+  "de-furth": [
+   "dragon_feu",
+   "dragon1"
+  ],
+  "de-stump": [
+   "loup2",
+   "loup1",
+   "loup3"
+  ],
+  "de-morbach": [
+   "loup2",
+   "loup1",
+   "loup3"
+  ],
+  "de-ansbach": [
+   "loup2",
+   "loup1",
+   "loup3"
+  ],
+  "de-habergeiss": [
+   "chevre1",
+   "diable",
+   "chevre2"
+  ],
+  "de-krampus": [
+   "chevre1",
+   "diable",
+   "chevre2"
+  ],
+  "de-nachtkrabb": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "de-rabe": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "de-krabat": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "de-barbarossa": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "de-bahkauv": [
+   "chaines1",
+   "taureau1"
+  ],
+  "de-salzsau": [
+   "fauve2",
+   "baveux1"
+  ],
+  "de-stadtmusikanten": [
+   "ane1",
+   "chat1",
+   "ane2"
+  ],
+  "de-hackelberg": [
+   "chasse1",
+   "meute",
+   "chasse2"
+  ],
+  "de-rodenstein": [
+   "chasse1",
+   "meute",
+   "chasse2"
+  ],
+  "de-maldix": [
+   "chasse1",
+   "meute",
+   "chasse2"
+  ],
+  "de-jagenteufel": [
+   "chasse2",
+   "cheval1"
+  ],
+  "de-schimmel": [
+   "cheval1",
+   "cheval3"
+  ],
+  "de-erlkoenig": [
+   "cheval1",
+   "cheval3"
+  ],
+  "de-eppelein": [
+   "cheval1",
+   "cheval3"
+  ],
+  "de-loreley": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "de-nekkepenn": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "de-schoenelau": [
+   "lavoir",
+   "fee2"
+  ],
+  "de-mummelsee": [
+   "lavoir",
+   "fee2"
+  ],
+  "de-klabauter": [
+   "lutin_eau",
+   "lutin1"
+  ],
+  "de-gonger": [
+   "noyade",
+   "eau1"
+  ],
+  "de-rungholt": [
+   "noyade",
+   "eau1"
+  ],
+  "de-vineta": [
+   "noyade",
+   "eau1"
+  ],
+  "de-kahlbutz": [
+   "spectre2",
+   "chaines1"
+  ],
+  "de-weissefrau": [
+   "spectre2",
+   "chaines1"
+  ],
+  "de-hoedekin": [
+   "hachoir",
+   "lutin3"
+  ],
+  "de-gottfried": [
+   "hachoir",
+   "lutin3"
+  ],
+  "de-teufelstritt": [
+   "diable",
+   "spectre4"
+  ],
+  "de-luebeck": [
+   "diable",
+   "spectre4"
+  ],
+  "de-faust": [
+   "diable",
+   "spectre4"
+  ],
+  "de-auerbach": [
+   "diable",
+   "spectre4"
+  ],
+  "de-wolfsschlucht": [
+   "diable",
+   "spectre4"
+  ],
+  "de-aachen": [
+   "loup1",
+   "bourdon"
+  ],
+  "de-koeln": [
+   "bourdon",
+   "orgue"
+  ],
+  "de-rasselbock": [
+   "singe1",
+   "lutin2",
+   "chevre2"
+  ],
+  "de-wolpertinger": [
+   "singe1",
+   "lutin2",
+   "chevre2"
+  ],
+  "de-elwetritsch": [
+   "singe1",
+   "lutin2",
+   "chevre2"
+  ],
+  "de-stoertebeker": [
+   "hachoir",
+   "spectre2"
+  ],
+  "de-schinderhannes": [
+   "hachoir",
+   "spectre2"
+  ],
+  "de-drusus": [
+   "geant2",
+   "geant1",
+   "geant3"
+  ],
+  "de-dubberworth": [
+   "geant2",
+   "geant1",
+   "geant3"
+  ],
+  "de-eppstein": [
+   "geant2",
+   "geant1",
+   "geant3"
+  ],
+  "de-moosleute": [
+   "bucheron",
+   "fee3"
+  ]
+ }
+}

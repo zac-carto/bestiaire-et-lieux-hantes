@@ -58,6 +58,14 @@ void main(){
   }
   const charger = src => new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; });
 
+  // Le relief : un fichier par œuvre en France, une seule planche pour les autres pays
+  let planches = {};
+  async function relief(id) {
+    const r = Pays.donnees().relief; if (!r) return charger(`portraits/${id}_profondeur.webp`);
+    const im = await (planches[r.fichier] ??= charger(r.fichier)), n = Pays.donnees().planche.ordre.indexOf(id), t = document.createElement('canvas');
+    t.width = r.l; t.height = r.h; t.getContext('2d').drawImage(im, n % r.colonnes * r.l, Math.floor(n / r.colonnes) * r.h, r.l, r.h, 0, 0, r.l, r.h); return t;
+  }
+  const preparerSuite = ids => { if (navigator.connection?.saveData) return; setTimeout(() => ids.forEach(i => { new Image().src = `portraits/${i}.webp`; }), 1500); }; // les voisines, d'avance
   async function montrer(boite, id, nom) {
     const moi = ++jeton;
     cancelAnimationFrame(boucle);
@@ -67,12 +75,14 @@ void main(){
     };
     // Ouverte par double-clic, la page n'a pas le droit de donner ses images à la carte graphique.
     if (location.protocol === 'file:' || calme || !preparer()) return secours();
-    let a, b;
-    try { [a, b] = await Promise.all([charger(`portraits/${id}.webp`), charger(`portraits/${id}_profondeur.webp`)]); } catch { return moi === jeton && secours(); }
+    // L'œuvre s'affiche dès qu'elle arrive ; elle s'anime quand son relief est là aussi
+    let a, b; const attente = new Image(); attente.alt = ''; attente.className = 'attente'; attente.src = `portraits/${id}.webp`; boite.prepend(attente);
+    try { [a, b] = await Promise.all([charger(`portraits/${id}.webp`), relief(id)]); } catch { if (moi === jeton) attente.remove(), secours(); return; }
     if (moi !== jeton) return;
+    if (!preparer()) return;
     [[a, 0], [b, 1]].forEach(([i, k]) => { gl.activeTexture(gl.TEXTURE0 + k); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, i); });
     cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', 'Portrait animé : ' + nom);
-    boite.prepend(cv);
+    boite.prepend(cv); setTimeout(() => attente.remove(), 700);
     boite.onpointermove = e => { const r = boite.getBoundingClientRect(); cible = [(e.clientX - r.left) / r.width - .5, (e.clientY - r.top) / r.height - .5].map(x => -x * 1.3); };
     boite.onpointerleave = () => { cible = [0, 0]; };
     const graine = [...id].reduce((s, c) => s + c.charCodeAt(0), 0) % 97 / 9.7;
@@ -80,9 +90,9 @@ void main(){
     const image = maintenant => {
       if (moi !== jeton || !cv || !cv.isConnected) return;
       boucle = requestAnimationFrame(image);
-      if (document.hidden || maintenant - avant < 24) return; // une quarantaine d'images par seconde suffit
+      if (document.hidden || maintenant - avant < (mobile() ? 38 : 24)) return; // une quarantaine d'images par seconde suffit, moins sur un téléphone
       avant = maintenant;
-      const e = Math.min(devicePixelRatio || 1, 2), l = Math.min(1040, Math.round(cv.clientWidth * e)), ha = Math.round(l * 16 / 13);
+      const e = Math.min(devicePixelRatio || 1, mobile() ? 1.3 : 2), l = Math.min(1040, Math.round(cv.clientWidth * e)), ha = Math.round(l * 16 / 13);
       if (cv.width !== l || cv.height !== ha) { cv.width = l; cv.height = ha; gl.viewport(0, 0, l, ha); }
       souris = souris.map((s, i) => s + (cible[i] - s) * .06);
       const t = (maintenant - debut) / 1000;
@@ -92,5 +102,5 @@ void main(){
     boucle = requestAnimationFrame(image);
   }
   const arreter = () => { jeton++; cancelAnimationFrame(boucle); };
-  return { montrer, arreter };
+  return { montrer, arreter, preparerSuite };
 })();

@@ -8,8 +8,8 @@ const Ambiance = (() => {
   const FONDU = 8, VOLUME = 0.85, VOLUME_BAS = 0.16, VOLUME_CRI = 0.6;
   const bouton = document.querySelector('#son'), boutonBruits = document.querySelector('#bruitages');
   const lire = k => { try { return localStorage.getItem(k) === '1'; } catch { return false; } }, garder = (k, v) => { try { localStorage.setItem(k, v ? '1' : '0'); } catch {} };
-  const lecteurs = [0, 1].map(() => { const a = new Audio(); a.preload = 'auto'; a.src = 'sons/angoisse.mp3'; a.volume = VOLUME; return a; });
-  const effets = Object.fromEntries(['juste', 'faux', 'clic', 'page', 'departement', 'fermer', 'famille'].map(n => { const a = new Audio(); a.preload = 'auto'; a.src = `sons/${n}.mp3`; return [n, a]; }));
+  const lecteurs = [0, 1].map(() => { const a = new Audio(); a.preload = 'none'; a.src = 'sons/angoisse.mp3'; a.volume = VOLUME; return a; });
+  const effets = Object.fromEntries(['juste', 'faux', 'clic', 'page', 'departement', 'fermer', 'famille'].map(n => { const a = new Audio(); a.preload = 'none'; a.src = `sons/${n}.mp3`; return [n, a]; }));
   lecteurs[0].volume = 0.5; const reglable = lecteurs[0].volume === 0.5; lecteurs[0].volume = VOLUME; // sur iPhone, une page ne peut pas régler le volume
   let bas = false, minuterie;
   let actuel = 0, joue = false, muet = lire('sans-musique'), sansBruits = lire('sans-bruitages'), enCours = false;
@@ -74,6 +74,8 @@ const Ambiance = (() => {
     if (document.hidden) lecteurs.forEach(a => a.pause()); else lecteurs[actuel].play().catch(() => {});
   });
   afficher(); addEventListener('langue', afficher);
-  lancer();
+  // La carte d'abord : les sons ne se chargent qu'une fois qu'elle est dessinée
+  const ensuite = () => { if (!document.body.dataset.pret) return setTimeout(ensuite, 300); lancer(); Object.values(effets).forEach(e => { e.preload = 'auto'; e.load(); }); };
+  ensuite();
   return { attenuer, effet, bruit: effet, crier, taire };
 })();

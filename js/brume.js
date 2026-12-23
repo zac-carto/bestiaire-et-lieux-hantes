@@ -3,7 +3,7 @@
    l'autre pendant le zoom, comme les tuiles d'un fond de carte. */
 const Brume = (() => {
   const PERIODE = 2048;  // taille du motif, en pixels, à un niveau de zoom entier
-  const FINESSE = 1 / 3; // la brume est floue : inutile de la calculer à pleine définition
+  const FINESSE = Version.tel() ? 1 / 5 : 1 / 3; // la brume est floue : inutile de la calculer à pleine définition
 
   const VS = 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
   const FS = `precision highp float;
@@ -91,7 +91,7 @@ void main(){
     }
     carte.on('render', peindre); // même image que la carte : aucun retard pendant le déplacement
     peindre();
-    if (!calme) (function boucle() { requestAnimationFrame(boucle); if (performance.now() - dernier > 32) peindre(); })();
+    if (!calme) (function boucle() { requestAnimationFrame(boucle); if (!document.hidden && !document.querySelector('dialog[open]') && performance.now() - dernier > (mobile() ? 80 : 40)) peindre(); })();
     return peindre;
   }
   return { attacher };

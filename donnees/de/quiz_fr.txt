@@ -1,0 +1,37 @@
+de-fafnir|Où était collée la feuille de tilleul de Siegfried ?|Entre ses épaules|Sur son genou|Sous son pied|Sur sa langue|Personne ne lui a rien dit.
+de-furth|Combien pèse le dragon de Furth ?|Onze tonnes, moteur compris|Trois cents kilos, à jeun|Une tonne, sans les flammes|Cinquante tonnes, avec la fille|C'est un robot marcheur, et il crache du vrai feu.
+de-wolpertinger|Que faut-il pour chasser le Wolpertinger ?|Une bougie, un sac et une jolie fille|Un fusil et un permis|Trois carottes et un miroir|Un chien muet et une échelle|Pendant ce temps, au village, les autres boivent.
+de-elwetritsch|Quel est le rôle de l'invité, dans la chasse à l'Elwetritsch ?|Tenir le sac|Crier « tritsch »|Porter le fusil|Goûter le vin|Il le tient toujours.
+de-bahkauv|Le Bahkauv est sur votre dos. Que faites-vous ?|Je jure|Je prie|Je chante|Je paie|Priez, et il devient plus lourd.
+de-morbach|Qu'est-ce qui garde mort le loup de Morbach ?|Une bougie|Une chaîne|Un cadenas|Une prière en latin|Ayez toujours un briquet sur vous.
+de-ansbach|Comment a-t-on habillé le loup d'Ansbach ?|Avec une perruque et un masque|Avec une soutane|En mariée|En soldat|C'était l'intendant. Il fallait bien le reconnaître.
+de-salzsau|Que reste-t-il de la truie au sel ?|Un os dans une lanterne|Une recette de jambon|Son fils, maire de la ville|Rien, on l'a trop salée|À l'hôtel de ville de Lunebourg.
+de-rabe|Pourquoi y a-t-il un corbeau en cage à Mersebourg ?|Il paie pour un anneau volé|Il annonce la pluie|Il a mangé un évêque|Il est le maire|L'évêque avait fait décapiter le mauvais.
+de-richmodis|Par où les chevaux de Richmodis ont-ils passé la tête ?|Par la lucarne du grenier|Par la porte de l'église|Par le trou de la tombe|Par la cheminée|Leur maître avait dit que c'était impossible.
+de-heinzel|Qu'a semé la femme du tailleur dans l'escalier ?|Des pois secs|Des clous|De la farine|Des billes de verre|Depuis, les gens de Cologne travaillent eux-mêmes.
+de-klabauter|Quand voit-on le Klabautermann ?|Quand le bateau va couler|Quand il y a du lait|À la pleine lune|Au retour au port|Tant qu'il cogne, tout va bien.
+de-hoedekin|Qu'a fait Hödeken du marmiton ?|De la soupe|Un apprenti|Un prince|Un exemple, par écrit|Puis il a demandé si c'était prêt.
+de-nispuk|Où faut-il mettre le beurre de Nis Puk ?|Sur le dessus|Au fond|À côté, dans un pot|Sur la vache|La meilleure vache de l'étable aurait pu vous le dire.
+de-perchta|Que met Perchta à la place de ce qu'elle retire ?|De la paille|Une pièce d'argent|De la bouillie|Rien, elle est pressée|Puis elle recoud. Très bien.
+de-mittagsfrau|Sur quoi la Dame de midi vous interroge-t-elle ?|Le lin|Vos péchés|Le prix du blé|La capitale de la Saxe|Il faut tenir jusqu'à une heure.
+de-schoenelau|Combien de fois la Belle Lau devait-elle rire ?|Cinq fois|Une fois, mais fort|Douze fois|Jamais, c'était la règle|À la cinquième, l'eau est montée dans la rue.
+de-staufenberg|Qu'est-ce qui a traversé le plafond au banquet de Staufenberg ?|Un pied nu|Une épée|Un chat|Le lustre|Le plus beau pied du monde.
+de-kahlbutz|Pourquoi le chevalier Kahlbutz n'a-t-il pas pourri ?|Il l'avait demandé à Dieu, s'il mentait|Il buvait beaucoup|Il était fait de bois|Il avait payé d'avance|Ne jurez jamais sur votre cadavre.
+de-rattenfaenger|Pourquoi le joueur de flûte est-il revenu à Hamelin ?|On ne l'avait pas payé|Il avait oublié sa flûte|Il restait un rat|Il aimait bien l'endroit|Cent trente enfants. Payez les artistes.
+de-stoertebeker|Combien d'hommes Störtebeker a-t-il dépassés, sans sa tête ?|Onze|Aucun|Deux|Toute la ville|Puis le bourreau lui a fait un croche-pied.
+de-eulenspiegel|Que contenait le coffre laissé par Till l'Espiègle ?|Des cailloux|De l'or|Une chouette|Un deuxième coffre|Ses héritiers avaient été très attentionnés.
+de-schinderhannes|Combien de temps la guillotine a-t-elle mis pour vingt têtes ?|Vingt-quatre minutes|Une matinée|Deux jours|Elle est tombée en panne|Quelqu'un avait une montre.
+de-barbarossa|Que demande Barberousse tous les cent ans ?|Si les corbeaux volent encore|Si le dîner est prêt|Qui a gagné la guerre|Un barbier|Le nain monte voir. Ils volent.
+de-perkeo|De quoi est mort Perkeo, gardien du grand tonneau ?|D'un verre d'eau|De soif|D'une chute dans le tonneau|D'un excès de vin|Un médecin le lui avait conseillé.
+de-maeuseturm|Comment les souris ont-elles atteint l'évêque dans sa tour ?|À la nage|En barque|Par un souterrain|Par la poste|Il avait oublié qu'elles savent nager.
+de-bleikeller|Qu'a-t-on pendu dans la cave au plomb, pour voir ?|Un chat et un singe|Un jambon|Un étudiant volontaire|Une horloge|Ils ont très bien séché.
+de-wolfsschlucht|Combien de balles magiques vont où le chasseur veut ?|Six|Sept|Toutes, s'il prie|Aucune|La septième va où l'autre veut.
+de-vineta|Qu'aurait-il suffi de faire pour sauver Vineta ?|Acheter quelque chose, pour un sou|Sonner la cloche|Dire son nom à l'envers|Boire la mer|Le petit berger n'avait pas de sou.
+de-haubarg|Combien de fenêtres a le Haubarg rouge ?|Quatre-vingt-dix-neuf|Cent|Treize|Aucune, le Diable était pressé|La belle-mère s'est levée tôt.
+de-rosenheim|Qui appelait-on sans arrêt, au bureau hanté de Rosenheim ?|L'horloge parlante|Le Diable|La police|Un exorciste|Quarante fois en une heure.
+de-visbek|Qu'est devenue la Mariée de Visbek ?|Une rangée de pierres|La reine des Saxons|Une chouette|Une veuve heureuse|Le marié attend à quatre kilomètres.
+= | 10 | Dix doigts, et la nappe est propre | Perchta a visité votre maison. Elle a laissé une pièce d'argent dans le seau.
+= | 8 | Le Klabautermann reste à bord | Vous entendez cogner dans la coque. C'est plutôt bon signe.
+= | 5 | On vous a confié le sac | Tenez-le bien ouvert. Les autres reviennent tout de suite.
+= | 2 | Vous avez pris la chambre individuelle | La patronne de l'auberge du Spessart a insisté. Il y a des pas dans la cour.
+= | 0 | Hödeken a mis l'eau à chauffer | Il demande au cuisinier si vous êtes prêt. Vous n'avez plus de doigts pour répondre.

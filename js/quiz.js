@@ -121,7 +121,8 @@
   const boite = document.querySelector('#quiz'), $$ = s => boite.querySelector(s);
   const melanger = t => { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
   const nomDe = id => parId.get(id);
-  const questions = () => LANGUES[Langue.code()]?.quiz || Q, verdicts = () => LANGUES[Langue.code()]?.verdicts || VERDICTS;
+  // La France a ses questions ici et dans langues/xx.js ; les autres pays dans leur fichier
+  const propre = () => Pays.donnees().quiz?.[Langue.code()], questions = () => propre()?.questions || LANGUES[Langue.code()]?.quiz || Q, verdicts = () => propre()?.verdicts || LANGUES[Langue.code()]?.verdicts || VERDICTS;
   let serie = [], rang = 0, doigts = 10, dernieres = new Set();
 
   function tirer() {
@@ -136,21 +137,32 @@
     const sorte = c => FAMILLES[c.famille].sorte || 'bete';
     const portraits = melanger(tous.filter(c => !c.equivalent && !pris.has(c.id))).slice(0, 3).map(c => {
       const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).slice(0, 3);
-      return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
+      return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${nomDep({ nom: c.departement })}.` };
     });
     const s = melanger(textes);
     [2, 5, 8].forEach((p, i) => s.splice(p, 0, portraits[i]));
     return s;
   }
-  const main = () => `<p class="doigts" aria-label="${T('Il vous reste {n} doigts sur 10', { n: doigts })}">${Array.from({ length: 10 }, (_, i) => `<i class="${i < doigts ? '' : 'perdu'}"></i>`).join('')}</p>`;
+// Les deux mains, vues de dos, pouces au centre. Un doigt : [x et y de sa racine, inclinaison, longueur, largeur], du petit doigt au pouce.
+  const DOIGTS = [[15, 57, -17, 27, 9.6], [26.5, 51, -7, 36, 10.6], [38.5, 49, 1, 40, 11], [50.5, 51.5, 9, 35, 10.8], [59, 71, 46, 29, 12]];
+  function doigt([x, y, a, l, w], perdu) {
+    const r = w / 2, b = r * 1.08, o = r * 0.52, m = 7; // m : hauteur du moignon
+    return `<g transform="translate(${x} ${y}) rotate(${a})">` + (perdu
+      ? `<path class="peau" d="M${-b} 9V${-m}H${b}V9z"/><ellipse class="plaie" cy="${-m}" rx="${b}" ry="2.5"/><circle class="peau" cy="${-m}" r="1.3"/><path class="plaie" d="M${1.2 - b} ${1 - m}q.4 5 1.2 7q1-2 1-6M1 ${1.6 - m}q.5 6 1.5 9q1.2-3 .9-9"/>`
+      : `<path class="peau" d="M${-b} 9C${-b} 2 ${-r * 0.94} ${-l * 0.34} ${-r} ${-l * 0.42}S${-r * 0.86} ${-l * 0.7} ${-r * 0.86} ${r - l}A${r * 0.86} ${r * 0.95} 0 0 1 ${r * 0.86} ${r - l}C${r * 0.86} ${-l * 0.7} ${r} ${-l * 0.55} ${r} ${-l * 0.42}S${b} 2 ${b} 9z"/><path class="ongle" d="M${-o} ${r * 1.75 - l}V${r * 0.95 - l}A${o} ${r * 0.6} 0 0 1 ${o} ${r * 0.95 - l}V${r * 1.75 - l}Q0 ${r * 2.15 - l} ${-o} ${r * 1.75 - l}z"/><path class="pli" d="M${-r * 0.55} ${-l * 0.46}q${r * 0.55} -1.5 ${r * 1.1} 0M${-r * 0.5} ${-l * 0.41}q${r * 0.5} -1.2 ${r} 0"/>`) + '</g>';
+  }
+  const dessinerMain = (reste, droite) => `<g transform="${droite ? 'translate(184 0) scale(-1 1)' : ''}">${[4, 0, 1, 2, 3].map(i => doigt(DOIGTS[i], !reste.includes(i))).join('')}<path class="peau" d="M10 55C8 66 11 78 17 88L18.5 104H47L48.5 92C55 87 63 80 67 71L60 62L56 50C48 45 20 45 10 55z"/><path class="pli" d="M27 63L28.5 74M38 61L38 73M48.5 63L46 74"/></g>`;
+  // On perd d'abord la main droite, du petit doigt vers le pouce, puis la gauche
+  const ORDRE = [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [1, 4], [1, 3], [1, 2], [1, 1], [1, 0]];
+  const main = () => { const la = c => ORDRE.slice(0, doigts).filter(o => o[0] === c).map(o => o[1]); return `<p class="doigts" role="img" aria-label="${T('Il vous reste {n} doigts sur 10', { n: doigts })}"><svg viewBox="0 6 184 98" aria-hidden="true">${dessinerMain(la(0))}${dessinerMain(la(1), true)}</svg></p>`; };
 
   // La créature dont on parle : son œuvre, et son nom quand il ne donne pas la réponse
   function tableau(s, muette) {
     const c = nomDe(s.id), [x, y] = CADRAGES[s.id] || [50, 30];
     return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? T('Image à reconnaître') : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
   }
-  let langueJouee, attente = false;
-  function commencer() { langueJouee = Langue.code(); Ambiance.bruit('page'); serie = tirer(); rang = 0; doigts = 10; poser(); }
+  let langueJouee, paysJoue, attente = false;
+  function commencer() { langueJouee = Langue.code(); paysJoue = Pays.code(); Ambiance.bruit('page'); serie = tirer(); rang = 0; doigts = 10; poser(); }
   function poser() {
     attente = false;
     const s = serie[rang];
@@ -186,7 +198,7 @@
     $$('#voir').onclick = () => { boite.close(); ouvrir(voir); };
     $$('h2').focus({ preventScroll: true });
   }
-  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9 || langueJouee !== Langue.code()) commencer(); };
+  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9 || langueJouee !== Langue.code() || paysJoue !== Pays.code()) commencer(); };
   boite.addEventListener('close', () => Ambiance.attenuer(false));
   // Une fois la réponse donnée, toucher n'importe où passe à la suite, comme le bouton
   boite.addEventListener('click', e => { if (attente && !e.target.closest('button, a')) $$('.suite .continuer')?.click(); });

@@ -1,4 +1,4 @@
-/* Petit tutoriel : quatre flèches, trois secondes chacune (12 s). « Passer » l'arrête, un clic ailleurs avance.
+/* Petit tutoriel : cinq flèches, trois secondes chacune (15 s). « Passer » l'arrête, un clic ailleurs avance.
    Il part tout seul à la première visite ; les Paramètres le relancent. */
 const Tutoriel = (() => {
   const DUREE = 3200, calme = matchMedia('(prefers-reduced-motion: reduce)').matches, $t = s => document.querySelector(s);
@@ -8,6 +8,7 @@ const Tutoriel = (() => {
     { ou: medaillonVu, texte: () => `<b>${T('Touchez un médaillon')}</b><span>${marque()} ${T('une créature')}</span><span>${marque(1)} ${T('un lieu')}</span><small>${T('Son histoire s’ouvre, avec son bruit.')}</small>` },
     { ou: () => cadre($t('#familles')), texte: () => `<b>${T('Triez')}</b>${T('Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles.')}` },
     { ou: () => cadre($t('#fond')), texte: () => `<b>${T('Cherchez près de chez vous')}</b>${T('«\u00a0Départements\u00a0»\u00a0: choisissez le vôtre, la nuit tombe sur les autres.')}` },
+    { ou: () => cadre($t('#commandes .monde .ici')), texte: () => `<b>${T('Voyagez')}</b>${T('Ce bouton change de pays.')}` },
     { ou: () => cadre($t('#parametres'), $t('#plein-ecran')), texte: () => `<b>${T('Réglez')}</b>${T('Paramètres\u00a0: la langue, l’affichage, la musique et les bruitages. À côté, le plein écran.')}` },
   ];
   let rang = -1, minuterie, fini = true;
@@ -51,7 +52,7 @@ const Tutoriel = (() => {
   function arreter() { fini = true; clearTimeout(minuterie); boite.hidden = true; document.body.classList.remove('en-tuto'); try { localStorage.setItem('tutoriel-vu', '1'); } catch {} }
   function lancer() {
     if (selection) fermer(); if (depChoisi || fond === 'deps') changerFond('creatures');
-    deplier(false); $t('#panneau').scrollTop = 0; $t('#bulle-plein').hidden = true; Reglages.fermer();
+    deplier(false); $t('#panneau').scrollTop = 0; $t('#bulle-plein').hidden = true; Reglages.fermer(); Monde.fermer();
     fini = false; rang = -1; boite.hidden = false; document.body.classList.add('en-tuto'); suivant();
   }
   boite.onclick = e => { if (e.target.closest('.passer')) arreter(); else suivant(); };

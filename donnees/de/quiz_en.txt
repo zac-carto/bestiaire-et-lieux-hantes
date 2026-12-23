@@ -1,0 +1,37 @@
+de-fafnir|Where was Siegfried's linden leaf stuck?|Between his shoulders|On his knee|Under his foot|On his tongue|Nobody told him.
+de-furth|How much does the dragon of Furth weigh?|Eleven tonnes, engine included|Three hundred kilos, before lunch|One tonne, without the flames|Fifty tonnes, with the girl|It is a walking robot, and it breathes real fire.
+de-wolpertinger|What do you need to hunt the Wolpertinger?|A candle, a sack and a pretty girl|A gun and a licence|Three carrots and a mirror|A silent dog and a ladder|Meanwhile, in the village, the others are drinking.
+de-elwetritsch|What is the guest's job in an Elwetritsch hunt?|Holding the sack|Shouting “tritsch”|Carrying the gun|Tasting the wine|He is still holding it.
+de-bahkauv|The Bahkauv is on your back. What do you do?|I swear|I pray|I sing|I pay|Pray, and it gets heavier.
+de-morbach|What keeps the wolf of Morbach dead?|A candle|A chain|A padlock|A prayer in Latin|Always carry a lighter.
+de-ansbach|How did they dress the wolf of Ansbach?|In a wig and a mask|In a cassock|As a bride|As a soldier|It was the bailiff. People had to recognise him.
+de-salzsau|What is left of the salt sow?|A bone in a lantern|A ham recipe|Her son, mayor of the town|Nothing, she was over-salted|In Lüneburg town hall.
+de-rabe|Why is there a caged raven in Merseburg?|It is paying for a stolen ring|It forecasts rain|It ate a bishop|It is the mayor|The bishop had beheaded the wrong one.
+de-richmodis|Where did Richmodis's horses put their heads out?|Through the attic skylight|Through the church door|Through the hole of the grave|Through the chimney|Their master had said it was impossible.
+de-heinzel|What did the tailor's wife scatter on the stairs?|Dried peas|Nails|Flour|Glass marbles|Since then, the people of Cologne do their own work.
+de-klabauter|When do you see the Klabautermann?|When the ship is going to sink|When there is milk|At full moon|On returning to port|As long as he knocks, all is well.
+de-hoedekin|What did Hödekin turn the kitchen boy into?|Soup|An apprentice|A prince|An example, in writing|Then he asked if it was ready.
+de-nispuk|Where should Nis Puk's butter go?|On top|At the bottom|Beside it, in a pot|On the cow|The best cow in the byre could have told you.
+de-perchta|What does Perchta put in place of what she takes out?|Straw|A silver coin|Porridge|Nothing, she is in a hurry|Then she sews it up. Very well.
+de-mittagsfrau|What does Lady Midday question you about?|Flax|Your sins|The price of corn|The capital of Saxony|You must last until one o'clock.
+de-schoenelau|How many times did the Beautiful Lau have to laugh?|Five times|Once, but loudly|Twelve times|Never, that was the rule|At the fifth, the water rose into the street.
+de-staufenberg|What came through the ceiling at the Staufenberg banquet?|A bare foot|A sword|A cat|The chandelier|The most beautiful foot in the world.
+de-kahlbutz|Why did the knight Kahlbutz not rot?|He had asked God for it, if he was lying|He drank a lot|He was made of wood|He had paid in advance|Never swear on your corpse.
+de-rattenfaenger|Why did the piper come back to Hamelin?|They had not paid him|He had forgotten his pipe|There was one rat left|He liked the place|A hundred and thirty children. Pay your artists.
+de-stoertebeker|How many men did Störtebeker walk past without his head?|Eleven|None|Two|The whole town|Then the executioner tripped him.
+de-eulenspiegel|What was in the chest left by Till Eulenspiegel?|Stones|Gold|An owl|A second chest|His heirs had been very attentive.
+de-schinderhannes|How long did the guillotine take for twenty heads?|Twenty-four minutes|A whole morning|Two days|It broke down|Somebody had a watch.
+de-barbarossa|What does Barbarossa ask every hundred years?|Whether the ravens are still flying|Whether dinner is ready|Who won the war|For a barber|The dwarf goes up to look. They are flying.
+de-perkeo|What killed Perkeo, keeper of the great barrel?|A glass of water|Thirst|A fall into the barrel|Too much wine|A doctor had advised it.
+de-maeuseturm|How did the mice reach the bishop in his tower?|By swimming|By boat|Through a tunnel|By post|He had forgotten that they can swim.
+de-bleikeller|What was hung in the lead cellar, just to see?|A cat and a monkey|A ham|A student volunteer|A clock|They dried very well.
+de-wolfsschlucht|How many magic bullets go where the hunter wants?|Six|Seven|All, if he prays|None|The seventh goes where the other one wants.
+de-vineta|What would have been enough to save Vineta?|Buying something, for a penny|Ringing the bell|Saying its name backwards|Drinking the sea|The little shepherd had no penny.
+de-haubarg|How many windows does the Red Haubarg have?|Ninety-nine|A hundred|Thirteen|None, the Devil was in a hurry|The mother-in-law got up early.
+de-rosenheim|Who was called non-stop from the haunted office in Rosenheim?|The speaking clock|The Devil|The police|An exorcist|Forty times in an hour.
+de-visbek|What became of the Bride of Visbek?|A row of stones|The queen of the Saxons|An owl|A happy widow|The groom is waiting four kilometres away.
+= | 10 | Ten fingers, and a clean tablecloth | Perchta has inspected your house. She left a silver coin in the bucket.
+= | 8 | The Klabautermann is staying on board | You can hear knocking in the hull. That is rather good news.
+= | 5 | You have been given the sack to hold | Keep it wide open. The others will be right back.
+= | 2 | You took the single room | The landlady in the Spessart insisted. There are footsteps in the yard.
+= | 0 | Hödekin has put the water on | He is asking the cook if you are ready. You have no fingers left to answer with.

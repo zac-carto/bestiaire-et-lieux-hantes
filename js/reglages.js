@@ -3,7 +3,7 @@ const Reglages = (() => {
   const boite = document.querySelector('#reglages'), bouton = document.querySelector('#parametres');
   const ouvert = () => !boite.hidden;
   const vues = () => boite.querySelectorAll('.vues button').forEach(b => b.setAttribute('aria-pressed', (b.value === 'tel') === mobile()));
-  const ouvrir = () => { document.querySelector('#bulle-plein').hidden = true; vues(); boite.hidden = false; boite.scrollTop = 0; bouton.setAttribute('aria-expanded', true); };
+  const ouvrir = () => { Monde.fermer(); document.querySelector('#bulle-plein').hidden = true; vues(); boite.hidden = false; boite.scrollTop = 0; bouton.setAttribute('aria-expanded', true); };
   const fermer = () => { boite.hidden = true; bouton.setAttribute('aria-expanded', false); };
   bouton.onclick = () => { ouvert() ? fermer() : ouvrir(); Ambiance.bruit('clic'); };
   document.querySelector('#fermer-reglages').onclick = fermer;

@@ -1,4 +1,4 @@
-/* Bestiaire et lieux hantés de France. Données : js/donnees.js (CREATURES, ICONES, FONDS, VIGNETTES). */
+/* Bestiaire et lieux hantés. Les données viennent du pays choisi (js/pays.js) : créatures, pictogrammes, fonds, vignettes. */
 const FAMILLES = {
   dragon:  { nom: 'Dragons et serpents',           couleur: '#c8402c', icone: 'spiked-dragon-head' },
   bete:    { nom: 'Loups et bêtes étranges',       couleur: '#a06a3a', icone: 'direwolf' },
@@ -20,46 +20,60 @@ const SORTES = { bete: { nom: 'Bestiaire', icone: 'spiked-dragon-head' }, lieu: 
 const sorteDe = cle => FAMILLES[cle].sorte || 'bete', estLieu = c => sorteDe(c.famille) === 'lieu';
 const CLES = Object.keys(FAMILLES), clesDe = sorte => CLES.filter(k => sorteDe(k) === sorte);
 const OS = '#e4ddcc', NUIT = '#07090c', TERRE = '#202725', MER = '#0a1219', EAU = '#6ea9c9', RIVE = '#2a5468';
-const VUE_FRANCE = [[-5.4, 41.3], [9.7, 51.2]];
-const Z_IGN = 8; // au-delà, le fond dessiné laisse place aux tuiles de l'IGN
+const Z_DETAIL = 8; // au-delà, le fond dessiné laisse place aux tuiles détaillées, d'après OpenStreetMap, pour le monde entier
 
 const $ = s => document.querySelector(s);
-const creatures = CREATURES.features.map(f => ({ ...f.properties, lngLat: f.geometry.coordinates }));
-const parId = new Map(creatures.map(c => [c.id, c]));
-const sansAccent = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/’/g, "'").toLowerCase();
-const FR = new Map(creatures.map(c => [c.id, { nom: c.nom, texte: c.texte, survie: c.survie, verite: c.verite }]));
+const sansAccent = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/ß/g, 'ss').replace(/’/g, "'").toLowerCase();
 const cleTri = c => sansAccent(c.nom).replace(/^(les |la |le |lou |l'|the |die |der |das |los |las |el |ar |an |al )/, '');
+const etendue = f => { const b = [[180, 90], [-180, -90]]; f.geometry.coordinates.flat(2).forEach(([x, y]) => { b[0][0] = Math.min(b[0][0], x); b[0][1] = Math.min(b[0][1], y); b[1][0] = Math.max(b[1][0], x); b[1][1] = Math.max(b[1][1], y); }); return b; };
+const dedans = ([x, y], anneaux) => anneaux.some(a => { let d = false; for (let i = 0, j = a.length - 1; i < a.length; j = i++) if ((a[i][1] > y) !== (a[j][1] > y) && x < (a[j][0] - a[i][0]) * (y - a[i][1]) / (a[j][1] - a[i][1]) + a[i][0]) d = !d; return d; });
+
+// Les données du pays affiché ; lirePays() les remplace quand on en change
+const ICONES = {}, CLASSES_FR = [[0, '#171d1d', 'aucune'], [1, '#3d2a21', '1 ou 2'], [3, '#6b3825', '3'], [4, '#a5482a', '4 ou 5'], [6, '#e2602c', '6 et plus']];
+let creatures, parId, FR, CADRAGES, FONDS, zones, deps, listeDeps, CLASSES;
+// Tous les visages d'un pays tiennent dans une seule image, la planche : un fichier au lieu de deux cents
+const Planche = (() => {
+  let p, rangs, image;
+  return {
+    ouvrir(d) { p = d; rangs = new Map(d.ordre.map((id, i) => [id, i])); const im = new Image(); im.decoding = 'async'; im.src = d.fichier; image = (im.decode ? im.decode() : new Promise(ok => { im.onload = ok; })).then(() => im, () => null); },
+    prete: () => image,
+    a: id => rangs.has(id),
+    ou: id => { const n = rangs.get(id); return [n % p.colonnes * p.cote, Math.floor(n / p.colonnes) * p.cote, p.cote]; },
+    style(id, l) { const n = rangs.get(id); return `background-image:url(${p.fichier});background-size:${p.colonnes * l}px auto;background-position:${-(n % p.colonnes) * l}px ${-Math.floor(n / p.colonnes) * l}px`; },
+  };
+})();
+const ENTIERS = { fr: { BB: '29,22,56', PB: '64' } }; // zones françaises dessinées à main levée
+function lirePays() {
+  const d = Pays.donnees(), entiers = ENTIERS[Pays.code()] || {};
+  Object.assign(ICONES, d.icones); Object.assign(CRIS_PROPRES, d.cris);
+  ({ cadrages: CADRAGES, fonds: FONDS } = d);
+  Planche.ouvrir(d.planche);
+  CLASSES = d.classes || CLASSES_FR;
+  creatures = d.creatures.features.map(f => ({ ...f.properties, lngLat: f.geometry.coordinates }));
+  parId = new Map(creatures.map(c => [c.id, c]));
+  FR = new Map(creatures.map(c => [c.id, { nom: c.nom, texte: c.texte, survie: c.survie, verite: c.verite, lieu: c.lieu }]));
+  // Créatures régionales : la zone où on les raconte, et son étendue
+  zones = new Map(FONDS.zones.features.map(f => [f.properties.zone, etendue(f)]));
+  // Régions (départements, Länder...) où chaque créature est racontée : la sienne, et celles de sa zone si elle est régionale
+  deps = new Map(FONDS.departements.features.map(f => { const p = f.properties; return [p.code, { code: p.code, nom: p.nom, centre: [p.x, p.y], bornes: etendue(f), contours: f.geometry.coordinates.map(q => q[0]) }]; }));
+  creatures.forEach(c => { c.deps = new Set(`${c.code_dep},${entiers[c.zone] || c.zone || ''}`.split(',').map(x => x.trim()).filter(x => deps.has(x))); });
+  traduireFiches();
+}
+const nomDep = d => Pays.code() === 'fr' ? d.nom : T(d.nom);
 function traduireFiches() { // les textes de la langue choisie, ou le français
   creatures.forEach(c => {
     const f = FR.get(c.id), t = Langue.fiche(c.id) || [];
-    c.nom = t[0] || f.nom; c.texte = t[1] || f.texte; c.survie = t[2] || f.survie; c.verite = t[3] || f.verite;
-    c.index = sansAccent([c.nom, f.nom, c.autres_noms, c.lieu, c.commune, c.departement, c.region].join(' ')); // on trouve aussi par le nom français
+    c.nom = t[0] || f.nom; c.texte = t[1] || f.texte; c.survie = t[2] || f.survie; c.verite = t[3] || f.verite; c.lieu = t[4] || f.lieu;
+    c.index = sansAccent([c.nom, f.nom, c.autres_noms, c.lieu, f.lieu, c.commune, c.departement, T(c.departement), c.region].join(' ')); // on trouve aussi par le nom français
   });
   creatures.sort((a, b) => cleTri(a).localeCompare(cleTri(b), Langue.code()));
+  listeDeps = [...deps.values()].sort((a, b) => nomDep(a).localeCompare(nomDep(b), Langue.code()));
 }
-traduireFiches();
-
-// Créatures régionales : la zone où on les raconte, et son étendue
-const zones = new Map(FONDS.zones.features.map(f => {
-  const b = [[180, 90], [-180, -90]];
-  f.geometry.coordinates.flat(2).forEach(([x, y]) => { b[0][0] = Math.min(b[0][0], x); b[0][1] = Math.min(b[0][1], y); b[1][0] = Math.max(b[1][0], x); b[1][1] = Math.max(b[1][1], y); });
-  return [f.properties.zone, b];
-}));
-
-// Départements où chaque créature est racontée : le sien, et ceux de sa zone si elle est régionale
-const deps = new Map(FONDS.departements.features.map(f => {
-  const b = [[180, 90], [-180, -90]], p = f.properties;
-  f.geometry.coordinates.flat(2).forEach(([x, y]) => { b[0][0] = Math.min(b[0][0], x); b[0][1] = Math.min(b[0][1], y); b[1][0] = Math.max(b[1][0], x); b[1][1] = Math.max(b[1][1], y); });
-  return [p.code, { code: p.code, nom: p.nom, centre: [p.x, p.y], bornes: b, contours: f.geometry.coordinates.map(q => q[0]) }];
-}));
-const ENTIERS = { BB: '29,22,56', PB: '64' };
-creatures.forEach(c => { c.deps = new Set(`${c.code_dep},${ENTIERS[c.zone] || c.zone || ''}`.split(',').map(x => x.trim()).filter(x => deps.has(x))); });
-const listeDeps = [...deps.values()].sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
-const dedans = ([x, y], anneaux) => anneaux.some(a => { let d = false; for (let i = 0, j = a.length - 1; i < a.length; j = i++) if ((a[i][1] > y) !== (a[j][1] > y) && x < (a[j][0] - a[i][0]) * (y - a[i][1]) / (a[j][1] - a[i][1]) + a[i][0]) d = !d; return d; });
+lirePays();
 
 const actives = new Set(CLES);
 const toutActiver = () => CLES.forEach(k => actives.add(k));
-let carte, touteLaFrance, pretes = false;
+let carte, toutLePays, pretes = false;
 let selection = null, visibles = creatures;
 let fond = 'creatures', depChoisi = null; // fond « départements » : aucune créature tant qu'on n'a pas choisi un département
 const affichees = () => fond === 'creatures' ? visibles : depChoisi ? visibles.filter(c => c.deps.has(depChoisi)) : [];
@@ -82,37 +96,18 @@ function medaillon(icone, couleur, lieu) { // pictogramme d'une famille : rond p
     ${lieu ? `<rect x="5" y="5" width="54" height="54" rx="7" fill="${NUIT}" stroke="${couleur}" stroke-width="4"/>` : `<circle cx="32" cy="32" r="29" fill="${NUIT}" stroke="${couleur}" stroke-width="4"/>`}
     <svg x="14" y="14" width="36" height="36" viewBox="0 0 512 512">${ICONES[icone].replaceAll('currentColor', couleur)}</svg></svg>`;
 }
-function jetonLieu(c, choisi) { // un lieu : même habillage, en carré
-  const coul = FAMILLES[c.famille].couleur, r = 43, carre = (d, reste) => `<rect x="${64 - d}" y="${64 - d}" width="${2 * d}" height="${2 * d}" rx="${d / 5}" ${reste}/>`;
-  const image = VIGNETTES[c.id]
-    ? `<clipPath id="k">${carre(r, '')}</clipPath><image href="${VIGNETTES[c.id]}" x="${64 - r}" y="${64 - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#k)" preserveAspectRatio="xMidYMid slice"/>`
-    : `<svg x="34" y="34" width="60" height="60" viewBox="0 0 512 512">${ICONES[c.icone].replaceAll('currentColor', coul)}</svg>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">${carre(57, `fill="${choisi ? '#e2602c' : NUIT}"`)}${image}
-    ${carre(47, `fill="none" stroke="${NUIT}" stroke-width="10"`)}${carre(48, `fill="none" stroke="${choisi ? '#ffd9b8' : coul}" stroke-width="7" ${c.precision === 'indicatif' ? 'stroke-dasharray="11.5 6.65"' : ''}`)}</svg>`;
-}
-function jeton(c, choisi) {
-  if (estLieu(c)) return jetonLieu(c, choisi); // médaillon de la carte : le visage du monstre, cerclé de la couleur de sa famille
-  const coul = FAMILLES[c.famille].couleur, r = 46;
-  const image = VIGNETTES[c.id]
-    ? `<clipPath id="k"><circle cx="64" cy="64" r="${r}"/></clipPath><image href="${VIGNETTES[c.id]}" x="${64 - r}" y="${64 - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#k)" preserveAspectRatio="xMidYMid slice"/>`
-    : `<svg x="34" y="34" width="60" height="60" viewBox="0 0 512 512">${ICONES[c.icone].replaceAll('currentColor', coul)}</svg>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
-    <circle cx="64" cy="64" r="60" fill="${choisi ? '#e2602c' : NUIT}"/>${image}
-    <circle cx="64" cy="64" r="51" fill="none" stroke="${NUIT}" stroke-width="10"/>
-    <circle cx="64" cy="64" r="52" fill="none" stroke="${choisi ? '#ffd9b8' : coul}" stroke-width="7" ${c.precision === 'indicatif' ? 'stroke-dasharray="11.5 6.65"' : ''}/></svg>`;
-}
-
-function chargerImage(svg, taille) {
-  return new Promise((ok, ko) => {
-    const im = new Image();
-    im.onload = () => {
-      const cv = document.createElement('canvas'); cv.width = cv.height = taille;
-      const g = cv.getContext('2d'); g.drawImage(im, 0, 0, taille, taille);
-      ok(g.getImageData(0, 0, taille, taille));
-    };
-    im.onerror = ko;
-    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-  });
+// Médaillon de la carte : le visage du monstre, cerclé de la couleur de sa famille ; carré pour un lieu, tirets si le repère est indicatif
+const toileJeton = document.createElement('canvas'); toileJeton.width = toileJeton.height = 128;
+const g2 = toileJeton.getContext('2d', { willReadFrequently: true });
+function jeton(c, choisi, planche) {
+  const lieu = estLieu(c), g = g2, forme = d => { g.beginPath(); if (lieu) g.roundRect ? g.roundRect(64 - d, 64 - d, 2 * d, 2 * d, d / 5) : g.rect(64 - d, 64 - d, 2 * d, 2 * d); else g.arc(64, 64, d, 0, 2 * Math.PI); };
+  const [bord, trait, visage] = lieu ? [57, 48, 43] : [60, 52, 46];
+  g.clearRect(0, 0, 128, 128); g.setLineDash([]);
+  g.fillStyle = choisi ? '#e2602c' : NUIT; forme(bord); g.fill();
+  if (planche && Planche.a(c.id)) { const [x, y, l] = Planche.ou(c.id); g.save(); forme(visage); g.clip(); g.drawImage(planche, x, y, l, l, 64 - visage, 64 - visage, 2 * visage, 2 * visage); g.restore(); }
+  g.strokeStyle = NUIT; g.lineWidth = 10; forme(trait - 1); g.stroke();
+  g.strokeStyle = choisi ? '#ffd9b8' : FAMILLES[c.famille].couleur; g.lineWidth = 7; if (c.precision === 'indicatif') g.setLineDash([11.5, 6.65]); forme(trait); g.stroke();
+  return g.getImageData(0, 0, 128, 128);
 }
 function motifMer() { // houle à peine visible
   const cv = document.createElement('canvas'); cv.width = 96; cv.height = 48;
@@ -128,46 +123,55 @@ function motifMer() { // houle à peine visible
 
 /* ---------- Fond de carte ---------- */
 const source = data => ({ type: 'geojson', data, tolerance: 0.2 });
-const ign = (id, couche, reste) => ({ id: 'ign-' + id, source: 'ign', 'source-layer': couche, minzoom: Z_IGN, ...reste });
+const osm = (id, couche, reste) => ({ id: 'osm-' + id, source: 'osm', 'source-layer': couche, minzoom: Z_DETAIL, ...reste });
 const parmi = (champ, ...v) => ['in', ['get', champ], ['literal', v]];
-const style = {
+const collection = features => ({ type: 'FeatureCollection', features });
+const points = (l, f) => collection(l.map(o => { const [xy, properties] = f(o); return { type: 'Feature', properties, geometry: { type: 'Point', coordinates: xy } }; }));
+const mers = () => points(Pays.mers(Langue.code()), m => [[m.x, m.y], { nom: m.nom, z: m.z }]);
+// Les noms des pays du monde ; ceux qui ont des légendes sont mis en avant, avec leur compte
+const nomsPays = () => points(Object.entries(MONDE.pays), ([iso, p]) => { const l = Pays.LISTE[iso]; return [[p[5], p[6]], { iso, nom: Pays.nom(iso, Langue.code()), z: l ? 0 : Math.max(0, p[7] - 0.9), dispo: !!l, n: l ? `${l.creatures + l.lieux} ${T('légendes')}` : '' }]; });
+const VIDE = collection([]);
+const autres = () => ['!', ['all', ['==', ['get', 'iso'], Pays.code()], ['==', ['get', 'm'], 1]]]; // tout, sauf le pays affiché, que son fichier dessine en détail
+const DISPO = ['in', ['get', 'iso'], ['literal', Object.keys(Pays.LISTE)]];
+const fabriquerStyle = () => ({
   version: 8,
   sources: {
-    voisins: source(FONDS.pays_voisins_ne), france: source(FONDS.france),
-    departements: source(FONDS.limites_departements), frontieres: source(FONDS.frontieres_ne),
+    monde: { ...source(MONDE.terres), tolerance: 0.4 }, 'monde-lacs': source(MONDE.lacs), 'monde-points': source(nomsPays()),
+    raccord: source(FONDS.raccord), pays: source(FONDS.pays), lacs: source(FONDS.lacs || VIDE), frontieres: source(FONDS.frontieres),
     fleuves: source(FONDS.cours_eau_ne), zones: source(FONDS.zones),
     deps: { ...source(FONDS.departements), promoteId: 'code' },
     'deps-noms': source({ type: 'FeatureCollection', features: [] }),
     // Tracés lissés, invisibles : ils portent les noms des cours d'eau
     'fleuves-noms': source(FONDS.cours_eau_etiquettes),
-    mers: source({ type: 'FeatureCollection', features: [
-      ['Océan Atlantique', -4.3, 45.6], ['Manche', -2.6, 49.95], ['Mer Méditerranée', 5.6, 42.2], ['Mer du Nord', 2.5, 51.75],
-    ].map(([nom, x, y]) => ({ type: 'Feature', properties: { nom }, geometry: { type: 'Point', coordinates: [x, y] } })) }),
-    ign: { type: 'vector', tiles: ['https://data.geopf.fr/tms/1.0.0/PLAN.IGN/{z}/{x}/{y}.pbf'], minzoom: 0, maxzoom: 18,
-           bounds: [-6, 41, 10, 51.5], attribution: '© <a href="https://www.ign.fr/">IGN</a>, Plan IGN' },
+    mers: source(mers()),
+    osm: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' }, // le monde entier, d'après OpenStreetMap ; ses mentions viennent avec
   },
   layers: [
     { id: 'mer', type: 'background', paint: { 'background-color': MER } },
     // Lueur froide le long des côtes
-    ...[[34, '#0b151d'], [24, '#0d1b25'], [15, '#10242f'], [8, '#17333f'], [4, '#234b59']].flatMap(([l, c], i) =>
-      ['voisins', 'france'].map(s => ({ id: `cote-${s}-${i}`, type: 'line', source: s, maxzoom: Z_IGN,
-        layout: { 'line-join': 'round' }, paint: { 'line-color': c, 'line-width': l } }))),
-    { id: 'voisins', type: 'fill', source: 'voisins', maxzoom: Z_IGN, paint: { 'fill-color': '#0e1113', 'fill-antialias': false } },
-    { id: 'voisins-trait', type: 'line', source: 'voisins', maxzoom: Z_IGN, paint: { 'line-color': '#23292b', 'line-width': 0.7 } },
-    { id: 'france', type: 'fill', source: 'france', maxzoom: Z_IGN, paint: { 'fill-color': TERRE } },
-    ign('bois', 'ocs_vegetation_surf', { type: 'fill', filter: parmi('symbo', 'ZONE_BOISEE', 'ZONE_FORET_FERMEE_FEUIL', 'ZONE_FORET_FERMEE_CONI', 'ZONE_FORET_FERMEE_MIXTE', 'ZONE_FORET_OUVERTE', 'ZONE_PEUPLERAIE'), paint: { 'fill-color': '#17211c' } }),
-    ign('marais', 'ocs_vegetation_surf', { type: 'fill', filter: parmi('symbo', 'ZONE_MARAIS', 'ZONE_MARAIS_SALANT'), paint: { 'fill-color': '#152420' } }),
-    ign('bati', 'bati_zone_surf', { type: 'fill', maxzoom: 15, paint: { 'fill-color': '#332a22' } }),
-    ign('batiments', 'bati_surf', { type: 'fill', minzoom: 14, paint: { 'fill-color': '#4a3a2c' } }),
-    ign('eau', 'hydro_surf', { type: 'fill', filter: parmi('symbo', 'SURFACE_D_EAU', 'BASSIN', 'ZONE_MARINE'), paint: { 'fill-color': MER, 'fill-outline-color': '#3b6a80' } }),
-    ign('rivieres', 'hydro_reseau', { type: 'line', filter: parmi('symbo', 'COURS_D_EAU', 'COURS_D_EAU_MOY', 'COURS_D_EAU_LAR', 'CANAL'), paint: { 'line-color': RIVE, 'line-width': ['match', ['get', 'symbo'], 'COURS_D_EAU_LAR', 2, 'COURS_D_EAU_MOY', 1.3, 0.8] } }),
-    ign('routes', 'routier_route', { type: 'line', minzoom: 9.5, filter: ['any', ['in', 'PRINCIPALE', ['get', 'symbo']], ['in', 'REGIONALE', ['get', 'symbo']], ['in', 'AUTOROU', ['get', 'symbo']]], paint: { 'line-color': '#4d4335', 'line-width': ['interpolate', ['linear'], ['zoom'], 9.5, 0.5, 14, 2.4] } }),
-    ign('rues', 'routier_route', { type: 'line', minzoom: 12.5, filter: ['any', ['in', 'LOCALE', ['get', 'symbo']], ['in', 'NON_CLASSEE', ['get', 'symbo']]], paint: { 'line-color': '#38322a', 'line-width': ['interpolate', ['linear'], ['zoom'], 12.5, 0.4, 16, 2] } }),
-    { id: 'departements', type: 'line', source: 'departements', maxzoom: Z_IGN, paint: { 'line-color': '#303836', 'line-width': 0.8 } },
-    { id: 'fleuves', type: 'line', source: 'fleuves', maxzoom: Z_IGN, filter: ['<=', ['get', 'rang'], 10], layout: { 'line-cap': 'round', 'line-join': 'round' },
+    ...[[30, '#0b151d'], [18, '#0e1e28'], [9, '#17333f'], [4, '#234b59']].flatMap(([l, c], i) =>
+      ['monde', 'raccord', 'pays'].filter(s => i % 2 || s === 'pays').map(s => ({ id: `cote-${s}-${i}`, type: 'line', source: s, maxzoom: Z_DETAIL, ...(s === 'monde' ? { filter: autres() } : {}),
+        layout: { 'line-join': 'round' }, paint: { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, l / 5, 4.5, l] } }))),
+    { id: 'monde', type: 'fill', source: 'monde', maxzoom: Z_DETAIL, filter: autres(), paint: { 'fill-color': ['interpolate', ['linear'], ['zoom'], 2.6, ['case', DISPO, '#5a3021', '#1c2425'], 4.4, ['case', DISPO, '#1f2624', '#0e1113']], 'fill-antialias': false } },
+    { id: 'monde-lacs', type: 'fill', source: 'monde-lacs', maxzoom: Z_DETAIL, paint: { 'fill-color': MER } },
+    { id: 'monde-trait', type: 'line', source: 'monde', maxzoom: Z_DETAIL, filter: autres(), paint: { 'line-color': ['interpolate', ['linear'], ['zoom'], 2.6, ['case', DISPO, '#e2602c', '#3b484b'], 4.4, ['case', DISPO, '#7a4a35', '#262d2f']], 'line-width': 0.8 } },
+    { id: 'raccord', type: 'fill', source: 'raccord', maxzoom: Z_DETAIL, minzoom: 4, paint: { 'fill-color': '#0e1113', 'fill-antialias': false } },
+    { id: 'pays', type: 'fill', source: 'pays', maxzoom: Z_DETAIL, paint: { 'fill-color': ['interpolate', ['linear'], ['zoom'], 2.6, '#5a3021', 3.6, TERRE] } },
+    { id: 'lacs', type: 'fill', source: 'lacs', maxzoom: Z_DETAIL, paint: { 'fill-color': MER, 'fill-outline-color': RIVE } },
+    osm('bois', 'landcover', { type: 'fill', filter: parmi('class', 'wood'), paint: { 'fill-color': '#17211c' } }),
+    osm('marais', 'landcover', { type: 'fill', filter: parmi('class', 'wetland'), paint: { 'fill-color': '#152420' } }),
+    osm('bati', 'landuse', { type: 'fill', maxzoom: 15, filter: parmi('class', 'residential', 'suburb', 'neighbourhood'), paint: { 'fill-color': '#332a22', 'fill-opacity': 0.8 } }),
+    osm('batiments', 'building', { type: 'fill', minzoom: 14, paint: { 'fill-color': '#4a3a2c' } }),
+    osm('eau', 'water', { type: 'fill', paint: { 'fill-color': MER, 'fill-outline-color': '#3b6a80' } }),
+    osm('rivieres', 'waterway', { type: 'line', paint: { 'line-color': RIVE, 'line-width': ['match', ['get', 'class'], 'river', 1.6, 0.8] } }),
+    osm('routes', 'transportation', { type: 'line', minzoom: 9.5, filter: parmi('class', 'motorway', 'trunk', 'primary', 'secondary'), paint: { 'line-color': '#4d4335', 'line-width': ['interpolate', ['linear'], ['zoom'], 9.5, 0.5, 14, 2.4] } }),
+    osm('rues', 'transportation', { type: 'line', minzoom: 12.5, filter: parmi('class', 'tertiary', 'minor', 'service', 'track', 'path'), paint: { 'line-color': '#38322a', 'line-width': ['interpolate', ['linear'], ['zoom'], 12.5, 0.4, 16, 2] } }),
+    osm('frontieres', 'boundary', { type: 'line', filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1]], paint: { 'line-color': '#7d9296', 'line-width': 1.1 } }),
+    { id: 'departements', type: 'line', source: 'deps', maxzoom: Z_DETAIL, paint: { 'line-color': '#303836', 'line-width': 0.8 } },
+    { id: 'fleuves', type: 'line', source: 'fleuves', maxzoom: Z_DETAIL, filter: ['<=', ['get', 'rang'], 10], layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: { 'line-color': RIVE, 'line-width': ['match', ['get', 'rang'], 4, 2, 5, 2, 6, 1.8, 1.1] } },
-    { id: 'frontieres', type: 'line', source: 'frontieres', maxzoom: Z_IGN, paint: { 'line-color': '#2b3335', 'line-width': 1 } },
-    { id: 'france-trait', type: 'line', source: 'france', maxzoom: Z_IGN, layout: { 'line-join': 'round' }, paint: { 'line-color': '#7d9296', 'line-width': 1.1 } },
+    { id: 'frontieres', type: 'line', source: 'frontieres', maxzoom: Z_DETAIL, paint: { 'line-color': '#2b3335', 'line-width': 1 } },
+    { id: 'pays-trait', type: 'line', source: 'pays', maxzoom: Z_DETAIL, layout: { 'line-join': 'round' }, paint: { 'line-color': '#7d9296', 'line-width': 1.1 } },
 
     // Fond « départements »
     { id: 'dep-fond', type: 'fill', source: 'deps', layout: { visibility: 'none' }, paint: { 'fill-antialias': false, 'fill-opacity': 0.82, 'fill-color': TERRE } },
@@ -185,16 +189,32 @@ const style = {
     { id: 'zone-fond', type: 'fill', source: 'zones', filter: ['==', ['get', 'zone'], ''], paint: { 'fill-color': OS, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.24, 10, 0.08], 'fill-antialias': false } },
     { id: 'zone-trait', type: 'line', source: 'zones', filter: ['==', ['get', 'zone'], ''], layout: { 'line-join': 'round' }, paint: { 'line-color': OS, 'line-width': 1.6, 'line-dasharray': [3, 2], 'line-opacity': 0.9 } },
 
-    { id: 'nom-mers', type: 'symbol', source: 'mers', maxzoom: Z_IGN, layout: { 'text-field': ['get', 'nom'], 'text-font': ['Eau Italic'], 'text-size': 20, 'text-letter-spacing': 0.08, 'text-max-width': 7 }, paint: { 'text-color': EAU, 'text-halo-color': MER, 'text-halo-width': 2 } },
-    { id: 'nom-fleuves', type: 'symbol', source: 'fleuves-noms', maxzoom: Z_IGN,
-      layout: { 'symbol-placement': 'line', 'text-field': ['get', 'nom'], 'text-font': ['Eau Italic'], 'text-size': 13.5, 'symbol-spacing': 200, 'text-max-angle': 65, 'text-offset': [0, -0.7], 'text-letter-spacing': 0.04, 'text-padding': 2 },
+    { id: 'nom-mers', type: 'symbol', source: 'mers', maxzoom: Z_DETAIL, filter: ['>=', ['zoom'], ['get', 'z']], layout: { 'text-field': ['get', 'nom'], 'text-font': ['Eau Italic'], 'text-size': ['interpolate', ['linear'], ['zoom'], 1, 13, 4.5, 20], 'text-letter-spacing': 0.08, 'text-max-width': 7 }, paint: { 'text-color': EAU, 'text-halo-color': MER, 'text-halo-width': 2 } },
+    { id: 'monde-nom-ici', type: 'symbol', source: 'monde-points', maxzoom: Z_DETAIL, filter: ['>=', ['zoom'], ['get', 'z']], layout: { 'text-field': ['format', ['get', 'nom'], {}, ['case', ['get', 'dispo'], ['concat', '\n', ['get', 'n']], ''], { 'font-scale': 0.8, 'text-color': '#f08a5c' }], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['case', ['get', 'dispo'], 15, 11], 5, ['case', ['get', 'dispo'], 19, 14]], 'text-max-width': 8, 'text-padding': 2, 'text-variable-anchor': ['center', 'left', 'bottom-left', 'bottom', 'right', 'top-right', 'top', 'bottom-right', 'top-left'], 'text-radial-offset': 1.1, 'text-justify': 'auto', 'symbol-sort-key': ['case', ['get', 'dispo'], 0, ['+', 1, ['get', 'z']]] },
+      paint: { 'text-color': ['case', ['get', 'dispo'], OS, '#8f9897'], 'text-halo-color': 'rgba(7,9,12,.9)', 'text-halo-width': 1.4 } }, // le pays ouvert : son nom ne sert que vu de loin
+    { id: 'monde-noms', type: 'symbol', source: 'monde-points', maxzoom: Z_DETAIL, filter: ['>=', ['zoom'], ['get', 'z']], layout: { 'text-field': ['format', ['get', 'nom'], {}, ['case', ['get', 'dispo'], ['concat', '\n', ['get', 'n']], ''], { 'font-scale': 0.8, 'text-color': '#f08a5c' }], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['case', ['get', 'dispo'], 15, 11], 5, ['case', ['get', 'dispo'], 19, 14]], 'text-max-width': 8, 'text-padding': 2, 'text-variable-anchor': ['center', 'left', 'bottom-left', 'bottom', 'right', 'top-right', 'top', 'bottom-right', 'top-left'], 'text-radial-offset': 1.1, 'text-justify': 'auto', 'symbol-sort-key': ['case', ['get', 'dispo'], 0, ['+', 1, ['get', 'z']]] },
+      paint: { 'text-color': ['case', ['get', 'dispo'], OS, '#8f9897'], 'text-halo-color': 'rgba(7,9,12,.9)', 'text-halo-width': 1.4 } },
+    { id: 'nom-fleuves', type: 'symbol', source: 'fleuves-noms', maxzoom: Z_DETAIL,
+      layout: { 'symbol-placement': 'line', 'text-field': nomFleuve(), 'text-font': ['Eau Italic'], 'text-size': 13.5, 'symbol-spacing': 200, 'text-max-angle': 65, 'text-offset': [0, -0.7], 'text-letter-spacing': 0.04, 'text-padding': 2 },
       paint: { 'text-color': EAU, 'text-halo-color': TERRE, 'text-halo-width': 1.4 } },
-    ign('nom-eau', 'toponyme_hydro_lin', { type: 'symbol', layout: { 'symbol-placement': 'line', 'text-field': ['get', 'texte'], 'text-font': ['Eau Italic'], 'text-size': 14, 'symbol-spacing': 420, 'text-max-angle': 40 }, paint: { 'text-color': EAU, 'text-halo-color': TERRE, 'text-halo-width': 1.4 } }),
-    ign('nom-lieux', 'toponyme_localite_ponc', { type: 'symbol',
-      filter: ['any', ['in', 'COMMUNE', ['get', 'txt_typo']], ['in', 'CHEF_LIEU', ['get', 'txt_typo']], ['in', 'commune', ['get', 'txt_typo']], parmi('txt_typo', 'TYPO_A_1', 'TYPO_A_2', 'TYPO_A_3', 'TYPO_A_4', 'TYPO_A_5')],
-      layout: { 'text-field': ['get', 'texte'], 'text-font': ['Carte Medium'], 'text-size': 13, 'text-padding': 6 }, paint: { 'text-color': '#a9aea6', 'text-halo-color': 'rgba(7,9,12,.85)', 'text-halo-width': 1.3 } }),
+    osm('nom-eau', 'waterway', { type: 'symbol', filter: ['==', ['get', 'class'], 'river'], layout: { 'symbol-placement': 'line', 'text-field': nomOsm(), 'text-font': ['Eau Italic'], 'text-size': 14, 'symbol-spacing': 420, 'text-max-angle': 40 }, paint: { 'text-color': EAU, 'text-halo-color': TERRE, 'text-halo-width': 1.4 } }),
+    osm('nom-lacs', 'water_name', { type: 'symbol', layout: { 'text-field': nomOsm(), 'text-font': ['Eau Italic'], 'text-size': 14, 'text-max-width': 7 }, paint: { 'text-color': EAU, 'text-halo-color': MER, 'text-halo-width': 1.4 } }),
+    osm('nom-lieux', 'place', { type: 'symbol', filter: parmi('class', 'city', 'town', 'village'), layout: { 'text-field': nomOsm(), 'text-font': ['Carte Medium'], 'text-size': 13, 'text-padding': 6, 'symbol-sort-key': ['coalesce', ['get', 'rank'], 20] }, paint: { 'text-color': '#a9aea6', 'text-halo-color': 'rgba(7,9,12,.85)', 'text-halo-width': 1.3 } }),
   ],
-};
+});
+const nomOsm = () => ['coalesce', ['get', 'name:' + Langue.code()], ['get', 'name:latin'], ['get', 'name']];
+const nomFleuve = () => Langue.code() === 'fr' ? ['get', 'nom'] : ['coalesce', ['get', 'nom_en'], ['get', 'nom']];
+// Sous ce zoom, on ne voit plus un pays mais le monde : les médaillons s'effacent, les noms des pays prennent leur place
+let zMonde = 3.4;
+const COUCHES_PAYS = ['lueurs', 'filets', 'ancres', 'noms', 'creatures'];
+function reglerMonde() {
+  const c = carte.cameraForBounds(Pays.fiche().vue, { padding: marges() });
+  zMonde = Math.max(2, Math.min(7, (c?.zoom ?? 4.4) - 0.75));
+  for (const id of COUCHES_PAYS) if (carte.getLayer(id)) carte.setLayerZoomRange(id, zMonde, 24);
+  for (const id of ['dep-noms', 'dep-nombres']) carte.setLayerZoomRange(id, zMonde, 9);
+  carte.setFilter('monde-noms', ['all', ['>=', ['zoom'], ['get', 'z']], ['!=', ['get', 'iso'], Pays.code()]]);
+  carte.setFilter('monde-nom-ici', ['==', ['get', 'iso'], Pays.code()]); carte.setLayerZoomRange('monde-nom-ici', 0, zMonde);
+}
 
 /* ---------- Écartement des médaillons ----------
    Deux créatures peuvent partager un lieu (Metz) ou se toucher à petite échelle.
@@ -207,22 +227,30 @@ const rayon = z => { const p = paliers(); if (z <= p[0][0]) return p[0][1]; for 
 const versPixel = ([lon, lat], ech) => [(lon + 180) / 360 * ech, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * ech];
 const versLngLat = ([x, y], ech) => [x / ech * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y / ech))) * 180 / Math.PI];
 
-function placer(z) {
-  const ech = 512 * 2 ** z, mini = 2 * rayon(z) + 2, mini2 = mini * mini;
-  const pts = affichees().map((c, i) => {
-    const a = versPixel(lieuDe(c), ech);
-    return { c, a, p: [a[0] + 0.01 * Math.cos(i * 2.4), a[1] + 0.01 * Math.sin(i * 2.4)] };
-  });
+// Les écarts sont calculés une fois pour chaque quart de zoom, puis gardés : entre deux, on fait la moyenne. Un filtre les efface.
+const plans = new Map();
+function plan(pas) {
+  if (plans.has(pas)) return plans.get(pas);
+  const z = pas / 4, ech = 512 * 2 ** z, mini = 2 * rayon(z) + 2, mini2 = mini * mini, liste = affichees(), n = liste.length;
+  const ax = new Float64Array(n), ay = new Float64Array(n), x = new Float64Array(n), y = new Float64Array(n);
+  liste.forEach((c, i) => { const a = versPixel(lieuDe(c), ech); ax[i] = a[0]; ay[i] = a[1]; x[i] = a[0] + 0.01 * Math.cos(i * 2.4); y[i] = a[1] + 0.01 * Math.sin(i * 2.4); });
+  let paires = []; const portee = (mini * 2.2) ** 2;
   for (let k = 0; k < 160; k++) {
-    if (k < 120) for (const q of pts) { q.p[0] += (q.a[0] - q.p[0]) * 0.06; q.p[1] += (q.a[1] - q.p[1]) * 0.06; }
-    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
-      const dx = pts[j].p[0] - pts[i].p[0], dy = pts[j].p[1] - pts[i].p[1];
-      if (dx * dx + dy * dy >= mini2) continue;
-      const d = Math.sqrt(dx * dx + dy * dy) || 0.001;
-      const e = (mini - d) / 2 / d;
-      pts[i].p[0] -= dx * e; pts[i].p[1] -= dy * e; pts[j].p[0] += dx * e; pts[j].p[1] += dy * e;
+    if (k % 20 === 0) { paires = []; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const dx = x[j] - x[i], dy = y[j] - y[i]; if (dx * dx + dy * dy < portee) paires.push(i, j); } if (!paires.length) break; }
+    if (k < 120) for (let i = 0; i < n; i++) { x[i] += (ax[i] - x[i]) * 0.06; y[i] += (ay[i] - y[i]) * 0.06; }
+    for (let q = 0; q < paires.length; q += 2) {
+      const i = paires[q], j = paires[q + 1], dx = x[j] - x[i], dy = y[j] - y[i], d2 = dx * dx + dy * dy;
+      if (d2 >= mini2) continue;
+      const d = Math.sqrt(d2) || 0.001, e = (mini - d) / 2 / d;
+      x[i] -= dx * e; y[i] -= dy * e; x[j] += dx * e; y[j] += dy * e;
     }
   }
+  const p = { x: x.map((v, i) => v - ax[i]), y: y.map((v, i) => v - ay[i]) };
+  plans.set(pas, p); return p;
+}
+function placer(z) {
+  const ech = 512 * 2 ** z, bas = Math.floor(z * 4), f = z * 4 - bas, A = plan(bas), B = f > 0.001 ? plan(bas + 1) : A;
+  const pts = affichees().map((c, i) => { const a = versPixel(lieuDe(c), ech); return { c, a, p: [a[0] + A.x[i] * (1 - f) + B.x[i] * f, a[1] + A.y[i] * (1 - f) + B.y[i] * f] }; });
   const points = [], filets = [];
   for (const { c, a, p } of pts) {
     const deplace = Math.hypot(p[0] - a[0], p[1] - a[1]) > rayon(z) * 0.55;
@@ -234,9 +262,12 @@ function placer(z) {
   return { points: { type: 'FeatureCollection', features: points }, filets: { type: 'FeatureCollection', features: filets } };
 }
 const tailleIcone = () => ['interpolate', ['linear'], ['zoom'], ...paliers().flatMap(([z, r]) => [z, r / 32])];
-let ampleurVue = 0;
+let ampleurVue = 0, zDessine = -9;
+// Pendant un zoom, on ne redessine que tous les cinquièmes de niveau (tiers sur un téléphone), puis une dernière fois à l'arrivée
+const auZoom = () => { const z = carte.getZoom(); if (z > zMonde - 0.3 && Math.abs(z - zDessine) >= (mobile() ? 0.34 : 0.2)) dessiner(); };
 function dessiner() {
   if (!pretes) return;
+  zDessine = carte.getZoom();
   if (ampleurVue !== ampleur()) { ampleurVue = ampleur(); carte.setLayoutProperty('creatures', 'icon-size', tailleIcone()); }
   const d = placer(carte.getZoom());
   carte.getSource('creatures').setData(d.points);
@@ -265,7 +296,7 @@ const compter = f => creatures.filter(f).length;
 for (const [sorte, g] of Object.entries(SORTES)) {
   const cles = clesDe(sorte), coul = sorte === 'lieu' ? '#e08a7d' : '#c8402c';
   const bloc = el(`<div class="groupe" data-sorte="${sorte}"><div class="sur">
-    <button type="button" class="montrer" aria-pressed="true" data-cle="sorte-${sorte}">${medaillon(g.icone, coul, sorte === 'lieu')}<b>${g.nom}</b><span>${compter(c => sorteDe(c.famille) === sorte)}</span></button>
+    <button type="button" class="montrer" aria-pressed="true" data-cle="sorte-${sorte}">${medaillon(g.icone, coul, sorte === 'lieu')}<b>${g.nom}</b><span></span></button>
     <button type="button" class="ouvre" aria-expanded="false" aria-label="Déplier les familles"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></div>
     <div class="dedans" hidden></div></div>`);
   const pli = bloc.querySelector('.ouvre'), dedans_ = bloc.querySelector('.dedans');
@@ -280,7 +311,7 @@ for (const [sorte, g] of Object.entries(SORTES)) {
     Ambiance.bruit('famille'); filtrer();
   };
   for (const cle of cles) {
-    const f = FAMILLES[cle], b = el(`<button type="button" class="famille" aria-pressed="true">${medaillon(f.icone, f.couleur, sorte === 'lieu')}<b>${f.nom}</b><span>${compter(c => c.famille === cle)}</span></button>`);
+    const f = FAMILLES[cle], b = el(`<button type="button" class="famille" aria-pressed="true">${medaillon(f.icone, f.couleur, sorte === 'lieu')}<b>${f.nom}</b><span></span></button>`);
     b.dataset.cle = cle;
     b.onclick = () => {
       // Premier clic : isoler la famille. Ensuite : ajouter ou retirer.
@@ -293,6 +324,11 @@ for (const [sorte, g] of Object.entries(SORTES)) {
   }
   $('#familles').append(bloc);
 }
+function compterFamilles() { // une famille sans personne dans ce pays disparaît de la liste
+  document.querySelectorAll('.groupe').forEach(g => { g.querySelector('.montrer span').textContent = compter(c => sorteDe(c.famille) === g.dataset.sorte); });
+  document.querySelectorAll('.famille').forEach(b => { const n = compter(c => c.famille === b.dataset.cle); b.querySelector('span').textContent = n; b.hidden = !n; });
+}
+compterFamilles();
 $('#toutes').onclick = () => { toutActiver(); $('#recherche').value = ''; Ambiance.bruit('famille'); filtrer(); };
 $('#recherche').oninput = filtrer;
 $('#hasard').onclick = () => {
@@ -300,9 +336,8 @@ $('#hasard').onclick = () => {
   ouvrir(choix[Math.floor(Math.random() * choix.length)].id);
 };
 
-const tete = c => VIGNETTES[c.id] ? `<img src="${VIGNETTES[c.id]}" alt="" width="52" height="52"${estLieu(c) ? ' class="lieu"' : ''}>` : medaillon(c.icone, FAMILLES[c.famille].couleur, estLieu(c));
+const tete = c => Planche.a(c.id) ? `<i class="tete${estLieu(c) ? ' lieu' : ''}" style="${Planche.style(c.id, 52)}"></i>` : medaillon(c.icone, FAMILLES[c.famille].couleur, estLieu(c));
 /* ---------- Fond « départements » ---------- */
-const CLASSES = [[0, '#171d1d', 'aucune'], [1, '#3d2a21', '1 ou 2'], [3, '#6b3825', '3'], [4, '#a5482a', '4 ou 5'], [6, '#e2602c', '6 et plus']];
 const legender = () => { $('.cle-dep').innerHTML = `<p>${T('Nombre de légendes par département : créatures (régionales comprises) et lieux')}</p><div>${CLASSES.map(([, c, t]) => `<span><i style="background:${c}"></i>${T(t)}</span>`).join('')}</div>`; };
 legender();
 const combien = code => visibles.reduce((n, c) => n + c.deps.has(code), 0);
@@ -324,12 +359,12 @@ function peindreDeps() {
   carte.setPaintProperty('dep-fond', 'fill-color', depChoisi ? NUIT : ['step', n, ...CLASSES.flatMap(([min, c], i) => i ? [min, c] : [c])]);
   carte.setPaintProperty('dep-fond', 'fill-opacity', depChoisi ? ['case', ['==', ['get', 'code'], depChoisi], 0, 0.78] : 0.82);
   for (const id of ['dep-halo', 'dep-choisi']) carte.setFilter(id, ['==', ['get', 'code'], depChoisi || '']);
-  carte.getSource('deps-noms').setData({ type: 'FeatureCollection', features: listeDeps.filter(d => d.code !== depChoisi && !depChoisi).map(d => ({ type: 'Feature', properties: { nom: d.nom, n: comptes.get(d.code) }, geometry: { type: 'Point', coordinates: d.centre } })) });
+  carte.getSource('deps-noms').setData({ type: 'FeatureCollection', features: listeDeps.filter(d => d.code !== depChoisi && !depChoisi).map(d => ({ type: 'Feature', properties: { nom: nomDep(d), n: comptes.get(d.code) }, geometry: { type: 'Point', coordinates: d.centre } })) });
 }
 function cadrerDep() {
   const m = marges(), b = 60;
   if (depChoisi) carte.fitBounds(deps.get(depChoisi).bornes, { padding: { top: m.top + b / 3, right: m.right + b, bottom: m.bottom + b / 3, left: m.left + b }, maxZoom: 10.5, animate: !calme, duration: 1300 });
-  else touteLaFrance();
+  else toutLePays();
 }
 function choisirDep(code, bouger = true) {
   if (selection) fermer(false);
@@ -340,40 +375,41 @@ function choisirDep(code, bouger = true) {
   if (bouger) cadrerDep();
 }
 function changerFond(f) {
-  if (f === fond) { // onglet déjà choisi : on ressort de la fiche ou du département, vers la France entière
+  if (f === fond) { // onglet déjà choisi : on ressort de la fiche ou du département, vers le pays entier
     if (depChoisi) return choisirDep(null);
     if (selection) fermer();
-    return touteLaFrance();
+    return toutLePays();
   }
   if (selection) fermer(false);
   Ambiance.bruit('page');
   fond = f; depChoisi = null; $('#recherche').value = '';
   document.body.classList.toggle('deps', f === 'deps'); document.body.classList.remove('dans-dep');
   document.querySelectorAll('#fond button').forEach(b => b.setAttribute('aria-pressed', b.value === f));
-  survolerDep(''); filtrer(); touteLaFrance();
+  survolerDep(''); filtrer(); toutLePays();
 }
 let depSurvole = '';
 function survolerDep(code) {
   if (!pretes || code === depSurvole) return;
   depSurvole = code; carte.setFilter('dep-survol', ['==', ['get', 'code'], code]);
   const d = deps.get(code); $('#bulle').hidden = !d;
-  if (d) $('#bulle').innerHTML = `<b>${txt(d.nom)}</b> ${decompte(racontees(code))}`;
+  if (d) $('#bulle').innerHTML = `<b>${txt(nomDep(d))}</b> ${decompte(racontees(code))}`;
 }
 document.querySelectorAll('#fond button').forEach(b => { b.onclick = () => changerFond(b.value); });
 $('#tous-deps').onclick = () => choisirDep(null);
 
 function listerDeps(q) { // liste des départements, à la place des créatures
-  const trouves = listeDeps.map(d => ({ d, n: combien(d.code), parNom: q && sansAccent(d.nom + ' ' + d.code).includes(q) })).filter(x => q ? x.parNom || x.n : actives.size === CLES.length || x.n);
+  const trouves = listeDeps.map(d => ({ d, n: combien(d.code), parNom: q && sansAccent(d.nom + ' ' + nomDep(d) + ' ' + d.code).includes(q) })).filter(x => q ? x.parNom || x.n : actives.size === CLES.length || x.n);
   if (q) trouves.sort((a, b) => b.parNom - a.parNom);
   $('#compte').textContent = T(trouves.length ? 'Choisissez un département' : 'Aucun département ne correspond.');
   $('#liste').replaceChildren(...trouves.map(({ d, n }) => {
-    const li = el(`<li><button type="button" class="item dep"><i style="background:${CLASSES.findLast(c => n >= c[0])[1]}">${d.code}</i><span><b>${txt(d.nom)}</b><small>${decompte(racontees(d.code))}</small></span></button></li>`);
+    const li = el(`<li><button type="button" class="item dep"><i style="background:${CLASSES.findLast(c => n >= c[0])[1]}">${d.code}</i><span><b>${txt(nomDep(d))}</b><small>${decompte(racontees(d.code))}</small></span></button></li>`);
     li.firstChild.onclick = () => choisirDep(d.code);
     return li;
   }));
 }
 
 function filtrer() {
+  plans.clear();
   const q = sansAccent($('#recherche').value.trim());
   visibles = creatures.filter(c => actives.has(c.famille) && q.split(/\s+/).every(m => c.index.includes(m)));
   document.querySelectorAll('.famille').forEach(b => b.setAttribute('aria-pressed', actives.has(b.dataset.cle)));
@@ -385,7 +421,7 @@ function filtrer() {
   peindreDeps(); dessiner();
   $('#recherche').placeholder = T(fond === 'deps' && !depChoisi ? 'Département, créature, lieu' : 'Créature, lieu ou commune');
   $('#titre-dep').hidden = !depChoisi;
-  if (depChoisi) $('#titre-dep h2').textContent = deps.get(depChoisi).nom;
+  if (depChoisi) $('#titre-dep h2').textContent = nomDep(deps.get(depChoisi));
   if (fond === 'deps' && !depChoisi) return listerDeps(q);
   const ici = affichees();
   $('#compte').textContent = ici.length ? decompte(ici) : T(depChoisi && visibles.length === creatures.length ? 'Rien de recensé ici. Du moins, personne n’est revenu en parler.' : 'Rien ne correspond. Essayez une commune ou un département voisin.');
@@ -406,8 +442,8 @@ const PRECISIONS = {
   indicatif: 'Repère indicatif : l’endroit exact n’est pas donné',
 };
 const position = c => !c.zone ? T(PRECISIONS[c.precision])
-  : c.zone === 'BB' ? T('Créature régionale\u00a0: la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée')
-  : c.zone === 'PB' ? T('Créature régionale\u00a0: la zone éclairée est le Pays basque français, tracé à main levée')
+  : Pays.code() === 'fr' && c.zone === 'BB' ? T('Créature régionale\u00a0: la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée')
+  : Pays.code() === 'fr' && c.zone === 'PB' ? T('Créature régionale\u00a0: la zone éclairée est le Pays basque français, tracé à main levée')
   : T('Créature régionale\u00a0: la zone éclairée montre les départements où on la raconte');
 const OUVRAGES = {
   lefolkloredefran01sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. I', lefolkloredefran02sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. II', lefolkloredefran03sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. III',
@@ -427,7 +463,7 @@ function ouvrir(id, bouger = true) {
   if (!visibles.includes(c)) { toutActiver(); $('#recherche').value = ''; filtrer(); }
   const f = FAMILLES[c.famille];
   const voisines = creatures.filter(x => x !== c).map(x => [distance(c.lngLat, x.lngLat), x]).sort((a, b) => a[0] - b[0]).slice(0, 3);
-  const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? 'Wikipédia, «\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
+  const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? (u.includes('//de.') ? 'Wikipédia (de), «' : u.includes('//en.') ? 'Wikipédia (en), «' : 'Wikipédia, «') + '\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
   $('#fiche').innerHTML = `
     <div class="portrait"><button type="button" id="retour">${T('Retour')}</button><button type="button" id="agrandir">${T('Agrandir')}</button></div>
     <div class="corps">
@@ -438,7 +474,7 @@ function ouvrir(id, bouger = true) {
       ${c.survie ? `<p class="survie"><b>${T(estLieu(c) ? 'Si vous y allez' : 'Si vous le croisez')}</b>${txt(c.survie)}</p>` : ''}
       ${c.verite ? `<p class="vrai"><b>${T('Ce qu’on en sait.')}</b> ${txt(c.verite)}</p>` : ''}
       <dl>
-        <div><dt>${T('Lieu')}</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
+        <div><dt>${T('Lieu')}</dt><dd>${txt(c.lieu)}<br>${txt(nomDep({ nom: c.departement }))} (${txt(c.code_dep)})</dd></div>
         <div><dt>${T('Famille')}</dt><dd>${f.nom}</dd></div>
         ${c.attestation ? `<div><dt>${T('Repère')}</dt><dd>${txt(Langue.siecle(c.attestation))}</dd></div>` : ''}
         <div><dt>${T('Position')}</dt><dd>${position(c)}</dd></div>
@@ -447,7 +483,9 @@ function ouvrir(id, bouger = true) {
       <h2>${T('Ce qui rôde à côté')}</h2><ul class="voisines"></ul>
     </div>`;
   const boite = $('.portrait');
+  boite.style.cssText = Planche.a(c.id) ? Planche.style(c.id, boite.clientWidth || 390) : ''; // le visage de la planche, tout de suite, en attendant l'œuvre
   Portrait.montrer(boite, c.id, c.nom);
+  Portrait.preparerSuite(voisines.map(v => v[1].id));
   $('#agrandir').onclick = () => { $('#agrandir').textContent = T(boite.classList.toggle('plein') ? 'Réduire' : 'Agrandir'); };
   $('#retour').onclick = () => boite.classList.contains('plein') ? $('#agrandir').click() : fermer();
   $('.voisines').append(...voisines.map(([d, x]) => {
@@ -460,7 +498,7 @@ function ouvrir(id, bouger = true) {
   deplier(false);
   $('#panneau').scrollTop = 0;
   $('#fiche').focus({ preventScroll: true });
-  dessiner(); eclairer(c);
+  poserChoisi(c).then(dessiner); eclairer(c);
   if (mobile()) carte.resize();
   if (bouger === true) viser(c);
 }
@@ -486,7 +524,7 @@ function fermer(bruit = true) {
   dessiner(); eclairer(null);
 }
 addEventListener('keydown', e => { if (e.key !== 'Escape') return; const p = $('.portrait.plein'); if (p) $('#agrandir').click(); else if (selection) fermer(); else if (depChoisi) choisirDep(null); });
-const depuisAdresse = () => { const id = decodeURIComponent(location.hash.slice(1)); if (parId.has(id)) { if (id !== selection) ouvrir(id); } else if (selection) fermer(); };
+const depuisAdresse = async () => { const id = decodeURIComponent(location.hash.slice(1)), p = Pays.deAdresse(); if (p && p !== Pays.code()) await changerPays(p).catch(() => {}); if (parId.has(id)) { if (id !== selection) ouvrir(id); } else if (selection) fermer(); };
 
 /* ---------- Volet du téléphone ---------- */
 function deplier(oui) {
@@ -513,13 +551,55 @@ function deplier(oui) {
 addEventListener('hashchange', depuisAdresse);
 filtrer();
 addEventListener('langue', () => { // tout ce que la carte écrit, dans la nouvelle langue
-  traduireFiches();
+  traduireFiches(); compterFamilles();
+  if (pretes) { carte.getSource('mers').setData(mers()); carte.getSource('monde-points').setData(nomsPays()); carte.setLayoutProperty('nom-fleuves', 'text-field', nomFleuve()); for (const id of ['nom-eau', 'nom-lacs', 'nom-lieux']) carte.setLayoutProperty('osm-' + id, 'text-field', nomOsm()); }
+  titrer();
   for (const k of CLES) { FAMILLES[k].fr ??= FAMILLES[k].nom; FAMILLES[k].nom = T(FAMILLES[k].fr); document.querySelector(`.famille[data-cle="${k}"] b`).textContent = FAMILLES[k].nom; }
   for (const [k, g] of Object.entries(SORTES)) document.querySelector(`[data-cle="sorte-${k}"] b`).textContent = T(g.nom);
   document.querySelectorAll('.ouvre').forEach(b => b.setAttribute('aria-label', T('Déplier les familles')));
   legender(); filtrer();
   if (selection) { const p = $('#panneau').scrollTop; ouvrir(selection, 'muet'); $('#panneau').scrollTop = p; }
 });
+
+const titrer = () => { // le titre de l'onglet et le bouton « tout le pays »
+  document.title = `${T('titre-page')} : ${T(Pays.fiche().nom)}`;
+  const b = $('#tout-le-pays'); if (b) { b.title = T('Voir tout le pays'); b.setAttribute('aria-label', b.title); b.querySelector('path').setAttribute('d', Pays.fiche().dessin); }
+};
+titrer();
+
+/* ---------- Changer de pays ---------- */
+// Une image par médaillon ; la version « choisie » n'est dessinée que pour la créature qu'on ouvre
+async function poserImages() {
+  const planche = await Planche.prete();
+  let n = 0;
+  for (const c of creatures) if (!carte.hasImage(c.id)) { carte.addImage(c.id, jeton(c, false, planche), { pixelRatio: 2 }); if (++n % 40 === 0) await new Promise(r => setTimeout(r)); }
+}
+async function poserChoisi(c) { if (!pretes || carte.hasImage(c.id + '-choisi')) return; const p = await Planche.prete(); if (!carte.hasImage(c.id + '-choisi')) carte.addImage(c.id + '-choisi', jeton(c, true, p), { pixelRatio: 2 }); }
+let minuterieMot;
+function dire(texte) { const m = $('#mot'); m.textContent = texte; m.hidden = false; clearTimeout(minuterieMot); minuterieMot = setTimeout(() => { m.hidden = true; }, 3200); }
+const leMonde = () => { if (selection) fermer(); if (fond === 'deps') changerFond('creatures'); deplier(false); carte.fitBounds([[-125, -42], [155, 70]], { padding: { ...marges(), left: 20, right: 20 }, animate: !calme, duration: 1600 }); };
+let enVoyage = false;
+async function changerPays(code) {
+  if (code === Pays.code() || enVoyage) return;
+  enVoyage = true; $('#scene').classList.add('en-voyage');
+  try { await Pays.charger(code); } catch (e) { enVoyage = false; $('#scene').classList.remove('en-voyage'); throw e; }
+  if (selection) fermer(false);
+  eclairer(null); survolerDep(''); depChoisi = null; fond = 'creatures'; toutActiver(); $('#recherche').value = ''; ampleurVue = 0;
+  document.body.classList.remove('deps', 'dans-dep'); deplier(false);
+  document.querySelectorAll('#fond button').forEach(b => b.setAttribute('aria-pressed', b.value === 'creatures'));
+  const prete = pretes; pretes = false; // rien ne se dessine tant que tout n'est pas en place
+  Pays.fixer(code); lirePays();
+  if (prete) {
+    await poserImages();
+    for (const [s, d] of Object.entries({ raccord: FONDS.raccord, pays: FONDS.pays, lacs: FONDS.lacs || VIDE, frontieres: FONDS.frontieres, fleuves: FONDS.cours_eau_ne, zones: FONDS.zones, deps: FONDS.departements, 'deps-noms': VIDE, 'fleuves-noms': FONDS.cours_eau_etiquettes })) carte.getSource(s).setData(d);
+    for (const { id } of carte.getStyle().layers) if (/^monde(-trait)?$|^cote-monde/.test(id)) carte.setFilter(id, autres());
+    carte.setLayoutProperty('nom-fleuves', 'visibility', 'visible'); reglerMonde(); pretes = true;
+  }
+  await Langue.pourPays(); // réécrit toute la page, liste et médaillons compris
+  if (prete) carte.fitBounds(Pays.fiche().vue, { padding: marges(), animate: !calme, duration: 1600 });
+  enVoyage = false; $('#scene').classList.remove('en-voyage');
+  Retour.noter();
+}
 
 /* La nuit s'écarte autour du curseur */
 if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
@@ -536,35 +616,34 @@ async function demarrer() {
   // MapLibre dessine les étiquettes avec les polices de la page : elles doivent être prêtes avant lui.
   await Promise.all(['700 16px "Carte Bold"', '500 16px "Carte Medium"', 'italic 16px "Eau Italic"'].map(f => document.fonts.load(f, 'éàœ')));
 carte = new maplibregl.Map({
-  container: 'carte', style, bounds: VUE_FRANCE, fitBoundsOptions: { padding: marges() },
-  minZoom: 3.6, maxZoom: 16, maxBounds: [[-34, 16], [38, 68]], dragRotate: false, pitchWithRotate: false, touchPitch: false,
+  container: 'carte', style: fabriquerStyle(), bounds: Pays.fiche().vue, fitBoundsOptions: { padding: marges() },
+  minZoom: 0.4, maxZoom: 16, pixelRatio: Math.min(devicePixelRatio || 1, 2), fadeDuration: 150, maxPitch: 0, dragRotate: false, pitchWithRotate: false, touchPitch: false,
   attributionControl: { compact: true },
   locale: { 'NavigationControl.ZoomIn': 'Zoomer', 'NavigationControl.ZoomOut': 'Dézoomer', 'AttributionControl.ToggleAttribution': 'Sources du fond' },
 });
 carte.touchZoomRotate.disableRotation();
 carte.keyboard.disableRotation();
 carte.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-carte.addControl({ // retour à la France entière
+carte.addControl({ // retour au pays entier
   onAdd() {
     const d = document.createElement('div'); d.className = 'maplibregl-ctrl maplibregl-ctrl-group';
-    d.innerHTML = '<button type="button" title="Voir toute la France" aria-label="Voir toute la France"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" style="margin:auto;display:block"><path d="M13 2.5l2.5 2 5 2-1 5 1 3.5-1.5 4.5-4.5 .5-2 1.5-5-1.5 .5-6.5-5-4 5-1.5 1.5-2.5z"/></svg></button>';
-    d.firstChild.onclick = () => { fermer(); if (depChoisi) choisirDep(null); else touteLaFrance(); };
+    d.innerHTML = '<button type="button" id="tout-le-pays"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" style="margin:auto;display:block"><path/></svg></button>';
+    d.firstChild.onclick = () => { fermer(); if (depChoisi) choisirDep(null); else toutLePays(); };
     return d;
   }, onRemove() {},
 }, 'top-right');
 carte.addControl({ onAdd: () => el('<div class="maplibregl-ctrl credit-carte">Crédit : Zacharie Bonnin</div>'), onRemove() {} }, 'bottom-right');
 carte.addControl(new maplibregl.ScaleControl({ maxWidth: 130 }), 'bottom-left');
-touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: marges(), animate: !calme });
+toutLePays = () => carte.fitBounds(Pays.fiche().vue, { padding: marges(), animate: !calme });
 
 /* ---------- Couches des créatures et des lieux ---------- */
 carte.on('load', async () => {
   Brume.attacher(carte, $('#scene'), calme);
+  carte.on('error', e => console.warn(e.error?.message || e)); // une tuile manquante ne doit rien casser
   carte.addImage('mer', motifMer(), { pixelRatio: 2 });
   carte.addImage('terre', { width: 8, height: 8, data: new Uint8Array(256).map((_, i) => [0x20, 0x27, 0x25, 255][i % 4]) });
-  await Promise.all(creatures.flatMap(c => [
-    chargerImage(jeton(c, false), 128).then(i => carte.addImage(c.id, i, { pixelRatio: 2 })),
-    chargerImage(jeton(c, true), 128).then(i => carte.addImage(c.id + '-choisi', i, { pixelRatio: 2 })),
-  ]));
+  titrer();
+  await poserImages();
   const vide = { type: 'FeatureCollection', features: [] };
   carte.addSource('filets', { type: 'geojson', data: vide });
   carte.addSource('creatures', { type: 'geojson', data: vide });
@@ -579,11 +658,11 @@ carte.on('load', async () => {
   carte.addLayer({ id: 'creatures', type: 'symbol', source: 'creatures', layout: {
     'icon-image': ['case', ['get', 'choisi'], ['concat', ['get', 'image'], '-choisi'], ['get', 'image']],
     'icon-size': tailleIcone(), 'icon-allow-overlap': true, 'icon-padding': 0, 'symbol-sort-key': ['case', ['get', 'choisi'], 1, 0] } });
-  // Le fond IGN détaillé remplace le fond dessiné quand on s'approche
-  carte.setPaintProperty('mer', 'background-pattern', ['step', ['zoom'], 'mer', Z_IGN, 'terre']);
-  pretes = true;
+  // Le fond détaillé remplace le fond dessiné quand on s'approche
+  carte.setPaintProperty('mer', 'background-pattern', ['step', ['zoom'], 'mer', Z_DETAIL, 'terre']);
+  reglerMonde(); pretes = true;
   peindreDeps(); dessiner();
-  carte.on('zoom', dessiner);
+  carte.on('zoom', auZoom); carte.on('zoomend', () => { if (carte.getZoom() !== zDessine) dessiner(); });
   carte.on('mousemove', 'creatures', e => { carte.getCanvas().style.cursor = 'pointer'; const c = parId.get(e.features[0].properties.id); eclairer(c.zone ? c : parId.get(selection)); });
   carte.on('mouseleave', 'creatures', () => { carte.getCanvas().style.cursor = ''; eclairer(parId.get(selection)); });
   carte.on('click', e => {
@@ -594,8 +673,16 @@ carte.on('load', async () => {
     if (f) return ouvrir(f.properties.id);
     if (fond === 'deps') {
       const d = carte.queryRenderedFeatures(e.point, { layers: ['dep-fond'] })[0]?.properties.code;
-      if (d && d !== depChoisi) choisirDep(d); else if (selection) fermer(); else if (!d && depChoisi) choisirDep(null);
-    } else if (selection) fermer();
+      if (d && carte.getZoom() > zMonde) { if (d !== depChoisi) choisirDep(d); else if (selection) fermer(); return; }
+      if (selection) return fermer();
+      if (depChoisi) return choisirDep(null);
+    } else if (selection) return fermer();
+    // Un pays : le sien quand on voit le monde, ou un voisin qui a des légendes
+    const p = carte.queryRenderedFeatures(e.point, { layers: ['monde-nom-ici', 'monde-noms', 'pays', 'monde'] })[0]; if (!p) return;
+    const iso = p.layer.id === 'pays' ? Pays.code() : p.properties.iso;
+    if (iso === Pays.code()) { if (carte.getZoom() < zMonde) toutLePays(); }
+    else if (Pays.LISTE[iso]) changerPays(iso).catch(() => dire(T('Pas de connexion. Réessayez.')));
+    else if (carte.getZoom() < 6) dire(T('{p} : pas encore de légendes ici.', { p: Pays.nom(iso, Langue.code()) }));
   });
   if (matchMedia('(hover: hover)').matches) {
     carte.on('mousemove', 'dep-fond', e => {
@@ -605,7 +692,7 @@ carte.on('load', async () => {
     });
     carte.on('mouseleave', 'dep-fond', () => { survolerDep(''); carte.getCanvas().style.cursor = ''; });
   }
-  const recadrer = () => { carte.resize(); const c = parId.get(selection); if (c) viser(c); else if (depChoisi) cadrerDep(); else touteLaFrance(); };
+  const recadrer = () => { carte.resize(); reglerMonde(); const c = parId.get(selection); if (c) viser(c); else if (depChoisi) cadrerDep(); else toutLePays(); };
   addEventListener('version', () => { deplier(false); setTimeout(recadrer, 60); });
   matchMedia('(orientation: portrait)').addEventListener('change', () => { if (mobile()) setTimeout(recadrer, 250); });
   depuisAdresse();

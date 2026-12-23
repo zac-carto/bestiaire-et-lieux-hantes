@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bestiaire et lieux hantés de France, la carte des légendes</title>
-<meta name="description" content="Carte interactive des créatures du folklore et des lieux hantés de France métropolitaine : dragons, revenants, ogres, châteaux, forêts et lacs maudits, avec leurs images anciennes animées.">
+<title>Bestiaire et lieux hantés, la carte des légendes</title>
+<meta name="description" content="Carte interactive des créatures du folklore et des lieux hantés de France et d’Allemagne : dragons, revenants, ogres, châteaux, forêts et lacs maudits, avec leurs images anciennes animées.">
 <meta name="theme-color" content="#07090c">
-<script src="js/version.js?v=4"></script>
+<script src="js/version.js?v=5"></script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bestiaire">
@@ -14,14 +14,16 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icone.png">
 <link rel="icon" href="icone.webp" type="image/webp">
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="stylesheet" href="lib/maplibre-gl.css">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <div id="seuil" role="dialog" aria-modal="true" aria-labelledby="seuil-titre">
   <div class="brume" aria-hidden="true"><i></i><i></i></div>
   <div class="entree">
     <p class="titre" id="seuil-titre" data-t="titre-seuil">Bestiaire <small>et lieux hantés<br>de France</small></p>
+    <div class="monde"></div>
     <div class="langues" role="group" aria-label="Langue" data-tl="Langue"></div>
     <p class="auteur" data-t="auteur">Auteur : Zacharie Bonnin</p>
     <p data-t>Sur quoi regardez-vous la carte ?</p>
@@ -60,7 +62,7 @@
     <ul id="liste"></ul>
     <footer>
       <p data-t>Zacharie Bonnin, géomaticien-cartographe, 2026.</p>
-      <p data-t="pied">Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sous chacune. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la fiche le dit. Fonds : IGN Plan IGN, Natural Earth, france-geojson. Ambiance sonore : composition originale. Cris et sons des lieux : montages d’après des prises de son libres de Wildfire Games (0 A.D.), VoxeLibre et Freesound, <a href="sons/CREDITS.txt">auteurs et licences</a> (CC BY-SA 4.0). Pictogrammes : game-icons.net (CC BY 3.0).</p>
+      <p data-t="pied">Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sous chacune. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la fiche le dit. Fonds : OpenFreeMap, d’après OpenStreetMap, Natural Earth, france-geojson. Ambiance sonore : composition originale. Cris et sons des lieux : montages d’après des prises de son libres de Wildfire Games (0 A.D.), VoxeLibre et Freesound, <a href="sons/CREDITS.txt">auteurs et licences</a> (CC BY-SA 4.0). Pictogrammes : game-icons.net (CC BY 3.0).</p>
     </footer>
   </div>
   <article id="fiche" hidden tabindex="-1"></article>
@@ -69,12 +71,14 @@
   <div id="carte" aria-label="Carte des créatures et des lieux hantés"></div>
   <div class="lanterne" aria-hidden="true"></div>
   <div id="bulle" hidden></div>
+  <div id="mot" role="status" hidden></div>
 </main>
 <div id="commandes">
   <button id="parametres" type="button" aria-label="Paramètres" title="Paramètres" data-tl="Paramètres" aria-expanded="false" aria-controls="reglages"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h9M18 6h3M3 12h3M12 12h9M3 18h10M19 18h2"/><circle cx="15" cy="6" r="2.6"/><circle cx="9" cy="12" r="2.6"/><circle cx="16" cy="18" r="2.6"/></svg></button>
   <button id="plein-ecran" type="button" aria-label="Plein écran" aria-expanded="false" aria-controls="bulle-plein"></button>
   <div id="fond" role="group" aria-label="Fond de carte"><button type="button" value="creatures" aria-pressed="true" data-t>Carte</button><button type="button" value="deps" aria-pressed="false" data-t>Départements</button></div>
   <button id="ouvrir-quiz" type="button" data-t>Quiz</button>
+  <div class="monde"></div>
   <div id="bulle-plein" role="dialog" aria-label="Plein écran" hidden><p></p><button type="button" class="oui"></button><button type="button" class="non" data-t>Annuler</button></div>
   <div id="reglages" role="dialog" aria-label="Paramètres" data-tl="Paramètres" hidden>
     <h2 data-t>Paramètres</h2><button type="button" id="fermer-reglages" data-t>Fermer</button>
@@ -87,24 +91,26 @@
 <div id="tutoriel" role="dialog" aria-label="Petit tutoriel" hidden>
   <div class="trou"></div>
   <svg class="fleche" aria-hidden="true"><path/><g class="pointe"><path d="M-15 -9L0 0L-15 9"/></g></svg>
-  <div class="carton"><div class="dire" aria-live="polite"></div><div class="bas"><div class="pas"><i></i><i></i><i></i><i></i></div><button type="button" class="passer" data-t>Passer</button></div></div>
+  <div class="carton"><div class="dire" aria-live="polite"></div><div class="bas"><div class="pas"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="passer" data-t>Passer</button></div></div>
 </div>
 <dialog id="quiz" aria-label="Questionnaire sur le bestiaire">
   <button id="fermer-quiz" type="button" data-t>Fermer</button>
   <div class="feuille"></div>
 </dialog>
 <script src="lib/maplibre-gl.js"></script>
-<script src="js/donnees.js?v=4"></script>
-<script src="js/langues.js?v=4"></script>
-<script src="js/portrait.js?v=4"></script>
-<script src="js/cris.js?v=4"></script>
-<script src="js/ambiance.js?v=4"></script>
-<script src="js/brume.js?v=4"></script>
-<script src="js/carte.js?v=4"></script>
-<script src="js/quiz.js?v=4"></script>
-<script src="js/reglages.js?v=4"></script>
-<script src="js/retour.js?v=4"></script>
-<script src="js/ecran.js?v=4"></script>
-<script src="js/tutoriel.js?v=4"></script>
+<script src="js/monde-fond.js?v=5"></script>
+<script src="js/pays.js?v=5"></script>
+<script src="js/langues.js?v=5"></script>
+<script src="js/portrait.js?v=5"></script>
+<script src="js/cris.js?v=5"></script>
+<script src="js/ambiance.js?v=5"></script>
+<script src="js/brume.js?v=5"></script>
+<script src="js/carte.js?v=5"></script>
+<script src="js/quiz.js?v=5"></script>
+<script src="js/monde.js?v=5"></script>
+<script src="js/reglages.js?v=5"></script>
+<script src="js/retour.js?v=5"></script>
+<script src="js/ecran.js?v=5"></script>
+<script src="js/tutoriel.js?v=5"></script>
 </body>
 </html>

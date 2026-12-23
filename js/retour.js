@@ -5,9 +5,9 @@
 const Retour = (() => {
   const doigt = matchMedia('(pointer: coarse)').matches;
   const image = () => document.querySelector('.portrait'), quiz = document.querySelector('#quiz'), volet = () => document.body.classList.contains('deplie');
-  const etat = () => ({ fond, dep: depChoisi, sel: selection, plein: !!(selection && image()?.classList.contains('plein')), volet: !selection && volet(), quiz: quiz.open, reg: Reglages.ouvert(), fam: actives.size === CLES.length ? '' : [...actives].sort().join() });
+  const etat = () => ({ pays: Pays.code(), monde: Monde.ouvert(), fond, dep: depChoisi, sel: selection, plein: !!(selection && image()?.classList.contains('plein')), volet: !selection && volet(), quiz: quiz.open, reg: Reglages.ouvert(), fam: actives.size === CLES.length ? '' : [...actives].sort().join() });
   const pareil = (a, b) => !!a && !!b && Object.keys(a).every(k => a[k] === b[k]);
-  const adresse = () => location.pathname + location.search + (selection ? '#' + selection : '');
+  const adresse = () => location.pathname + location.search + (selection ? '#' + selection : Pays.adresse());
   const vues = new Map(); // position de la carte et de la liste à chaque étape
   let entre = false, attendu = false, dernier = 0;
 
@@ -25,6 +25,8 @@ const Retour = (() => {
 
   // Remet la carte dans l'état d'une étape
   function remettre(e, n) {
+    if (e.pays !== Pays.code()) { attendu = true; return changerPays(e.pays).then(() => { attendu = false; remettre(e, n); }, () => { attendu = false; }); }
+    if (!e.monde) Monde.fermer();
     if (quiz.open && !e.quiz) quiz.close();
     if (Reglages.ouvert() !== !!e.reg) e.reg ? Reglages.ouvrir() : Reglages.fermer();
     const fam = e.fam ? e.fam.split(',') : CLES;
@@ -49,7 +51,7 @@ const Retour = (() => {
     if (h.n > 0 && !entre) { entre = true; Version.entrer(); } // « suivant » depuis le menu de départ
     if (!entre) return;
     if (Tutoriel.ouvert()) { Tutoriel.arreter(); return history.forward(); }
-    if (h.n === 0) { if (quiz.open) quiz.close(); Reglages.fermer(); entre = false; return Version.menu(); }
+    if (h.n === 0) { if (quiz.open) quiz.close(); Reglages.fermer(); Monde.fermer(); entre = false; return Version.menu(); }
     if (h.etat && !pareil(h.etat, etat())) remettre(h.etat, h.n);
   });
 
@@ -68,5 +70,5 @@ const Retour = (() => {
     history.pushState({ n: 1, etat: etat(), avant: null }, '', adresse());
   }));
   const menu = () => history.state?.n > 0 ? history.go(-history.state.n) : Version.menu();
-  return { menu, doigt: () => mobile() || doigt, recent: () => Date.now() - dernier < 400 };
+  return { menu, noter: bientot, doigt: () => mobile() || doigt, recent: () => Date.now() - dernier < 400 };
 })();

@@ -1,4 +1,4 @@
-"""Regénère les données de la webmap à partir de donnees/creatures.csv.
+"""France : regénère les données de la webmap à partir de donnees/creatures.csv.
 
 Après avoir modifié le CSV (séparateur « ; », UTF-8), lancer :
     python construire_donnees.py
@@ -19,7 +19,8 @@ except NameError:  # console Python de QGIS
 
 FAMILLES = {'dragon', 'bete', 'cheval', 'lutin', 'fee', 'geant', 'spectre', 'figure',
             'chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville'}  # seconde ligne : les lieux
-FONDS = ['france', 'pays_voisins_ne', 'limites_departements', 'frontieres_ne', 'cours_eau_ne', 'cours_eau_etiquettes', 'zones', 'departements']
+# Tracés allégés pour l'écran (dossier allege/), le reste tel quel
+FONDS = {'departements': 'allege/departements', 'zones': 'allege/zones', 'pays': 'allege/pays', 'raccord': 'allege/raccord', 'frontieres': 'frontieres_ne', 'cours_eau_ne': 'cours_eau_ne', 'cours_eau_etiquettes': 'cours_eau_etiquettes'}
 
 
 def lire(nom):
@@ -51,11 +52,13 @@ collection = {'type': 'FeatureCollection', 'features': entites}
 with open(os.path.join(ICI, 'donnees', 'creatures.geojson'), 'w', encoding='utf-8') as f:
     json.dump(collection, f, ensure_ascii=False, indent=1)
 
-vignettes = lire('vignettes.json')  # sans vignette, la carte affiche le pictogramme
+planche = lire('planche.json')  # les visages, rangés par construire_atlas.py
 
-fonds = {nom: lire(nom + '.geojson') for nom in FONDS}
+import re
+with open(os.path.join(ICI, 'js', 'carte.js'), encoding='utf-8') as f:
+    utiles = set(re.findall(r"icone: '([\w-]+)'", f.read())) | {e['properties']['icone'] for e in entites if e['properties']['id'] not in planche['ordre']}
+fonds = {nom: lire(f + '.geojson') for nom, f in FONDS.items()}
 with open(os.path.join(ICI, 'js', 'donnees.js'), 'w', encoding='utf-8') as f:
     f.write('// Fichier généré par construire_donnees.py : ne pas modifier à la main.\n')
-    for var, val in (('CREATURES', collection), ('ICONES', icones), ('FONDS', fonds), ('VIGNETTES', vignettes), ('CADRAGES', lire('cadrages.json'))):
-        f.write(f'const {var} = ' + json.dumps(val, ensure_ascii=False, separators=(',', ':')) + ';\n')
-print(len(entites), 'créatures et lieux écrits,', len(vignettes), 'portraits')
+    f.write('DONNEES.fr = ' + json.dumps({'creatures': collection, 'icones': {k: v for k, v in icones.items() if k in utiles}, 'fonds': fonds, 'planche': planche, 'cadrages': lire('cadrages.json')}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print(len(entites), "créatures et lieux écrits,", len(planche["ordre"]), "visages")
