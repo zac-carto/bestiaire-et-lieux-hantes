@@ -106,7 +106,10 @@ dt{color:var(--cendre)}dd{margin:0}
 .maplibregl-ctrl.maplibregl-ctrl-attrib a{color:var(--os)}
 .maplibregl-ctrl-attrib-button{filter:invert(.85)}
 
-@media (min-width:821px) and (max-width:1100px){body{grid-template-columns:360px 1fr}.nom{font-size:48px}h1{font-size:70px}#accueil{padding:24px}.corps{padding:0 24px 24px}}
+#son{position:fixed;z-index:4;top:10px;left:454px;height:40px;padding:0 14px;border:1px solid var(--trait);background:var(--tourbe);font-weight:800}
+#son:hover{background:var(--braise);color:var(--nuit)}
+
+@media (min-width:821px) and (max-width:1100px){body{grid-template-columns:360px 1fr}#son{left:374px}.nom{font-size:48px}h1{font-size:70px}#accueil{padding:24px}.corps{padding:0 24px 24px}}
 @media (max-width:820px){
   html,body{height:auto}
   body{display:flex;flex-direction:column-reverse}
@@ -115,6 +118,7 @@ dt{color:var(--cendre)}dd{margin:0}
   #accueil{padding:24px 20px 28px}.corps{padding:0 20px 28px}
   h1{font-size:72px}.nom{font-size:50px}
   #recherche{font-size:16px}
+  #son{position:absolute;top:14px;left:112px;border:0;background:rgba(7,9,12,.72)}
   body.lecture #scene{display:none}
 }
 @media (prefers-reduced-motion:reduce){.brume i,.portrait.simple img{animation:none!important}}
