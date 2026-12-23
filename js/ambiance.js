@@ -1,10 +1,14 @@
 /* Ambiance sonore : sons/angoisse.mp3 en boucle, lancée à l'ouverture de la page.
    Les navigateurs refusent souvent le son avant un premier geste : dans ce cas, elle part au clic qui choisit la version.
-   Le morceau commence et finit en fondu de 8 s ; deux lecteurs se relaient pour que la boucle ne s'entende pas. */
-(() => {
-  const FONDU = 8, VOLUME = 0.85;
+   Le morceau commence et finit en fondu de 8 s ; deux lecteurs se relaient pour que la boucle ne s'entende pas.
+   Pendant le questionnaire, la musique passe à l'arrière-plan : Ambiance.attenuer(true). */
+const Ambiance = (() => {
+  const FONDU = 8, VOLUME = 0.85, VOLUME_BAS = 0.16;
   const bouton = document.querySelector('#son');
   const lecteurs = [0, 1].map(() => { const a = new Audio(); a.preload = 'auto'; a.src = 'sons/angoisse.mp3'; a.volume = VOLUME; return a; });
+  const effets = Object.fromEntries(['juste', 'faux'].map(n => { const a = new Audio(); a.preload = 'auto'; a.src = `sons/${n}.mp3`; return [n, a]; }));
+  lecteurs[0].volume = 0.5; const reglable = lecteurs[0].volume === 0.5; lecteurs[0].volume = VOLUME; // sur iPhone, une page ne peut pas régler le volume
+  let bas = false, minuterie;
   let actuel = 0, joue = false, muet = false, enCours = false;
   const HP = '<path d="M3 9v6h4l5 5V4L7 9z" fill="currentColor"/>';
   const icone = trait => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${HP}<path d="${trait}"/></svg>`;
@@ -20,12 +24,25 @@
   }));
   const GESTES = ['pointerdown', 'pointerup', 'click', 'keydown'];
   async function lancer() {
-    if (joue || enCours || muet) return;
+    if (joue || enCours || muet || (bas && !reglable)) return;
     enCours = true;
     try { await lecteurs[actuel].play(); joue = true; GESTES.forEach(g => removeEventListener(g, lancer, true)); if (muet) couper(); } catch {}
     enCours = false;
   }
   function couper() { joue = false; lecteurs.forEach(a => a.pause()); }
+  function attenuer(oui) {
+    if (bas === oui) return;
+    bas = oui;
+    if (!reglable) { if (bas) couper(); else lancer(); return; } // iPhone : la musique se tait le temps du questionnaire
+    const depart = lecteurs[0].volume, but = bas ? VOLUME_BAS : VOLUME, t0 = performance.now();
+    clearInterval(minuterie);
+    minuterie = setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / 900);
+      lecteurs.forEach(a => { a.volume = depart + (but - depart) * k; });
+      if (k === 1) clearInterval(minuterie);
+    }, 40);
+  }
+  function effet(nom) { if (muet) return; const a = effets[nom]; a.currentTime = 0; a.play().catch(() => {}); }
   GESTES.forEach(g => addEventListener(g, lancer, true));
   bouton.onclick = () => { muet = !muet; if (muet) couper(); else lancer(); afficher(); };
   document.addEventListener('visibilitychange', () => { // silence quand l'onglet est caché
@@ -34,4 +51,5 @@
   });
   afficher();
   lancer();
+  return { attenuer, effet };
 })();

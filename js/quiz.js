@@ -1,6 +1,7 @@
 /* Questionnaire : dix questions tirées au sort. On joue ses dix doigts, une erreur en coûte un.
    Q : [créature, question, bonne réponse, trois mauvaises, explication]. La bonne réponse est toujours en premier ici,
-   l'ordre est mélangé à l'affichage. Trois questions « portrait » s'ajoutent à partir des œuvres du site. */
+   l'ordre est mélangé à l'affichage. Trois questions « portrait » s'ajoutent à partir des œuvres du site.
+   L'image de la créature accompagne chaque question ; CACHES liste celles dont le nom donnerait la réponse. */
 (() => {
   const Q = [
     ['velue', 'Pourquoi la Velue en veut-elle à tout le monde ?', 'On ne l’a pas prise sur l’Arche de Noé', ['On s’est moqué de sa coupe', 'Un moine lui a volé son œuf', 'Elle a raté le dernier bac sur l’Huisne'], 'Refusée à bord, elle a survécu au Déluge dans une grotte. Rancunière, on la comprend.'],
@@ -28,7 +29,7 @@
     ['yangant', 'Que porte Yan-gant-y-tan au bout des doigts ?', 'Une chandelle par doigt', ['Un dé à coudre par doigt', 'Un œil par doigt', 'Des bagues volées aux noyés'], 'Une petite roue de feu au loin, sur la route. Ne la suivez pas.'],
     ['bayard', 'Qui a ordonné de noyer le cheval Bayard ?', 'Charlemagne', ['Louis XI', 'Clovis', 'Le chevalier Bayard'], 'Aucun rapport avec le chevalier. Et le cheval, dit-on, n’est pas mort.'],
     ['gobelin', 'Où le mot « gobelin » est-il écrit pour la première fois ?', 'À propos d’un démon d’Évreux, vers 1140', ['Dans un roman anglais de 1937', 'Sur une tapisserie de Paris', 'Dans un procès de Rouen en 1431'], 'Le moine Orderic Vital note que le peuple l’appelle ainsi. Il était plutôt inoffensif.'],
-    ['gevaudan', 'Combien de morts attribue-t-on à la Bête du Gévaudan ?', 'Entre 88 et 124', ['Moins de 10', 'Une trentaine', 'Plus de 1 000'], 'Celle-ci a vraiment tué, de 1764 à 1767. Sans doute plusieurs loups.'],
+    ['gevaudan', 'Combien de victimes compte la Bête du Gévaudan ?', 'Entre 88 et 124', ['Moins de 10', 'Une trentaine', 'Plus de 1 000'], 'Celle-ci a vraiment tué, de 1764 à 1767. Sans doute plusieurs loups.'],
     ['faramine', 'Une fois plumée, à quoi ressemblait la terrible Bête Faramine ?', 'À moins qu’un poulet', ['À un homme déguisé', 'À un dragon maigre', 'À deux aigles empilés'], 'Beaucoup de plumes, très peu de monstre.'],
     ['youdig', 'Qu’y a-t-il au bord du marais du Youdig, porte de l’enfer bretonne ?', 'Une centrale nucléaire à l’arrêt', ['Un parc aquatique', 'Une abbaye engloutie', 'Un péage'], 'La centrale de Brennilis, dans les monts d’Arrée. Ça ne s’invente pas.'],
     ['jetins', 'Comment démasquer un enfant échangé par les Jetins ?', 'Faire bouillir de l’eau dans des coquilles d’œufs', ['Lui lire l’Évangile à l’envers', 'Le peser le soir et le matin', 'Lui demander sa date de naissance'], 'La chose est si surprise qu’elle se met à parler avec une voix d’adulte.'],
@@ -43,6 +44,46 @@
     ['argouges', 'Quel mot fallait-il ne jamais dire devant la fée d’Argouges ?', '« Mort »', ['« Balai »', '« Belle-mère »', '« Samedi »'], 'Son mari l’a lâché un jour de fête, par impatience.'],
     ['vaudricourt', 'Combien de garçons montent sur l’âne de Vaudricourt ?', 'Vingt', ['Deux', 'Sept', 'Aucun, il mord'], 'Son échine s’allonge à chaque passager. Terminus : l’abreuvoir.'],
     ['melusinevouvant', 'En combien de temps Mélusine a-t-elle bâti la tour de Vouvant ?', 'En une nuit', ['En sept ans', 'En un samedi', 'Les travaux sont en cours'], 'Avec trois brassées de pierres et une gorgée d’eau. Votre maçon n’a plus d’excuse.'],
+    ['tarasque', 'Qu’a noué sainte Marthe au cou de la Tarasque ?', 'Une ceinture', ['Une cloche', 'Un collier d’ail', 'Une laisse à enrouleur'], 'La bête l’a suivie, douce comme un chien. C’est la foule qui l’a tuée.'],
+    ['graoully', 'Où vivaient les serpents du Graoully, à Metz ?', 'Dans l’amphithéâtre romain', ['Dans les caves à mirabelle', 'Sous la gare', 'Dans le chœur de la cathédrale'], 'Leur souffle empoisonnait l’air jusqu’aux portes de la ville.'],
+    ['gargouille', 'Qui a aidé saint Romain contre la Gargouille de Rouen ?', 'Un condamné à mort', ['Le bourreau', 'Trois moines ivres', 'Un marchand de cidre'], 'Il n’avait plus rien à perdre. En souvenir, le clergé graciait un condamné chaque année, jusqu’en 1790.'],
+    ['grandgoule', 'Avec quoi un condamné a-t-il affronté la Grand’Goule ?', 'Un masque de verre', ['Une louche bénite', 'Un miroir de poche', 'Le sabre de l’évêque'], 'Le verre s’est brisé. Il a tué la bête, et son haleine l’a tué.'],
+    ['coulobre', 'Quel poète aurait tué un Coulobre pour protéger Laure ?', 'Pétrarque', ['Ronsard', 'François Villon', 'Frédéric Mistral'], 'D’un coup d’épée. Laure est morte quand même, de la peste.'],
+    ['batz', 'Comment saint Paul Aurélien s’est-il débarrassé du serpent de Batz ?', 'Il lui a ordonné de sauter à la mer', ['Il l’a endormi avec un sermon', 'Il l’a échangé contre une vache', 'Il l’a noyé dans le chouchen'], 'Le serpent a obéi, tenu en laisse par une étole.'],
+    ['herensuge', 'Combien de têtes a l’Herensuge ?', 'Sept', ['Trois', 'Neuf', 'Une, mais très grande'], 'Sept têtes, un seul ventre. Le repas dure longtemps.'],
+    ['peutebete', 'Par où coule l’eau de la fontaine d’Aujeurres ?', 'Par la gueule de la Peute-Bête', ['Par le nez de saint Georges', 'Par l’œil d’un cheval', 'Par un trou de la mairie'], '« Peute » veut dire laide, et mauvaise. Les gens y boivent depuis des siècles.'],
+    ['malebete', 'Pourquoi l’église d’Angles a-t-elle une petite porte de côté ?', 'Pour éviter le regard de la Malebête', ['Pour faire entrer les vaches', 'Pour les retardataires', 'Parce que le curé était petit'], 'Pétrifiée en haut du clocher, elle se nourrit de la beauté de celles qui croisent son regard.'],
+    ['carcolh', 'Qu’est-ce que Lou Carcolh, sous la colline d’Hastingues ?', 'Un escargot géant et velu', ['Un crabe à deux têtes', 'Une taupe aveugle', 'Un dragon sans dents'], 'Il n’a pas besoin de courir. Ses tentacules dépassent du trou.'],
+    ['ganipote', 'Que fait la Ganipote quand elle vous attrape ?', 'Elle monte sur votre dos et pèse de plus en plus', ['Elle vous rase la tête', 'Elle vous vole vos chaussures', 'Elle vous récite les vêpres'], 'On finit étouffé, à cent mètres de chez soi.'],
+    ['raimbaud', 'Comment Raimbaud est-il redevenu un homme ?', 'Un bûcheron lui a coupé un pied', ['Il a mangé une hostie', 'Une bergère l’a embrassé', 'Il a payé ses impôts'], 'Il a même remercié le bûcheron.'],
+    ['mallet', 'Que jeter devant le Cheval Mallet pour lui échapper ?', 'Six pièces marquées d’une croix', ['Un sac d’avoine', 'Une botte de poireaux', 'Son propre chapeau'], 'Une médaille de saint Benoît marche aussi. Ne montez pas en selle, de toute façon.'],
+    ['gauvin', 'Où une femme de Chamblay a-t-elle croisé le Cheval Gauvin ?', 'Au cimetière', ['Au marché', 'Dans son lit', 'À la foire aux chevaux'], 'Le voir annonce une mort. Le monter en provoque une.'],
+    ['korrigan', 'Que devient l’or des korrigans le lendemain ?', 'Des feuilles mortes ou du crin', ['Du plomb', 'Des galettes de sarrasin', 'Des pièces d’un euro'], 'Et si on vous invite à danser, vous avez mieux à faire.'],
+    ['fradet', 'Pourquoi les chevaux du fermier vendéen sont-ils épuisés au matin ?', 'Le farfadet les a montés toute la nuit', ['Ils ont rêvé du Gévaudan', 'Ils sont somnambules', 'On leur a servi du café'], 'Déménager ne sert à rien : il est déjà sur la charrette.'],
+    ['nuton', 'Comment payait-on les Nutons pour réparer les chaussures ?', 'Avec un pain', ['Avec un lacet neuf', 'Avec une chanson', 'En trois fois sans frais'], 'On laissait tout devant la grotte le soir. Au matin, c’était fait.'],
+    ['annequin', 'Vous voyez une petite lumière dans les bois de Puilly. Que faire ?', 'Revenir sur ses pas', ['La suivre', 'Lui demander du feu', 'Souffler dessus'], 'Elle recule juste assez pour que vous avanciez. Et le sol devient mou.'],
+    ['bugulnoz', 'Pourquoi le Bugul-noz crie-t-il ?', 'Pour vous prévenir de sa laideur', ['Parce qu’on marche sur son chapeau', 'Pour appeler ses moutons', 'Il s’est coincé un doigt'], 'Son visage est si affreux qu’il préfère que vous partiez. C’est presque gentil.'],
+    ['hommerouge', 'Quel palais parisien le Petit Homme rouge hantait-il ?', 'Les Tuileries', ['Versailles', 'L’Élysée', 'Le palais de Tokyo'], 'Il apparaissait avant chaque malheur. Le palais a brûlé en 1871.'],
+    ['houeran', 'Que porte le Houéran à l’endroit où il s’assoit ?', 'Une tête de bouc', ['Une queue de renard', 'Un coussin', 'Une bouche qui parle'], 'Et il ramasse les braises à pleines mains.'],
+    ['reuze', 'Qu’a fait l’évêque Éloi du géant Allowyn, blessé sur la plage de Dunkerque ?', 'Il l’a soigné et baptisé', ['Il l’a salé', 'Il l’a vendu aux Flamands', 'Il l’a transformé en phare'], 'Le géant a ensuite construit les remparts contre son propre peuple.'],
+    ['melusinesassenage', 'Qu’annonçaient les cris de Mélusine à Sassenage ?', 'Une mort dans la famille', ['Une avalanche', 'Un mariage', 'L’heure du bain'], 'Ses larmes, elles, soignaient les yeux.'],
+    ['dahut', 'Qu’a volé Dahut à son père pendant qu’il dormait ?', 'La clé des portes de la mer', ['Sa couronne', 'Son cheval', 'Sa part de kouign-amann'], 'La ville d’Ys était plus basse que l’océan. Mauvaise idée.'],
+    ['leberou', 'Combien de clochers le Lébérou doit-il passer en une nuit ?', 'Sept', ['Un seul, mais très haut', 'Treize', 'Aucun, il a le vertige'], 'S’il n’y arrive pas avant l’aube, il ne redevient pas un homme.'],
+    ['simiot', 'À quoi ressemblaient les Simiots d’Arles-sur-Tech ?', 'À des singes', ['À des chèvres', 'À des chats volants', 'À des champignons'], 'Personne n’a jamais expliqué ce qu’ils faisaient dans les Pyrénées.'],
+    ['ro', 'Combien de flèches a-t-il fallu contre le Rô ?', 'Sept', ['Une, mais en argent', 'Trois', 'Cent quarante-quatre'], 'Deux dans les yeux, deux dans les oreilles, deux dans les narines, une pour clouer les lèvres.'],
+    ['mahwot', 'Que veut dire une sortie du Mahwot hors de la Meuse ?', 'Un malheur se prépare', ['Il va pleuvoir', 'La pêche est ouverte', 'Il cherche une compagne'], 'Guerre, peste ou deuil. Il ne se dérange jamais pour rien.'],
+    ['comminges', 'Comment le monstre de Comminges attirait-il ses victimes ?', 'En imitant les pleurs d’un bébé', ['En jouant de la flûte', 'Avec un étal de saucissons', 'En faisant le mort'], 'Il est toujours pendu au mur de la cathédrale. C’est un vrai crocodile.'],
+    ['tonneville', 'Que découvre le cavalier quand la Demoiselle de Tonneville sourit ?', 'Des dents d’une longueur démesurée', ['Une moustache', 'Un billet de dette', 'Qu’il est déjà marié'], 'La suite se passe au milieu de l’étang.'],
+    ['hellequin', 'Qui le prêtre Walchelin reconnaît-il dans la Mesnie Hellequin ?', 'Des gens qu’il a enterrés', ['Les douze apôtres', 'Le roi d’Angleterre', 'Toute sa belle-famille'], 'L’un d’eux l’a pris à la gorge. Il en a gardé la brûlure.'],
+    ['gargantua', 'Pourquoi Gargantua s’est-il cassé une dent au bord de la Rance ?', 'Il a mordu un caillou à la place d’un bébé', ['Il a croqué une huître fermée', 'Il a voulu manger le menhir', 'Son frère lui a jeté une enclume'], 'La « dent » est un menhir de Saint-Suliac.'],
+    ['dameverte', 'Que fait la Dame verte au-dessus du Saut des Cuves ?', 'Elle vous balance par les cheveux', ['Elle vous vend du miel', 'Elle vous apprend à nager', 'Elle prend la pose'], 'Puis elle vous repose où elle vous a trouvé, en riant.'],
+    ['moinesaire', 'Un homme se noie dans la rade de Cherbourg et crie « Sauve la vie ! ». Que faire ?', 'Rentrer sans lui tendre la main', ['Lui lancer une bouée', 'Sauter à l’eau', 'Lui demander son nom'], 'Si c’est le Moine de Saire, il vous tirera au fond. Si c’est un vrai baigneur, appelez le 196.'],
+    ['tantearie', 'Quels pieds a la Tante Arie ?', 'Des pieds d’oie', ['Des sabots d’âne', 'Des pieds en pain d’épices', 'Elle n’en a pas'], 'Des curieux ont répandu de la cendre derrière elle pour le savoir.'],
+    ['lupins', 'Que crient les lubins en s’enfuyant ?', '« Robert est mort ! »', ['« Au loup ! »', '« C’est pas nous ! »', '« Rendez le mouton ! »'], 'Personne ne sait qui est Robert. C’est peut-être mieux ainsi.'],
+    ['traicousse', 'À quoi ressemble la Traîcousse des Ardennes ?', 'À un crabe d’un mètre aux dents de requin', ['À une loutre barbue', 'À une vieille bassine', 'À un brochet à pattes'], 'Elle attend dans les trous d’eau. Et recrache ce qu’elle ne digère pas.'],
+    ['lebraude', 'Combien de fois par jour respire la salamandre qu’on appelle le Souffle ?', 'Une seule fois', ['Sept fois', 'Toutes les heures', 'Jamais, elle boude'], 'Tout ce que touche son haleine tombe raide.'],
+    ['grandveneur', 'Quel roi a entendu le Grand Veneur à Fontainebleau ?', 'Henri IV', ['Louis XIV', 'Charlemagne', 'Napoléon III'], '« M’attendez-vous ? », « M’entendez-vous ? » ou « Amendez-vous ! » : la cour n’a jamais tranché.'],
+    ['drape', 'Où Lou Drapé emmène-t-il les enfants d’Aigues-Mortes ?', 'Personne ne l’a jamais su', ['À la plage', 'Chez leur grand-mère', 'Au paradis des poneys'], 'Il part vers les marais. Son dos s’allonge à chaque passager.'],
   ];
   const VERDICTS = [
     [10, 'Dix doigts, zéro peur', 'Soit vous avez tout lu, soit vous êtes l’un d’eux. Montrez vos pieds.'],
@@ -51,6 +92,7 @@
     [2, 'Vous avez suivi la petite lumière', 'Au milieu du marais, quelqu’un vous fait signe avec cinq chandelles.'],
     [0, 'L’Ankou a pris note de votre adresse', 'Wig ha wag. Il manque un coup d’huile sur l’essieu. Il manque aussi vos doigts.'],
   ];
+  const CACHES = new Set(['chairsalee']);
   const boite = document.querySelector('#quiz'), $$ = s => boite.querySelector(s);
   const melanger = t => { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
   const nomDe = id => CREATURES.features.find(f => f.properties.id === id).properties;
@@ -67,7 +109,7 @@
     const tous = CREATURES.features.map(f => f.properties);
     const portraits = melanger(tous.filter(c => !c.equivalent && !pris.has(c.id))).slice(0, 3).map(c => {
       const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille))).slice(0, 3);
-      return { id: c.id, image: true, q: 'Qui vous regarde ?', ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
+      return { id: c.id, portrait: true, q: 'Qui vous regarde ?', ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
     });
     const s = melanger(textes);
     [2, 5, 8].forEach((p, i) => s.splice(p, 0, portraits[i]));
@@ -75,20 +117,28 @@
   }
   const main = () => `<p class="doigts" aria-label="Il vous reste ${doigts} doigts sur 10">${Array.from({ length: 10 }, (_, i) => `<i class="${i < doigts ? '' : 'perdu'}"></i>`).join('')}</p>`;
 
+  // La créature dont on parle : son œuvre, et son nom quand il ne donne pas la réponse
+  function tableau(s, muette) {
+    const c = nomDe(s.id), [x, y] = CADRAGES[s.id] || [50, 30];
+    return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? 'Créature à reconnaître' : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
+  }
   function commencer() { serie = tirer(); rang = 0; doigts = 10; poser(); }
   function poser() {
     const s = serie[rang];
     $$('.feuille').innerHTML = `${main()}<p class="rang">Question ${rang + 1} sur 10</p>
-      ${s.image ? `<img src="portraits/${s.id}.webp" alt="Portrait à reconnaître">` : ''}
+      ${tableau(s, s.portrait || CACHES.has(s.id))}
       <h2 tabindex="-1">${s.q}</h2><div class="reponses"></div><div class="suite" aria-live="polite"></div>`;
     for (const r of melanger([s.ok, ...s.non])) {
       const b = document.createElement('button'); b.type = 'button'; b.textContent = r; b.onclick = () => repondre(b, r === s.ok);
       $$('.reponses').append(b);
     }
+    if (serie[rang + 1]) new Image().src = `portraits/${serie[rang + 1].id}.webp`; // la suivante est prête d'avance
     $$('.feuille').scrollTop = 0; $$('h2').focus({ preventScroll: true });
   }
   function repondre(b, juste) {
     const s = serie[rang];
+    Ambiance.effet(juste ? 'juste' : 'faux');
+    $$('figcaption').hidden = false; $$('figure').classList.add(juste ? 'juste' : 'faux');
     if (!juste) { doigts--; b.classList.add('faux'); $$('.doigts').outerHTML = main(); $$('.doigts').classList.add('coupe'); }
     boite.querySelectorAll('.reponses button').forEach(x => { x.disabled = true; if (x.textContent === s.ok) x.classList.add('juste'); });
     $$('.suite').innerHTML = `<p><b>${juste ? 'Exact.' : 'Raté, un doigt en moins.'}</b> ${s.dire}</p><button type="button" class="continuer">${rang === 9 ? 'Voir le verdict' : 'Question suivante'}</button>`;
@@ -99,13 +149,15 @@
     const [, titre, texte] = VERDICTS.find(v => doigts >= v[0]);
     const voir = melanger(serie)[0].id;
     $$('.feuille').innerHTML = `${main()}<p class="rang">Il vous reste ${doigts} doigt${doigts > 1 ? 's' : ''} sur 10</p><h2 tabindex="-1">${titre}</h2><p class="verdict">${texte}</p>
+      ${tableau({ id: voir })}
       <div class="reponses"><button type="button" class="continuer">Rejouer</button><button type="button" id="voir"></button></div>`;
     $$('.continuer').onclick = commencer;
     $$('#voir').textContent = 'Lire la fiche : ' + nomDe(voir).nom;
     $$('#voir').onclick = () => { boite.close(); ouvrir(voir); };
     $$('h2').focus({ preventScroll: true });
   }
-  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); if (!serie.length || rang > 9) commencer(); };
+  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9) commencer(); };
+  boite.addEventListener('close', () => Ambiance.attenuer(false));
   $$('#fermer-quiz').onclick = () => boite.close();
   boite.addEventListener('keydown', e => { if (e.key === 'Escape') e.stopPropagation(); }); // ne referme pas aussi la fiche
 })();

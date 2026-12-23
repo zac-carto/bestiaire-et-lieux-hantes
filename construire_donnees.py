@@ -18,7 +18,7 @@ except NameError:  # console Python de QGIS
     ICI = 'C:/Users/zakk4/Documents/Creatures_folklore_francais'
 
 FAMILLES = {'dragon', 'bete', 'cheval', 'lutin', 'fee', 'geant', 'spectre'}
-FONDS = ['france', 'pays_voisins_ne', 'limites_departements', 'frontieres_ne', 'cours_eau_ne', 'cours_eau_etiquettes', 'zones']
+FONDS = ['france', 'pays_voisins_ne', 'limites_departements', 'frontieres_ne', 'cours_eau_ne', 'cours_eau_etiquettes', 'zones', 'departements']
 
 
 def lire(nom):
@@ -55,6 +55,6 @@ vignettes = lire('vignettes.json')  # sans vignette, la carte affiche le pictogr
 fonds = {nom: lire(nom + '.geojson') for nom in FONDS}
 with open(os.path.join(ICI, 'js', 'donnees.js'), 'w', encoding='utf-8') as f:
     f.write('// Fichier généré par construire_donnees.py : ne pas modifier à la main.\n')
-    for var, val in (('CREATURES', collection), ('ICONES', icones), ('FONDS', fonds), ('VIGNETTES', vignettes)):
+    for var, val in (('CREATURES', collection), ('ICONES', icones), ('FONDS', fonds), ('VIGNETTES', vignettes), ('CADRAGES', lire('cadrages.json'))):
         f.write(f'const {var} = ' + json.dumps(val, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(entites), 'créatures écrites,', len(vignettes), 'portraits')

@@ -126,12 +126,28 @@ dt{color:var(--cendre)}dd{margin:0}
 #commandes{position:fixed;z-index:4;top:10px;left:454px;display:flex;gap:8px}
 #commandes button{height:40px;padding:0 14px;border:1px solid var(--trait);background:var(--tourbe);font-weight:800;white-space:nowrap}
 #commandes button:hover{background:#1d2527}
-#version{display:flex}
-#version button+button{border-left:0}
-#version button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
+#version,#fond{display:flex}
+#version button+button,#fond button+button{border-left:0}
+#version button[aria-pressed=true],#fond button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
 #son{display:grid;place-items:center;width:44px;padding:0!important}
 #ouvrir-quiz{border-color:var(--braise)!important;color:#f08a5c}
 #commandes #ouvrir-quiz:hover{background:var(--braise);color:var(--nuit)}
+
+/* Fond par départements */
+.cle-dep{display:none;margin-top:16px;padding-top:14px;border-top:1px solid var(--trait);color:var(--cendre);font-size:15px;line-height:1.3}
+.cle-dep p{margin:0 0 10px}
+.cle-dep div{display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
+.cle-dep span{font-size:14px}
+.cle-dep i{display:block;height:12px;margin-bottom:5px;box-shadow:inset 0 0 0 1px rgba(228,221,204,.16)}
+.deps:not(.dans-dep) .cle-dep{display:block}
+.deps:not(.dans-dep) .cle,.deps .hors-dep{display:none}
+#titre-dep:not([hidden]){display:grid;gap:12px;justify-items:start;margin:18px 0 4px}
+#titre-dep h2{display:block;margin:0;color:#f08a5c;font:700 46px/.9 "Grenze Gotisch",serif;text-wrap:balance}
+#titre-dep button{height:40px;padding:0 14px;border:1px solid var(--trait);background:var(--nuit);font-weight:800}
+#titre-dep button:hover{background:#1d2527}
+.item.dep i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 1px rgba(228,221,204,.2);color:var(--os);font:800 18px/1 "Alegreya Sans",sans-serif;text-shadow:0 1px 3px #000}
+#bulle{position:absolute;z-index:2;left:0;top:0;padding:7px 11px;border:1px solid var(--trait);background:rgba(7,9,12,.92);pointer-events:none;white-space:nowrap}
+#bulle[hidden]{display:none}
 #poignee{display:none}
 
 /* Questionnaire */
@@ -151,7 +167,11 @@ dt{color:var(--cendre)}dd{margin:0}
 @keyframes coupe{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}
 .rang{margin:0;color:var(--cendre)}
 #quiz h2{display:block;margin:4px 0 18px;font:700 36px/1 "Grenze Gotisch",serif;text-wrap:balance;outline:0}
-#quiz img{display:block;width:100%;height:290px;margin:12px 0;object-fit:cover;object-position:50% 28%}
+#quiz figure{position:relative;margin:12px 0 14px;overflow:hidden;border:1px solid var(--trait);background:var(--nuit)}
+#quiz figure.juste{border-color:#7fb573}#quiz figure.faux{border-color:#c8402c}
+#quiz img{display:block;width:100%;height:250px;object-fit:cover}
+#quiz figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 9px;background:linear-gradient(transparent,rgba(7,9,12,.92));color:#c4c0b4;font-size:15px;line-height:1.2}
+#quiz figcaption b{display:block;color:var(--os);font:700 25px/1 "Grenze Gotisch",serif}
 .reponses{display:grid;gap:8px}
 .reponses button,.continuer{min-height:50px;padding:10px 16px;border:1px solid var(--trait);background:var(--nuit);text-align:left;font-size:18px;line-height:1.25}
 .reponses button:enabled:hover{border-color:var(--os)}
@@ -161,7 +181,7 @@ dt{color:var(--cendre)}dd{margin:0}
 .suite b{font-weight:700}
 #quiz .continuer{background:var(--braise);border-color:var(--braise);color:var(--nuit);font-weight:800}
 .verdict{margin:0 0 26px;font:400 21px/1.45 "Alegreya",serif}
-@media (max-width:640px){#quiz{border:0}.feuille{padding:16px 18px 24px}#quiz h2{font-size:32px}#quiz img{height:34vh}}
+@media (max-width:640px){#quiz{border:0}.feuille{padding:16px 18px 24px}#quiz h2{font-size:32px}#quiz img{height:28vh}}
 
 @media (min-width:821px) and (max-width:1100px){html:not(.tel) body{grid-template-columns:360px 1fr}html:not(.tel) #commandes{left:374px}html:not(.tel) .nom{font-size:48px}html:not(.tel) h1{font-size:70px}html:not(.tel) #accueil{padding:24px}html:not(.tel) .corps{padding:0 24px 24px}}
 html:not(.tel) body{min-width:860px}
@@ -172,6 +192,13 @@ html:not(.tel) body{min-width:860px}
 .tel #scene{position:absolute;inset:0;height:auto}
 .tel #commandes{position:absolute;top:calc(8px + var(--haut));left:8px}
 .tel #commandes button{height:44px;padding:0 13px}
+/* second rang de boutons ; la fiche ouverte a besoin de la place */
+.tel #fond{position:absolute;top:50px;left:0}
+.tel .lecture #fond{display:none}
+.tel .dans-dep header{display:none}
+.tel #titre-dep:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0}
+.tel #titre-dep h2{font-size:30px}
+.tel #titre-dep button{flex:none;height:40px;font-size:15px}
 .tel .maplibregl-ctrl-top-right{top:calc(8px + var(--haut));right:8px}
 .tel .maplibregl-ctrl-top-right .maplibregl-ctrl{margin:0}
 .tel .maplibregl-ctrl-group:has(.maplibregl-ctrl-zoom-in){display:none}

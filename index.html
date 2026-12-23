@@ -31,6 +31,7 @@
       <h1>Bestiaire <br>de France</h1>
       <p>Cent choses que l’on évitait de nommer après la tombée du jour, là où elles rôdaient.</p>
     </header>
+    <div id="titre-dep" hidden><h2></h2><button id="tous-deps" type="button">Tous les départements</button></div>
     <div class="outils">
       <label class="invisible" for="recherche">Chercher une créature ou un lieu</label>
       <input id="recherche" type="search" placeholder="Créature ou lieu" autocomplete="off">
@@ -39,9 +40,10 @@
     <section aria-label="Légende et filtres">
       <h2>Familles <button id="toutes" type="button" hidden>Tout afficher</button></h2>
       <div id="familles"></div>
+      <div class="cle-dep"></div>
       <div class="cle">
         <span><i class="rond"></i> Lieu cité par la légende</span>
-        <span><i class="rond tirets"></i> Créature régionale : choisissez-la pour éclairer la zone où on la raconte</span>
+        <span><i class="rond tirets"></i> Créature régionale<span class="hors-dep"> : choisissez-la pour éclairer la zone où on la raconte</span></span>
       </div>
     </section>
     <h2 id="compte" aria-live="polite"></h2>
@@ -56,10 +58,12 @@
 <main id="scene">
   <div id="carte" aria-label="Carte des créatures"></div>
   <div class="lanterne" aria-hidden="true"></div>
+  <div id="bulle" hidden></div>
 </main>
 <div id="commandes">
   <button id="son" type="button" aria-label="Couper le son"></button>
   <div id="version" role="group" aria-label="Version de la page"><button type="button" value="ordi">Ordi</button><button type="button" value="tel">Téléphone</button></div>
+  <div id="fond" role="group" aria-label="Fond de carte"><button type="button" value="creatures" aria-pressed="true">Créatures</button><button type="button" value="deps" aria-pressed="false">Départements</button></div>
   <button id="ouvrir-quiz" type="button">Quiz</button>
 </div>
 <dialog id="quiz" aria-label="Questionnaire sur le bestiaire">
