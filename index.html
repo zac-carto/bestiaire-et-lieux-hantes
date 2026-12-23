@@ -16,6 +16,7 @@
   <div class="brume" aria-hidden="true"><i></i><i></i></div>
   <div class="entree">
     <p class="titre" id="seuil-titre">Bestiaire<br>de France</p>
+    <p class="auteur">Auteur : Zacharie Bonnin</p>
     <p>Sur quoi regardez-vous la carte ?</p>
     <div class="portes">
       <button type="button" value="ordi"><svg viewBox="0 0 96 72" aria-hidden="true"><path d="M14 8h68v44H14zM4 62h88"/></svg>Ordinateur</button>
@@ -43,7 +44,7 @@
       <div class="cle-dep"></div>
       <div class="cle">
         <span><i class="rond"></i> Lieu cité par la légende</span>
-        <span><i class="rond tirets"></i> Créature régionale<span class="hors-dep"> : choisissez-la pour éclairer la zone où on la raconte</span></span>
+        <span><i class="rond tirets"></i> <div>Créature régionale<b class="hors-dep"> : choisissez-la pour éclairer la zone où on la raconte</b></div></span>
       </div>
     </section>
     <h2 id="compte" aria-live="polite"></h2>
@@ -62,7 +63,6 @@
 </main>
 <div id="commandes">
   <button id="son" type="button" aria-label="Couper le son"></button>
-  <div id="version" role="group" aria-label="Version de la page"><button type="button" value="ordi">Ordi</button><button type="button" value="tel">Téléphone</button></div>
   <div id="fond" role="group" aria-label="Fond de carte"><button type="button" value="creatures" aria-pressed="true">Créatures</button><button type="button" value="deps" aria-pressed="false">Départements</button></div>
   <button id="ouvrir-quiz" type="button">Quiz</button>
 </div>

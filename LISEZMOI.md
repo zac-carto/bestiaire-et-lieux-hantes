@@ -21,7 +21,7 @@ Carte web de 100 créatures du folklore de France métropolitaine, Corse compris
 | `donnees/vignettes.json` | Le détail de l'œuvre affiché dans les médaillons |
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
 | `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
-| `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture, modifiable avec les boutons en haut de la carte) |
+| `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture ; recharger la page pour changer) |
 | `js/quiz.js` | Le questionnaire : dix questions au hasard parmi 80 questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |

@@ -105,6 +105,8 @@ dt{color:var(--cendre)}dd{margin:0}
 .maplibregl-ctrl-scale{font:500 13px "Alegreya Sans",sans-serif;background:rgba(7,9,12,.75);border-color:var(--cendre);color:var(--os)}
 .maplibregl-ctrl-attrib{font:500 12px "Alegreya Sans",sans-serif;background:rgba(14,18,20,.9)!important;color:var(--cendre)}
 .maplibregl-ctrl.maplibregl-ctrl-attrib a{color:var(--os)}
+.hors-dep{font-weight:inherit}
+.credit-carte{padding:4px 6px;background:rgba(7,9,12,.75);color:var(--cendre);font:500 13px/1 "Alegreya Sans",sans-serif;text-shadow:0 0 4px #000,0 0 2px #000;pointer-events:none!important}
 .maplibregl-ctrl-attrib-button{filter:invert(.85)}
 
 /* Seuil : choix de la version avant d'entrer */
@@ -122,13 +124,13 @@ dt{color:var(--cendre)}dd{margin:0}
 .entree .casque{font-size:17px;color:var(--cendre);margin:20px 0 0}
 @media (max-height:520px){.entree p{margin:12px 0 10px}.portes button{padding:12px 8px;gap:8px}.portes svg{height:46px}.entree .casque{margin:10px 0 0}}
 
-/* Son et choix de la version */
+/* Son, fond de carte, quiz */
 #commandes{position:fixed;z-index:4;top:10px;left:454px;display:flex;gap:8px}
 #commandes button{height:40px;padding:0 14px;border:1px solid var(--trait);background:var(--tourbe);font-weight:800;white-space:nowrap}
 #commandes button:hover{background:#1d2527}
-#version,#fond{display:flex}
-#version button+button,#fond button+button{border-left:0}
-#version button[aria-pressed=true],#fond button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
+#fond{display:flex}
+#fond button+button{border-left:0}
+#fond button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
 #son{display:grid;place-items:center;width:44px;padding:0!important}
 #ouvrir-quiz{border-color:var(--braise)!important;color:#f08a5c}
 #commandes #ouvrir-quiz:hover{background:var(--braise);color:var(--nuit)}
@@ -192,9 +194,9 @@ html:not(.tel) body{min-width:860px}
 .tel #scene{position:absolute;inset:0;height:auto}
 .tel #commandes{position:absolute;top:calc(8px + var(--haut));left:8px}
 .tel #commandes button{height:44px;padding:0 13px}
-/* second rang de boutons ; la fiche ouverte a besoin de la place */
-.tel #fond{position:absolute;top:50px;left:0}
-.tel .lecture #fond{display:none}
+/* tout tient sur un rang ; la fiche ouverte a besoin de la place */
+.tel #commandes{gap:6px}.tel #commandes #fond button,.tel #commandes #ouvrir-quiz{padding:0 8px;font-size:15px}
+.tel .lecture #fond,.tel .lecture .credit-carte{display:none}
 .tel .dans-dep header{display:none}
 .tel #titre-dep:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0}
 .tel #titre-dep h2{font-size:30px}

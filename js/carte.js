@@ -53,7 +53,7 @@ function marges() {
   if (!mobile()) return { top: 44, right: 66, bottom: 44, left: 84 }; // place pour les noms de Bretagne et de Corse
   const b = document.body;
   if (couche()) return { top: 10, right: 12, bottom: 10, left: b.clientWidth * 0.44 + 12 };
-  return { top: selection ? 58 : 108, right: 8, bottom: selection ? 8 : 200, left: 8 };
+  return { top: 58, right: 8, bottom: selection ? 8 : 200, left: 8 };
 }
 
 /* ---------- Pictogrammes ---------- */
@@ -473,6 +473,7 @@ carte.addControl({ // retour à la France entière
     return d;
   }, onRemove() {},
 }, 'top-right');
+carte.addControl({ onAdd: () => el('<div class="maplibregl-ctrl credit-carte">Crédit : Zacharie Bonnin</div>'), onRemove() {} }, 'bottom-right');
 carte.addControl(new maplibregl.ScaleControl({ maxWidth: 130 }), 'bottom-left');
 touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: marges(), animate: !calme });
 
