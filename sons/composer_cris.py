@@ -1,8 +1,9 @@
 # Fabrique les cris des créatures. Usage : python composer_cris.py dossier_des_prises dossier_de_sortie
-# Prises : voir CREDITS.txt. Demande numpy, scipy et ffmpeg.
+# Prises : voir CREDITS.md. Demande numpy, scipy et ffmpeg.
 import sys,subprocess,re,numpy as np
 from scipy.signal import fftconvolve,butter,sosfiltfilt
-SRC,OUT=sys.argv[1],sys.argv[2];SEUL=set(sys.argv[3:]);SR=44100;R=np.random.default_rng(5);memo={}
+SRC,OUT=sys.argv[1],sys.argv[2];SEUL=set(sys.argv[3:]);SR=44100;CIBLE=-19 # la musique joue vers -22
+R=np.random.default_rng(5);memo={}
 def filt(x,lo=0,hi=0):
     if lo:x=sosfiltfilt(butter(2,lo,'high',fs=SR,output='sos'),x)
     if hi:x=sosfiltfilt(butter(2,hi,'low',fs=SR,output='sos'),x)
@@ -73,14 +74,15 @@ def mix(nom,couches,salle=1.2,rev=.2,lufs=-18,maxi=4.2):
     if SEUL and nom not in SEUL:return
     L=[]
     for c in couches:L+=c if isinstance(c,list) else [c]
+    maxi=2.93;k=min(1,2.05/max(.01,max(c[1] for c in L)));L=[(x,at*k,g,p,r) for x,at,g,p,r in L] # 3 s au plus : un montage trop long est resserré
     T=min(maxi,max(c[1]+len(c[0])/SR for c in L)+salle*.6);n=int(T*SR);sec=np.zeros((2,n));env_=np.zeros((2,n))
     for x,at,g,pan,r in L:
         i=int(at*SR);x=x[:n-i]*g
         for c,p in((0,np.cos((pan+1)*np.pi/4)),(1,np.sin((pan+1)*np.pi/4))):sec[c,i:i+len(x)]+=x*p*1.4;env_[c,i:i+len(x)]+=x*p*1.4*(rev+r)
     k=int(salle*SR);h=np.stack([filt(R.standard_normal(k),160,4200) for _ in(0,1)])*np.exp(-6.9*np.arange(k)/k);h/=np.sqrt((h**2).sum(1,keepdims=True))
-    y=sec+np.stack([fftconvolve(env_[c],h[c])[:n] for c in(0,1)]);y=np.tanh(y/np.abs(y).max()*(2.6 if nom.startswith(('dragon','geant','ogre')) else .9)) # les grosses voix sont poussées : elles restent audibles sur un téléphone;m=int(.5*SR);y[:,-m:]*=np.linspace(1,0,m)**1.5
+    y=sec+np.stack([fftconvolve(env_[c],h[c])[:n] for c in(0,1)]);y=np.tanh(y/np.abs(y).max()*(2.6 if nom.startswith(('dragon','geant','ogre')) else .9)) # les grosses voix sont poussées : elles restent audibles sur un téléphone;m=int(.6*SR);y[:,-m:]*=np.linspace(1,0,m)**1.5
     def ec(y,sortie,opt):return subprocess.run(['ffmpeg','-hide_banner','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-',*opt,*sortie],input=y.T.astype('<f4').tobytes(),capture_output=True)
-    l=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',ec(y,['-f','null','-'],['-af','ebur128']).stderr.decode())[-1]);y=y*10**((lufs-l)/20);p=np.abs(y).max()
+    l=max(float(v) for v in re.findall(r' M:\s*(-?[\d.]+)',ec(y,['-f','null','-'],['-af','ebur128']).stderr.decode()));y=y*10**((CIBLE-l)/20) # au moment le plus fort;p=np.abs(y).max()
     if p>.86:y=np.where(np.abs(y)>.6,np.sign(y)*(.6+.26*np.tanh((np.abs(y)-.6)/.26)),y)
     q=ec(y,[f'{OUT}/{nom}.mp3'],['-c:a','libmp3lame','-b:a','96k']);assert q.returncode==0,q.stderr[-300:];print(f'{nom:18s}{T:4.1f}s {l:6.1f} pic {p:.2f}')
 O='oad_animal_';V='vx_mobs_mc_';W='vx_vl_witch_'

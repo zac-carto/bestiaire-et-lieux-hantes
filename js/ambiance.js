@@ -4,7 +4,7 @@
    Les cris des créatures (js/cris.js) passent par-dessus : la musique baisse le temps du cri.
    Pendant le questionnaire, la musique passe à l'arrière-plan : Ambiance.attenuer(true). */
 const Ambiance = (() => {
-  const FONDU = 8, VOLUME = 0.85, VOLUME_BAS = 0.16, VOLUME_CRI = 0.38;
+  const FONDU = 8, VOLUME = 0.85, VOLUME_BAS = 0.16, VOLUME_CRI = 0.6;
   const bouton = document.querySelector('#son');
   const lecteurs = [0, 1].map(() => { const a = new Audio(); a.preload = 'auto'; a.src = 'sons/angoisse.mp3'; a.volume = VOLUME; return a; });
   const effets = Object.fromEntries(['juste', 'faux'].map(n => { const a = new Audio(); a.preload = 'auto'; a.src = `sons/${n}.mp3`; return [n, a]; }));
