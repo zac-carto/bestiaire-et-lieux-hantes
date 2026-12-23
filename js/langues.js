@@ -21,7 +21,7 @@ const Langue = (() => {
     if (!NOMS[c]) return;
     const fini = () => { code = c; try { localStorage.setItem('langue', c); } catch {} appliquer(); };
     if (c === 'fr' || LANGUES[c]) return fini();
-    const s = document.createElement('script'); s.src = `langues/${c}.js`; s.onload = fini; document.head.append(s);
+    const s = document.createElement('script'); s.src = `langues/${c}.js?` + (document.querySelector('script[src*="js/langues.js"]').src.split('?')[1] || ''); s.onload = fini; document.head.append(s);
   }
   document.querySelectorAll('.langues').forEach(d => {
     d.innerHTML = Object.entries(NOMS).map(([c, n]) => `<button type="button" value="${c}" lang="${HTML[c] || c}" aria-pressed="${c === 'fr'}">${n}</button>`).join('');

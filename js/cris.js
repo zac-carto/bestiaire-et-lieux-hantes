@@ -47,6 +47,7 @@ const CRIS_PROPRES = {
   honorat: CRIS.serpent, nicaise: ['serpent3', 'dragon_eau1'], dragonmarcel: ['serpent3', 'dragon2'], mesmin: ['dragon_feu', 'dragon4'],
   baracci: ['fee3', 'fee1'], enchantees: mer, soucelles: ['fee4', 'fee1'], martes: ['spectre4', 'fee2'], trottesvieilles: ['spectre4', 'fee4'], culards: ['lutin_eau', 'lutin1'], hohneck: ['pierre1', 'geant3'],
   // lieux très typés
+  roccapina: ['fauve2', 'fauve1'], sposata: ['cheval3', 'spectre4'],
   tevennec: ['eau3', 'spectre1'], barenton: ['eau2', 'eau1'], grandlieu: ['noyade', 'eau1'], ardente: ['dragon_feu', 'eau2'], rochechouart: ['fauve1', 'chateau1'], sallenoves: ['cheval3', 'chateau2'], castelbouc: ['chevre2', 'chateau3'],
   arras: ['cheval2', 'chateau3'], combourg: ['chateau2', 'chat2'], manthes: ['chasse2', 'sacre2'], bondy: ['foret2', 'ville1'], noyers: ['ville2', 'hachoir'], peyreb: ['ville2', 'hachoir'], vauvert: ['diable', 'ville3'], mortemer: ['sacre2', 'spectre1'],
 };

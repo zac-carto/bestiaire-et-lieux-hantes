@@ -18,6 +18,8 @@ ankou|Wer wird der Ankou einer Gemeinde?|Der letzte Tote des Jahres|Der Totengr�
 melusine|An welchem Tag darf man Melusine nicht ansehen?|Am Samstag|Am Montag|Am Freitag, dem 13.|An Weihnachten|Es ist Badetag.
 bugarach|Was sollte am 21. Dezember 2012 mit Bugarach geschehen?|Es sollte als einziger Ort den Weltuntergang überstehen|Ein Vulkanausbruch|Die Ankunft eines Radrennens|Der Verkauf des Dorfes|Es kamen mehr Journalisten als Gläubige.
 padirac|Wer sprang über den Schlund von Padirac?|Ein Maultier|Der Teufel|Eine Ziege|Ein Fallschirmspringer|Vertrauen Sie dem Maultier.
+roccapina|Worum bat der Herr von Roccapina aus Liebe?|Zu sterben oder zu Stein zu werden|Um ein größeres Boot|Um eine echte Mähne|Um Meerblick|Den Meerblick hat er auch bekommen.
+sposata|Was hatte die Braut der Sposata bei ihrer Mutter vergessen?|Einen Schaber|Den Schleier|Ihren Mann|Die Hochzeitstorte|Sie ließ ihn holen. Zurück kam ein Fluch.
 =|10|Zehn Finger, null Angst|Entweder haben Sie alles gelesen, oder Sie sind einer von ihnen. Zeigen Sie Ihre Füße.
 =|8|Sie überstehen den Winter|Ein Wolfsführer gäbe Ihnen Brot. Der Basilisk wartet um die Ecke.
 =|5|Halb Dörfler, halb Imbiss|Sie wissen, dass man fliehen muss. Nur nicht immer, wohin.

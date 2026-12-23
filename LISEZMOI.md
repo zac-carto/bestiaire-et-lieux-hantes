@@ -1,6 +1,6 @@
 # Bestiaire et lieux hantés de France
 
-Carte web de 157 créatures du folklore et 58 lieux hantés ou magiques de France métropolitaine, Corse comprise. Chaque département a au moins deux légendes.
+Carte web de 157 créatures du folklore et 60 lieux hantés ou magiques de France métropolitaine, Corse comprise. Chaque département a au moins deux légendes.
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé de l'IGN, qui apparaît quand on zoome.
 
 ## Organisation

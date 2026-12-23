@@ -18,6 +18,8 @@ melusine|Da beseurt deiz eo difennet sellet ouzh Meluzin?|D’ar Sadorn|D’al L
 dahut|Petra he deus laeret Dahud digant he zad?|Alc’hwez Kêr Iz|E varc’h|E gurunenn|E varv|Hag ar mor a zeuas e-barzh.
 yangant|Petra a zev e beg bizied Yann-gant-e-dan?|Goulou-koar|Sigaretennoù|Kerniel|Pesked|Pemp goulou, hag hent ebet ken.
 padirac|Piv en deus lammet dreist islonk Padirac?|Ur vulez|An Diaoul|Ur c’havr|Ur parachuter|Kaout fiziañs er vulez.
+roccapina|Petra a c’houlennas aotrou Roccapina, dre garantez?|Mervel pe dont da vezañ maen|Ur vag vrasoc’h|Ur voue wir|Ur gwel war ar mor|Ar gwel war ar mor en deus bet ivez.
+sposata|Petra he doa ankounac’haet plac’h nevez ar Sposata e ti he mamm?|Ur rakell|He gouel|He gwaz|Ar wastell|Kas a reas unan d’he c’herc’hat. Ur vallozh a zeuas en-dro.
 =|10|Dek biz, aon ebet|Pe hoc’h eus lennet pep tra, pe oc’h unan anezho. Diskouezit ho treid.
 =|8|Tremen a reot ar goañv|Ur rener bleizi a rofe bara deoc’h. Ar bazilik a c’hortoz ac’hanoc’h er c’horn-tro.
 =|5|Hanter gêriadennad, hanter bred|Gouzout a rit eo ret tec’hout. Met n’ouzit ket atav war-zu pelec’h.

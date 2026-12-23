@@ -3221,9 +3221,9 @@
     "region": "Corse",
     "precision": "site",
     "attestation": "",
-    "texte": "Il habite une maison de pierre au milieu des Agriates, une seule dalle pour toit. La nuit, il descend, et il manque des brebis. Parfois aussi un berger. Les hommes finissent par lui tendre un piège et le tiennent enfin. Alors l'ogre propose un marché : sa vie contre un secret, celui du fromage qu'on tire du petit-lait. Les bergers écoutent. Ils apprennent chaque geste. Ils le remercient. Et quand ils sont bien sûrs d'avoir tout retenu, ils le tuent. C'est le brocciu. Vous en avez peut-être mangé.",
+    "texte": "Il habite une maison de pierre au milieu des Agriates, une seule dalle pour toit. La nuit, il descend manger les brebis. Parfois aussi un berger. Les hommes finissent par lui tendre un piège et le tiennent enfin. Alors l'ogre propose un marché : sa vie contre un secret, celui du fromage qu'on tire du petit-lait. Les bergers écoutent. Ils apprennent chaque geste. Ils le remercient. Et quand ils sont bien sûrs d'avoir tout retenu, ils le tuent. C'est le brocciu. Vous en avez peut-être mangé.",
     "survie": "Lui promettre la vie sauve. Il y a déjà cru une fois.",
-    "verite": "La « maison de l'Ogre » est un dolmen de Haute-Corse, classé dès 1889. Le piège et la tromperie des bergers appartiennent au conte. Le berger disparu est notre ajout.",
+    "verite": "La « maison de l'Ogre » est un dolmen de Haute-Corse, classé dès 1889. Le piège et la tromperie des bergers appartiennent au conte. Le berger dévoré est notre ajout.",
     "sources": "https://androuet.com/fromage.php?id=5 ; https://museedupatrimoine.fr/",
     "oeuvre": "L’Ogre et le Petit Poucet",
     "artiste": "Gustave Doré",
@@ -7126,6 +7126,78 @@
     "coordinates": [
      8.653,
      42.248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "roccapina",
+    "nom": "Le Lion de Roccapina",
+    "autres_noms": "Le Rocher du Lion",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Baie de Roccapina",
+    "commune": "Sartène",
+    "code_insee": "2A272",
+    "departement": "Corse-du-Sud",
+    "code_dep": "2A",
+    "region": "Corse",
+    "precision": "site",
+    "attestation": "Tradition corse",
+    "texte": "On l'appelait le Lion, parce qu'il ne reculait pas. Quand les Barbaresques arrivaient dans la baie, c'est lui qui descendait. Et puis un jour de chasse, il a croisé une femme. Elle était promise à un autre. Il est monté tout en haut du promontoire, et il a demandé à mourir, ou à devenir pierre. Quelque chose l'a écouté. Il s'est couché face au large, et sa crinière a durci. Les soirs de pleine lune, les bergers l'entendent encore rugir.",
+    "survie": "Ne rien souhaiter à voix haute sur le promontoire.",
+    "verite": "C'est un rocher de granite creusé par le vent et les embruns, à côté d'une tour génoise. Selon les conteurs, la femme était déjà promise, ou d'un clan ennemi. Le site est classé.",
+    "sources": "https://www.visit-corsica.com/fr/Mon-sejour/Patrimoine-naturel/Tout-le-patrimoine-naturel/LE-LION-DE-ROCCAPINA ; https://www.pozzodiborgo.com/journal/legendes-corses",
+    "oeuvre": "Lion de Roccapina, photographie",
+    "artiste": "photo Cqui",
+    "annee": "2021",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lion_de_Roccapina.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.9305,
+     41.4976
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sposata",
+    "nom": "La Sposata",
+    "autres_noms": "A Spusata, l'Épousée",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Montagne de la Sposata",
+    "commune": "Murzo",
+    "code_insee": "2A174",
+    "departement": "Corse-du-Sud",
+    "code_dep": "2A",
+    "region": "Corse",
+    "precision": "site",
+    "attestation": "Tradition corse",
+    "texte": "Maria était bergère, et si belle qu'un seigneur de la Cinarca l'a demandée en mariage. Le jour des noces, elle a tout pris chez sa mère. Tout. Elle est partie à cheval sans rien lui laisser. En chemin, elle s'est arrêtée : elle avait oublié un racloir. Son mari a dit qu'elle n'en aurait pas besoin. Elle a envoyé un serviteur le chercher. Alors la vieille a maudit sa fille au cœur de pierre. Le tonnerre a claqué. Quand le seigneur s'est retourné, il n'y avait plus qu'un rocher sur un rocher.",
+    "survie": "Laisser au moins le racloir à sa mère.",
+    "verite": "La Sposata, « l'épousée », est la montagne qui domine Murzo et le hameau de Muna. Sa crête rappelle une cavalière. On la voit bien depuis le col de Saint-Antoine.",
+    "sources": "https://www.ouestcorsica.com/patrimoine-culturel/murzo-murzu/ ; http://corse.evous.fr/Legende-de-la-Sposata.html",
+    "oeuvre": "Punta di a Spusata et Monte a u Capu, photographie",
+    "artiste": "photo Pierre Bona",
+    "annee": "2006",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Murzo_Muna_-_Punta_di_a_Spusata_et_Monte_a_u_Capu.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.8513,
+     42.1526
     ]
    }
   },
