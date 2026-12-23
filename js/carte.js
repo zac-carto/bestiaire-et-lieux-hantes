@@ -1,14 +1,14 @@
-/* Bestiaire de France. Données : js/donnees.js (CREATURES, ICONES, FONDS). */
+/* Bestiaire de France. Données : js/donnees.js (CREATURES, ICONES, FONDS, VIGNETTES). */
 const FAMILLES = {
-  dragon:  { nom: 'Dragons et serpents',           couleur: '#c23a2b', icone: 'spiked-dragon-head' },
-  bete:    { nom: 'Loups et bêtes étranges',       couleur: '#7b4a21', icone: 'direwolf' },
-  cheval:  { nom: 'Chevaux enchantés',             couleur: '#25629f', icone: 'horse-head' },
-  lutin:   { nom: 'Lutins et petit peuple',        couleur: '#3c7b3f', icone: 'pointy-hat' },
-  fee:     { nom: 'Fées et dames des eaux',        couleur: '#b9437a', icone: 'mermaid' },
-  geant:   { nom: 'Géants et ogres',               couleur: '#b96a0c', icone: 'giant' },
-  spectre: { nom: 'Revenants et croque-mitaines',  couleur: '#34364f', icone: 'grim-reaper' },
+  dragon:  { nom: 'Dragons et serpents',           couleur: '#c8402c', icone: 'spiked-dragon-head' },
+  bete:    { nom: 'Loups et bêtes étranges',       couleur: '#a06a3a', icone: 'direwolf' },
+  cheval:  { nom: 'Chevaux enchantés',             couleur: '#4a86c0', icone: 'horse-head' },
+  lutin:   { nom: 'Lutins et petit peuple',        couleur: '#5b9450', icone: 'pointy-hat' },
+  fee:     { nom: 'Fées et dames des eaux',        couleur: '#c0588c', icone: 'mermaid' },
+  geant:   { nom: 'Géants et ogres',               couleur: '#d08a26', icone: 'giant' },
+  spectre: { nom: 'Revenants et croque-mitaines',  couleur: '#8d93a8', icone: 'grim-reaper' },
 };
-const ENCRE = '#1f2438', PAPIER = '#fbfaf4', PAILLE = '#f4e2a0', MER = '#a9cddc', EAU = '#2b6a94';
+const OS = '#e4ddcc', NUIT = '#07090c', TERRE = '#202725', MER = '#0a1219', EAU = '#6ea9c9', RIVE = '#2a5468';
 const VUE_FRANCE = [[-5.4, 41.3], [9.7, 51.2]];
 const Z_IGN = 8; // au-delà, le fond dessiné laisse place aux tuiles de l'IGN
 
@@ -25,18 +25,24 @@ let carte, touteLaFrance, pretes = false;
 let selection = null, visibles = creatures;
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mobile = () => matchMedia('(max-width: 820px)').matches;
+const MARGES = mobile() ? 24 : { top: 44, right: 66, bottom: 44, left: 84 }; // place pour les noms de Bretagne et de Corse
 
 /* ---------- Pictogrammes ---------- */
-function medaillon(icone, couleur, tirets = false, choisi = false) {
-  const corps = ICONES[icone].replaceAll('currentColor', '#fff');
-  const bord = tirets ? 'stroke-dasharray="5.2 3.4"' : '';
+function medaillon(icone, couleur) { // pictogramme d'une famille
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
-    <circle cx="32" cy="32" r="31" fill="${choisi ? '#f2b705' : PAPIER}"/>
-    <circle cx="32" cy="32" r="28.5" fill="none" stroke="${ENCRE}" stroke-width="3" ${bord}/>
-    <circle cx="32" cy="32" r="25" fill="${couleur}"/>
-    <svg x="14" y="14" width="36" height="36" viewBox="0 0 512 512">${corps}</svg></svg>`;
+    <circle cx="32" cy="32" r="29" fill="${NUIT}" stroke="${couleur}" stroke-width="4"/>
+    <svg x="14" y="14" width="36" height="36" viewBox="0 0 512 512">${ICONES[icone].replaceAll('currentColor', couleur)}</svg></svg>`;
 }
-const medaillonDe = (c, choisi) => medaillon(c.icone, FAMILLES[c.famille].couleur, c.precision === 'indicatif', choisi);
+function jeton(c, choisi) { // médaillon de la carte : le visage du monstre, cerclé de la couleur de sa famille
+  const coul = FAMILLES[c.famille].couleur, r = 46;
+  const image = VIGNETTES[c.id]
+    ? `<clipPath id="k"><circle cx="64" cy="64" r="${r}"/></clipPath><image href="${VIGNETTES[c.id]}" x="${64 - r}" y="${64 - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#k)" preserveAspectRatio="xMidYMid slice"/>`
+    : `<svg x="34" y="34" width="60" height="60" viewBox="0 0 512 512">${ICONES[c.icone].replaceAll('currentColor', coul)}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+    <circle cx="64" cy="64" r="60" fill="${choisi ? '#e2602c' : NUIT}"/>${image}
+    <circle cx="64" cy="64" r="51" fill="none" stroke="${NUIT}" stroke-width="10"/>
+    <circle cx="64" cy="64" r="52" fill="none" stroke="${choisi ? '#ffd9b8' : coul}" stroke-width="7" ${c.precision === 'indicatif' ? 'stroke-dasharray="11.5 6.65"' : ''}/></svg>`;
+}
 
 function chargerImage(svg, taille) {
   return new Promise((ok, ko) => {
@@ -50,10 +56,10 @@ function chargerImage(svg, taille) {
     im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   });
 }
-function motifMer() { // hachures ondulées, comme une mer gravée sur bois
+function motifMer() { // houle à peine visible
   const cv = document.createElement('canvas'); cv.width = 96; cv.height = 48;
   const g = cv.getContext('2d'); g.fillStyle = MER; g.fillRect(0, 0, 96, 48);
-  g.strokeStyle = '#8dbacd'; g.lineWidth = 1.6;
+  g.strokeStyle = '#0f1c26'; g.lineWidth = 1.6;
   for (const [y, d] of [[12, 0], [36, 48]]) {
     g.beginPath();
     for (let x = -4; x <= 100; x += 2) g.lineTo(x, y + 3 * Math.sin((x + d) / 96 * Math.PI * 4));
@@ -82,42 +88,42 @@ const style = {
   },
   layers: [
     { id: 'mer', type: 'background', paint: { 'background-color': MER } },
-    // Lignes d'eau autour des côtes, de la plus large à la plus étroite
-    ...[[26, '#9cc5d6'], [20, MER], [14, '#8dbacd'], [9, MER], [5, '#74a9c0']].flatMap(([l, c], i) =>
+    // Lueur froide le long des côtes
+    ...[[34, '#0b151d'], [24, '#0d1b25'], [15, '#10242f'], [8, '#17333f'], [4, '#234b59']].flatMap(([l, c], i) =>
       ['voisins', 'france'].map(s => ({ id: `cote-${s}-${i}`, type: 'line', source: s, maxzoom: Z_IGN,
         layout: { 'line-join': 'round' }, paint: { 'line-color': c, 'line-width': l } }))),
-    { id: 'voisins', type: 'fill', source: 'voisins', maxzoom: Z_IGN, paint: { 'fill-color': '#ebe8db', 'fill-antialias': false } },
-    { id: 'voisins-trait', type: 'line', source: 'voisins', maxzoom: Z_IGN, paint: { 'line-color': '#9a9a94', 'line-width': 0.7 } },
-    { id: 'france', type: 'fill', source: 'france', maxzoom: Z_IGN, paint: { 'fill-color': PAILLE } },
-    ign('bois', 'ocs_vegetation_surf', { type: 'fill', filter: parmi('symbo', 'ZONE_BOISEE', 'ZONE_FORET_FERMEE_FEUIL', 'ZONE_FORET_FERMEE_CONI', 'ZONE_FORET_FERMEE_MIXTE', 'ZONE_FORET_OUVERTE', 'ZONE_PEUPLERAIE'), paint: { 'fill-color': '#b9cb86' } }),
-    ign('marais', 'ocs_vegetation_surf', { type: 'fill', filter: parmi('symbo', 'ZONE_MARAIS', 'ZONE_MARAIS_SALANT'), paint: { 'fill-color': '#cfdcb4' } }),
-    ign('bati', 'bati_zone_surf', { type: 'fill', maxzoom: 15, paint: { 'fill-color': '#e3b98d' } }),
-    ign('batiments', 'bati_surf', { type: 'fill', minzoom: 14, paint: { 'fill-color': '#d39b70' } }),
-    ign('eau', 'hydro_surf', { type: 'fill', filter: parmi('symbo', 'SURFACE_D_EAU', 'BASSIN', 'ZONE_MARINE'), paint: { 'fill-color': MER } }),
-    ign('rivieres', 'hydro_reseau', { type: 'line', filter: parmi('symbo', 'COURS_D_EAU', 'COURS_D_EAU_MOY', 'COURS_D_EAU_LAR', 'CANAL'), paint: { 'line-color': '#5f9dbb', 'line-width': ['match', ['get', 'symbo'], 'COURS_D_EAU_LAR', 2, 'COURS_D_EAU_MOY', 1.3, 0.8] } }),
-    ign('routes', 'routier_route', { type: 'line', minzoom: 9.5, filter: ['any', ['in', 'PRINCIPALE', ['get', 'symbo']], ['in', 'REGIONALE', ['get', 'symbo']], ['in', 'AUTOROU', ['get', 'symbo']]], paint: { 'line-color': '#a8805a', 'line-width': ['interpolate', ['linear'], ['zoom'], 9.5, 0.5, 14, 2.4] } }),
-    ign('rues', 'routier_route', { type: 'line', minzoom: 12.5, filter: ['any', ['in', 'LOCALE', ['get', 'symbo']], ['in', 'NON_CLASSEE', ['get', 'symbo']]], paint: { 'line-color': '#c3a27e', 'line-width': ['interpolate', ['linear'], ['zoom'], 12.5, 0.4, 16, 2] } }),
-    { id: 'departements', type: 'line', source: 'departements', maxzoom: Z_IGN, paint: { 'line-color': '#c9ab58', 'line-width': 0.8 } },
+    { id: 'voisins', type: 'fill', source: 'voisins', maxzoom: Z_IGN, paint: { 'fill-color': '#0e1113', 'fill-antialias': false } },
+    { id: 'voisins-trait', type: 'line', source: 'voisins', maxzoom: Z_IGN, paint: { 'line-color': '#23292b', 'line-width': 0.7 } },
+    { id: 'france', type: 'fill', source: 'france', maxzoom: Z_IGN, paint: { 'fill-color': TERRE } },
+    ign('bois', 'ocs_vegetation_surf', { type: 'fill', filter: parmi('symbo', 'ZONE_BOISEE', 'ZONE_FORET_FERMEE_FEUIL', 'ZONE_FORET_FERMEE_CONI', 'ZONE_FORET_FERMEE_MIXTE', 'ZONE_FORET_OUVERTE', 'ZONE_PEUPLERAIE'), paint: { 'fill-color': '#17211c' } }),
+    ign('marais', 'ocs_vegetation_surf', { type: 'fill', filter: parmi('symbo', 'ZONE_MARAIS', 'ZONE_MARAIS_SALANT'), paint: { 'fill-color': '#152420' } }),
+    ign('bati', 'bati_zone_surf', { type: 'fill', maxzoom: 15, paint: { 'fill-color': '#332a22' } }),
+    ign('batiments', 'bati_surf', { type: 'fill', minzoom: 14, paint: { 'fill-color': '#4a3a2c' } }),
+    ign('eau', 'hydro_surf', { type: 'fill', filter: parmi('symbo', 'SURFACE_D_EAU', 'BASSIN', 'ZONE_MARINE'), paint: { 'fill-color': MER, 'fill-outline-color': '#3b6a80' } }),
+    ign('rivieres', 'hydro_reseau', { type: 'line', filter: parmi('symbo', 'COURS_D_EAU', 'COURS_D_EAU_MOY', 'COURS_D_EAU_LAR', 'CANAL'), paint: { 'line-color': RIVE, 'line-width': ['match', ['get', 'symbo'], 'COURS_D_EAU_LAR', 2, 'COURS_D_EAU_MOY', 1.3, 0.8] } }),
+    ign('routes', 'routier_route', { type: 'line', minzoom: 9.5, filter: ['any', ['in', 'PRINCIPALE', ['get', 'symbo']], ['in', 'REGIONALE', ['get', 'symbo']], ['in', 'AUTOROU', ['get', 'symbo']]], paint: { 'line-color': '#4d4335', 'line-width': ['interpolate', ['linear'], ['zoom'], 9.5, 0.5, 14, 2.4] } }),
+    ign('rues', 'routier_route', { type: 'line', minzoom: 12.5, filter: ['any', ['in', 'LOCALE', ['get', 'symbo']], ['in', 'NON_CLASSEE', ['get', 'symbo']]], paint: { 'line-color': '#38322a', 'line-width': ['interpolate', ['linear'], ['zoom'], 12.5, 0.4, 16, 2] } }),
+    { id: 'departements', type: 'line', source: 'departements', maxzoom: Z_IGN, paint: { 'line-color': '#303836', 'line-width': 0.8 } },
     { id: 'fleuves', type: 'line', source: 'fleuves', maxzoom: Z_IGN, filter: ['<=', ['get', 'rang'], 10], layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: { 'line-color': '#5f9dbb', 'line-width': ['match', ['get', 'rang'], 4, 2, 5, 2, 6, 1.8, 1.1] } },
-    { id: 'frontieres', type: 'line', source: 'frontieres', maxzoom: Z_IGN, paint: { 'line-color': '#9a9a94', 'line-width': 1 } },
-    { id: 'france-trait', type: 'line', source: 'france', maxzoom: Z_IGN, layout: { 'line-join': 'round' }, paint: { 'line-color': ENCRE, 'line-width': 1.6 } },
+      paint: { 'line-color': RIVE, 'line-width': ['match', ['get', 'rang'], 4, 2, 5, 2, 6, 1.8, 1.1] } },
+    { id: 'frontieres', type: 'line', source: 'frontieres', maxzoom: Z_IGN, paint: { 'line-color': '#2b3335', 'line-width': 1 } },
+    { id: 'france-trait', type: 'line', source: 'france', maxzoom: Z_IGN, layout: { 'line-join': 'round' }, paint: { 'line-color': '#7d9296', 'line-width': 1.1 } },
 
     { id: 'nom-mers', type: 'symbol', source: 'mers', maxzoom: Z_IGN, layout: { 'text-field': ['get', 'nom'], 'text-font': ['Eau Italic'], 'text-size': 20, 'text-letter-spacing': 0.08, 'text-max-width': 7 }, paint: { 'text-color': EAU, 'text-halo-color': MER, 'text-halo-width': 2 } },
     { id: 'nom-fleuves', type: 'symbol', source: 'fleuves-noms', maxzoom: Z_IGN,
       layout: { 'symbol-placement': 'line', 'text-field': ['get', 'nom'], 'text-font': ['Eau Italic'], 'text-size': 13.5, 'symbol-spacing': 200, 'text-max-angle': 65, 'text-offset': [0, -0.7], 'text-letter-spacing': 0.04, 'text-padding': 2 },
-      paint: { 'text-color': EAU, 'text-halo-color': PAILLE, 'text-halo-width': 1.4 } },
-    ign('nom-eau', 'toponyme_hydro_lin', { type: 'symbol', layout: { 'symbol-placement': 'line', 'text-field': ['get', 'texte'], 'text-font': ['Eau Italic'], 'text-size': 14, 'symbol-spacing': 420, 'text-max-angle': 40 }, paint: { 'text-color': EAU, 'text-halo-color': PAILLE, 'text-halo-width': 1.4 } }),
+      paint: { 'text-color': EAU, 'text-halo-color': TERRE, 'text-halo-width': 1.4 } },
+    ign('nom-eau', 'toponyme_hydro_lin', { type: 'symbol', layout: { 'symbol-placement': 'line', 'text-field': ['get', 'texte'], 'text-font': ['Eau Italic'], 'text-size': 14, 'symbol-spacing': 420, 'text-max-angle': 40 }, paint: { 'text-color': EAU, 'text-halo-color': TERRE, 'text-halo-width': 1.4 } }),
     ign('nom-lieux', 'toponyme_localite_ponc', { type: 'symbol',
       filter: ['any', ['in', 'COMMUNE', ['get', 'txt_typo']], ['in', 'CHEF_LIEU', ['get', 'txt_typo']], ['in', 'commune', ['get', 'txt_typo']], parmi('txt_typo', 'TYPO_A_1', 'TYPO_A_2', 'TYPO_A_3', 'TYPO_A_4', 'TYPO_A_5')],
-      layout: { 'text-field': ['get', 'texte'], 'text-font': ['Carte Medium'], 'text-size': 13, 'text-padding': 6 }, paint: { 'text-color': '#4a4640', 'text-halo-color': 'rgba(251,250,244,.8)', 'text-halo-width': 1.3 } }),
+      layout: { 'text-field': ['get', 'texte'], 'text-font': ['Carte Medium'], 'text-size': 13, 'text-padding': 6 }, paint: { 'text-color': '#a9aea6', 'text-halo-color': 'rgba(7,9,12,.85)', 'text-halo-width': 1.3 } }),
   ],
 };
 
 /* ---------- Écartement des médaillons ----------
    Deux créatures peuvent partager un lieu (Metz) ou se toucher à petite échelle.
    Les médaillons s'écartent alors, et un filet les relie à leur vrai point. */
-const rayon = z => z < 4.8 ? Math.max(8.5, 14 - (4.8 - z) * 9) : 14 + 5 * Math.min(1, (z - 4.8) / 4.2);
+const rayon = z => z < 4.8 ? Math.max(9, 17 - (4.8 - z) * 12) : 17 + 15 * Math.min(1, (z - 4.8) / 3.8);
 const versPixel = ([lon, lat], ech) => [(lon + 180) / 360 * ech, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * ech];
 const versLngLat = ([x, y], ech) => [x / ech * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y / ech))) * 180 / Math.PI];
 
@@ -176,6 +182,7 @@ $('#hasard').onclick = () => {
   ouvrir(choix[Math.floor(Math.random() * choix.length)].id);
 };
 
+const tete = c => VIGNETTES[c.id] ? `<img src="${VIGNETTES[c.id]}" alt="" width="52" height="52">` : medaillon(c.icone, FAMILLES[c.famille].couleur);
 function filtrer() {
   const q = sansAccent($('#recherche').value.trim());
   visibles = creatures.filter(c => actives.has(c.famille) && q.split(/\s+/).every(m => c.index.includes(m)));
@@ -183,7 +190,7 @@ function filtrer() {
   $('#toutes').hidden = actives.size === 7 && !q;
   $('#compte').textContent = visibles.length ? `${visibles.length} créature${visibles.length > 1 ? 's' : ''}` : 'Aucune créature ne correspond. Essayez une commune ou un département voisin.';
   $('#liste').replaceChildren(...visibles.map(c => {
-    const li = el(`<li><button type="button" class="item">${medaillonDe(c)}<span><b>${txt(c.nom)}</b><small>${txt(c.lieu)}</small></span></button></li>`);
+    const li = el(`<li><button type="button" class="item">${tete(c)}<span><b>${txt(c.nom)}</b><small>${txt(c.lieu)}</small></span></button></li>`);
     li.firstChild.onclick = () => ouvrir(c.id);
     return li;
   }));
@@ -209,25 +216,33 @@ function ouvrir(id, bouger = true) {
   const voisines = creatures.filter(x => x !== c).map(x => [distance(c.lngLat, x.lngLat), x]).sort((a, b) => a[0] - b[0]).slice(0, 3);
   const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? 'Wikipédia, «\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(new URL(u).hostname.replace('www.', ''))}</a>`).join('<br>');
   $('#fiche').innerHTML = `
-    <button type="button" class="lien" id="retour">Retour à la liste</button>
-    <div class="vignette" style="background:${f.couleur}"><svg viewBox="0 0 512 512" aria-hidden="true">${ICONES[c.icone].replaceAll('currentColor', '#fff')}</svg></div>
-    <h2 class="nom">${txt(c.nom)}</h2>
-    ${c.autres_noms ? `<p class="alias">${txt(c.autres_noms)}</p>` : ''}
-    <p class="texte">${txt(c.texte)}</p>
-    <dl>
-      <div><dt>Lieu</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
-      <div><dt>Famille</dt><dd>${f.nom}</dd></div>
-      ${c.attestation ? `<div><dt>Repère</dt><dd>${txt(c.attestation)}</dd></div>` : ''}
-      <div><dt>Position</dt><dd>${PRECISIONS[c.precision]}</dd></div>
-      <div><dt>Source</dt><dd>${liens}</dd></div>
-    </dl>
-    <h2>Les plus proches</h2><ul id="voisines" style="list-style:none;margin:0;padding:0"></ul>`;
-  $('#retour').onclick = fermer;
-  $('#voisines').append(...voisines.map(([d, x]) => {
-    const li = el(`<li><button type="button" class="item">${medaillonDe(x)}<span><b>${txt(x.nom)}</b><small>${d < 1 ? 'au même endroit' : 'à ' + Math.round(d) + ' km à vol d’oiseau'}</small></span></button></li>`);
+    <div class="portrait"><button type="button" id="retour">Retour</button><button type="button" id="agrandir">Plein écran</button></div>
+    <div class="corps">
+      <p class="credit"><a href="${txt(c.lien_oeuvre)}" target="_blank" rel="noopener">${txt(c.oeuvre)}</a>, ${txt(c.artiste)}, ${txt(c.annee)}. ${txt(c.licence)}.${c.equivalent ? `<br><b>Image équivalente\u00a0:</b> ${txt(c.equivalent)}.` : ''}</p>
+      <h2 class="nom">${txt(c.nom)}</h2>
+      ${c.autres_noms ? `<p class="alias">${txt(c.autres_noms)}</p>` : ''}
+      <p class="texte">${txt(c.texte)}</p>
+      ${c.survie ? `<p class="survie"><b>Si vous le croisez</b>${txt(c.survie)}</p>` : ''}
+      ${c.verite ? `<p class="vrai"><b>Ce qu’on en sait.</b> ${txt(c.verite)}</p>` : ''}
+      <dl>
+        <div><dt>Lieu</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
+        <div><dt>Famille</dt><dd>${f.nom}</dd></div>
+        ${c.attestation ? `<div><dt>Repère</dt><dd>${txt(c.attestation)}</dd></div>` : ''}
+        <div><dt>Position</dt><dd>${PRECISIONS[c.precision]}</dd></div>
+        <div><dt>Source</dt><dd>${liens}</dd></div>
+      </dl>
+      <h2>Ce qui rôde à côté</h2><ul class="voisines"></ul>
+    </div>`;
+  const boite = $('.portrait');
+  Portrait.montrer(boite, c.id, c.nom);
+  $('#agrandir').onclick = () => { $('#agrandir').textContent = boite.classList.toggle('plein') ? 'Réduire' : 'Plein écran'; };
+  $('#retour').onclick = () => boite.classList.contains('plein') ? $('#agrandir').click() : fermer();
+  $('.voisines').append(...voisines.map(([d, x]) => {
+    const li = el(`<li><button type="button" class="item">${tete(x)}<span><b>${txt(x.nom)}</b><small>${d < 1 ? 'au même endroit' : 'à ' + Math.round(d) + ' km à vol d’oiseau'}</small></span></button></li>`);
     li.firstChild.onclick = () => ouvrir(x.id);
     return li;
   }));
+  document.body.classList.add('lecture');
   $('#accueil').hidden = true; $('#fiche').hidden = false;
   if (mobile()) scrollTo({ top: 0 }); else $('#panneau').scrollTop = 0;
   $('#fiche').focus({ preventScroll: true });
@@ -238,22 +253,33 @@ function ouvrir(id, bouger = true) {
 function fermer() {
   if (!selection) return;
   selection = null;
+  Portrait.arreter(); document.body.classList.remove('lecture');
   $('#fiche').hidden = true; $('#accueil').hidden = false;
   if (mobile()) scrollTo({ top: defilement }); else $('#panneau').scrollTop = defilement;
   history.replaceState(null, '', location.pathname + location.search);
   dessiner();
 }
-addEventListener('keydown', e => { if (e.key === 'Escape') fermer(); });
+addEventListener('keydown', e => { if (e.key !== 'Escape') return; const p = $('.portrait.plein'); if (p) $('#agrandir').click(); else fermer(); });
 const depuisAdresse = () => { const id = decodeURIComponent(location.hash.slice(1)); if (parId.has(id)) ouvrir(id); };
 addEventListener('hashchange', depuisAdresse);
 filtrer();
+
+/* La nuit s'écarte autour du curseur */
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  const l = $('.lanterne');
+  $('#scene').addEventListener('pointermove', e => {
+    const r = l.getBoundingClientRect();
+    l.style.cssText = `--x:${e.clientX - r.left}px;--y:${e.clientY - r.top}px;--r:46vmax`;
+  });
+  $('#scene').addEventListener('pointerleave', () => { l.style.cssText = ''; });
+}
 
 /* ---------- Carte ---------- */
 async function demarrer() {
   // MapLibre dessine les étiquettes avec les polices de la page : elles doivent être prêtes avant lui.
   await Promise.all(['700 16px "Carte Bold"', '500 16px "Carte Medium"', 'italic 16px "Eau Italic"'].map(f => document.fonts.load(f, 'éàœ')));
 carte = new maplibregl.Map({
-  container: 'carte', style, bounds: VUE_FRANCE, fitBoundsOptions: { padding: 24 },
+  container: 'carte', style, bounds: VUE_FRANCE, fitBoundsOptions: { padding: MARGES },
   minZoom: 4, maxZoom: 16, maxBounds: [[-16, 37], [20, 55.5]], dragRotate: false, pitchWithRotate: false, touchPitch: false,
   attributionControl: { compact: true },
   locale: { 'NavigationControl.ZoomIn': 'Zoomer', 'NavigationControl.ZoomOut': 'Dézoomer', 'AttributionControl.ToggleAttribution': 'Sources du fond' },
@@ -270,27 +296,28 @@ carte.addControl({ // retour à la France entière
   }, onRemove() {},
 }, 'top-right');
 carte.addControl(new maplibregl.ScaleControl({ maxWidth: 130 }), 'bottom-left');
-touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: 24, animate: !calme });
+touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: MARGES, animate: !calme });
 
 /* ---------- Couches des créatures ---------- */
 carte.on('load', async () => {
   carte.addImage('mer', motifMer(), { pixelRatio: 2 });
-  carte.addImage('terre', { width: 8, height: 8, data: new Uint8Array(256).map((_, i) => [0xf4, 0xe2, 0xa0, 255][i % 4]) });
+  carte.addImage('terre', { width: 8, height: 8, data: new Uint8Array(256).map((_, i) => [0x20, 0x27, 0x25, 255][i % 4]) });
   await Promise.all(creatures.flatMap(c => [
-    chargerImage(medaillonDe(c, false), 128).then(i => carte.addImage(c.id, i, { pixelRatio: 2 })),
-    chargerImage(medaillonDe(c, true), 128).then(i => carte.addImage(c.id + '-choisi', i, { pixelRatio: 2 })),
+    chargerImage(jeton(c, false), 128).then(i => carte.addImage(c.id, i, { pixelRatio: 2 })),
+    chargerImage(jeton(c, true), 128).then(i => carte.addImage(c.id + '-choisi', i, { pixelRatio: 2 })),
   ]));
   const vide = { type: 'FeatureCollection', features: [] };
   carte.addSource('filets', { type: 'geojson', data: vide });
   carte.addSource('creatures', { type: 'geojson', data: vide });
-  const taille = ['interpolate', ['linear'], ['zoom'], 4.2, 17 / 64, 4.8, 28 / 64, 9, 38 / 64];
-  carte.addLayer({ id: 'filets', type: 'line', source: 'filets', paint: { 'line-color': ENCRE, 'line-width': 1.3 } });
-  carte.addLayer({ id: 'ancres', type: 'circle', source: 'filets', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 2.6, 'circle-color': ENCRE } });
+  const taille = ['interpolate', ['linear'], ['zoom'], 4.13, 18 / 64, 4.8, 34 / 64, 8.6, 1];
+  carte.addLayer({ id: 'filets', type: 'line', source: 'filets', paint: { 'line-color': '#b9b4a4', 'line-width': 1 } });
+  carte.addLayer({ id: 'ancres', type: 'circle', source: 'filets', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 2.6, 'circle-color': OS } });
+  carte.addLayer({ id: 'lueurs', type: 'circle', source: 'creatures', paint: { 'circle-color': ['case', ['get', 'choisi'], '#e2602c', ['get', 'couleur']], 'circle-blur': 1, 'circle-opacity': ['case', ['get', 'choisi'], 0.75, 0.3], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4.2, 16, 4.8, 30, 8.6, 62] } });
   carte.addLayer({ id: 'noms', type: 'symbol', source: 'creatures', layout: {
-    'text-field': ['get', 'nom'], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 5, 13, 9, 16],
-    'text-variable-anchor': ['left', 'right', 'top', 'bottom', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 1.35, 'text-justify': 'auto', 'text-max-width': 8, 'text-line-height': 1, 'text-padding': 3,
+    'text-field': ['get', 'nom'], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4.8, 13.5, 8.6, 17],
+    'text-variable-anchor': ['left', 'right', 'top', 'bottom', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': ['interpolate', ['linear'], ['zoom'], 4.8, 1.55, 8.6, 2.25], 'text-justify': 'auto', 'text-max-width': 8, 'text-line-height': 1, 'text-padding': 3,
     'symbol-sort-key': ['case', ['get', 'choisi'], 0, 1] },
-    paint: { 'text-color': ENCRE, 'text-halo-color': PAPIER, 'text-halo-width': 1.8 } });
+    paint: { 'text-color': OS, 'text-halo-color': 'rgba(7,9,12,.92)', 'text-halo-width': 1.8 } });
   carte.addLayer({ id: 'creatures', type: 'symbol', source: 'creatures', layout: {
     'icon-image': ['case', ['get', 'choisi'], ['concat', ['get', 'image'], '-choisi'], ['get', 'image']],
     'icon-size': taille, 'icon-allow-overlap': true, 'icon-padding': 0, 'symbol-sort-key': ['case', ['get', 'choisi'], 1, 0] } });

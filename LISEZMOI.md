@@ -14,7 +14,10 @@ Carte web de 70 créatures du folklore de France métropolitaine, Corse comprise
 | `donnees/icones.json` | Pictogrammes |
 | `construire_donnees.py` | Regénère `creatures.geojson` et `js/donnees.js` depuis le CSV |
 | `js/donnees.js` | Fichier généré, à ne pas modifier |
-| `lib/`, `polices/` | MapLibre GL JS 5.24.2, Abril Fatface et Alegreya (OFL) |
+| `portraits/` | Une œuvre par créature (`id.webp`, 832 × 1024) et sa carte de profondeur (`id_profondeur.webp`), qui sert à donner le relief |
+| `donnees/vignettes.json` | Le détail de l'œuvre affiché dans les médaillons |
+| `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
+| `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
 
 ## Ajouter ou corriger une créature
 
@@ -24,6 +27,10 @@ Carte web de 70 créatures du folklore de France métropolitaine, Corse comprise
 exec(open('C:/Users/zakk4/Documents/Creatures_folklore_francais/construire_donnees.py', encoding='utf8').read())
 ```
 3. Recharger la page.
+
+Colonnes de la fiche : `texte` (récit), `survie` (« Si vous le croisez »), `verite` (« Ce qu'on en sait »), `oeuvre`, `artiste`, `annee`, `licence`, `lien_oeuvre`, `equivalent` (à remplir quand l'image montre une créature d'une autre tradition).
+
+Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page montre un simple zoom lent : l'animation complète a besoin du site en ligne.
 
 Familles admises : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `spectre`. L'icône doit exister dans `icones.json`.
 
@@ -42,6 +49,9 @@ Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Page
 ## Sources et licences
 
 - Légendes : textes réécrits d'après Wikipédia et les pages listées dans la colonne `sources`. Ce sont des synthèses : remonter aux collectes d'origine (Sébillot, Le Braz, Luzel, Sand...) avant tout usage savant.
+- Images : œuvres de Wikimedia Commons, domaine public ou licences Creative Commons et Art Libre. Titre, auteur, licence et lien sont dans le CSV et sous chaque image. Elles ont été recadrées, assombries et parfois teintées en parchemin. Les versions tirées d'œuvres CC BY-SA ou Art Libre restent sous la même licence.
+- 35 images sur 70 montrent une créature équivalente (hydre grecque, Krampus autrichien, trolls de Kittelsen...), signalée dans la fiche.
+- Récits : mise en scène assumée ; la partie « Ce qu'on en sait » donne ce que disent les sources.
 - Positions : service de géocodage de la Géoplateforme IGN.
 - Fonds : IGN Plan IGN, Natural Earth (domaine public), france-geojson de Grégoire David.
 - Pictogrammes : game-icons.net, CC BY 3.0 (mention à conserver).

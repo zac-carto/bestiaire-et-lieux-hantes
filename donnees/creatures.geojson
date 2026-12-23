@@ -17,8 +17,16 @@
     "region": "Provence-Alpes-Côte d'Azur",
     "precision": "commune",
     "attestation": "XIIIe siècle (Légende dorée)",
-    "texte": "Six pattes d'ours, une carapace hérissée d'épines, une tête de lion : elle guettait les voyageurs du Rhône depuis le rocher du château. Sainte Marthe la dompta, et la ville la promène encore pendant ses fêtes, inscrites au patrimoine immatériel de l'UNESCO.",
-    "sources": "https://fr.wikipedia.org/wiki/Tarasque"
+    "texte": "Elle attend dans le Rhône, plus épaisse qu'un bœuf, plus longue qu'un cheval. Six pattes d'ours, une carapace hérissée de pointes, et au bout du cou une tête de lion où l'on devine le visage d'un vieil homme. Elle renverse les barques et noie tout l'équipage. Son haleine pue la charogne. Sainte Marthe l'approcha seule, la croix levée, et la bête se laissa nouer une ceinture au cou, douce comme un chien. La foule vit alors le monstre sans défense. Elle le mit en pièces, à coups de pierres et de lances, sans qu'il se débatte.",
+    "survie": "Une croix et de l'eau bénite. Personne d'autre que Marthe n'a essayé.",
+    "verite": "Décrite par Jacques de Voragine dans la Légende dorée, au XIIIe siècle. On l'accusait aussi de briser les digues et de noyer la Camargue sous les crues.",
+    "sources": "https://fr.wikipedia.org/wiki/Tarasque",
+    "oeuvre": "Sainte Marthe domptant la Tarasque, Heures dites de Henri VIII",
+    "artiste": "Jean Poyer",
+    "annee": "vers 1500",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Taming_the_Tarasque%2C_from_Hours_of_Henry_VIII.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -44,8 +52,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "VIIIe siècle (Paul Diacre)",
-    "texte": "Des serpents empoisonnaient l'air de l'amphithéâtre romain. Saint Clément, premier évêque de Metz, passa son étole au cou du plus grand et le mena jusqu'à la Seille. Au fil des siècles, ce serpent est devenu un dragon.",
-    "sources": "https://fr.wikipedia.org/wiki/Graoully"
+    "texte": "L'arène de Metz était vide depuis longtemps, et pourtant personne n'osait plus en approcher. Des centaines de serpents y grouillaient sur les gradins, et leur souffle empoisonnait l'air jusqu'aux portes de la ville. Avec les siècles, le plus grand d'entre eux est devenu un dragon buveur de sang, envoyé par Dieu pour punir les Messins de leurs débauches. Saint Clément lui passa son étole autour du cou et le traîna jusqu'à la Seille. Dans les premiers récits, il le chasse. Dans les suivants, il le noie.",
+    "survie": "Une étole de prêtre nouée autour du cou.",
+    "verite": "La trame remonte à Paul Diacre, au VIIIe siècle. Son nom viendrait de l'allemand graulich : horrible, terrifiant.",
+    "sources": "https://fr.wikipedia.org/wiki/Graoully",
+    "oeuvre": "Le Graoulli de Metz",
+    "artiste": "Horace Castelli, gravé par Ströhäcker",
+    "annee": "1872",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Graoully.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -71,8 +87,16 @@
     "region": "Normandie",
     "precision": "commune",
     "attestation": "1394 (premier texte)",
-    "texte": "Un énorme serpent dévorait bêtes et gens dans les marais de la Seine. Seul un condamné à mort accepta d'aider saint Romain. En souvenir, le chapitre de la cathédrale pouvait gracier un prisonnier chaque année.",
-    "sources": "https://fr.wikipedia.org/wiki/Romain_de_Rouen"
+    "texte": "Sur la rive gauche de la Seine, le sol n'est que vase et brouillard. Un serpent énorme y dévore les bêtes, puis les gens. Quand l'évêque Romain demande de l'aide pour l'affronter, toute la ville baisse les yeux. Un seul homme accepte : un condamné à mort, qui n'a plus rien à perdre. La bête se couche devant la croix, et c'est le condamné qui la ramène, tenue en laisse comme un chien, à travers les rues. On la brûle vive.",
+    "survie": "Se faire accompagner par quelqu'un qui n'a plus peur de mourir.",
+    "verite": "Chaque année, jusqu'en 1790, le clergé de Rouen a pu gracier un condamné à mort au nom de cette légende. Le premier texte qui cite le dragon date de 1394.",
+    "sources": "https://fr.wikipedia.org/wiki/Romain_de_Rouen",
+    "oeuvre": "Saint Romain et la gargouille, statue de bois à Rouen",
+    "artiste": "photo Giogo",
+    "annee": "2011",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saint_Romain_et_la_gargouille.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -98,8 +122,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "1677 (effigie en bois)",
-    "texte": "Tapie au fond du Clain, elle remontait par les caves de l'abbaye Sainte-Croix pour dévorer les religieuses. Sainte Radegonde la fit disparaître d'une prière et d'un peu d'eau bénite. Son effigie de bois est conservée au musée Sainte-Croix.",
-    "sources": "https://fr.wikipedia.org/wiki/Grand'Goule"
+    "texte": "Quand le Clain déborde, l'eau monte dans les caves de l'abbaye Sainte-Croix. Elle n'y monte pas seule. Des religieuses descendent chercher du vin ou du bois et ne remontent pas. On ne retrouve rien, pas même un voile. La « grande gueule » les attendait dans le noir. Une autre version raconte qu'un condamné l'affronta, le visage protégé par un masque de verre. Le verre se brisa. L'haleine du monstre le tua sur-le-champ, à côté du cadavre qu'il venait de faire.",
+    "survie": "La prière de sainte Radegonde, ou un masque de verre qui tienne bon.",
+    "verite": "Une effigie de bois sculptée en 1677 est conservée au musée Sainte-Croix de Poitiers. Les enfants lui jetaient des gâteaux en l'appelant « bonne sainte Vermine ».",
+    "sources": "https://fr.wikipedia.org/wiki/Grand'Goule",
+    "oeuvre": "La Grand’Goule de Poitiers, sculpture de Gargot (1677)",
+    "artiste": "photo publiée par Henri Clouzot",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Clouzot%281900%29-p165-Grand%27Goule-BnF-Gallica.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -125,8 +157,16 @@
     "region": "Occitanie",
     "precision": "commune",
     "attestation": "XIIIe siècle (Gervais de Tilbury)",
-    "texte": "Il faisait flotter des coupes d'or et des anneaux sur le Rhône, puis entraînait au fond ceux qui se penchaient. Une lavandière enlevée ainsi serait revenue le raconter. La Tarasque habite juste en face, sur l'autre rive.",
-    "sources": "https://fr.wikipedia.org/wiki/Drac_(d%C3%A9mon)"
+    "texte": "Une femme lave son linge au bord du Rhône. Une coupe passe au fil de l'eau, si belle qu'elle tend la main. Une poigne la tire au fond. Pendant sept ans, elle allaite le petit du Drac et voit revenir, soir après soir, ce que le père a chassé : des hommes, des femmes, qu'il attire sous un visage humain. Puis il la relâche. Sa famille la reconnaît à peine. Un jour, sur la place du marché, elle aperçoit le Drac parmi la foule et le salue. Il lui demande avec quel œil elle le voit. Et il le lui prend.",
+    "survie": "Ne jamais ramasser ce qui flotte. Ne jamais saluer celui que les autres ne voient pas.",
+    "verite": "Récit de Gervais de Tilbury, au début du XIIIe siècle, repris par Frédéric Mistral dans son Poème du Rhône.",
+    "sources": "https://fr.wikipedia.org/wiki/Drac_(d%C3%A9mon)",
+    "oeuvre": "Le Nøkk, esprit des eaux",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1904",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_The_Water_Sprite_-_NG.M.00863_%28113357%29_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "equivalent": "Nøkk, esprit des eaux de Norvège"
    },
    "geometry": {
     "type": "Point",
@@ -152,8 +192,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "XVIe siècle (premier témoignage)",
-    "texte": "Vaincu par l'évêque Loup, le dragon fut mis au sel pour être conservé. Aux Rogations, on promenait trois jours son effigie de bronze ; le dernier jour, on lui rabattait la tête et la queue en signe de défaite.",
-    "sources": "https://fr.wikipedia.org/wiki/Loup_de_Troyes"
+    "texte": "Tuer le dragon n'a pas suffi aux Troyens. Ils ont voulu le garder. Alors ils l'ont vidé et couvert de sel, comme un porc, pour que la chair ne pourrisse pas. On l'appela la Chair-Salée. Chaque année, on promenait trois jours durant son effigie de bronze au bout d'un mât, au-dessus des têtes. Le troisième soir, on lui rabattait la gueule et la queue. Puis on la rangeait dans l'ombre, jusqu'au printemps suivant.",
+    "survie": "Le sel. Beaucoup de sel.",
+    "verite": "La procession est attestée au XVIe siècle. L'Église y mit fin au XVIIIe, la jugeant trop païenne.",
+    "sources": "https://fr.wikipedia.org/wiki/Loup_de_Troyes",
+    "oeuvre": "Dragon ailé, The History of Four-footed Beasts and Serpents",
+    "artiste": "Edward Topsell",
+    "annee": "1658",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:WingedDragon-bw.png",
+    "equivalent": "dragon des bestiaires anciens"
    },
    "geometry": {
     "type": "Point",
@@ -179,8 +227,16 @@
     "region": "Provence-Alpes-Côte d'Azur",
     "precision": "commune",
     "attestation": "",
-    "texte": "Cette bête ailée vivait dans le gouffre d'où jaillit la Sorgue et y élevait seule ses petites salamandres noires et or. Chassée par saint Véran, elle s'envola mourir dans les Alpes, là où se trouve le village de Saint-Véran.",
-    "sources": "https://fr.wikipedia.org/wiki/Coulobre"
+    "texte": "Personne n'a jamais vu clairement le fond du gouffre de Vaucluse. C'est là qu'elle vivait, noire, ailée, luisante. Elle s'unissait à des dragons qui l'abandonnaient tous, et elle élevait seule ses petits, des salamandres noires tachées d'or. Saint Véran la chassa. Elle vola, blessée, jusqu'aux Alpes, et s'abattit dans la neige. On raconte aussi que Pétrarque en tua une d'un coup d'épée pour protéger Laure. La bête mourut. Laure aussi, peu après, emportée par la peste.",
+    "survie": "Un saint, ou une épée. Mais quelqu'un d'autre paiera.",
+    "verite": "Près de la source, un trou de la falaise s'appelle encore le Traou dou Couloubre. Le village de Saint-Véran marquerait l'endroit de sa chute.",
+    "sources": "https://fr.wikipedia.org/wiki/Coulobre",
+    "oeuvre": "Dragon, Serpentum et draconum historiae",
+    "artiste": "Ulisse Aldrovandi",
+    "annee": "1640",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ulyssis_Aldrovandi_BHL41765473.jpg",
+    "equivalent": "dragon des bestiaires anciens"
    },
    "geometry": {
     "type": "Point",
@@ -206,8 +262,16 @@
     "region": "Occitanie",
     "precision": "commune",
     "attestation": "2 février 1290 (selon la légende)",
-    "texte": "En une nuit, six nourrissons disparurent. Le monstre sortait de l'Agly et passait par une brèche des remparts. On suspendit des cochons aux murailles pour l'attirer et l'abattre ; Rivesaltes en fait une fête chaque été.",
-    "sources": "https://www.grandsudinsolite.fr/155--.html"
+    "texte": "Nuit du 2 février 1290. Dans Rivesaltes endormie, une mère se lève et trouve le berceau vide. Puis une autre. Six nourrissons en une seule nuit. Dans la terre molle, sous la brèche du rempart, des traces de griffes descendent vers l'Agly. Une autre nuit, le veilleur voit la chose dans l'eau : une mâchoire, des écailles, deux yeux qui le fixent. On pend des porcs aux murailles pour l'appâter. Il faudra plusieurs nuits d'attente, et le grincement des cordes, avant qu'elle revienne.",
+    "survie": "Fermer les brèches. Ne laisser aucun enfant près d'un mur.",
+    "verite": "Rivesaltes conserve un os immense, présenté comme une côte du Babau. Ce serait plutôt celle d'une baleine.",
+    "sources": "https://www.grandsudinsolite.fr/155--.html",
+    "oeuvre": "Le Babau de Rivesaltes, en procession",
+    "artiste": "photo Layla de Chabot",
+    "annee": "2010",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Babau.JPG",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -233,8 +297,16 @@
     "region": "Pays de la Loire",
     "precision": "commune",
     "attestation": "Moyen Âge",
-    "texte": "Grosse comme un bœuf et couverte de dards venimeux, elle aurait survécu au Déluge dans une grotte, sans être admise sur l'Arche. Un jeune homme dont elle avait tué la fiancée la vainquit en lui tranchant la queue, son seul point faible.",
-    "sources": "https://fr.wikipedia.org/wiki/Velue"
+    "texte": "Dieu ne l'avait pas voulue sur l'Arche. Elle a survécu quand même, tapie dans une grotte pendant que le monde se noyait. Depuis, elle hait ce qui respire. Son souffle flétrit les blés sur pied. Sous sa toison verte, des dards empoisonnés se dressent et partent comme des flèches. Quand on la traque, elle plonge dans l'Huisne et la rivière déborde sur les villages. Un soir, elle emporte une jeune fiancée. Le garçon la suit jusqu'à son trou, l'épée à la main, et frappe au seul endroit qui saigne.",
+    "survie": "Lui trancher la queue. Partout ailleurs, la lame ne sert à rien.",
+    "verite": "Légende de La Ferté-Bernard. Son corps aurait été embaumé et sa mort fêtée.",
+    "sources": "https://fr.wikipedia.org/wiki/Velue",
+    "oeuvre": "La Velue",
+    "artiste": "PixelML",
+    "annee": "2020",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_Velue.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -260,8 +332,16 @@
     "region": "Bourgogne-Franche-Comté",
     "precision": "commune",
     "attestation": "1328 (selon la légende)",
-    "texte": "Le monstre serait apparu un hiver au lieu-dit Les Breux. Depuis 1888, le bourg le célèbre tous les vingt ans. La prochaine fête est attendue en 2028, sept siècles après l'apparition.",
-    "sources": "https://fr.wikipedia.org/wiki/Vouivre"
+    "texte": "L'hiver 1328, quelque chose est sorti de terre au lieu-dit Les Breux. Les gens de Couches n'ont plus quitté leurs maisons. Ce qu'elle a fait exactement, les récits le disent peu : ils parlent surtout de la terreur. On finit par s'en débarrasser. Mais le bourg n'a jamais été tout à fait tranquille. Alors, tous les vingt ans, il recommence : on refabrique la bête, on la promène, on la tue de nouveau. Pour être sûr.",
+    "survie": "La tuer tous les vingt ans. Prochaine fois : 2028.",
+    "verite": "La fête a lieu depuis 1888. Celle de 2028 marquera sept siècles.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre",
+    "oeuvre": "Amphiptère, The Historie of Serpents",
+    "artiste": "Edward Topsell",
+    "annee": "1608",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Amphiptere.jpg",
+    "equivalent": "amphiptère, serpent ailé des bestiaires"
    },
    "geometry": {
     "type": "Point",
@@ -287,8 +367,16 @@
     "region": "Bourgogne-Franche-Comté",
     "precision": "commune",
     "attestation": "",
-    "texte": "Serpent ailé portant une escarboucle au front. À Avoudrey, elle vient boire à la fontaine du village la nuit de Noël et pose alors son joyau sur la margelle. Marcel Aymé s'en serait inspiré pour son roman.",
-    "sources": "https://fr.wikipedia.org/wiki/Vouivre"
+    "texte": "La nuit de Noël, quand tout le village est à matines, un froissement d'ailes passe au-dessus des toits. Elle se pose près de la fontaine. Avant de boire, elle retire de son front une pierre rouge qui brûle comme une braise, et la dépose sur la margelle. Sans elle, dit-on, elle est aveugle. C'est l'instant que guettent les voleurs. Il y a de quoi acheter un royaume dans cette pierre. Mais il faut courir plus vite qu'une chose qui vole, dans la neige, avec dans la main la seule lumière à des lieues à la ronde.",
+    "survie": "Laisser la pierre où elle est.",
+    "verite": "Tradition d'Avoudrey, dont Marcel Aymé se serait inspiré. L'aveuglement de la vouivre appartient à la tradition générale du personnage.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre",
+    "oeuvre": "Vouivre sculptée",
+    "artiste": "photo G. Garitan",
+    "annee": "2013",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Vouivre_01444.JPG",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -314,8 +402,16 @@
     "region": "Provence-Alpes-Côte d'Azur",
     "precision": "site",
     "attestation": "",
-    "texte": "Saint Hermentaire l'aurait tué à l'endroit où s'élève aujourd'hui sa chapelle. Le dragon figure sur les armes de la ville et la légende lui attribue même son nom, ce que les linguistes contestent.",
-    "sources": "https://fr.wikipedia.org/wiki/Chapelle_Saint-Hermentaire"
+    "texte": "Avant la ville, il y avait un marécage, et avant les hommes, il y avait lui. Les voyageurs qui coupaient par les eaux basses n'arrivaient pas. Hermentaire, évêque ou ermite selon les versions, marcha vers la bête et la tua à l'endroit précis où l'on bâtit ensuite sa chapelle. On y dit encore la messe deux fois par an, au-dessus de ce qui dort dessous. La ville prit le dragon pour armoiries, comme on cloue une dépouille sur une porte.",
+    "survie": "Aller entendre la messe le lundi de Pâques.",
+    "verite": "La chapelle repose sur une villa romaine. Les linguistes rattachent plutôt le nom de Draguignan à un homme, Draconius.",
+    "sources": "https://fr.wikipedia.org/wiki/Chapelle_Saint-Hermentaire",
+    "oeuvre": "Le Dragon dévorant les compagnons de Cadmos",
+    "artiste": "Hendrik Goltzius",
+    "annee": "1588",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Dragon_Devouring_the_Companions_of_Cadmus_MET_DP832056.jpg",
+    "equivalent": "dragon de Cadmos, mythologie grecque"
    },
    "geometry": {
     "type": "Point",
@@ -341,8 +437,16 @@
     "region": "Bretagne",
     "precision": "commune",
     "attestation": "884 (Vie de saint Paul Aurélien)",
-    "texte": "Plus de trente-cinq mètres de long, selon le moine Wrmonoc. Saint Paul Aurélien lui noua son étole au cou, le conduisit à la pointe nord de l'île et lui ordonna de disparaître dans la mer.",
-    "sources": "https://fr.wikipedia.org/wiki/Paul_Aur%C3%A9lien"
+    "texte": "Trente-cinq mètres. Quand il rampe d'un bord à l'autre de l'île, il n'y a nulle part où fuir : la mer est de tous les côtés. Il mange les bêtes, puis ceux qui les gardent. Paul Aurélien, un vieil évêque venu de l'autre rive, marche droit vers lui, lui noue son étole au cou et y glisse son bâton. Le serpent le suit sans un bruit jusqu'aux rochers du nord. Là, l'évêque lui ordonne de sauter. L'eau se referme. À cet endroit, par gros temps, on dit que la mer gronde encore.",
+    "survie": "Ne pas s'attarder au nord de l'île quand la mer se lève.",
+    "verite": "Récit du moine Wrmonoc, écrit en 884. Le lieu s'appelle Toull-ar-Sarpant, le trou du serpent. Le grondement est une tradition de bord de mer, pas un fait de la Vie du saint.",
+    "sources": "https://fr.wikipedia.org/wiki/Paul_Aur%C3%A9lien",
+    "oeuvre": "Le grand serpent de mer vu du navire Daedalus",
+    "artiste": "Illustrated London News",
+    "annee": "1848",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_great_sea_serpent._The_sea_serpent_when_first_seen_from_H%28er%29_M%28ajesty%27s%29_S%28hip%29_DAEDALUS_LCCN2003680172.jpg",
+    "equivalent": "serpent de mer des marins anglais"
    },
    "geometry": {
     "type": "Point",
@@ -368,8 +472,16 @@
     "region": "Occitanie",
     "precision": "site",
     "attestation": "",
-    "texte": "Ce serpent aspirait d'un seul souffle troupeaux, chiens et bergers. Un forgeron d'Arbouix lui fit avaler une enclume chauffée à blanc. Assoiffée, la bête but tous les torrents, éclata, et l'eau forma le lac.",
-    "sources": "https://fr.wikipedia.org/wiki/Isabit"
+    "texte": "Les bergers entendaient d'abord le vent. Puis les brebis glissaient dans l'herbe, toutes dans le même sens, les pattes raides, et les chiens avec elles. Plus bas dans la vallée, une gueule était ouverte, et aspirait. Un forgeron d'Arbouix chauffa une enclume à blanc et la laissa partir avec le reste. Le serpent hurla, but tous les torrents pour éteindre le feu dans son ventre, et creva. L'eau devint un lac. Avec ses côtes, les villageois bâtirent une église. La grêle tomba dessus sans répit, jusqu'à ce qu'ils brûlent les os.",
+    "survie": "Ne rien construire avec ses restes.",
+    "verite": "Conte du Lavedan. Le lac d'Isaby existe, à 1 500 mètres d'altitude environ.",
+    "sources": "https://fr.wikipedia.org/wiki/Isabit",
+    "oeuvre": "Thor luttant contre Jörmungand (détail)",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1790",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Fussli-Tor_and_Jormundgandr.jpg",
+    "equivalent": "Jörmungand, serpent géant nordique"
    },
    "geometry": {
     "type": "Point",
@@ -395,8 +507,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "",
-    "texte": "Ce dragon basque à sept têtes logeait dans les gouffres et avalait les troupeaux en aspirant l'air. Empoisonné, il prit feu et fila vers l'océan, fauchant de sa queue les hêtres des Arbailles.",
-    "sources": "https://fr.wikipedia.org/wiki/Herensuge"
+    "texte": "Sept têtes, un seul ventre. Il dort dans les gouffres du Pays basque et les troupeaux disparaissent au bord des trous. Sur la montagne d'Aralar, les villages lui livraient des vivants pour qu'il se tienne tranquille. Le fils du château de Çaro l'empoisonna. Le dragon prit feu de l'intérieur et s'envola vers l'océan en hurlant, fauchant de sa queue la cime des hêtres. On dit qu'il en reste un, endormi. Le jour où il se réveillera, le monde finira dans les flammes et le sang.",
+    "survie": "Ne pas faire de bruit au bord des gouffres.",
+    "verite": "Traditions basques recueillies de part et d'autre de la frontière ; l'épisode des victimes d'Aralar est navarrais.",
+    "sources": "https://fr.wikipedia.org/wiki/Herensuge",
+    "oeuvre": "Hercule et l’Hydre de Lerne (détail)",
+    "artiste": "Gustave Moreau",
+    "annee": "1876",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_Hercules_and_the_Lernaean_Hydra_-_1964.231_-_Art_Institute_of_Chicago.jpg",
+    "equivalent": "Hydre de Lerne, mythologie grecque"
    },
    "geometry": {
     "type": "Point",
@@ -422,8 +542,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "Moyen Âge",
-    "texte": "Elle troublait l'eau et dévorait le bétail comme les villageoises. Saint Georges lui transperça la gueule. Figée dans la pierre, elle crache toujours l'eau de la fontaine du village.",
-    "sources": "https://www.routard.com/fr/mag/dossier/a/ou-voir-des-monstres-en-france"
+    "texte": "En patois, « peute » veut dire laide, et mauvaise. Elle souillait l'eau du village, si bien qu'il fallait choisir : mourir de soif ou aller à la source. Celles qu'on envoyait remplir les seaux ne revenaient pas toujours. Saint Georges surgit sur un cheval de feu et lui enfonça sa lance dans la gorge jusqu'à la pierre. La bête se figea. L'eau, elle, continua de couler, par sa gueule ouverte. Les gens d'Aujeurres boivent à cette bouche depuis des siècles.",
+    "survie": "Boire vite, sans la regarder.",
+    "verite": "La fontaine de la Peute-Bête, du XVIIIe siècle, coule toujours à Aujeurres.",
+    "sources": "https://www.routard.com/fr/mag/dossier/a/ou-voir-des-monstres-en-france",
+    "oeuvre": "Fontaine de la Peûte Bête, Aujeurres",
+    "artiste": "photo René Hourdry",
+    "annee": "2021",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aujeurres_La_fontaine_de_la_Pe%C3%BBte_B%C3%AAte_1.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -449,8 +577,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "",
-    "texte": "Mi-serpent mi-coq, il tuait d'un seul regard dans les bois proches de Bournand. Le remède est connu : lui tendre un miroir, car il ne supporte pas son propre reflet.",
-    "sources": "https://www.routard.com/fr/mag/dossier/a/ou-voir-des-monstres-en-france ; https://fr.wikipedia.org/wiki/Basilic_(mythologie)"
+    "texte": "Il naît d'un œuf pondu par un vieux coq et couvé par un crapaud. Rien n'annonce sa présence, sauf le silence : les oiseaux sont déjà morts, au pied des arbres. L'herbe est grise. Si vous l'avez vu, c'est que vous êtes en train de tomber. Un regard suffit, et les bêtes comme les hommes sont raides avant de toucher le sol. Près de Bournand, un seigneur nommé Robin entra dans son bois. Et si l'on en tue un, disent les vieux de Gascogne, un autre naîtra dans sept ans.",
+    "survie": "Un miroir tendu devant soi, les yeux fermés.",
+    "verite": "Bournand pour la légende du seigneur Robin ; naissance et regard mortel viennent des bestiaires et des contes recueillis par Bladé.",
+    "sources": "https://www.routard.com/fr/mag/dossier/a/ou-voir-des-monstres-en-france ; https://fr.wikipedia.org/wiki/Basilic_(mythologie)",
+    "oeuvre": "Le Basilic et la belette",
+    "artiste": "Wenceslas Hollar",
+    "annee": "XVIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_The_basilisk_and_the_weasel.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -476,8 +612,16 @@
     "region": "Auvergne-Rhône-Alpes",
     "precision": "commune",
     "attestation": "1764-1767",
-    "texte": "Entre 88 et 124 morts selon les sources : ici, la légende part de faits réels. La carte situe le lieu où Jean Chastel abattit le second animal en juin 1767. La plupart des historiens accusent plusieurs loups.",
-    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan"
+    "texte": "Celle-ci a vraiment tué. Le 30 juin 1764, elle tue Jeanne Boulet, quatorze ans. Pendant trois ans, dans les brumes de la Margeride, des bergers et des bergères sont retrouvés à demi dévorés. Le roi envoie des dragons, puis son propre porte-arquebuse. On abat un grand loup, on annonce la fin. Deux mois passent. Et cela recommence. Un matin, à sept enfants, ils la repoussent avec des bâtons ferrés pour lui arracher l'un des leurs. Le 19 juin 1767, Jean Chastel tire. Cette fois, le silence dure.",
+    "survie": "Ne pas garder les bêtes seul. Les survivants étaient en groupe.",
+    "verite": "Faits historiques : entre 88 et 124 morts selon les sources. La plupart des historiens accusent plusieurs loups mangeurs d'hommes.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan",
+    "oeuvre": "La Bête du Gévaudan, estampe",
+    "artiste": "anonyme",
+    "annee": "vers 1765",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gevaudan_Monster.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -503,8 +647,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "1977-1978",
-    "texte": "Des dizaines de moutons égorgés, des battues avec la gendarmerie, un préfet qui écrit au ministre : la bête est entrée dans la légende sans avoir jamais été prise. C'est l'un des monstres les plus récents de la carte.",
-    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_des_Vosges"
+    "texte": "Mars 1977. Au matin, l'éleveur trouve sept moutons couchés dans le parc, la gorge ouverte. Quelques nuits plus tard, ailleurs, douze autres. Puis trente-quatre. On organise des battues, les gendarmes suivent les traces, elles s'arrêtent au bord des sapins. Des tireurs jurent l'avoir eue au bout du fusil. Elle repart. Une seule photo floue existe : une silhouette, trop haute, qui regarde l'objectif. Un jour, les morts cessent. Personne n'a jamais su ce que c'était, ni où c'est allé.",
+    "survie": "Rentrer le troupeau. Compter deux fois.",
+    "verite": "Faits réels, 1977-1978. Le préfet évoquait un chien redevenu sauvage. L'animal n'a jamais été pris.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_des_Vosges",
+    "oeuvre": "Le Petit Chaperon rouge et le loup",
+    "artiste": "Gustave Doré",
+    "annee": "1867",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Little_Red_Riding_Hood_%28136547615%29.jpg",
+    "equivalent": "loup des contes de Perrault"
    },
    "geometry": {
     "type": "Point",
@@ -530,8 +682,16 @@
     "region": "Bourgogne-Franche-Comté",
     "precision": "commune",
     "attestation": "1888 (publication)",
-    "texte": "L'oiseau géant planait d'une roche à l'autre et enlevait ses proies. Les chasseurs du village l'abattirent enfin et le plumèrent : dessous, il n'était pas plus gros qu'un poulet.",
-    "sources": "https://fr.wikipedia.org/wiki/Vouivre ; https://abookofcreatures.com/2016/01/29/peteu/"
+    "texte": "De la roche de Solutré à celle de Vergisson, une ombre passait sur les vignes. Quand elle s'arrêtait, il était trop tard : quelque chose repliait les ailes et tombait. Un agneau disparaissait, sans un cri. Les hommes montèrent un soir à quelques-uns, les fusils serrés, sans se parler. Ils tirèrent. La chose s'abattit. Ils la portèrent au village et commencèrent à la plumer. Ils plumèrent longtemps. Sous les plumes, il n'y avait presque rien. Alors qu'est-ce qui, toutes ces nuits, avait emporté les bêtes ?",
+    "survie": "Regarder son ombre. Vérifier qu'il n'y en a qu'une.",
+    "verite": "Conte publié en 1888 : une fois plumé, le monstre pesait moins qu'un poulet. À l'origine, c'est une farce. La dernière question est la nôtre.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre ; https://abookofcreatures.com/2016/01/29/peteu/",
+    "oeuvre": "Le Petit de l’oiseau Roc, Sindbad le marin",
+    "artiste": "Gustave Doré",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sinbad_the_Sailor_%285th_Voyage%29.jpg",
+    "equivalent": "oiseau Roc des Mille et Une Nuits"
    },
    "geometry": {
     "type": "Point",
@@ -557,8 +717,16 @@
     "region": "Pays de la Loire",
     "precision": "commune",
     "attestation": "XIXe siècle (Benjamin Fillon)",
-    "texte": "Un ours géant qui se baignait dans le Troussepoil avant de dévorer la jeunesse du bourg. L'ermite Martin lui passa un chapelet au cou et la changea en pierre, au sommet de l'église, où on la voit encore.",
-    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_d'Angles"
+    "texte": "Elle sortait du ruisseau le poil dressé, ruisselante, et remontait vers le bourg. D'abord les vaches. Puis les vachères. À la fin, toutes les filles d'Angles y étaient passées. L'ermite Martin pria cinq jours, lui glissa son chapelet au cou et la mena au sommet du clocher, où elle devint pierre. Mais les filles s'étaient moquées de lui. Alors il la condamna à se nourrir encore, d'une autre façon : de la beauté de celles qui croiseraient son regard. Elle est toujours là-haut. Elle regarde en bas.",
+    "survie": "Entrer par la petite porte. Le curé l'a fait percer pour ça.",
+    "verite": "La statue est sur l'église d'Angles, le ruisseau s'appelle le Troussepoil. La légende est due à Benjamin Fillon, au XIXe siècle.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%AAte_d'Angles",
+    "oeuvre": "La Malebête de l’église d’Angles",
+    "artiste": "photo Éduarel",
+    "annee": "2016",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Maleb%C3%AAte_de_l%E2%80%99%C3%A9glise_Notre-Dame-des-Anges_d%E2%80%99Angles_%28%C3%89duarel%2C_23_ao%C3%BBt_2016%29.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -584,8 +752,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "Début du XXe siècle",
-    "texte": "Un escargot monstrueux loge sous la colline de la bastide, dont le relief rappelle une coquille. Il attrape les chercheurs de trésor trop curieux. Les textes qui en parlent ne sont pas antérieurs au XXe siècle.",
-    "sources": "https://fr.wikipedia.org/wiki/Carcolh"
+    "texte": "Hastingues est bâtie sur une colline ronde comme une coquille. Et si c'en était une ? Dessous, une caverne. Dans la caverne, une masse molle, velue, qui n'a pas besoin de courir : elle attend. De longs tentacules gluants dépassent du trou, à des lieues à la ronde. On marche dessus sans les voir. Ils se referment et ramènent lentement, très lentement, vers la gueule. Les chercheurs de trésor sont descendus. La ville s'est vidée.",
+    "survie": "Si le sol colle, ne plus bouger est inutile. Courir aussi.",
+    "verite": "Les textes sur le Carcolh ne remontent qu'au début du XXe siècle. La portée des tentacules vient de versions modernes.",
+    "sources": "https://fr.wikipedia.org/wiki/Carcolh",
+    "oeuvre": "Le Carcolh d’Hastingues",
+    "artiste": "Avantigwen",
+    "annee": "2023",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Carcohl.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -611,8 +787,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Un humain changé en loup, en mouton ou en chien, selon ses talents de sorcier. Elle saute sur le dos des passants et pèse de plus en plus lourd. On la connaît aussi en Poitou, en Guyenne et en Auvergne.",
-    "sources": "https://fr.wikipedia.org/wiki/Ganipote"
+    "texte": "D'abord un poids léger, comme une main sur l'épaule. Vous continuez à marcher. À chaque pas, cela pèse davantage. Les griffes entrent. Quand les genoux cèdent, vous comprenez que cela ne descendra plus, et que l'on meurt étouffé ainsi, sur un chemin, à cent mètres de chez soi. Le pire est le matin. Car la Ganipote était quelqu'un : un voisin, un sorcier, ou un malheureux maudit par le curé pour un crime jamais avoué. Et il vous dira bonjour.",
+    "survie": "Ne pas sortir entre le coucher et le lever du soleil. Ne pas suivre un mouton seul.",
+    "verite": "Croyance attestée du Poitou à la Guyenne. À la fin du XIXe siècle, un journal de Fouras annonçait encore une apparition.",
+    "sources": "https://fr.wikipedia.org/wiki/Ganipote",
+    "oeuvre": "La Ganipote",
+    "artiste": "Maurice Sand, gravé par Pannemaker",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_galipote.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -638,8 +822,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "1713 (« voileloup »)",
-    "texte": "Cousin du loup-garou, il peut prendre la forme d'autres bêtes. Le mot apparaît presque tel quel en 1713, dans l'acte de sépulture d'une enfant dévorée à Isle-Aumont.",
-    "sources": "https://fr.wikipedia.org/wiki/Voirloup"
+    "texte": "22 décembre 1713. Le curé d'Isle-Aumont ouvre le registre et note la mort de Marie Cossinet, treize ans, dévorée par la bête devant la porte d'un voisin. Il hésite, puis ajoute qu'on parle d'un « loup garou ou voileloup », et que plusieurs autres sont morts depuis six mois. Dans le pays d'Othe, le nom est resté. Le voirloup n'est pas seulement un loup : il devient ce qu'il veut. Un chat trop gros. Un danseur, autour d'un feu qui ne touche pas la terre, et qui a le visage de votre compère.",
+    "survie": "Refuser le verre qu'on vous tend près du feu.",
+    "verite": "L'acte de 1713 est authentique. Le curé jugeait lui-même un vrai loup plus probable.",
+    "sources": "https://fr.wikipedia.org/wiki/Voirloup",
+    "oeuvre": "Le Voirloup",
+    "artiste": "Sous la surface du Drac",
+    "annee": "2024",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Voirloup.png",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -665,8 +857,16 @@
     "region": "Auvergne-Rhône-Alpes",
     "precision": "indicatif",
     "attestation": "1212 (Gervais de Tilbury)",
-    "texte": "Déshérité par le seigneur Ponce de Chapteuil, ce soldat s'enfuit dans les bois et devint loup. Un bûcheron lui trancha un pied : il redevint homme aussitôt, et l'en remercia. Le point marque le fief de Chapteuil.",
-    "sources": "https://fr.wikipedia.org/wiki/Lycanthrope"
+    "texte": "C'était un bon soldat. Le seigneur de Chapteuil lui prit tout, et Raimbaud partit dans les bois. Il y dormit seul, des semaines. Une nuit, la terreur fut si forte que son esprit se rompit, et ce qui se releva n'était plus lui. Il mangea des enfants. Il égorgea des vieillards. Des fermes entières furent abandonnées. Puis un bûcheron, d'un coup de cognée, lui coupa un pied. Le loup hurla, et c'est un homme nu qui resta dans la neige, en pleurs. Il remercia le bûcheron.",
+    "survie": "Lui trancher un membre. C'est, dit-on, le seul remède.",
+    "verite": "Récit de Gervais de Tilbury, vers 1212. Le lieu exact n'est pas donné : la carte montre le fief de Chapteuil.",
+    "sources": "https://fr.wikipedia.org/wiki/Lycanthrope",
+    "oeuvre": "Le Loup-garou",
+    "artiste": "Lucas Cranach l’Ancien",
+    "annee": "vers 1512",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Werwolf.png",
+    "equivalent": "loup-garou germanique"
    },
    "geometry": {
     "type": "Point",
@@ -692,8 +892,16 @@
     "region": "Bretagne",
     "precision": "commune",
     "attestation": "",
-    "texte": "D'ordinaire, c'est un diablotin farceur et invisible. À Beauchêne, il devient un monstre d'étang mangeur d'enfants, tué par le jeune seigneur Jehan, qui mourut dans le combat.",
-    "sources": "https://fr.wikipedia.org/wiki/Mourioche"
+    "texte": "L'hiver, il s'approche des maisons. On ne le voit pas, on entend seulement rire dans l'étable. Mais à Beauchêne, il ne riait pas. Il vivait dans l'étang, au pied du château, et sortait à la tombée du jour chercher les enfants qui n'étaient pas rentrés. Les seigneurs étaient à la croisade. Seul le jeune Jehan était resté, et on le traitait de lâche. Il descendit à l'eau une nuit. Au matin, on trouva les deux corps, serrés l'un contre l'autre dans la vase.",
+    "survie": "Rentrer avant la nuit. Ne pas répondre au rire.",
+    "verite": "Légende de Beauchêne rapportée par Jules Haize.",
+    "sources": "https://fr.wikipedia.org/wiki/Mourioche",
+    "oeuvre": "Lutin",
+    "artiste": "Godo",
+    "annee": "2011",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lutin_by_godo.jpg",
+    "equivalent": "lutin"
    },
    "geometry": {
     "type": "Point",
@@ -719,8 +927,16 @@
     "region": "Auvergne-Rhône-Alpes",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Ses pattes sont plus courtes d'un côté, idéales pour tourner autour d'une montagne, toujours dans le même sens. Sa vraie fonction : envoyer un naïf l'attendre toute une nuit, un sac à la main.",
-    "sources": "https://fr.wikipedia.org/wiki/Dahu"
+    "texte": "Tout le monde vous dira que c'est une blague. On vous emmène dans la forêt, de nuit, en hiver. On vous donne un sac et on vous dit d'attendre, sans bouger, sans parler. Les autres vont rabattre la bête. Leurs voix s'éloignent. Puis il n'y a plus de voix. Au bout d'une heure, vous savez qu'ils sont rentrés et qu'ils rient, au chaud. Vous êtes seul, dans le noir, avec un sac ouvert. Et quelque chose, un peu plus haut dans la pente, marche. Toujours dans le même sens.",
+    "survie": "Refuser le sac.",
+    "verite": "Le dahu est bel et bien un canular, connu dans toutes les montagnes. Le farceur, lui, ne reste jamais vérifier.",
+    "sources": "https://fr.wikipedia.org/wiki/Dahu",
+    "oeuvre": "Dahu",
+    "artiste": "Philippe Semeria",
+    "annee": "2009",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dahu_by_Philippe_Semeria.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -746,8 +962,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "",
-    "texte": "Tête de fouine, corps de carpe, pattes de lièvre et plumes de paon. Cette chimère sert de patron à une confrérie étudiante poitevine, qui organise des chasses au Bitard : plutôt un canular rituel qu'une croyance.",
-    "sources": "https://fr.wikipedia.org/wiki/Bitard"
+    "texte": "Une tête de fouine. Un corps de carpe. Des pattes de lièvre, des plumes de paon. On dirait que quelqu'un a cousu ensemble ce qui restait. Il vivrait depuis l'Antiquité dans les bois de Ligugé : la déesse Junon, horrifiée par ce qu'elle venait de mettre au monde, l'aurait jeté du haut du ciel. Il a survécu à la chute. Des étudiants en cape partent le chasser la nuit, à la lanterne, en chantant. Ils n'ont jamais dit ce qu'ils faisaient s'ils le trouvaient.",
+    "survie": "Chanter plus fort que lui.",
+    "verite": "Légende festive d'une confrérie étudiante de Poitiers, inspirée de Rabelais. Aucune croyance ancienne connue.",
+    "sources": "https://fr.wikipedia.org/wiki/Bitard",
+    "oeuvre": "Le Vénéré Bitard",
+    "artiste": "photo Ydevaux",
+    "annee": "2023",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_V%C3%A9n%C3%A9r%C3%A9_Bitard_%28L.S.T.%21%29..jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -773,8 +997,16 @@
     "region": "Occitanie",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Un chat noir qui rapporte des louis d'or à son maître chaque matin, à condition d'être bien traité. Un sorcier gascon enrichi, qui avait délaissé les siens, serait mort étranglé par ses chats. On le connaît aussi en Provence et en Bretagne.",
-    "sources": "https://fr.wikipedia.org/wiki/Chat_d'argent"
+    "texte": "Allez de nuit à un carrefour. Appelez Celui qu'il ne faut pas nommer. Un chat noir viendra, et vous le mettrez dans un sac. Rentrez sans vous retourner, quoi que vous entendiez derrière vous. Donnez-lui une bourse : au matin, elle aura doublé. Donnez-lui aussi la première bouchée de chaque repas. Ne l'oubliez jamais. Et surtout, donnez-le avant de mourir, sinon l'agonie n'en finira pas. En Gascogne, un sorcier devenu riche avait négligé les siens. On l'a retrouvé étranglé dans son lit.",
+    "survie": "S'en débarrasser à temps. Personne n'en veut jamais.",
+    "verite": "Croyance connue en Gascogne, en Provence et en Bretagne. La première bouchée appartient à la tradition générale du matagot.",
+    "sources": "https://fr.wikipedia.org/wiki/Chat_d'argent",
+    "oeuvre": "La Sorcière au chat noir",
+    "artiste": "Paul Ranson",
+    "annee": "1893",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ranson_-_La_Sorci%C3%A8re_au_chat_noir_01.jpg",
+    "equivalent": "chat de sorcière"
    },
    "geometry": {
     "type": "Point",
@@ -800,8 +1032,16 @@
     "region": "Pays de la Loire",
     "precision": "commune",
     "attestation": "",
-    "texte": "Sellé et bridé, il attend la nuit le voyageur fatigué près du lac de Grand-Lieu. Celui qui monte ne redescend pas vivant. Le groupe Tri Yann en a tiré une chanson, située à Saint-Lumine.",
-    "sources": "https://fr.wikipedia.org/wiki/Cheval_Mallet"
+    "texte": "Vous rentrez à pied, épuisé, le long du lac. Il est là, sellé, bridé, immobile. Il baisse même la tête pour vous aider. Dès que vous êtes en selle, il part. Vous ne pouvez plus lâcher les rênes ni descendre. Ses yeux éclairent le chemin devant lui, et il ne suit aucun chemin. Au petit jour, il vous jette dans l'eau, dans un ravin, ou vous piétine. On retrouvera votre corps, et à côté, dans la boue, des traces de sabots qui ne mènent nulle part.",
+    "survie": "Une médaille de saint Benoît, ou six pièces marquées d'une croix jetées devant lui.",
+    "verite": "Croyance du pays de Retz et du lac de Grand-Lieu. On y voyait une forme du Diable.",
+    "sources": "https://fr.wikipedia.org/wiki/Cheval_Mallet",
+    "oeuvre": "Le Cheval Mallet",
+    "artiste": "Tsaag Valren",
+    "annee": "2009",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ChevalMallet.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -827,8 +1067,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "XIIe siècle (chansons de geste)",
-    "texte": "Fils d'un dragon et d'une serpente, il porte sur son dos les quatre fils Aymon. Au-dessus de la Meuse, quatre pics rocheux figurent encore les cavaliers.",
-    "sources": "https://fr.wikipedia.org/wiki/Bayard_(cheval)"
+    "texte": "Fils d'un dragon et d'une serpente, il a sauvé quatre frères de la colère d'un empereur. Pour obtenir la paix, on le livra. Charlemagne lui fit attacher une meule au cou et le fit pousser dans le fleuve, devant la foule, devant son maître. Le cheval remonta. On ajouta du poids. Il remonta encore, en cherchant le regard de Renaud. Quand celui-ci détourna les yeux, dit-on, il coula. Mais on ne trouva pas de corps. Aux nuits du solstice, dans la forêt d'Ardenne, quelque chose de très grand hennit.",
+    "survie": "Rien. Il n'en veut qu'aux empereurs.",
+    "verite": "Chansons de geste, dès le XIIe siècle. Le regard détourné vient de la tradition de Termonde, en Belgique.",
+    "sources": "https://fr.wikipedia.org/wiki/Bayard_(cheval)",
+    "oeuvre": "Le Cheval Bayard noyé, Les Quatre Fils Aymon",
+    "artiste": "Germaine Chénin-Moselly",
+    "annee": "1929",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Chenin_Moselly-1929-Les_Quatre_Fils_Aymon-14.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -854,8 +1102,16 @@
     "region": "Hauts-de-France",
     "precision": "commune",
     "attestation": "",
-    "texte": "Les nuits de pleine lune, son dos s'allonge pour accueillir jusqu'à sept cavaliers. Elle les mène ensuite tout droit à l'eau et s'en débarrasse.",
-    "sources": "https://fr.wikipedia.org/wiki/Chevaux_l%C3%A9gendaires_du_Pas-de-Calais"
+    "texte": "Une jument blanche, dans un pré, sous la pleine lune. Un enfant monte. Il y a de la place pour son frère. Puis pour un ami. Le dos s'allonge, sans bruit, vertèbre après vertèbre, jusqu'à ce qu'ils soient sept et qu'aucun ne trouve cela étrange. Alors elle va vers l'eau. À Vaudricourt, on raconte qu'une bête semblable en emmena vingt. On l'a vue entrer dans la rivière. On n'a rien vu en sortir.",
+    "survie": "Compter les cavaliers. Si le cheval est trop long, sauter.",
+    "verite": "Folklore du Boulonnais et de l'Artois. L'épisode des vingt enfants concerne le cheval de Vaudricourt.",
+    "sources": "https://fr.wikipedia.org/wiki/Chevaux_l%C3%A9gendaires_du_Pas-de-Calais",
+    "oeuvre": "La Blanque Jument",
+    "artiste": "Tsaag Valren",
+    "annee": "2009",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Blanquejument.JPG",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -881,8 +1137,16 @@
     "region": "Occitanie",
     "precision": "commune",
     "attestation": "",
-    "texte": "Un grand cheval blanc tourne la nuit autour des remparts. Les enfants l'entendent, sortent sans bruit et montent sur son dos : aucun n'est jamais revenu.",
-    "sources": "https://fr.wikipedia.org/wiki/Drap%C3%A9_(l%C3%A9gende)"
+    "texte": "Le premier bruit est doux, presque une musique : des sabots, sur la pierre des remparts. Dans les maisons d'Aigues-Mortes, les enfants ouvrent les yeux. Ils se lèvent sans réveiller personne, sortent pieds nus et attendent aux portes de la ville. Le grand cheval blanc arrive. Il en prend un, puis dix, et son dos s'allonge. Il s'éloigne vers les marais, là où le sable avale tout. Le matin, les lits sont vides. Personne n'a jamais su où il les menait. Personne, dit-on, n'a voulu le savoir.",
+    "survie": "Le dernier enfant doit crier les noms de Jésus et de Marie. Aucun n'y pense.",
+    "verite": "Croque-mitaine d'Aigues-Mortes, encore évoqué aux enfants au XXe siècle.",
+    "sources": "https://fr.wikipedia.org/wiki/Drap%C3%A9_(l%C3%A9gende)",
+    "oeuvre": "Garçon sur un cheval blanc",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1909",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gutt_p%C3%A5_hvit_hest.jpg",
+    "equivalent": "Nøkk changé en cheval, Norvège"
    },
    "geometry": {
     "type": "Point",
@@ -908,8 +1172,16 @@
     "region": "Bourgogne-Franche-Comté",
     "precision": "commune",
     "attestation": "1854 (Désiré Monnier)",
-    "texte": "Il suit les ruisseaux à la nuit tombée et noie ceux qui l'enfourchent, ou les laisse tomber sur les rochers. Une femme disait l'avoir croisé dans le cimetière de Chamblay.",
-    "sources": "https://fr.wikipedia.org/wiki/Cheval_Gauvin"
+    "texte": "À Chamblay, une femme disait l'avoir rencontré au cimetière, entre les tombes, tournant la tête vers elle. On ne lui a pas demandé pour qui il venait. Le voir annonce une mort. Le monter en provoque une. Il longe les ruisseaux du val de Loue à la nuit tombée, attend qu'on l'enfourche, puis s'élève. Très haut. Quand il lâche prise, il choisit les rochers.",
+    "survie": "Changer de rive. Ne pas compter les tombes ouvertes.",
+    "verite": "Légende publiée par Désiré Monnier en 1854. Un bibliothécaire de Chamblay la croyait inventée pour faire peur aux enfants.",
+    "sources": "https://fr.wikipedia.org/wiki/Cheval_Gauvin",
+    "oeuvre": "Le Cheval Gauvin",
+    "artiste": "Tsaag Valren",
+    "annee": "2010",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ChevalGauvin.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -935,8 +1207,16 @@
     "region": "Bretagne",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Petits, velus, les yeux rouges, ils habitent grottes, tumulus et dolmens de toute la Bretagne. Généreux avec les uns, ils se vengent cruellement des autres. Carnac, terre de mégalithes, sert ici de repère.",
-    "sources": "https://fr.wikipedia.org/wiki/Korrigan"
+    "texte": "Leurs yeux sont rouges, on les voit de loin. Ils logent sous les dolmens, dans des tombes vieilles de six mille ans, et ils y étaient sans doute avant les morts. Le voyageur entend chanter et s'approche. Une ronde. Une petite main griffue lui prend la sienne. Il danse. Il danse jusqu'à ce que le souffle manque, et la main ne le lâche pas. À d'autres, ils donnent de l'or. Le lendemain, dans la poche, il n'y a que des feuilles mortes ou du crin.",
+    "survie": "Ne jamais entrer dans la ronde. Ne jamais compter leur or la nuit.",
+    "verite": "Tradition commune à toute la Bretagne. Ronde mortelle et or changé en feuilles sont des motifs répandus, sans lien propre avec Carnac.",
+    "sources": "https://fr.wikipedia.org/wiki/Korrigan",
+    "oeuvre": "Les Merveilles de la nuit de Noël, Le Foyer breton (détail)",
+    "artiste": "anonyme",
+    "annee": "1844",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Souvestre_-_Les_merveilles_de_la_nuit_de_No%C3%ABl.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -962,8 +1242,16 @@
     "region": "Pays de la Loire",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Espiègles et sournois, ces petits êtres s'appellent fradets en Vendée et en Poitou. Les fadets de Provence portent un nom voisin : tous descendent du mot provençal pour « fée ».",
-    "sources": "https://fr.wikipedia.org/wiki/Farfadet_(cr%C3%A9ature)"
+    "texte": "Il ne tue pas. Il use. Une porte qu'on avait fermée. Le lait qui tourne. Au matin, les crins des chevaux sont noués si serré qu'il faut les couper, et les bêtes tremblent, trempées de sueur : quelqu'un les a montées toute la nuit. Le fermier veille une fois, avec une lanterne. Il voit, dans l'entrebâillement, un petit visage plissé qui le regardait depuis longtemps. Il n'a plus jamais dormi dans cette ferme. Quand il a déménagé, le visage était sur la charrette.",
+    "survie": "Être poli. Même quand il n'y a personne.",
+    "verite": "Le farfadet de Vendée s'appelle fradet. Les chevaux épuisés et le déménagement manqué sont des motifs classiques des contes de lutins.",
+    "sources": "https://fr.wikipedia.org/wiki/Farfadet_(cr%C3%A9ature)",
+    "oeuvre": "La Ronde des farfadets",
+    "artiste": "David Ryckaert III",
+    "annee": "XVIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ryckaert%2C_David_III_-_La_ronde_des_Farfadets_de_Les_Farfadets_-_17th_c.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -989,8 +1277,16 @@
     "region": "Auvergne-Rhône-Alpes",
     "precision": "commune",
     "attestation": "",
-    "texte": "Cousins auvergnats du farfadet, ils surveillent les passages de la rivière. On leur laissait des noix ou des pommes avant de traverser. Leur trésor dort sous une dalle qui ne se soulève qu'à la messe de minuit.",
-    "sources": "https://fr.wikipedia.org/wiki/Farfadet_(cr%C3%A9ature)"
+    "texte": "Avant de passer l'Allier, on posait quelques noix, une pomme, au pied d'un tas de pierres. Ceux qui oubliaient passaient quand même. Certains arrivaient. Dans une grotte, sous une dalle, les Fols gardent un trésor. La dalle ne bouge qu'à une heure de l'année, pendant la messe de minuit, et seulement pour un homme qui aura vendu son âme. Elle se rouvre l'année suivante. On ne raconte pas dans quel état on ressort après un an sous la pierre.",
+    "survie": "Trois noix au pied du pierrier. Ce n'est pas cher.",
+    "verite": "Tradition de la vallée de l'Allier, notamment à Nonette. La fin du récit est laissée à l'imagination.",
+    "sources": "https://fr.wikipedia.org/wiki/Farfadet_(cr%C3%A9ature)",
+    "oeuvre": "Le Troll de la forêt",
+    "artiste": "Theodor Kittelsen",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Forest_Troll_-_NG.K%26H.B.03222_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "equivalent": "troll de Norvège"
    },
    "geometry": {
     "type": "Point",
@@ -1016,8 +1312,16 @@
     "region": "Grand Est",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Proches des lutins par le nom, ils s'en distinguent par leur logis : des cavernes, comme les nains germaniques. Ils peuplent l'Ardenne des deux côtés de la frontière.",
-    "sources": "https://fr.wikipedia.org/wiki/Nuton"
+    "texte": "Des trous dans la roche, au-dessus de la Meuse, trop petits pour un homme. On y déposait le soir des chaussures à réparer et un pain. Au matin, l'ouvrage était fait. Personne ne les voyait, et c'était la règle. Un jour, quelqu'un s'est moqué. Depuis, les trous sont vides, dit-on. Mais ils ne donnent aucun écho. On crie dedans, et le cri ne revient pas, comme s'il s'était arrêté contre quelque chose de mou.",
+    "survie": "Payer ce qu'on doit. Ne pas éclairer l'intérieur.",
+    "verite": "Croyance des deux côtés de la frontière ardennaise. Le travail de nuit contre un pain est typique des nutons ; l'écho absent est notre mise en scène.",
+    "sources": "https://fr.wikipedia.org/wiki/Nuton",
+    "oeuvre": "Kobold",
+    "artiste": "JNL",
+    "annee": "sans date",
+    "licence": "Licence Art Libre",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kobold_artlibre_jnl.jpg",
+    "equivalent": "kobold germanique"
    },
    "geometry": {
     "type": "Point",
@@ -1043,8 +1347,16 @@
     "region": "Grand Est",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Il soigne le bétail, change la litière et donne aux vaches le meilleur fourrage. Mieux vaut ne pas se moquer de son allure. Quand un tourbillon soulève le foin, les Vosgiens disent : « voilà le sotré ».",
-    "sources": "https://fr.wikipedia.org/wiki/Sottai"
+    "texte": "La nuit, il change la paille et nourrit les vaches. Il a même sa préférée, qui engraisse pendant que les autres maigrissent. On le sait, on se tait. Le valet, lui, l'a vu, petit, tordu, velu, et il a ri. Les jours suivants, le foin s'est mis à tourner tout seul dans la grange, d'abord doucement. Quand une colonne de poussière se lève sans vent, les anciens des Vosges baissent la tête : « voilà le sotré ».",
+    "survie": "Ne pas rire. Lui faire un compliment, mais sans avoir l'air de l'avoir vu.",
+    "verite": "Lutin lorrain et ardennais. L'expression s'emploie encore pour les petits tourbillons.",
+    "sources": "https://fr.wikipedia.org/wiki/Sottai",
+    "oeuvre": "Le Cauchemar",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1790-1791",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Nightmare_%281790-1791%29_-_Johann_Heinrich_F%C3%BCssli.jpg",
+    "equivalent": "cauchemar qui s’assied sur le dormeur"
    },
    "geometry": {
     "type": "Point",
@@ -1070,8 +1382,16 @@
     "region": "Auvergne-Rhône-Alpes",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Gardien de la ferme et de l'alpage savoyards, il veille sur les bêtes en échange de lait, de pain et de fromage. On le croise aussi aux cols et sur les ponts.",
-    "sources": "https://fr.wikipedia.org/wiki/Servan_(folklore)"
+    "texte": "Le premier lait est pour lui. On le verse dans une écuelle, sur le toit ou dans la grange, et on ne vérifie pas. Tant qu'il est servi, les bêtes ne tombent pas des falaises. Un nouveau fermier a trouvé cela stupide et a bu le lait. La nuit, il a entendu marcher au-dessus de lui, puis des cloches, toutes les cloches, qui s'éloignaient vers le vide. Au matin, l'alpage était très calme.",
+    "survie": "Du lait, du pain, du beurre. Tous les soirs.",
+    "verite": "Génie domestique savoyard. La vengeance pour une offrande oubliée est un motif courant des contes alpins.",
+    "sources": "https://fr.wikipedia.org/wiki/Servan_(folklore)",
+    "oeuvre": "De temps en temps, le lutin prenait les rênes",
+    "artiste": "John Bauer",
+    "annee": "début du XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_Bauer-D%C3%A5_och_d%C3%A5_tog_tomten_tag_i_tyglarna.jpg",
+    "equivalent": "tomte, lutin d’écurie suédois"
    },
    "geometry": {
     "type": "Point",
@@ -1097,8 +1417,16 @@
     "region": "Bretagne",
     "precision": "indicatif",
     "attestation": "XIXe siècle (Paul Sébillot)",
-    "texte": "Minuscules mais d'une force inouïe, ils lancent d'énormes rochers depuis les grottes du rivage. On les redoutait surtout parce qu'ils échangeaient les beaux bébés contre leurs vieux changelins.",
-    "sources": "https://fr.wikipedia.org/wiki/Jetins"
+    "texte": "Le bébé pleurait normalement. Puis, un matin, il a eu l'air vieux. Il ne grandit plus, il tète sans fin, et il vous observe. Ce n'est plus le vôtre. À Saint-Suliac, une mère fit bouillir de l'eau dans des coquilles d'œufs, devant le feu. La chose dans le berceau éclata de surprise, d'une voix d'adulte. Elle lui demanda où était son fils. Il répondit : chez eux. Dans les grottes, sous les rochers, là où la mer entre deux fois par jour.",
+    "survie": "Des coquilles d'œufs, de l'eau, un feu. Et ne pas montrer qu'on a peur de lui.",
+    "verite": "Témoignage recueilli par Paul Sébillot en 1891 à Saint-Suliac.",
+    "sources": "https://fr.wikipedia.org/wiki/Jetins",
+    "oeuvre": "Draugr des mers",
+    "artiste": "Kim Diaz Holm",
+    "annee": "sans date",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sea_Draugr_by_Kim_Diaz_Holm_1_%28cropped%29.jpg",
+    "equivalent": "draugr, noyé des côtes nordiques"
    },
    "geometry": {
     "type": "Point",
@@ -1124,8 +1452,16 @@
     "region": "Normandie",
     "precision": "commune",
     "attestation": "Avant 1141 (Orderic Vital)",
-    "texte": "C'est ici que le mot apparaît pour la première fois : un moine rapporte que les habitants appellent « gobelin » le démon qui hante la région. Dans le Cotentin, on dit goublin.",
-    "sources": "https://fr.wikipedia.org/wiki/Gobelin_(folklore)"
+    "texte": "Saint Taurin l'avait chassé de son temple. Il n'a pas quitté Évreux pour autant. Pendant des siècles, il s'y est montré sous toutes sortes de formes, à des gens qui ne s'en étonnaient plus. Un moine l'a noté vers 1140, presque en passant : le peuple l'appelle gobelin. C'est la première fois que ce mot est écrit. Avant, on savait qu'il était là, mais on n'avait rien pour le désigner. Maintenant, il a un nom. Et ce qui a un nom, on peut l'appeler.",
+    "survie": "Ne pas répéter son nom dans une pièce vide.",
+    "verite": "Texte d'Orderic Vital, avant 1141. Il est dit que le démon ne faisait de mal à personne.",
+    "sources": "https://fr.wikipedia.org/wiki/Gobelin_(folklore)",
+    "oeuvre": "Gobelin, English Fairy Tales",
+    "artiste": "John Dickson Batten",
+    "annee": "1890",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Goblin_illustration_from_19th_century.png",
+    "equivalent": "goblin anglais"
    },
    "geometry": {
     "type": "Point",
@@ -1151,8 +1487,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "",
-    "texte": "Lutins ou feux follets, ils attirent les hommes vers les marécages où ils se noient. Leur nom les rattache à la mesnie Hellequin, comme celui d'Arlequin.",
-    "sources": "https://fr.wikipedia.org/wiki/Annequin_(folklore)"
+    "texte": "Une lueur, à hauteur d'homme, entre les arbres. On pense à une lanterne, à quelqu'un qui cherche. On va vers elle. Elle recule, juste assez. Le sol devient mou. On se retourne : il y en a une autre derrière. L'eau noire est au genou, puis à la taille, et la lumière s'est arrêtée. Elle attend. Quand il ne reste plus qu'une main au-dessus de la vase, elle s'éteint.",
+    "survie": "Fermer les yeux et revenir sur ses pas, un par un.",
+    "verite": "Lutins ou feux follets des Ardennes. Leur nom les rattache à la mesnie Hellequin, l'armée des morts.",
+    "sources": "https://fr.wikipedia.org/wiki/Annequin_(folklore)",
+    "oeuvre": "Le Feu follet",
+    "artiste": "Arnold Böcklin",
+    "annee": "1862",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Das_Irrlicht_-1882.jpeg",
+    "equivalent": "feu follet"
    },
    "geometry": {
     "type": "Point",
@@ -1178,8 +1522,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "",
-    "texte": "Ces génies bâtissent en une nuit. Pour le pont de Licq, ils exigeaient la plus belle fille du village et furent joués au moment de poser la dernière pierre.",
-    "sources": "https://fr.wikipedia.org/wiki/Lamina_(mythologie)"
+    "texte": "Elles sont belles, jusqu'aux chevilles. Dessous, ce sont des pattes d'oie ou de poule, et il ne faut pas regarder. Le village voulait un pont. Elles l'ont bâti en une nuit, et le prix était une fille, la plus belle. À l'aube, il ne manquait qu'une pierre. Un garçon réveilla un coq, qui chanta trop tôt. Les Laminak hurlèrent et jetèrent la pierre à la rivière. Il manque toujours une pierre au pont. Le contrat, lui, n'a jamais été annulé.",
+    "survie": "Le chant du coq. Avoir un coq.",
+    "verite": "Légende du pont de Licq, dont plusieurs versions existent. Les Laminak fuient au premier chant du coq.",
+    "sources": "https://fr.wikipedia.org/wiki/Lamina_(mythologie)",
+    "oeuvre": "Lamina aux pieds d’oie",
+    "artiste": "Morburre",
+    "annee": "2010",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lamina1.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1205,8 +1557,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "commune",
     "attestation": "Fin du XIVe siècle (Jean d'Arras)",
-    "texte": "Fée bâtisseuse et mère des Lusignan, elle devient mi-serpente chaque samedi. Son époux Raymondin avait juré de ne pas chercher à la voir ce jour-là.",
-    "sources": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)"
+    "texte": "Une seule condition : ne jamais chercher à la voir le samedi. Raymondin tint des années. Elle lui donna des châteaux, dix fils. L'un avait trois yeux et tua deux de ses nourrices avant ses quatre ans. On l'appelait Horrible. Un samedi, il fit un trou dans la porte. Dans le bain, sa femme peignait ses cheveux, et sa queue de serpent battait l'eau contre le mur. Quand il la trahit devant tous, elle poussa un cri et sauta par la fenêtre. Elle revenait la nuit allaiter ses derniers-nés. Les nourrices n'osaient pas bouger.",
+    "survie": "Tenir sa promesse.",
+    "verite": "Roman de Jean d'Arras, fin du XIVe siècle. On dit qu'elle crie autour de Lusignan quand un malheur approche la lignée.",
+    "sources": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_(f%C3%A9e)",
+    "oeuvre": "La Belle Mélusine (détail)",
+    "artiste": "Julius Hübner",
+    "annee": "1844",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:JuliusHubner_Melusine.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1232,8 +1592,16 @@
     "region": "Bretagne",
     "precision": "commune",
     "attestation": "1873 (François-Marie Luzel)",
-    "texte": "Un peuple d'une grande beauté vit sous la mer, autour du palais de son roi, et vient jouer sur la grève au clair de lune. À la fin du XIXe siècle, on y croyait encore à Ouessant.",
-    "sources": "https://fr.wikipedia.org/wiki/Marie_Morgane"
+    "texte": "Il pêche seul, à la tombée du jour. Elle est assise sur le rocher, ruisselante, plus belle que tout ce qu'il a vu. Elle ne parle pas, elle sourit. S'il pose sa main dans la sienne, elle le tire, et il ne se débat pas : c'est cela que racontent ceux qui regardaient depuis la grève. Il ne se débattait pas. En bas, il y a un palais, et tous les autres, assis en rang, les yeux ouverts. On ne revoit jamais ceux qui ont dit oui.",
+    "survie": "Garder les yeux sur la terre.",
+    "verite": "Traditions d'Ouessant recueillies par Luzel en 1873, et de Bretagne par Sébillot. L'alignement des noyés est notre mise en scène.",
+    "sources": "https://fr.wikipedia.org/wiki/Marie_Morgane",
+    "oeuvre": "La Sirène",
+    "artiste": "Elisabeth Jerichau-Baumann",
+    "annee": "1873",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Elisabeth_Jerichau_Baumann_havfruen.jpg",
+    "equivalent": "sirène danoise"
    },
    "geometry": {
     "type": "Point",
@@ -1259,8 +1627,16 @@
     "region": "Bretagne",
     "precision": "site",
     "attestation": "XIXe siècle (Émile Souvestre)",
-    "texte": "Riche comme tous les rois réunis, cette fée reçoit ses prétendants dans son lac, les change en poissons et les sert à dîner aux suivants. Le conte doit beaucoup à la plume de Souvestre.",
-    "sources": "https://fr.wikipedia.org/wiki/Groac'h"
+    "texte": "Elle est superbe, elle est riche, elle veut l'épouser. Houarn dit oui. Elle va pêcher le dîner dans son vivier et jette les poissons dans l'huile. Ils gémissent. Il croit avoir mal entendu. Elle sort chercher le vin. Il prend son couteau et touche le plat : les poissons se redressent, et ce sont de petits hommes. Tous ont dit oui, avant lui. Tous ont été servis au prétendant suivant. Derrière lui, la porte s'ouvre.",
+    "survie": "Un couteau béni. Et ne pas dîner.",
+    "verite": "Conte d'Émile Souvestre, au XIXe siècle, très arrangé par l'auteur. Houarn finit sauvé par sa fiancée, Bellah.",
+    "sources": "https://fr.wikipedia.org/wiki/Groac'h",
+    "oeuvre": "La Groac’h de l’île du Lok",
+    "artiste": "Théophile Busnel",
+    "annee": "1891",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Th%C3%A9ophile_Busnel_Groac%27h13.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1286,8 +1662,16 @@
     "region": "Hauts-de-France",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Elle guette les enfants au bord des canaux de l'Audomarois et tire à l'eau ceux qui s'approchent trop. Un croque-mitaine bien utile en pays de marais.",
-    "sources": "https://fr.wikipedia.org/wiki/Croque-mitaine"
+    "texte": "L'eau des marais est parfaitement plate. Un enfant se penche pour voir les poissons. Elle le regarde depuis longtemps, juste sous la surface, les cheveux mêlés aux herbes. Elle ne sort jamais. Elle n'a besoin que d'une manche, d'un poignet. Il n'y a pas de cri, seulement un rond qui s'élargit, puis plus rien. Dans l'Audomarois, les mères ne disaient pas « attention, tu vas tomber ». Elles disaient son nom.",
+    "survie": "Rester à un bras de la berge. Un long bras.",
+    "verite": "Croque-mitaine des marais de Saint-Omer, destiné à tenir les enfants loin de l'eau.",
+    "sources": "https://fr.wikipedia.org/wiki/Croque-mitaine",
+    "oeuvre": "Le Vodianoï",
+    "artiste": "Ivan Bilibine",
+    "annee": "1934",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Vodyanoy.jpg",
+    "equivalent": "vodianoï, noyeur des eaux slaves"
    },
    "geometry": {
     "type": "Point",
@@ -1313,8 +1697,16 @@
     "region": "Hauts-de-France",
     "precision": "commune",
     "attestation": "1530",
-    "texte": "Géant d'osier de plus de huit mètres, promené avec sa femme Marie Cagenon et leurs trois enfants. On l'associe à Jehan Gelon, colosse venu défendre la ville, mais beaucoup d'historiens rejettent cette origine.",
-    "sources": "https://fr.wikipedia.org/wiki/Gayant_(folklore)"
+    "texte": "Les barbares brûlaient la vallée. Douai appela Jehan Gelon, un colosse, qui traversa la nuit et les égorgea à mesure qu'ils entraient. Puis il partit au loin et n'en revint pas. La ville s'est fabriqué un remplaçant, en osier, de huit mètres de haut, avec une femme et des enfants. La Révolution l'a détruit. On l'a refait. Une fois par an, il sort, et ses yeux passent à la hauteur des fenêtres du deuxième étage. À l'intérieur, on voit seulement des jambes d'hommes qui marchent.",
+    "survie": "S'écarter. Il ne regarde pas où il met les pieds.",
+    "verite": "Géant de procession attesté en 1530. L'histoire de Jehan Gelon est rejetée par beaucoup d'historiens.",
+    "sources": "https://fr.wikipedia.org/wiki/Gayant_(folklore)",
+    "oeuvre": "La Procession de Gayant (détail)",
+    "artiste": "Louis Joseph Watteau",
+    "annee": "1780",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Douai_chartreuse_louis_watteau_gayant.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1340,8 +1732,16 @@
     "region": "Hauts-de-France",
     "precision": "commune",
     "attestation": "",
-    "texte": "Chef d'une bande de géants venus de Scandinavie, Allowyn fut laissé pour mort sur la plage. Converti par saint Éloi, il aida les pêcheurs à fortifier leur bourgade. Il sort chaque année au carnaval.",
-    "sources": "https://fr.wikipedia.org/wiki/Reuze"
+    "texte": "Ils sont arrivés par la mer, immenses, barbus, et ont rasé Mardyck, Watten, Bourbourg. À Dunkerque, les pêcheurs ont tenu. Quand la marée s'est retirée, leur chef gisait sur la plage, percé de coups. On le laissa pour mort. Au matin, il respirait encore. L'évêque Éloi le soigna, le baptisa, et Allowyn se releva. C'est lui qui éleva les murs, contre ceux de son propre peuple, revenus le chercher. Il savait exactement par où ils passeraient.",
+    "survie": "Soigner son ennemi. Parfois, cela suffit.",
+    "verite": "Légende de Dunkerque. Le géant sort chaque année au carnaval. La chanson annonce sa sortie au son de la grosse cloche.",
+    "sources": "https://fr.wikipedia.org/wiki/Reuze",
+    "oeuvre": "Le Reuze de Dunkerque",
+    "artiste": "photo Jean-Pol Grandmont",
+    "annee": "2013",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:0_Dunkerque_-_Le_Reuze.JPG",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1367,8 +1767,16 @@
     "region": "Hauts-de-France",
     "precision": "commune",
     "attestation": "1578 (Corneille Martin)",
-    "texte": "Ce géant assassina le prince de Dijon vers l'an 620. L'enfant de la victime, nourri au lait de biche par un ermite, grandit, le tua en duel et fonda Lille : c'était Lydéric.",
-    "sources": "https://fr.wikipedia.org/wiki/Lyd%C3%A9ric_et_Phinaert"
+    "texte": "Vers l'an 620, un prince traverse le bois Sans-Merci avec sa femme enceinte. L'attaque dure peu. Phinaert, géant et seigneur des lieux, laisse les corps sur le chemin. La femme court dans les ronces, accouche seule, cache l'enfant sous un buisson et se livre pour qu'on ne le cherche pas. Un ermite le nourrit au lait de biche. Vingt ans plus tard, un inconnu se présente devant le géant et lui demande s'il se souvient d'un prince de Dijon. Il ne se souvient pas. Il meurt sans savoir lequel c'était.",
+    "survie": "Ne laisser personne derrière soi. C'est ce qu'il aurait dû faire.",
+    "verite": "Légende de fondation de Lille, publiée en 1578. Le nom du bois et le sacrifice de la mère figurent dans la tradition lilloise ; la dernière réplique est inventée.",
+    "sources": "https://fr.wikipedia.org/wiki/Lyd%C3%A9ric_et_Phinaert",
+    "oeuvre": "Procession des géants à Lille (détail)",
+    "artiste": "Édouard Boldoduc",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:G%C3%A9ants_de_Lille_%C3%A9douard_Boldoduc.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1394,8 +1802,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Cyclope mangeur d'hommes et éleveur de moutons, il finit l'œil crevé, comme Polyphème. Son adversaire favori est un gamin rusé, Mattin Ttipi, le Petit Martin.",
-    "sources": "https://fr.wikipedia.org/wiki/Tartalo"
+    "texte": "Il est poli, au début. Il ouvre sa grotte, il fait entrer, il roule le rocher derrière vous. Puis il vous tâte le bras. Il y a déjà une broche au feu, et des brebis serrées contre le mur, qui ne bougent pas : elles ont l'habitude. La nuit, il dort sur le dos, et son œil unique ne se ferme pas tout à fait. Un garçon chauffa la broche à blanc et l'enfonça. Il sortit caché sous une peau de mouton, pendant que les grandes mains, à l'aveugle, caressaient chaque dos, un par un.",
+    "survie": "Une broche rougie au feu, une toison, et ne pas trembler.",
+    "verite": "Cyclope basque proche de Polyphème, connu de part et d'autre des Pyrénées.",
+    "sources": "https://fr.wikipedia.org/wiki/Tartalo",
+    "oeuvre": "Le Cyclope",
+    "artiste": "Odilon Redon",
+    "annee": "vers 1914",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg",
+    "equivalent": "cyclope, mythologie grecque"
    },
    "geometry": {
     "type": "Point",
@@ -1421,8 +1837,16 @@
     "region": "Occitanie",
     "precision": "indicatif",
     "attestation": "XIXe siècle (Jean-François Bladé)",
-    "texte": "Le cyclope gascon mesurerait sept toises, soit plus de douze mètres. Dans les contes de Bigorre et de Béarn, ce glouton se fait toujours berner.",
-    "sources": "https://fr.wikipedia.org/wiki/B%C3%A9cut"
+    "texte": "Dans les montagnes, il garde des bœufs aux cornes d'or. Il chasse aussi, mais pas le gibier. Le Bécut prend les chrétiens et les pose sur le gril encore vivants, parce que c'est meilleur. Il n'en fait qu'une bouchée. Son œil unique brille au-dessus des sapins comme une lune mal placée. Un prisonnier le lui creva avec une broche rouge. Aveugle, hurlant, le géant courut derrière la voix, et la voix courait vers le ravin.",
+    "survie": "S'il y a deux lunes, éteindre le feu.",
+    "verite": "Conte gascon publié par Jean-François Bladé. Les bœufs aux cornes d'or viennent de la version de Gascogne.",
+    "sources": "https://fr.wikipedia.org/wiki/B%C3%A9cut",
+    "oeuvre": "Saturne dévorant un de ses fils",
+    "artiste": "Francisco de Goya",
+    "annee": "1820-1823",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg",
+    "equivalent": "Saturne, mythologie romaine"
    },
    "geometry": {
     "type": "Point",
@@ -1448,8 +1872,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "site",
     "attestation": "",
-    "texte": "Grand homme velu des bois basques, il entre parfois dans les bergeries se servir à table, et personne n'ose l'en empêcher. En 1776, un ingénieur de la Marine signale en forêt d'Iraty un homme poilu comme un ours.",
-    "sources": "https://fr.wikipedia.org/wiki/Basajaun"
+    "texte": "Les brebis s'arrêtent de manger et regardent toutes du même côté. C'est ainsi que les bergers savent. Il est grand, couvert de poils jusqu'aux genoux, et il se tient entre les hêtres sans se cacher. Parfois, la nuit, il entre. Il s'assied près du feu, mange ce qu'il y a, et personne ne parle. Un seul de ses pieds laisse une trace d'homme. L'autre est rond. En 1776, un ingénieur du roi nota qu'on avait vu en forêt d'Iraty un être velu, qui riait en dispersant les moutons.",
+    "survie": "Lui laisser sa part. Ne pas croiser son regard.",
+    "verite": "Mythologie basque. Le témoignage de 1776, de Paul-Marie Leroy, décrit un homme sauvage d'une trentaine d'années.",
+    "sources": "https://fr.wikipedia.org/wiki/Basajaun",
+    "oeuvre": "Basajaun (détail)",
+    "artiste": "Morburre",
+    "annee": "2008",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Basajaun.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1475,8 +1907,16 @@
     "region": "Grand Est",
     "precision": "site",
     "attestation": "",
-    "texte": "Géant aux jambes de bouc coiffé d'un grand chapeau noir. Il repère de loin les feux des voleurs de bois et les fait fuir par ses cris. Malgré son air de diable, il protège la forêt.",
-    "sources": "https://fr.wikipedia.org/wiki/Hou%C3%A9ran"
+    "texte": "Il a un chapeau noir, des jambes de bouc et une barbe qui n'a jamais vu de peigne. Il voit un feu de loin, la nuit, et il y va. Les voleurs de bois l'entendent avant de le voir, un cri long, qui glace, qui se rapproche entre les sapins. Il s'assied avec eux, sans rien dire, et prend les braises à pleines mains. Sous son manteau, à l'envers, une seconde tête les regarde : une tête de bouc, posée là où il s'assoit.",
+    "survie": "Éteindre le feu et laisser le bois.",
+    "verite": "Légende des Hautes Vosges, rapportée par Xavier Thiriat. Son cri viendrait de celui du hibou grand-duc.",
+    "sources": "https://fr.wikipedia.org/wiki/Hou%C3%A9ran",
+    "oeuvre": "Rübezahl",
+    "artiste": "Moritz von Schwind",
+    "annee": "1845",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Moritz_von_Schwind_008.jpg",
+    "equivalent": "Rübezahl, esprit des montagnes d’Europe centrale"
    },
    "geometry": {
     "type": "Point",
@@ -1502,8 +1942,16 @@
     "region": "Pays de la Loire",
     "precision": "indicatif",
     "attestation": "1848 (ballade publiée)",
-    "texte": "Le seigneur Gallery poursuivit un cerf jusque dans la grotte d'un ermite. Depuis, il chevauche chaque nuit dans le ciel, à la tête d'une meute infernale. La légende a traversé l'Atlantique jusqu'au Québec.",
-    "sources": "https://fr.wikipedia.org/wiki/Chasse-galerie"
+    "texte": "Il chassait pendant la messe. Le cerf se réfugia dans la grotte d'un ermite, et le vieil homme leva la main. Gallery tira quand même. Depuis, il chasse toujours. Les nuits d'automne, au-dessus de la Vendée, on entend passer très haut des aboiements, des sabots, des cris qui ne sont pas tous ceux des chiens. Un homme leur cria un jour, pour rire, de lui laisser sa part. Au matin, elle était accrochée à sa porte. Ce n'était pas du cerf.",
+    "survie": "Se coucher face contre terre. Ne jamais demander sa part.",
+    "verite": "Chasse fantastique du Poitou. La part de chair humaine est un motif connu dans toute la France. On entendait sans doute des oies migratrices.",
+    "sources": "https://fr.wikipedia.org/wiki/Chasse-galerie",
+    "oeuvre": "La Chasse sauvage d’Odin (détail)",
+    "artiste": "Peter Nicolai Arbo",
+    "annee": "1872",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_caza_salvaje_de_Od%C3%ADn%2C_por_Peter_Nicolai_Arbo.jpg",
+    "equivalent": "chasse sauvage nordique"
    },
    "geometry": {
     "type": "Point",
@@ -1529,8 +1977,16 @@
     "region": "Bretagne",
     "precision": "commune",
     "attestation": "",
-    "texte": "Serviteur de la mort, il passe avec sa charrette grinçante et une faux emmanchée à l'envers. Selon les paroisses, le rôle revient au premier ou au dernier mort de l'année. L'église de La Martyre en garde une sculpture.",
-    "sources": "https://fr.wikipedia.org/wiki/Ankou"
+    "texte": "Wig ha wag. C'est le bruit de l'essieu. Si vous l'entendez, quelqu'un va mourir dans la maison ; si vous le croisez, c'est vous. Il passe debout sur sa charrette, un linceul sur les os, et sa faux est montée à l'envers : il ne la ramène pas, il la lance devant lui. Il a été un homme de la paroisse, le dernier mort de l'année. Il connaît donc toutes les portes. Il s'arrête. On entend tomber une pierre dans la charrette. Il repart, plus lourd.",
+    "survie": "Rien. Ne pas regarder par la fenêtre.",
+    "verite": "Anatole Le Braz a recueilli ces récits en Basse-Bretagne. À La Martyre, il est sculpté en squelette sur le bénitier.",
+    "sources": "https://fr.wikipedia.org/wiki/Ankou",
+    "oeuvre": "L’Ankou de Ploumilliau, statue de bois",
+    "artiste": "photo Tilly Antoine",
+    "annee": "2019",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ankou_Ploumilliau.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1556,8 +2012,16 @@
     "region": "Bretagne",
     "precision": "site",
     "attestation": "",
-    "texte": "Au cœur des tourbières s'ouvrait une porte des enfers. Les prêtres enfermaient les démons dans le corps de chiens noirs, puis les précipitaient dans cette vase. Un lac artificiel recouvre l'endroit depuis 1937.",
-    "sources": "https://fr.wikipedia.org/wiki/Yeun_Elez"
+    "texte": "Au milieu des tourbières, il y a une flaque. On l'appelle le Youdig, la petite bouillie, parce que certains soirs elle bout. Les prêtres y menaient de nuit un chien noir, en lui parlant bas. Dans le chien, il y avait un mort, ou pire. Au bord, on lâchait la corde. L'eau montait, se refermait, et il fallait repartir sans se retourner, à plat ventre s'il le fallait. En 1937, on a noyé le marais sous un barrage. Puis on a construit une centrale nucléaire au bord. Les chiens sont toujours dessous.",
+    "survie": "Ne pas se pencher quand l'eau bout.",
+    "verite": "Monts d'Arrée. Le lac a été créé en 1937 ; la centrale de Brennilis, en service en 1967, est à l'arrêt. L'eau « bouillante » serait due aux gaz de tourbe.",
+    "sources": "https://fr.wikipedia.org/wiki/Yeun_Elez",
+    "oeuvre": "Le Chien des Baskerville",
+    "artiste": "Sidney Paget",
+    "annee": "1901",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Houn-05_-_Hound_of_Baskervilles%2C_page_24.jpg",
+    "equivalent": "chien noir du Devon, d’après Conan Doyle"
    },
    "geometry": {
     "type": "Point",
@@ -1583,8 +2047,16 @@
     "region": "Bretagne",
     "precision": "indicatif",
     "attestation": "XIXe siècle (Collin de Plancy)",
-    "texte": "Il erre la nuit, une chandelle allumée à chaque doigt, en faisant tourner sa main comme une roue de feu. Un peu d'or laissé près d'un poteau suffit à l'éloigner.",
-    "sources": "https://fr.wikipedia.org/wiki/Yan-gant-y-tan"
+    "texte": "Une petite roue de feu, au loin, sur la route. On croit que quelqu'un vient. C'est une main. Une chandelle brûle au bout de chaque doigt, et la main tourne, tourne, pour qu'on la regarde. Derrière, il y a quelque chose de grand, maigre et velu, qui marche à reculons pour que vous suiviez. Il ne vous touchera pas. Il vous mènera seulement là où il n'y a plus de route, puis il soufflera.",
+    "survie": "Un peu d'or au pied d'un poteau. Il s'arrête toujours pour compter.",
+    "verite": "Démon du Finistère cité par Collin de Plancy. Qu'il souffle ses chandelles est notre mise en scène.",
+    "sources": "https://fr.wikipedia.org/wiki/Yan-gant-y-tan",
+    "oeuvre": "Yan-gant-y-tan, Dictionnaire infernal",
+    "artiste": "Louis Le Breton",
+    "annee": "1863",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Yan-gant-y-tan.png",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1610,8 +2082,16 @@
     "region": "Bretagne",
     "precision": "indicatif",
     "attestation": "XVIIIe siècle (Jacques Cambry)",
-    "texte": "Ces revenantes lavent leur linge au clair de lune et sont de fort mauvaise rencontre. George Sand en racontait d'autres dans le Berry, où l'on y voyait des mères maudites.",
-    "sources": "https://fr.wikipedia.org/wiki/Lavandi%C3%A8re_de_nuit"
+    "texte": "On les entend battre le linge bien après minuit. Elles sont trois, penchées sur l'eau noire. L'une se tourne et vous demande, gentiment, de l'aider à tordre un drap. On accepte. Il faut tordre dans le même sens qu'elles. Si vous vous trompez, ou si vous êtes fatigué, le drap se resserre autour de vos poignets, et vous ne pouvez plus lâcher. Les os craquent. Le drap est un linceul. George Sand disait que ce qu'elles essorent, parfois, n'est pas du linge.",
+    "survie": "Tordre toujours dans le même sens. Ou courir vers une terre labourée.",
+    "verite": "Attestées près de Morlaix par Cambry au XVIIIe siècle. Selon Sand, ce sont des mères qui ont tué leur enfant.",
+    "sources": "https://fr.wikipedia.org/wiki/Lavandi%C3%A8re_de_nuit",
+    "oeuvre": "Les Lavandières de la nuit (détail)",
+    "artiste": "Yan’ Dargent",
+    "annee": "vers 1861",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Yan%27_Dargent_-_Les_Lavandi%C3%A8res_de_la_nuit_%281888%29_-_Google_Art_Project.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1637,8 +2117,16 @@
     "region": "Bretagne",
     "precision": "indicatif",
     "attestation": "XVIIe siècle",
-    "texte": "Un berger solitaire, si laid qu'il crie pour prévenir de son approche. Aux enfants dehors après le coucher du soleil, on promettait qu'il les emporterait dans son immense chapeau.",
-    "sources": "https://fr.wikipedia.org/wiki/Bugul-noz"
+    "texte": "Au bout du chemin, un petit homme avec un grand chapeau. Vous avancez. Il est plus grand. Vous avancez encore. Le chapeau est plus large qu'une roue de charrette, et il ne finit pas de grandir. Sous le bord, il y a un visage. Il crie, d'abord pour vous prévenir, parce qu'il sait ce que son visage fait aux gens. Aux enfants du Vannetais, on disait qu'il en ramassait dans ce chapeau, un par un, ceux qui n'étaient pas rentrés.",
+    "survie": "Au premier cri, faire demi-tour. C'est une faveur qu'il vous fait.",
+    "verite": "Mentionné depuis le XVIIe siècle. Certains récits le disent sans méchanceté, seul à cause de sa laideur.",
+    "sources": "https://fr.wikipedia.org/wiki/Bugul-noz",
+    "oeuvre": "Le Moine des Étangs-Brisses, Légendes rustiques",
+    "artiste": "Maurice Sand",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_10_Le_Moine_des_Etangs-Brisses.png",
+    "equivalent": "spectre géant du Berry"
    },
    "geometry": {
     "type": "Point",
@@ -1664,8 +2152,16 @@
     "region": "Île-de-France",
     "precision": "site",
     "attestation": "1564 (selon la légende)",
-    "texte": "Boucher expulsé puis tué pour construire le palais de Catherine de Médicis, il revient couvert de sang annoncer les malheurs des souverains. Le palais a brûlé en 1871, le jardin a gardé l'histoire.",
-    "sources": "https://www.paris.fr/pages/oserez-vous-visiter-ces-lieux-hantes-de-paris-25204"
+    "texte": "Catherine de Médicis voulait son palais. Un boucher, Jean l'Écorcheur, refusait de partir et savait trop de choses. Le chevalier de Neuville lui trancha la gorge. Avant de mourir, Jean promit de revenir. En s'éloignant, le tueur sentit une présence, se retourna, et vit l'homme debout derrière lui, trempé de son sang. Quand il revint sur les lieux, le corps n'était plus là. Le petit homme rouge apparut ensuite à la reine, puis à d'autres, toujours avant un malheur. Le palais a brûlé en 1871. Le jardin reste ouvert.",
+    "survie": "S'il vous parle, il est déjà trop tard. Il ne vient que prévenir.",
+    "verite": "Légende parisienne très romancée au XIXe siècle, rapportée aussi par la Ville de Paris.",
+    "sources": "https://www.paris.fr/pages/oserez-vous-visiter-ces-lieux-hantes-de-paris-25204",
+    "oeuvre": "Le Petit Homme rouge berçant son fils",
+    "artiste": "anonyme",
+    "annee": "1814",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bodleian_Libraries%2C_Le_petit_homme_rouge_ber%C3%A7ant_son_fils.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1691,8 +2187,16 @@
     "region": "Centre-Val de Loire",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Fantôme, lutin farceur ou sorcière selon les villages, elle court les chemins du Berry à la nuit tombée. Les fêtes locales la montrent en drap blanc, un masque de mort sur le visage.",
-    "sources": "https://www.completefrance.com/travel/halloween-witches-festival-loire-valley-france-8439656/ ; https://fr.wikipedia.org/wiki/Birette"
+    "texte": "Les soirs d'hiver, sur les chemins creux du Berry, un drap blanc avance sans que l'herbe bouge. Dessous, il peut y avoir un farceur. On tire en l'air, pour voir. Le farceur court. La Birette, elle, ne court pas. Elle peut être sorcière, revenante, bête : on ne l'apprend qu'en soulevant le drap. On raconte l'histoire de ceux qui ont visé juste, et qui le lendemain ont trouvé un voisin au lit, avec la même blessure.",
+    "survie": "Ne pas soulever le drap.",
+    "verite": "Figure du Berry, aux formes multiples. La blessure retrouvée au matin est un motif général des histoires de loups-garous.",
+    "sources": "https://www.completefrance.com/travel/halloween-witches-festival-loire-valley-france-8439656/ ; https://fr.wikipedia.org/wiki/Birette",
+    "oeuvre": "Que viene el Coco (Voici le croquemitaine)",
+    "artiste": "Francisco de Goya",
+    "annee": "1797-1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Here_Comes_the_Bogey-Man_%28Que_viene_el_Coco%29_-_Francisco_de_Goya_y_Lucientes_crop.jpg",
+    "equivalent": "El Coco, croquemitaine espagnol"
    },
    "geometry": {
     "type": "Point",
@@ -1718,8 +2222,16 @@
     "region": "Centre-Val de Loire",
     "precision": "indicatif",
     "attestation": "1858 (George Sand)",
-    "texte": "Il parle aux loups et les conduit comme un troupeau. Dans le Berry, des montreurs hirsutes faisaient réellement la quête avec des loups apprivoisés, ce qui a pu nourrir la légende.",
-    "sources": "https://fr.wikipedia.org/wiki/Meneur_de_loups"
+    "texte": "Ils sont vingt, assis en rond au carrefour, et ne font aucun bruit. Au milieu, un vieil homme leur parle. Il leur dit quelle étable est mal fermée, et à qui elle appartient. Les loups écoutent. Vous l'avez peut-être vu hier, à votre porte : il demandait du pain. Si vous avez dit oui, deux loups vous raccompagneront ce soir jusqu'au seuil. Ne tombez pas en chemin. Si vous avez dit non, ils savent où vous habitez.",
+    "survie": "Donner le pain. Ne pas trébucher. Remercier les loups.",
+    "verite": "George Sand en parle dans ses Légendes rustiques. Le Berry a connu de vrais montreurs de loups. L'escorte est un motif répandu en France.",
+    "sources": "https://fr.wikipedia.org/wiki/Meneur_de_loups",
+    "oeuvre": "Le Meneu’ de loups, Légendes rustiques",
+    "artiste": "Maurice Sand",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_8_Le_Meneu%27_de_loups.png",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1745,8 +2257,16 @@
     "region": "Occitanie",
     "precision": "commune",
     "attestation": "20 mai 1981",
-    "texte": "Quatre jeunes gens prennent en stop une femme en blanc. Au virage du pont Vert, elle crie de faire attention, puis disparaît de la voiture. Ils font une déposition à la gendarmerie.",
-    "sources": "https://fr.wikipedia.org/wiki/Dame_blanche_(l%C3%A9gende)"
+    "texte": "20 mai 1981, minuit passé. Quatre jeunes rentrent de Palavas. Une femme en blanc, la cinquantaine, attend au bord de la route. Elle monte à l'arrière, entre deux d'entre eux. Elle ne dit rien. Avant le Pont Vert, elle hurle : attention au virage. Le conducteur freine. La voiture passe. Ils se retournent pour la remercier. Les portières n'ont pas bougé. La place est vide. Ils vont droit à la gendarmerie, en tremblant, et racontent quatre fois la même chose, séparément.",
+    "survie": "Ralentir. Elle ne demande que ça.",
+    "verite": "La déposition a été rapportée par la presse locale. L'enquête n'a donné aucune explication.",
+    "sources": "https://fr.wikipedia.org/wiki/Dame_blanche_(l%C3%A9gende)",
+    "oeuvre": "Apparition, Le Château des Carpathes",
+    "artiste": "Léon Benett",
+    "annee": "1892",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Apparition_Ch%C3%A2teau_des_Carpathes.jpg",
+    "equivalent": "dame blanche d’un roman de Jules Verne"
    },
    "geometry": {
     "type": "Point",
@@ -1772,8 +2292,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "",
-    "texte": "Il vit dans une ardoisière. Son visage est presque humain, mais il porte une trompe d'où sortent un sifflement strident et une haleine mortelle. Une jeune fille partie lui demander un remède n'est jamais revenue.",
-    "sources": "https://fr.wikipedia.org/wiki/Karnabo"
+    "texte": "Le sifflement vient du fond de l'ardoisière. Les oiseaux se sont tus depuis longtemps. Une jeune fille descend quand même, parce que sa mère est malade et que lui seul, dit-on, sait guérir. Il a presque un visage. Au milieu, une trompe, d'où sort ce sifflement, et un souffle qui tue. Il la regarde s'évanouir. Il n'avait jamais eu de visite. On ne l'a pas retrouvée. Mais les soirs d'orage, sous le sifflement, il y a maintenant une deuxième voix, qui gémit.",
+    "survie": "Ne pas répondre au sifflement. Retenir son souffle.",
+    "verite": "Folklore du plateau de Rocroi, dans les Ardennes.",
+    "sources": "https://fr.wikipedia.org/wiki/Karnabo",
+    "oeuvre": "Béhémoth, Dictionnaire infernal",
+    "artiste": "Louis Le Breton",
+    "annee": "1863",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ill_dict_infernal_p0100-86_behemoth.jpg",
+    "equivalent": "démon à trompe d’éléphant"
    },
    "geometry": {
     "type": "Point",
@@ -1799,8 +2327,16 @@
     "region": "Nouvelle-Aquitaine",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "Une jambe seule, parfois avec un œil au genou, surgit de la nuit pour emporter et dévorer les imprudents.",
-    "sources": "https://fr.wikipedia.org/wiki/Croque-mitaine"
+    "texte": "Un pas, sur la route, derrière la haie. Un seul. Puis un autre, mais c'est le même pied. On se dit qu'un homme boite. Elle sort de l'ombre : une jambe, nue, coupée en haut, et rien au-dessus. Au genou, un œil s'ouvre. Elle saute. Elle va bien plus vite qu'un cheval. On ne sait pas comment elle dévore ses proies, puisqu'elle n'a pas de bouche. Ceux qui l'ont compris n'ont pas pu l'expliquer.",
+    "survie": "Passer un ruisseau. Peut-être.",
+    "verite": "Croque-mitaine de Gascogne. Son nom signifie « jambe crue ». Les récits disent seulement qu'elle dévore les imprudents.",
+    "sources": "https://fr.wikipedia.org/wiki/Croque-mitaine",
+    "oeuvre": "Sciapode, Chronique de Nuremberg",
+    "artiste": "atelier de Michael Wolgemut",
+    "annee": "1493",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Strange_People_-_Umbrella_Foot_%28XIIr%29.jpg",
+    "equivalent": "sciapode, homme à une seule jambe"
    },
    "geometry": {
     "type": "Point",
@@ -1826,8 +2362,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "",
-    "texte": "Barbu, sale et bruyant, il accompagne saint Nicolas et menace les enfants de son bâton. Derrière lui se cache un vrai chevalier, Hans von Trotha. Il défile à Wissembourg au dernier dimanche de l'Avent.",
-    "sources": "https://fr.wikipedia.org/wiki/Compagnons_de_saint_Nicolas"
+    "texte": "Il a existé. Hans von Trotha était un chevalier, grand comme deux hommes, qui terrorisait Wissembourg depuis son château. Le pape l'excommunia. L'histoire dit qu'il mourut en 1503. Les Alsaciens racontent une autre fin : seul, affamé, fou, il se couvrit de paille et attendit au bord d'un champ, comme un épouvantail. Un petit berger passa. Il l'emporta, le découpa, le mit sur le feu. La foudre le frappa au moment où il ouvrait la bouche. Il revient chaque décembre, avec une chaîne et un sac.",
+    "survie": "Avoir été sage. Toute l'année.",
+    "verite": "Le chevalier est historique. Son cannibalisme est une légende. Il défile à Wissembourg pendant l'Avent.",
+    "sources": "https://fr.wikipedia.org/wiki/Compagnons_de_saint_Nicolas",
+    "oeuvre": "Christkindel et Hans Trapp (détail)",
+    "artiste": "Théophile Schuler",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Christkindel_et_Hans_Trapp_Th%C3%A9ophile_Schuler_1858.jpg",
+    "equivalent": ""
    },
    "geometry": {
     "type": "Point",
@@ -1853,8 +2397,16 @@
     "region": "Grand Est",
     "precision": "commune",
     "attestation": "1552 (selon la légende)",
-    "texte": "Pendant le siège de Metz par Charles Quint, les habitants promenèrent puis brûlèrent un mannequin de l'empereur. Le compagnon noirci de saint Nicolas en serait né.",
-    "sources": "https://fr.wikipedia.org/wiki/Compagnons_de_saint_Nicolas"
+    "texte": "Trois enfants perdus frappent chez un boucher. Il les fait entrer, les égorge et les met au saloir, dans un tonneau. Des années après, un évêque demande à souper et veut précisément cette viande-là. Nicolas étend la main, les trois petits se relèvent, comme s'ils avaient dormi. Le boucher, lui, fut condamné à le suivre pour toujours et à punir les enfants à sa place. À Metz, on dit autre chose : il serait né en 1552, d'un mannequin de Charles Quint brûlé pendant le siège. Quelque chose est sorti des cendres.",
+    "survie": "Laisser une carotte pour l'âne, et ne pas demander ce qu'il y a dans le sac.",
+    "verite": "Deux origines se disputent le personnage : le boucher de la légende de saint Nicolas et le siège de Metz.",
+    "sources": "https://fr.wikipedia.org/wiki/Compagnons_de_saint_Nicolas",
+    "oeuvre": "Gruss vom Krampus, carte postale",
+    "artiste": "anonyme",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gruss_vom_Krampus.jpg",
+    "equivalent": "Krampus, compagnon de saint Nicolas en Autriche"
    },
    "geometry": {
     "type": "Point",
@@ -1880,8 +2432,16 @@
     "region": "Corse",
     "precision": "indicatif",
     "attestation": "",
-    "texte": "En rêve, ce chasseur d'âmes part tuer une bête et reconnaît en elle quelqu'un du village : la personne mourra bientôt. Ce n'est pas un monstre, mais un voisin qui n'a pas choisi son don.",
-    "sources": "https://fr.wikipedia.org/wiki/Mazz%C3%A9risme"
+    "texte": "Il dort, et pourtant il chasse. Près d'un ruisseau, la nuit, en rêve, il abat un sanglier à coups de massue. Il le retourne sur le dos. Et la tête de l'animal devient un visage. Quelqu'un du village. Un ami, parfois. Un frère. Cette personne mourra, dans trois jours ou dans un an. Au matin, le mazzeru la croise à la fontaine, et elle lui sourit. Il ne dit rien. Il n'a pas choisi. On les reconnaît à leur regard : ils ne vous voient pas, ils voient à travers.",
+    "survie": "S'il ne fait que blesser la bête, la personne sera seulement malade.",
+    "verite": "Croyance corse encore vivante au XXe siècle, étudiée par les ethnologues. Ces personnes étaient intégrées au village et plaintes plutôt que craintes.",
+    "sources": "https://fr.wikipedia.org/wiki/Mazz%C3%A9risme",
+    "oeuvre": "Le Sommeil de la raison engendre des monstres",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_%28No._43%29%2C_from_Los_Caprichos_-_Google_Art_Project.jpg",
+    "equivalent": "rêveur assailli par les bêtes de la nuit"
    },
    "geometry": {
     "type": "Point",

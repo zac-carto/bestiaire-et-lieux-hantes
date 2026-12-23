@@ -47,9 +47,11 @@ collection = {'type': 'FeatureCollection', 'features': entites}
 with open(os.path.join(ICI, 'donnees', 'creatures.geojson'), 'w', encoding='utf-8') as f:
     json.dump(collection, f, ensure_ascii=False, indent=1)
 
+vignettes = lire('vignettes.json')  # sans vignette, la carte affiche le pictogramme
+
 fonds = {nom: lire(nom + '.geojson') for nom in FONDS}
 with open(os.path.join(ICI, 'js', 'donnees.js'), 'w', encoding='utf-8') as f:
     f.write('// Fichier généré par construire_donnees.py : ne pas modifier à la main.\n')
-    for var, val in (('CREATURES', collection), ('ICONES', icones), ('FONDS', fonds)):
+    for var, val in (('CREATURES', collection), ('ICONES', icones), ('FONDS', fonds), ('VIGNETTES', vignettes)):
         f.write(f'const {var} = ' + json.dumps(val, ensure_ascii=False, separators=(',', ':')) + ';\n')
-print(len(entites), 'créatures écrites')
+print(len(entites), 'créatures écrites,', len(vignettes), 'portraits')

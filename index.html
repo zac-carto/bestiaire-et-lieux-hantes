@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bestiaire de France, carte des créatures du folklore</title>
-<meta name="description" content="Carte interactive des dragons, lutins, fées, géants et revenants du folklore de France métropolitaine.">
+<title>Bestiaire de France, carte des monstres du folklore</title>
+<meta name="description" content="Carte interactive des dragons, revenants, ogres et bêtes du folklore de France métropolitaine, avec leurs représentations anciennes animées.">
+<meta name="theme-color" content="#07090c">
+<link rel="icon" href="icone.webp" type="image/webp">
 <link rel="stylesheet" href="lib/maplibre-gl.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -13,7 +15,7 @@
   <div id="accueil">
     <header>
       <h1>Bestiaire<br>de France</h1>
-      <p>Dragons, lutins, fées et revenants du folklore, là où on les raconte.</p>
+      <p>Soixante-dix choses que l’on évitait de nommer après la tombée du jour, là où elles rôdaient.</p>
     </header>
     <div class="outils">
       <label class="invisible" for="recherche">Chercher une créature ou un lieu</label>
@@ -32,14 +34,19 @@
     <ul id="liste"></ul>
     <footer>
       <p>Zacharie Bonnin, géomaticien-cartographe, 2026.</p>
-      <p>Textes d'après Wikipédia et les sources citées dans chaque fiche. Fonds : IGN Plan IGN, Natural Earth, france-geojson. Pictogrammes : game-icons.net (CC BY 3.0).</p>
+      <p>Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sous chacune. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la fiche le dit. Fonds : IGN Plan IGN, Natural Earth, france-geojson. Pictogrammes : game-icons.net (CC BY 3.0).</p>
     </footer>
   </div>
   <article id="fiche" hidden tabindex="-1"></article>
 </aside>
-<main id="carte" aria-label="Carte des créatures"></main>
+<main id="scene">
+  <div id="carte" aria-label="Carte des créatures"></div>
+  <div class="brume" aria-hidden="true"><i></i><i></i></div>
+  <div class="lanterne" aria-hidden="true"></div>
+</main>
 <script src="lib/maplibre-gl.js"></script>
 <script src="js/donnees.js"></script>
+<script src="js/portrait.js"></script>
 <script src="js/carte.js"></script>
 </body>
 </html>
