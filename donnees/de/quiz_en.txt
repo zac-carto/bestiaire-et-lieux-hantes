@@ -30,6 +30,22 @@ de-vineta|What would have been enough to save Vineta?|Buying something, for a pe
 de-haubarg|How many windows does the Red Haubarg have?|Ninety-nine|A hundred|Thirteen|None, the Devil was in a hurry|The mother-in-law got up early.
 de-rosenheim|Who was called non-stop from the haunted office in Rosenheim?|The speaking clock|The Devil|The police|An exorcist|Forty times in an hour.
 de-visbek|What became of the Bride of Visbek?|A row of stones|The queen of the Saxons|An owl|A happy widow|The groom is waiting four kilometres away.
+de-rattenkoenig|How many rats make up the Rat King of Altenburg?|Thirty-two|Just one, very fat|Seven|About a hundred|They still do not agree.
+de-hasenigel|How did the hedgehog beat the hare?|There were two of them|He ran faster|He had a bicycle|The hare was asleep|Seventy-three times. Then the hare dropped.
+de-klugerhans|How did Hans, the clever horse, find the answer?|By reading faces|By really counting|With an abacus|By copying another horse|When nobody knew, he could not stop.
+de-rumpelstilz|What was Rumpelstiltskin's undoing?|He sang his name|He lost his hat|He overslept|He spun too much|Never sing your password.
+de-wassermann|How do you spot the Water Man at the market?|His coat drips|He pays in fish|He has no shadow|He wears flippers|Look at his teeth too, a bit green.
+de-nachzehrer|What was put in the Nachzehrer's mouth?|A stone|A coin|Garlic|A biscuit|He chews the stone.
+de-struwwelpeter|Who comes to cut off Konrad's thumbs?|The tailor|The butcher|His mother|A raven|Snip, snap. Good night, children.
+de-weinsberg|What did the women of Weinsberg carry out on their backs?|Their husbands|Their saucepans|The king|Their dowries|A king's word is not to be twisted.
+de-schwaben|Which monster did the seven Swabians face?|A hare|A dragon|A bear|Their shadow|It slept with its eyes open.
+de-gleichen|How many people were in the Count of Gleichen's bed?|Three|Just one|Two, like everywhere|Seven|The pope had signed.
+de-titisee|What keeps the Titisee from draining away?|An old woman's bonnet|A golden dam|A loaf of bread|A sleeping dragon|Every year, one thread rots.
+de-schilda|How did they try to light the town hall of Schilda?|With sacks of sunshine|With fireflies|With wooden candles|By painting a window|It was still dark.
+de-rothenburg|What did the old mayor have to do to save Rothenburg?|Empty a tankard of over three litres|Fight a duel|Hand over his daughter|Sing all night|Then he slept for three days.
+de-reinhardswald|What did Count Reinhard sow before giving up his land?|Acorns|Wheat|Pebbles|Discord|The crop is not ripe.
+de-rosenstock|What was hanging on the rose of Hildesheim?|A frozen reliquary|A crown|A white stag|A no-entry sign|So they built the church around it.
+de-lippold|Whom did the mayor's daughter tell about Lippold?|A stone|Her father|A horse|No one, she had sworn|There were people around the stone.
 = | 10 | Ten fingers, and a clean tablecloth | Perchta has inspected your house. She left a silver coin in the bucket.
 = | 8 | The Klabautermann is staying on board | You can hear knocking in the hull. That is rather good news.
 = | 5 | You have been given the sack to hold | Keep it wide open. The others will be right back.

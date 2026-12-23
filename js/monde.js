@@ -1,6 +1,6 @@
 /* Le petit volet « continent et pays ». Deux exemplaires : sur le menu de départ et sur la carte. */
 const Monde = (() => {
-  const dessin = c => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${Pays.LISTE[c].dessin}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
+  const dessin = c => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${Pays.FICHES[c].dessin}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
   const CHEVRON = '<svg class="chevron" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>';
   const boites = [...document.querySelectorAll('.monde')];
   let continent = Pays.fiche().continent; // le continent déplié
@@ -12,8 +12,8 @@ const Monde = (() => {
       m.innerHTML = `<button type="button" class="ici" aria-expanded="${ouvert}" aria-label="${T('Changer de pays')}" title="${T('Changer de pays')}">${dessin(Pays.code())}<b>${T(Pays.fiche().nom)}</b>${CHEVRON}</button>
         <div class="volet" role="dialog" aria-label="${T('Continent et pays')}"${ouvert ? '' : ' hidden'}><h2>${T('Continent et pays')}</h2>${m.closest('#seuil') ? '' : `<button type="button" class="tout" data-monde><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-7 6-7 13 0 19M12 2.5c7 6 7 13 0 19"/></svg><b>${T('Le monde entier')}</b></button>`}${Pays.CONTINENTS.map(([cle, nom]) => {
         const pays = Object.entries(Pays.LISTE).filter(([, p]) => p.continent === cle), deplie = cle === continent && pays.length;
-        return `<div class="continent${pays.length ? '' : ' vide'}"><button type="button" data-continent="${cle}" aria-expanded="${!!deplie}"${pays.length ? '' : ' disabled'}><b>${T(nom)}</b><span>${pays.length ? pays.length : T('bientôt')}</span>${pays.length ? CHEVRON : ''}</button>
-          <div${deplie ? '' : ' hidden'}>${pays.sort((a, b) => T(a[1].nom).localeCompare(T(b[1].nom), Langue.code())).map(([c, p]) => `<button type="button" class="un-pays" data-pays="${c}" aria-pressed="${c === Pays.code()}">${dessin(c)}<b>${T(p.nom)}</b><small>${pluriel(p.creatures, '{n} créature', '{n} créatures')}, ${pluriel(p.lieux, '{n} lieu', '{n} lieux')}</small></button>`).join('')}</div></div>`;
+        return `<div class="continent${pays.length ? '' : ' vide'}">${pays.length ? `<div class="tete-continent"><button type="button" class="un-pays" data-pays="${cle}" aria-pressed="${cle === Pays.code()}">${dessin(cle)}<b>${T(nom)}</b><small>${pluriel(Pays.FICHES[cle].creatures, '{n} créature', '{n} créatures')}, ${pluriel(Pays.FICHES[cle].lieux, '{n} lieu', '{n} lieux')}</small></button><button type="button" data-continent="${cle}" aria-expanded="${!!deplie}" aria-label="${T(nom)}">${CHEVRON}</button></div>` : `<button type="button" disabled><b>${T(nom)}</b><span>${T('bientôt')}</span></button>`}
+          <div class="ses-pays"${deplie ? '' : ' hidden'}>${pays.sort((a, b) => T(a[1].nom).localeCompare(T(b[1].nom), Langue.code())).map(([c, p]) => `<button type="button" class="un-pays" data-pays="${c}" aria-pressed="${c === Pays.code()}">${dessin(c)}<b>${T(p.nom)}</b><small>${pluriel(p.creatures, '{n} créature', '{n} créatures')}, ${pluriel(p.lieux, '{n} lieu', '{n} lieux')}</small></button>`).join('')}</div></div>`;
       }).join('')}</div>`;
     }
   }

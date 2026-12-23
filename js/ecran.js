@@ -1,4 +1,4 @@
-/* Plein écran. On explique comment en sortir AVANT d'y entrer : sur le seuil, puis dans la bulle du bouton de la carte.
+/* Plein écran. Il se met tout seul au premier toucher ; le menu de départ dit d'avance comment en sortir.
    L'iPhone ne permet pas le plein écran à une page : on propose alors d'ajouter la carte à l'écran d'accueil. */
 const Ecran = (() => {
   const racine = document.documentElement, $e = s => document.querySelector(s);
@@ -13,14 +13,14 @@ const Ecran = (() => {
   // Au doigt, on garde la barre de navigation du téléphone (retour, accueil, applis)
   const entrer = () => { try { const p = demande.call(racine, { navigationUI: tactile ? 'show' : 'hide' }); p?.catch?.(() => {}); } catch {} };
   let parBouton = false, reprendre = false;
-  const sortir = () => { parBouton = true; return (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); };
+  const sortir = () => { parBouton = refuse = true; return (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); };
 
-  // Sur le seuil : un interrupteur, lu quand on choisit ordinateur ou téléphone
-  const choix = $e('#seuil-plein'), note = $e('#seuil-note');
-  let voulu = false;
-  if (installee) $e('.plein-seuil').hidden = true;
-  choix.onclick = () => { voulu = !voulu && possible; choix.setAttribute('aria-checked', voulu); note.textContent = sortie(); note.hidden = false; };
-  document.querySelectorAll('.portes button').forEach(b => b.addEventListener('click', () => { if (voulu) entrer(); }));
+  // Le navigateur n'accorde le plein écran qu'après un geste du visiteur : le premier toucher sur le menu de départ suffit.
+  // S'il en sort lui-même, on ne le lui impose plus.
+  let refuse = false;
+  const note = $e('#seuil-note'), noter = () => { note.textContent = (possible ? T('Plein écran') + '. ' : '') + sortie(); };
+  if (installee) note.hidden = true;
+  $e('#seuil').addEventListener('click', () => { if (possible && !installee && !refuse && !dedans()) entrer(); });
 
   // Sur la carte : une bulle explique, puis on confirme
   const bouton = $e('#plein-ecran'), bulle = $e('#bulle-plein');
@@ -38,7 +38,7 @@ const Ecran = (() => {
     bulle.querySelector('.oui').textContent = T(possible ? 'Passer en plein écran' : 'Compris');
     bulle.hidden = false; bouton.setAttribute('aria-expanded', true); bulle.querySelector('.oui').focus({ preventScroll: true });
   };
-  bulle.querySelector('.oui').onclick = () => { fermer(); if (possible) entrer(); };
+  bulle.querySelector('.oui').onclick = () => { fermer(); refuse = false; if (possible) entrer(); };
   bulle.querySelector('.non').onclick = () => { reprendre = false; fermer(); };
   for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, afficher);
   // Sur Android, la touche Retour quitte d'office le plein écran, sans prévenir la page. On en fait un vrai retour
@@ -46,11 +46,11 @@ const Ecran = (() => {
   document.addEventListener('fullscreenchange', () => {
     if (dedans()) { parBouton = reprendre = false; return; }
     if (parBouton) { parBouton = false; return; }
-    if (!Retour.doigt()) return;
+    if (!Retour.doigt()) { refuse = true; return; }
     reprendre = true;
     setTimeout(() => { if (!document.hidden && !Retour.recent()) history.back(); }, 120);
   });
   addEventListener('click', e => { if (reprendre && !dedans() && !e.target.closest?.('#plein-ecran, #bulle-plein, a')) { reprendre = false; entrer(); } }, true);
-  afficher(); addEventListener('langue', () => { afficher(); note.textContent = sortie(); fermer(); });
+  afficher(); noter(); addEventListener('langue', () => { afficher(); noter(); fermer(); });
   return { dedans };
 })();

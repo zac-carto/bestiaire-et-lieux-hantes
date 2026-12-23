@@ -30,6 +30,22 @@ de-vineta|Qu'aurait-il suffi de faire pour sauver Vineta ?|Acheter quelque chose
 de-haubarg|Combien de fenêtres a le Haubarg rouge ?|Quatre-vingt-dix-neuf|Cent|Treize|Aucune, le Diable était pressé|La belle-mère s'est levée tôt.
 de-rosenheim|Qui appelait-on sans arrêt, au bureau hanté de Rosenheim ?|L'horloge parlante|Le Diable|La police|Un exorciste|Quarante fois en une heure.
 de-visbek|Qu'est devenue la Mariée de Visbek ?|Une rangée de pierres|La reine des Saxons|Une chouette|Une veuve heureuse|Le marié attend à quatre kilomètres.
+de-rattenkoenig|Combien de rats forment le Roi des rats d'Altenburg ?|Trente-deux|Un seul, très gros|Sept|Une centaine|Ils ne sont toujours pas d'accord.
+de-hasenigel|Comment le hérisson a-t-il battu le lièvre ?|Ils étaient deux|Il courait plus vite|Il avait un vélo|Le lièvre dormait|Soixante-treize fois. Puis le lièvre est tombé.
+de-klugerhans|Comment Hans, le cheval savant, trouvait-il la réponse ?|En lisant les visages|En comptant vraiment|Avec un boulier|En trichant avec un autre cheval|Quand personne ne savait, il ne s'arrêtait plus.
+de-rumpelstilz|Qu'est-ce qui a perdu Rumpelstilzchen ?|Il a chanté son nom|Il a perdu son chapeau|Il a dormi trop tard|Il a trop filé|Ne chantez jamais votre mot de passe.
+de-wassermann|À quoi reconnaît-on l'Ondin au marché ?|Sa veste goutte|Il paie en poissons|Il n'a pas d'ombre|Il porte des palmes|Regardez aussi ses dents, un peu vertes.
+de-nachzehrer|Que mettait-on dans la bouche du Nachzehrer ?|Une pierre|Une pièce de monnaie|De l'ail|Un biscuit|Il mâche la pierre.
+de-struwwelpeter|Qui vient couper les pouces de Conrad ?|Le tailleur|Le boucher|Sa mère|Un corbeau|Clic, clac. Bonne nuit, les enfants.
+de-weinsberg|Qu'ont emporté les femmes de Weinsberg sur leur dos ?|Leurs maris|Leurs casseroles|Le roi|Leurs dots|Une parole de roi ne se tord pas.
+de-schwaben|Quel monstre ont affronté les sept Souabes ?|Un lièvre|Un dragon|Un ours|Leur ombre|Il dormait les yeux ouverts.
+de-gleichen|Combien de personnes dans le lit du comte de Gleichen ?|Trois|Une seule|Deux, comme partout|Sept|Le pape avait signé.
+de-titisee|Qu'est-ce qui empêche le Titisee de se vider ?|Le bonnet d'une vieille femme|Un barrage en or|Une miche de pain|Un dragon endormi|Chaque année, un fil pourrit.
+de-schilda|Comment a-t-on voulu éclairer la mairie de Schilda ?|Avec des sacs de soleil|Avec des lucioles|Avec des bougies en bois|En peignant une fenêtre|Il faisait toujours noir.
+de-rothenburg|Qu'a dû faire le vieux maire pour sauver Rothenburg ?|Vider un verre de plus de trois litres|Se battre en duel|Livrer sa fille|Chanter toute la nuit|Puis il a dormi trois jours.
+de-reinhardswald|Qu'a semé le comte Reinhard avant de rendre ses terres ?|Des glands|Du blé|Des cailloux|La zizanie|La récolte n'est pas mûre.
+de-rosenstock|Que pendait-il au rosier de Hildesheim ?|Un reliquaire gelé|Une couronne|Un cerf blanc|Un panneau d'interdiction|Alors on a bâti l'église autour.
+de-lippold|À qui la fille du maire a-t-elle parlé de Lippold ?|À une pierre|À son père|À un cheval|À personne, elle avait juré|Il y avait du monde autour de la pierre.
 = | 10 | Dix doigts, et la nappe est propre | Perchta a visité votre maison. Elle a laissé une pièce d'argent dans le seau.
 = | 8 | Le Klabautermann reste à bord | Vous entendez cogner dans la coque. C'est plutôt bon signe.
 = | 5 | On vous a confié le sac | Tenez-le bien ouvert. Les autres reviennent tout de suite.

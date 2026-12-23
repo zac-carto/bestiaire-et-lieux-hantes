@@ -2,8 +2,8 @@
     python construire_pays.py de
 Dans donnees/xx/ :
   creatures.csv   mêmes colonnes que pour la France, textes français
-  anglais.txt     id | nom | lieu | récit | si vous le croisez | ce qu'on en sait
-  quiz_fr.txt, quiz_en.txt   id | question | bonne réponse | trois mauvaises | explication ; lignes « = » pour les verdicts
+  anglais.txt, allemand.txt     id | nom | lieu | récit | si vous le croisez | ce qu'on en sait
+  quiz_fr.txt, quiz_en.txt, quiz_de.txt   id | question | bonne réponse | trois mauvaises | explication ; lignes « = » pour les verdicts
   pays.json       mots propres au pays (ui), noms traduits (mots), classes de la carte des régions, sons
   *.geojson       fonds préparés par preparer_fonds.py ; planche.json, relief.json et cadrages.json viennent des images
 Les zones des créatures régionales sont fabriquées ici à partir de la colonne « zone » (codes de régions séparés par des virgules).
@@ -33,13 +33,18 @@ with open(src / 'creatures.csv', encoding='utf-8-sig', newline='') as f:
         fiches.append({'type': 'Feature', 'properties': r, 'geometry': {'type': 'Point', 'coordinates': xy}})
 ids = {f['properties']['id'] for f in fiches}
 if len(ids) != len(fiches): erreurs.append('identifiant en double')
-en = {}
-for l in lignes('anglais.txt'):
-    if len(l) != 6 or l[0] not in ids: erreurs.append(f'anglais : {l[0]} ({len(l)} colonnes)'); continue
-    i, nom, lieu, recit, survie, su = l; en[i] = [nom, recit, survie, su, lieu]
-if ids - set(en): erreurs.append('anglais manquant : ' + ', '.join(sorted(ids - set(en))))
+# Un fichier par langue ; l'allemand (ou une autre) est facultatif. La langue doit aussi figurer dans LISTE, js/pays.js.
+FICHIERS = {'en': 'anglais.txt', 'de': 'allemand.txt', 'es': 'espagnol.txt', 'br': 'breton.txt', 'zh': 'chinois.txt'}
+textes = {}
+for langue, nom_fichier in FICHIERS.items():
+    if langue != 'en' and not (src / nom_fichier).exists(): continue
+    t = textes[langue] = {}
+    for l in lignes(nom_fichier):
+        if len(l) != 6 or l[0] not in ids: erreurs.append(f'{nom_fichier} : {l[0]} ({len(l)} colonnes)'); continue
+        i, nom, lieu, recit, survie, su = l; t[i] = [nom, recit, survie, su, lieu]
+    if ids - set(t): erreurs.append(nom_fichier + ', manquent : ' + ', '.join(sorted(ids - set(t))))
 quiz = {}
-for langue in ('fr', 'en'):
+for langue in ['fr', *textes]:
     q, v = [], []
     for l in lignes(f'quiz_{langue}.txt'):
         if l[0] == '=': v.append([int(l[1]), l[2], l[3]])
@@ -57,7 +62,7 @@ fonds['frontieres'] = lire('frontieres_ne.geojson'); fonds['zones'] = {'type': '
 css = (ici / 'js' / 'carte.js').read_text('utf8')
 utiles = set(re.findall(r"icone: '([\w-]+)'", css))
 d = {'creatures': collection, 'icones': {k: toutes[k] for k in sorted(utiles)}, 'fonds': fonds, 'planche': planche, 'relief': lire('relief.json'), 'cadrages': cadrages,
-     'fiches': {'en': en}, 'quiz': quiz, **reglages}
+     'fiches': textes, 'quiz': quiz, **reglages}
 (ici / 'pays').mkdir(exist_ok=True)
 (ici / 'pays' / f'{code}.js').write_text(f'// Fichier généré par construire_pays.py : ne pas modifier à la main.\nDONNEES.{code} = ' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';\n', 'utf8')
 lieux = sum(f['properties']['famille'] in ('chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville') for f in fiches)

@@ -61,8 +61,8 @@ void main(){
   // Le relief : un fichier par œuvre en France, une seule planche pour les autres pays
   let planches = {};
   async function relief(id) {
-    const r = Pays.donnees().relief; if (!r) return charger(`portraits/${id}_profondeur.webp`);
-    const im = await (planches[r.fichier] ??= charger(r.fichier)), n = Pays.donnees().planche.ordre.indexOf(id), t = document.createElement('canvas');
+    const d = DONNEES[Pays.paysDe(id)], r = d.relief; if (!r) return charger(`portraits/${id}_profondeur.webp`);
+    const im = await (planches[r.fichier] ??= charger(r.fichier)), n = d.planche.ordre.indexOf(id), t = document.createElement('canvas');
     t.width = r.l; t.height = r.h; t.getContext('2d').drawImage(im, n % r.colonnes * r.l, Math.floor(n / r.colonnes) * r.h, r.l, r.h, 0, 0, r.l, r.h); return t;
   }
   const preparerSuite = ids => { if (navigator.connection?.saveData) return; setTimeout(() => ids.forEach(i => { new Image().src = `portraits/${i}.webp`; }), 1500); }; // les voisines, d'avance

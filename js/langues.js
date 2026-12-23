@@ -10,8 +10,8 @@ const Langue = (() => {
   const offertes = () => Pays.fiche().langues, permise = c => offertes().includes(c) ? c : c === 'br' ? 'fr' : 'en';
   const lire = () => { try { return localStorage.getItem('langue'); } catch { return null; } };
   const T = (cle, v = {}, k = cle.replace(/\u00a0/g, ' ').trim()) => (Pays.ui(code, k) ?? LANGUES[code]?.ui[k] ?? DEFAUT[k] ?? cle).replace(/\{(\w+)\}/g, (_, k) => v[k] ?? '');
-  const DEFAUT = { 'titre-page': 'Bestiaire et lieux hantés' };
-  const fiche = id => (Pays.donnees()?.fiches?.[code] || LANGUES[code]?.fiches)?.[id]; // [nom, récit, si vous le croisez, ce qu'on en sait, lieu]
+  const DEFAUT = { 'titre-page': 'Bestiaire et lieux hantés', equivalent: 'Image équivalente : une créature ou un lieu proche, d’une autre tradition.' };
+  const fiche = id => (DONNEES[Pays.paysDe(id)]?.fiches?.[code] || (Pays.paysDe(id) === 'fr' ? LANGUES[code]?.fiches : null))?.[id]; // [nom, récit, si vous le croisez, ce qu'on en sait, lieu]
   function appliquer() {
     document.documentElement.lang = HTML[code] || code;
     document.querySelectorAll('[data-t]').forEach(e => { e._fr ??= e.innerHTML; const t = T(e.dataset.t || e._fr); e.innerHTML = t === e.dataset.t ? e._fr : t; });

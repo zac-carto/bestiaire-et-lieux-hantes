@@ -9,7 +9,7 @@ const Tutoriel = (() => {
     { ou: () => cadre($t('#familles')), texte: () => `<b>${T('Triez')}</b>${T('Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles.')}` },
     { ou: () => cadre($t('#fond')), texte: () => `<b>${T('Cherchez près de chez vous')}</b>${T('«\u00a0Départements\u00a0»\u00a0: choisissez le vôtre, la nuit tombe sur les autres.')}` },
     { ou: () => cadre($t('#commandes .monde .ici')), texte: () => `<b>${T('Voyagez')}</b>${T('Ce bouton change de pays.')}` },
-    { ou: () => cadre($t('#parametres'), $t('#plein-ecran')), texte: () => `<b>${T('Réglez')}</b>${T('Paramètres\u00a0: la langue, l’affichage, la musique et les bruitages. À côté, le plein écran.')}` },
+    { ou: () => cadre($t('#parametres'), $t('#plein-ecran')), texte: () => `<b>${T('Réglez')}</b>${T('Paramètres\u00a0: la langue, la musique et les bruitages. À côté, le plein écran.')}` },
   ];
   let rang = -1, minuterie, fini = true;
   function cadre(...els) { const r = els.filter(e => e && !e.hidden).map(e => e.getBoundingClientRect()), g = Math.max(6, Math.min(...r.map(x => x.left))), h = Math.min(...r.map(x => x.top)), d = Math.min(innerWidth - 6, Math.max(...r.map(x => x.right))), b = Math.max(...r.map(x => x.bottom)); return { x: g - 5, y: h - 5, l: d - g + 10, h: b - h + 10 }; }

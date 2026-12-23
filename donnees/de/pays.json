@@ -40,11 +40,44 @@
    "Thuringe": "Thuringia",
    "Berlin": "Berlin",
    "Brandebourg": "Brandenburg",
-   "1 à 4": "1 to 4",
-   "5 à 7": "5 to 7",
-   "8 à 10": "8 to 10",
-   "11 et plus": "11 and more",
-   "Mecklembourg-Poméranie": "Mecklenburg-Western Pomerania"
+   "Mecklembourg-Poméranie": "Mecklenburg-Western Pomerania",
+   "1 à 5": "1 to 5",
+   "6 à 9": "6 to 9",
+   "10 à 14": "10 to 14",
+   "15 et plus": "15 and more"
+  },
+  "de": {
+   "titre-seuil": "Bestiarium <small>und Spukorte<br>Deutschlands</small>",
+   "titre-carte": "Bestiarium <small>und Spukorte <span>Deutschlands</span></small>",
+   "Tous les départements": "Alle Bundesländer",
+   "Choisissez un département": "Bundesland wählen",
+   "Aucun département ne correspond.": "Kein passendes Bundesland.",
+   "Département, créature, lieu": "Bundesland, Wesen, Ort",
+   "Départements": "Bundesländer",
+   "Département": "Bundesland",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Zahl der Sagen je Bundesland: Wesen (auch regionale) und Orte",
+   "Créature régionale : la zone éclairée montre les départements où on la raconte": "Regionales Wesen: Das beleuchtete Gebiet zeigt die Bundesländer, in denen man von ihm erzählt",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "„Bundesländer“: Wählen Sie eines, über die anderen fällt die Nacht.",
+   "Bavière": "Bayern",
+   "Saxe": "Sachsen",
+   "Basse-Saxe": "Niedersachsen",
+   "Bade-Wurtemberg": "Baden-Württemberg",
+   "Brême": "Bremen",
+   "Hambourg": "Hamburg",
+   "Hesse": "Hessen",
+   "Rhénanie-du-Nord-Westphalie": "Nordrhein-Westfalen",
+   "Rhénanie-Palatinat": "Rheinland-Pfalz",
+   "Sarre": "Saarland",
+   "Saxe-Anhalt": "Sachsen-Anhalt",
+   "Schleswig-Holstein": "Schleswig-Holstein",
+   "Thuringe": "Thüringen",
+   "Berlin": "Berlin",
+   "Brandebourg": "Brandenburg",
+   "Mecklembourg-Poméranie": "Mecklenburg-Vorpommern",
+   "1 à 5": "1 bis 5",
+   "6 à 9": "6 bis 9",
+   "10 à 14": "10 bis 14",
+   "15 et plus": "15 und mehr"
   }
  },
  "mots": {
@@ -59,22 +92,22 @@
   [
    1,
    "#3d2a21",
-   "1 à 4"
+   "1 à 5"
   ],
   [
-   5,
+   6,
    "#6b3825",
-   "5 à 7"
+   "6 à 9"
   ],
   [
-   8,
+   10,
    "#a5482a",
-   "8 à 10"
+   "10 à 14"
   ],
   [
-   11,
+   15,
    "#e2602c",
-   "11 et plus"
+   "15 et plus"
   ]
  ],
  "cris": {
@@ -294,6 +327,93 @@
   "de-moosleute": [
    "bucheron",
    "fee3"
+  ],
+  "de-murnau": [
+   "dragon1",
+   "dragon_feu"
+  ],
+  "de-boexenwolf": [
+   "loup2",
+   "loup1",
+   "loup3"
+  ],
+  "de-rotkaeppchen": [
+   "loup1",
+   "loup3",
+   "loup2"
+  ],
+  "de-loewe": [
+   "fauve2"
+  ],
+  "de-klugerhans": [
+   "cheval1",
+   "cheval3"
+  ],
+  "de-huebich": [
+   "lutin3",
+   "lutin1"
+  ],
+  "de-klopferle": [
+   "lutin1",
+   "lutin3"
+  ],
+  "de-rumpelstilz": [
+   "lutin2",
+   "lutin3"
+  ],
+  "de-gauden": [
+   "meute",
+   "chasse1"
+  ],
+  "de-wassermann": [
+   "lutin_eau",
+   "eau1"
+  ],
+  "de-hakemann": [
+   "noyade",
+   "eau1"
+  ],
+  "de-watzmann": [
+   "geant2",
+   "geant1"
+  ],
+  "de-roland": [
+   "geant1",
+   "bourdon"
+  ],
+  "de-lippold": [
+   "hachoir"
+  ],
+  "de-ludwig": [
+   "noyade",
+   "eau1"
+  ],
+  "de-titisee": [
+   "noyade",
+   "eau1"
+  ],
+  "de-arendsee": [
+   "noyade",
+   "eau1"
+  ],
+  "de-schildhorn": [
+   "cheval1",
+   "eau1"
+  ],
+  "de-rosenstock": [
+   "bourdon",
+   "orgue"
+  ],
+  "de-struwwelpeter": [
+   "hachoir"
+  ],
+  "de-regenstein": [
+   "spectre2",
+   "chaines1"
+  ],
+  "de-stolpen": [
+   "spectre2",
+   "chaines1"
   ]
  }
 }

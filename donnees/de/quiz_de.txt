@@ -1,0 +1,53 @@
+de-fafnir|Wo klebte Siegfrieds Lindenblatt?|Zwischen den Schultern|Am Knie|Unter dem Fuß|Auf der Zunge|Niemand hat es ihm gesagt.
+de-furth|Wie viel wiegt der Drache von Furth?|Elf Tonnen, mit Motor|Dreihundert Kilo, nüchtern|Eine Tonne, ohne Flammen|Fünfzig Tonnen, mit dem Mädchen|Er ist ein Schreitroboter und speit echtes Feuer.
+de-wolpertinger|Was braucht man, um den Wolpertinger zu jagen?|Kerze, Sack und ein hübsches Mädchen|Gewehr und Jagdschein|Drei Karotten und einen Spiegel|Einen stummen Hund und eine Leiter|Im Dorf trinken inzwischen die anderen.
+de-elwetritsch|Was macht der Gast bei der Elwetritsch-Jagd?|Den Sack halten|„Tritsch“ rufen|Das Gewehr tragen|Den Wein kosten|Er hält ihn noch immer.
+de-bahkauv|Das Bahkauv sitzt auf dem Rücken. Was tun?|Fluchen|Beten|Singen|Zahlen|Wer betet, dem wird es schwerer.
+de-morbach|Was hält den Wolf von Morbach tot?|Eine Kerze|Eine Kette|Ein Vorhängeschloss|Ein lateinisches Gebet|Immer ein Feuerzeug dabeihaben.
+de-ansbach|Wie hat man den Wolf von Ansbach verkleidet?|Mit Perücke und Maske|Als Priester|Als Braut|Als Soldat|Es war der Kastner. Man musste ihn ja erkennen.
+de-salzsau|Was ist von der Lüneburger Salzsau übrig?|Ein Knochen in einer Laterne|Ein Schinkenrezept|Ihr Sohn, der Bürgermeister|Nichts, sie war versalzen|Er hängt im Rathaus.
+de-rabe|Warum sitzt in Merseburg ein Rabe im Käfig?|Er büßt für einen gestohlenen Ring|Er sagt Regen an|Er hat einen Bischof gefressen|Er ist der Bürgermeister|Der Bischof hatte den Falschen köpfen lassen.
+de-richmodis|Wo steckten die Pferde der Richmodis die Köpfe heraus?|Aus der Dachluke|Aus der Kirchentür|Aus dem Grab|Aus dem Kamin|Ihr Herr hatte gesagt, das sei unmöglich.
+de-heinzel|Was streute die Schneidersfrau auf die Treppe?|Erbsen|Nägel|Mehl|Glasmurmeln|Seitdem arbeiten die Kölner selbst.
+de-klabauter|Wann sieht man den Klabautermann?|Wenn das Schiff sinkt|Wenn Milch da ist|Bei Vollmond|Bei der Heimkehr|Solange er klopft, ist alles gut.
+de-hoedekin|Was machte Hödeken aus dem Küchenjungen?|Suppe|Einen Lehrling|Einen Prinzen|Eine Aktennotiz|Dann fragte er, ob es gar sei.
+de-nispuk|Wohin gehört die Butter für Nis Puk?|Obendrauf|Nach unten|Daneben, in ein Töpfchen|Auf die Kuh|Die beste Kuh im Stall hätte es sagen können.
+de-perchta|Was füllt die Percht dort ein, wo sie ausräumt?|Stroh|Eine Silbermünze|Grütze|Nichts, sie hat es eilig|Dann näht sie zu. Sehr gut.
+de-mittagsfrau|Wonach fragt die Mittagsfrau?|Nach dem Flachs|Nach den Sünden|Nach dem Kornpreis|Nach der Hauptstadt von Sachsen|Man muss bis ein Uhr durchhalten.
+de-schoenelau|Wie oft musste die schöne Lau lachen?|Fünfmal|Einmal, aber laut|Zwölfmal|Nie, das war die Regel|Beim fünften Mal stand das Wasser in der Gasse.
+de-staufenberg|Was kam beim Festmahl auf Staufenberg durch die Decke?|Ein nackter Fuß|Ein Schwert|Eine Katze|Der Kronleuchter|Der schönste Fuß der Welt.
+de-kahlbutz|Warum ist Ritter Kahlbutz nicht verwest?|Er hatte es Gott angeboten, falls er lügt|Er trank viel|Er war aus Holz|Er hatte im Voraus bezahlt|Nie bei der eigenen Leiche schwören.
+de-rattenfaenger|Warum kam der Rattenfänger nach Hameln zurück?|Man hatte ihn nicht bezahlt|Er hatte die Flöte vergessen|Eine Ratte war noch übrig|Es gefiel ihm dort|Hundertdreißig Kinder. Künstler bezahlen.
+de-stoertebeker|An wie vielen Männern kam Störtebeker ohne Kopf vorbei?|An elf|An keinem|An zwei|An der ganzen Stadt|Dann stellte ihm der Henker ein Bein.
+de-eulenspiegel|Was war in der Truhe, die Eulenspiegel hinterließ?|Steine|Gold|Eine Eule|Eine zweite Truhe|Die Erben waren sehr aufmerksam gewesen.
+de-schinderhannes|Wie lange brauchte die Guillotine für zwanzig Köpfe?|Vierundzwanzig Minuten|Einen Vormittag|Zwei Tage|Sie klemmte|Jemand hatte eine Uhr.
+de-barbarossa|Was fragt Barbarossa alle hundert Jahre?|Ob die Raben noch fliegen|Ob das Essen fertig ist|Wer den Krieg gewonnen hat|Nach einem Barbier|Der Zwerg geht nachsehen. Sie fliegen.
+de-perkeo|Woran starb Perkeo, der Hüter des Großen Fasses?|An einem Glas Wasser|Am Durst|Er fiel ins Fass|An zu viel Wein|Ein Arzt hatte es ihm geraten.
+de-maeuseturm|Wie kamen die Mäuse zum Bischof in den Turm?|Sie schwammen|Mit dem Boot|Durch einen Tunnel|Mit der Post|Daran hatte er nicht gedacht.
+de-bleikeller|Was hängte man zur Probe in den Bleikeller?|Eine Katze und einen Affen|Einen Schinken|Einen freiwilligen Studenten|Eine Uhr|Sie sind sehr gut getrocknet.
+de-wolfsschlucht|Wie viele Freikugeln treffen, was der Schütze will?|Sechs|Sieben|Alle, wenn er betet|Keine|Die siebte trifft, was der andere will.
+de-vineta|Was hätte genügt, um Vineta zu erlösen?|Etwas kaufen, für einen Pfennig|Die Glocke läuten|Den Namen rückwärts sagen|Das Meer austrinken|Der kleine Hirte hatte keinen Pfennig.
+de-haubarg|Wie viele Fenster hat der Rote Haubarg?|Neunundneunzig|Hundert|Dreizehn|Keines, der Teufel hatte es eilig|Die Schwiegermutter stand früh auf.
+de-rosenheim|Wen rief man im Spukbüro von Rosenheim ständig an?|Die Zeitansage|Den Teufel|Die Polizei|Einen Exorzisten|Vierzigmal in einer Stunde.
+de-visbek|Was wurde aus der Visbeker Braut?|Eine Reihe Steine|Die Königin der Sachsen|Eine Eule|Eine lustige Witwe|Der Bräutigam wartet vier Kilometer weiter.
+de-rattenkoenig|Wie viele Ratten stecken im Rattenkönig von Altenburg?|Zweiunddreißig|Eine einzige, sehr dicke|Sieben|Etwa hundert|Sie sind sich noch immer nicht einig.
+de-hasenigel|Wie schlug der Igel den Hasen?|Sie waren zu zweit|Er lief schneller|Er hatte ein Fahrrad|Der Hase schlief|Dreiundsiebzigmal. Dann fiel der Hase um.
+de-klugerhans|Wie fand der Kluge Hans die Lösung?|Er las in den Gesichtern|Er zählte wirklich|Mit einem Rechenschieber|Er schrieb beim Nachbarpferd ab|Wusste es niemand, hörte er nicht mehr auf.
+de-rumpelstilz|Was wurde Rumpelstilzchen zum Verhängnis?|Es sang seinen Namen|Es verlor den Hut|Es verschlief|Es spann zu viel|Nie das eigene Passwort singen.
+de-wassermann|Woran erkennt man den Wassermann auf dem Markt?|Sein Rock tropft|Er zahlt mit Fischen|Er hat keinen Schatten|Er trägt Schwimmflossen|Auch auf die Zähne achten, ein wenig grün.
+de-nachzehrer|Was legte man dem Nachzehrer in den Mund?|Einen Stein|Eine Münze|Knoblauch|Einen Keks|Er kaut den Stein.
+de-struwwelpeter|Wer schneidet Konrad die Daumen ab?|Der Schneider|Der Metzger|Die Mutter|Ein Rabe|Klipp, klapp. Gute Nacht, Kinder.
+de-weinsberg|Was trugen die Weiber von Weinsberg auf dem Rücken?|Ihre Männer|Ihre Kochtöpfe|Den König|Ihre Mitgift|Am Wort eines Königs dreht man nicht.
+de-schwaben|Welchem Untier begegneten die sieben Schwaben?|Einem Hasen|Einem Drachen|Einem Bären|Ihrem Schatten|Er schlief mit offenen Augen.
+de-gleichen|Wie viele schliefen im Bett des Grafen von Gleichen?|Drei|Nur er|Zwei, wie überall|Sieben|Der Papst hatte unterschrieben.
+de-titisee|Was hindert den Titisee am Auslaufen?|Die Haube einer alten Frau|Ein goldener Damm|Ein Laib Brot|Ein schlafender Drache|Jedes Jahr verfault ein Faden.
+de-schilda|Womit wollte man das Rathaus von Schilda beleuchten?|Mit Säcken voll Sonne|Mit Glühwürmchen|Mit Kerzen aus Holz|Mit einem gemalten Fenster|Es blieb dunkel.
+de-rothenburg|Was musste der Altbürgermeister für Rothenburg tun?|Einen Humpen mit über drei Litern leeren|Sich duellieren|Seine Tochter hergeben|Die ganze Nacht singen|Danach schlief er drei Tage.
+de-reinhardswald|Was säte Graf Reinhard, bevor er sein Land abgab?|Eicheln|Weizen|Kieselsteine|Zwietracht|Die Ernte ist noch nicht reif.
+de-rosenstock|Was hing am Rosenstock von Hildesheim?|Ein festgefrorenes Reliquiar|Eine Krone|Ein weißer Hirsch|Ein Verbotsschild|Also baute man die Kirche darum herum.
+de-lippold|Wem erzählte die Bürgermeisterstochter von Lippold?|Einem Stein|Ihrem Vater|Einem Pferd|Keinem, sie hatte geschworen|Um den Stein herum standen Leute.
+= | 10 | Zehn Finger, und das Tischtuch ist sauber | Die Percht war im Haus. Sie hat eine Silbermünze in den Eimer gelegt.
+= | 8 | Der Klabautermann bleibt an Bord | Es klopft am Rumpf. Das ist eher ein gutes Zeichen.
+= | 5 | Man hat Ihnen den Sack anvertraut | Schön offen halten. Die anderen kommen gleich wieder.
+= | 2 | Sie haben das Einzelzimmer genommen | Die Wirtin im Spessart hat darauf bestanden. Im Hof sind Schritte.
+= | 0 | Hödeken hat Wasser aufgesetzt | Er fragt den Koch, ob Sie gar sind. Zum Antworten fehlen Ihnen die Finger.

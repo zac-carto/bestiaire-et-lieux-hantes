@@ -3,7 +3,8 @@
 Une seule carte, un seul lien, plusieurs pays :
 
 - **France** : 157 créatures et 60 lieux, Corse comprise, en six langues. Chaque département a au moins deux légendes.
-- **Allemagne** : 71 créatures et 42 lieux, en français et en anglais. Chaque Land a au moins trois légendes.
+- **Allemagne** : 108 créatures et 55 lieux, en français, en anglais et en allemand. Chaque Land a au moins trois légendes.
+- **Continents** : toucher « Europe » réunit les fiches de tous ses pays ; l'onglet des départements y montre les pays. Rien à préparer : `js/pays.js` les assemble.
 
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé (OpenStreetMap), qui apparaît quand on zoome.
 
@@ -14,7 +15,7 @@ Une seule carte, un seul lien, plusieurs pays :
 | `index.html`, `css/style.css`, `js/carte.js` | La page, son habillage, le code de la carte |
 | `js/pays.js`, `js/monde.js` | La liste des pays et le volet « Continent et pays ». Au départ, la page ne charge que les données d'un pays |
 | `js/monde-fond.js` | Le fond mondial (généré par `construire_monde.py`) |
-| `pays/de.js`, `donnees/de/` | L'Allemagne : fichier généré, et ses sources (CSV, textes anglais, quiz, fonds) |
+| `pays/de.js`, `donnees/de/` | L'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
 | `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
 | `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
 | `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
@@ -32,11 +33,11 @@ Une seule carte, un seul lien, plusieurs pays :
 | `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
 | `js/ecran.js` | Le plein écran : la façon d'en sortir est expliquée avant d'y entrer (sur iPhone, on propose l'ajout à l'écran d'accueil) |
 | `js/retour.js` | La touche « retour » du téléphone : elle défait la dernière action sur la carte, étape par étape, jusqu'au menu de départ, sans quitter le plein écran |
-| `js/reglages.js` | Le bouton Paramètres : langue, affichage ordinateur ou téléphone, musique, bruitages, tutoriel, menu de départ |
+| `js/reglages.js` | Le bouton Paramètres : langue, musique, bruitages, tutoriel, menu de départ |
 | `js/langues.js`, `langues/` | Français, anglais, espagnol, allemand, breton, chinois. Les fichiers de `langues/` sont générés |
 | `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt`. Puis lancer `python construire_langues.py` |
 | `js/tutoriel.js` | Le petit tutoriel fléché : 5 étapes, à la première visite ; les Paramètres le relancent |
-| `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture, modifiable dans les Paramètres) |
+| `js/version.js` | Reconnaît seul un ordinateur ou un téléphone, et suit la fenêtre |
 | `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
 | `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `composer_lieux.py` fait les sons des lieux et les petits bruitages (`departement.mp3`, `page.mp3`...), `sons/CREDITS.txt` cite les prises. Deux boutons dans les Paramètres : la note coupe la musique, le loup coupe tous les bruitages |
@@ -59,11 +60,11 @@ Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page mo
 ## Ajouter un pays
 
 1. Une ligne dans `LISTE`, en tête de `js/pays.js` : nom, continent, langues, cadre, silhouette.
-2. Un dossier `donnees/xx/` sur le modèle de `donnees/de/` : `creatures.csv` (identifiants `xx-nom`), `anglais.txt`, `quiz_fr.txt`, `quiz_en.txt`, `pays.json` (mots propres au pays, couleurs, sons) et les fonds, préparés par `preparer_fonds.py`.
+2. Un dossier `donnees/xx/` sur le modèle de `donnees/de/` : `creatures.csv` (identifiants `xx-nom`), `anglais.txt`, `quiz_fr.txt`, `quiz_en.txt`, une autre langue si l'on veut (`allemand.txt` et `quiz_de.txt`, langue à ajouter dans `LISTE`), `pays.json` (mots propres au pays, couleurs, sons) et les fonds, préparés par `preparer_fonds.py`.
 3. Les images dans `portraits/`, puis `python construire_atlas.py xx` et `python construire_pays.py xx`, qui signale ce qui manque.
 4. `python construire_monde.py` si le pays a besoin d'un contour plus fin sur le fond mondial.
 
-Adresses : `#tarasque` ouvre une fiche de France, `#pays-de` l'Allemagne, `#de-loreley` une fiche d'Allemagne. Sans adresse, la carte s'ouvre sur le pays du visiteur, déduit du fuseau horaire de son appareil (rien n'est envoyé) ; si ce pays n'a pas de légendes, sur le plus proche qui en a.
+Adresses : `#tarasque` ouvre une fiche de France, `#pays-de` l'Allemagne, `#de-loreley` une fiche d'Allemagne, `#continent-europe` toute l'Europe. Sans adresse, la carte s'ouvre sur le pays du visiteur, déduit du fuseau horaire de son appareil (rien n'est envoyé) ; si ce pays n'a pas de légendes, sur le plus proche qui en a.
 
 ## Familles et icônes
 
