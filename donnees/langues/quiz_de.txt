@@ -1,0 +1,25 @@
+quasimodo|Warum ist Quasimodo taub?|Wegen der Glocken|Wegen der Tauben|Durch einen Schlag|Er tut nur so|Mit vierzehn nahmen sie ihm das Gehör.
+fantomeopera|Welche Loge muss in der Oper leer bleiben?|Loge 5|Loge 13|Die Königsloge|Die hinter der Säule|Es gibt sie, mit einem Schild.
+dragonmarcel|Womit vertrieb der heilige Marcellus den Drachen von Paris?|Mit drei Schlägen seines Stabs|Mit einem Einschreiben|Mit einem Eimer Wasser|Mit einer vierstündigen Predigt|Dann führte er ihn an der Stola hinaus.
+squadra|Was reicht Ihnen der korsische Wiedergänger?|Eine Kerze, die zum Kinderarm wird|Einen rostigen Schlüssel|Ein Glas Likör|Ein Formular|Füllen Sie im November die Krüge.
+carcas|Was warf Dame Carcas über die Mauer?|Eine mit Weizen gefüllte Sau|Ihren Mann|Einen kochenden Eintopf|Einen Schmähbrief|Karl dachte, sie hätten noch für zehn Jahre zu essen.
+corbinien|Was trägt Korbinians Bär?|Das Gepäck des Esels, den er fraß|Eine Krone|Ein Bierfass|Den schlafenden Heiligen|Bis nach Rom, zu Fuß.
+nideck|Was brachte die kleine Riesin in der Schürze heim?|Einen Bauern mit seinem Pflug|Kirschen|Einen Kirchturm|Einen zahmen Bären|Der Vater ließ sie ihn zurückbringen.
+trianon|Wen glaubten zwei Engländerinnen in Trianon zu sehen?|Marie Antoinette|Napoleon|Molière|Ihre eigenen Geister|Sie zeichnete im Gras.
+greifenstein|Was hält die Kröte vom Greifenstein im Maul?|Einen goldenen Schlüssel|Einen Ring|Ein Auge|Eine andere Kröte|Ein Kuss, mit offenen Augen.
+valsr|Wer bleibt im Tal ohne Wiederkehr gefangen?|Untreue Liebhaber|Wanderer ohne Karte|Apfeldiebe|Die Könige der Bretagne|Auch nur in Gedanken.
+tevennec|Was ruft die Stimme des Leuchtturms Tévennec?|„Geh weg!“|„Land in Sicht!“|„Noch ein Glas!“|„Tür zu!“|Kein Wärter mehr seit 1910.
+rochechouart|Was tat der Löwe mit der Vizegräfin Alix?|Er schlief zu ihren Füßen ein|Er fraß sie am zweiten Tag|Er sprach mit ihr|Er floh|Der Verwalter hatte weniger Glück.
+velue|Wo muss man die Zottige treffen?|Am Schwanz|Im Herzen|Zwischen den Augen|An der Ferse|Überall sonst nützt die Klinge nichts.
+basilic|Wie entsteht ein Basilisk?|Aus dem Ei eines alten Hahns, von einer Kröte ausgebrütet|Aus einem Haar in Essig|Aus einer Schlange, die eine Hostie fraß|Aus einem Samen bei Vollmond|Behalten Sie alte Hähne im Auge.
+vivre|Wie oft muss man die Vivre von Couches neu töten?|Alle zwanzig Jahre|Jeden Karneval|Alle sieben Jahre|Bei jedem Vollmond|Nächstes Mal: 2028.
+drac|Warum soll man den Drac auf dem Markt nicht grüßen?|Er nimmt das Auge, das ihn sieht|Er folgt Ihnen heim|Er lässt Sie zahlen|Er nimmt Ihre Stimme|Schauen Sie aufs Gemüse.
+ankou|Wer wird der Ankou einer Gemeinde?|Der letzte Tote des Jahres|Der Totengräber|Der älteste Gehängte|Der Spielpartner des Pfarrers|Sterben Sie nicht am 31. Dezember.
+melusine|An welchem Tag darf man Melusine nicht ansehen?|Am Samstag|Am Montag|Am Freitag, dem 13.|An Weihnachten|Es ist Badetag.
+bugarach|Was sollte am 21. Dezember 2012 mit Bugarach geschehen?|Es sollte als einziger Ort den Weltuntergang überstehen|Ein Vulkanausbruch|Die Ankunft eines Radrennens|Der Verkauf des Dorfes|Es kamen mehr Journalisten als Gläubige.
+padirac|Wer sprang über den Schlund von Padirac?|Ein Maultier|Der Teufel|Eine Ziege|Ein Fallschirmspringer|Vertrauen Sie dem Maultier.
+=|10|Zehn Finger, null Angst|Entweder haben Sie alles gelesen, oder Sie sind einer von ihnen. Zeigen Sie Ihre Füße.
+=|8|Sie überstehen den Winter|Ein Wolfsführer gäbe Ihnen Brot. Der Basilisk wartet um die Ecke.
+=|5|Halb Dörfler, halb Imbiss|Sie wissen, dass man fliehen muss. Nur nicht immer, wohin.
+=|2|Sie sind dem Lichtlein gefolgt|Mitten im Moor winkt Ihnen jemand mit fünf Kerzen.
+=|0|Der Ankou hat Ihre Adresse notiert|Wig ha wag. Der Achse fehlt Öl. Ihnen fehlen Finger.

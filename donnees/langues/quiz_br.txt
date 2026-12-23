@@ -1,0 +1,25 @@
+quasimodo|Perak eo bouzar Quasimodo?|Abalamour d’ar c’hleier|Abalamour d’an dubeed|Gant un taol bazh|Ober neuz a ra|Bouzar e oa da bevarzek vloaz.
+fantomeopera|Peseurt log a ranker lezel goullo en Opera?|Log 5|Log 13|Log ar roue|An hini a-dreñv ar piler|Bez’ ez eus anezhi, gant ur blakenn.
+dragonmarcel|Penaos en deus sant Marsel kaset an aerouant kuit?|Gant tri zaol bazh-eskob|Gant ul lizher|Gant ur sailhad dour|Gant ur sarmon peder eurvezh|Goude en deus stlejet anezhañ gant e stol.
+squadra|Petra a astenn tasmant Korsika deoc’h?|Ur c’houlaouenn hag a zeu da vrec’h bugel|Un alc’hwez merglet|Ur werennad|Ur paper da leuniañ|Leuniit ar podoù e miz Du.
+carcas|Petra he deus taolet an Itron Carcas dreist ar voger?|Ur wiz leun a winizh|He gwaz|Soubenn verv|Ul lizher kunujennoù|Karl Veur a soñjas o doa boued evit dek vloaz.
+corbinien|Petra a zoug arzh sant Korbinian?|Pakadoù an azen en deus debret|Ur gurunenn|Ur varrikennad vier|Ar sant kousket|Betek Roma, war droad.
+nideck|Petra he deus degaset ar ramzez vihan en he davañjer?|Ul labourer gant e arar|Kerez|Un tour-iliz|Un arzh doñv|He zad en deus lakaet anezhi d’e gas en-dro.
+greifenstein|Petra a zo e genoù touseg Greifenstein?|Un alc’hwez aour|Ur walenn|Ul lagad|Un touseg all|Ur pok, digor an daoulagad.
+valsr|Piv a chom prizoniad en Draoñienn hep distro?|Ar garedigoù disleal|Ar gerzherien hep kartenn|Al laeron avaloù|Rouaned Breizh|Memes en o soñj.
+tevennec|Petra a huch mouezh tour-tan Tevenneg?|« Kerzh kuit! »|« Douar! »|« Ur banne all! »|« Serr an nor! »|Gward ebet abaoe 1910.
+rochechouart|Petra en deus graet al leon d’ar veskontez Alix?|Kousket en deus ouzh he zreid|Debret en deus anezhi|Komzet en deus outi|Tec’het en deus|Nebeutoc’h a chañs en doa ar merour.
+velue|Pelec’h skeiñ gant ar Velue?|War he lost|En he c’halon|Etre he daoulagad|War he seul|E pep lec’h all ne dalvez da netra.
+basilic|Penaos e teu ur bazilik er bed?|Eus vi ur c’hilhog kozh, goret gant un touseg|Eus ur vlevenn e gwinegr|Eus un naer he deus debret un osti|Eus un hadenn d’al loargann|Diwallit ouzh ar c’hilheien gozh.
+vivre|Pegen alies e ranker lazhañ Vivre Couches?|Bep ugent vloaz|Da bep meurlarjez|Bep seizh vloaz|Da bep loargann|Ar wech a zeu: 2028.
+drac|Perak chom hep saludiñ an Drac er marc’had?|Tennañ a ra al lagad a wel anezhañ|Heuliañ a ra ac’hanoc’h|Lakaat a ra ac’hanoc’h da baeañ|Laerezh a ra ho mouezh|Sellit ouzh al legumaj.
+ankou|Piv a zeu da vezañ Ankou ar barrez?|An hini diwezhañ marvet er bloaz|An toullour-bezioù|An hini koshañ krouget|Kamalad ar person|Arabat mervel d’an 31 a viz Kerzu.
+melusine|Da beseurt deiz eo difennet sellet ouzh Meluzin?|D’ar Sadorn|D’al Lun|D’ar Gwener 13|Da Nedeleg|Deiz ar c’hibell eo.
+dahut|Petra he deus laeret Dahud digant he zad?|Alc’hwez Kêr Iz|E varc’h|E gurunenn|E varv|Hag ar mor a zeuas e-barzh.
+yangant|Petra a zev e beg bizied Yann-gant-e-dan?|Goulou-koar|Sigaretennoù|Kerniel|Pesked|Pemp goulou, hag hent ebet ken.
+padirac|Piv en deus lammet dreist islonk Padirac?|Ur vulez|An Diaoul|Ur c’havr|Ur parachuter|Kaout fiziañs er vulez.
+=|10|Dek biz, aon ebet|Pe hoc’h eus lennet pep tra, pe oc’h unan anezho. Diskouezit ho treid.
+=|8|Tremen a reot ar goañv|Ur rener bleizi a rofe bara deoc’h. Ar bazilik a c’hortoz ac’hanoc’h er c’horn-tro.
+=|5|Hanter gêriadennad, hanter bred|Gouzout a rit eo ret tec’hout. Met n’ouzit ket atav war-zu pelec’h.
+=|2|Heuliet hoc’h eus ar gouloù bihan|E-kreiz ar yeun ez eus unan bennak oc’h ober sin deoc’h gant pemp goulou.
+=|0|Notet eo ho chomlec’h gant an Ankou|Wig ha wag. Eoul a vank d’an ahel. Bizied a vank deoc’h.

@@ -1,7 +1,7 @@
 /* Ambiance sonore : sons/angoisse.mp3 en boucle, lancée à l'ouverture de la page.
    Les navigateurs refusent souvent le son avant un premier geste : dans ce cas, elle part au clic qui choisit la version.
    Le morceau commence et finit en fondu de 8 s ; deux lecteurs se relaient pour que la boucle ne s'entende pas.
-   Deux boutons : la musique (#son) et les bruitages (#bruitages : cris, sons des lieux, clics, quiz). Le choix est gardé d'une visite à l'autre.
+   Deux boutons dans les Paramètres : la musique (#son) et les bruitages (#bruitages : cris, sons des lieux, clics, quiz). Le choix est gardé d'une visite à l'autre.
    Les cris des créatures (js/cris.js) passent par-dessus : la musique baisse le temps du cri.
    Pendant le questionnaire, la musique passe à l'arrière-plan : Ambiance.attenuer(true). */
 const Ambiance = (() => {
@@ -19,9 +19,9 @@ const Ambiance = (() => {
   const icone = (dessin, coupe) => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><g${coupe ? ' opacity=".45"' : ''}>${dessin}</g>${coupe ? '<path d="M2 22L22 2" stroke="#0e1214" stroke-width="6"/><path d="M2 22L22 2" stroke="#f08a5c" stroke-width="2.4"/>' : ''}</svg>`;
 
   function afficher() {
-    for (const [b, dessin, coupe, nom] of [[bouton, NOTE, muet, 'la musique'], [boutonBruits, LOUP, sansBruits, 'les bruitages']]) {
-      b.innerHTML = icone(dessin, coupe); b.title = (coupe ? 'Remettre ' : 'Couper ') + nom;
-      b.setAttribute('aria-label', b.title); b.setAttribute('aria-pressed', !coupe);
+    for (const [b, dessin, coupe, nom] of [[bouton, NOTE, muet, 'Musique'], [boutonBruits, LOUP, sansBruits, 'Bruitages']]) {
+      b.innerHTML = `${icone(dessin, coupe)}<b>${T(nom)}</b><i>${T(coupe ? 'coupé' : 'activé')}</i>`;
+      b.setAttribute('aria-pressed', !coupe);
     }
   }
   lecteurs.forEach((a, i) => a.addEventListener('timeupdate', () => {
@@ -73,7 +73,7 @@ const Ambiance = (() => {
     if (!joue) return;
     if (document.hidden) lecteurs.forEach(a => a.pause()); else lecteurs[actuel].play().catch(() => {});
   });
-  afficher();
+  afficher(); addEventListener('langue', afficher);
   lancer();
   return { attenuer, effet, bruit: effet, crier, taire };
 })();

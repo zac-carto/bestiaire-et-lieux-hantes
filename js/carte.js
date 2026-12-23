@@ -27,9 +27,17 @@ const $ = s => document.querySelector(s);
 const creatures = CREATURES.features.map(f => ({ ...f.properties, lngLat: f.geometry.coordinates }));
 const parId = new Map(creatures.map(c => [c.id, c]));
 const sansAccent = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/’/g, "'").toLowerCase();
-creatures.forEach(c => { c.index = sansAccent([c.nom, c.autres_noms, c.lieu, c.commune, c.departement, c.region].join(' ')); });
-const cleTri = c => sansAccent(c.nom).replace(/^(les |la |le |lou |l')/, '');
-creatures.sort((a, b) => cleTri(a).localeCompare(cleTri(b), 'fr'));
+const FR = new Map(creatures.map(c => [c.id, { nom: c.nom, texte: c.texte, survie: c.survie, verite: c.verite }]));
+const cleTri = c => sansAccent(c.nom).replace(/^(les |la |le |lou |l'|the |die |der |das |los |las |el |ar |an |al )/, '');
+function traduireFiches() { // les textes de la langue choisie, ou le français
+  creatures.forEach(c => {
+    const f = FR.get(c.id), t = Langue.fiche(c.id) || [];
+    c.nom = t[0] || f.nom; c.texte = t[1] || f.texte; c.survie = t[2] || f.survie; c.verite = t[3] || f.verite;
+    c.index = sansAccent([c.nom, f.nom, c.autres_noms, c.lieu, c.commune, c.departement, c.region].join(' ')); // on trouve aussi par le nom français
+  });
+  creatures.sort((a, b) => cleTri(a).localeCompare(cleTri(b), Langue.code()));
+}
+traduireFiches();
 
 // Créatures régionales : la zone où on les raconte, et son étendue
 const zones = new Map(FONDS.zones.features.map(f => {
@@ -257,8 +265,8 @@ const compter = f => creatures.filter(f).length;
 for (const [sorte, g] of Object.entries(SORTES)) {
   const cles = clesDe(sorte), coul = sorte === 'lieu' ? '#e08a7d' : '#c8402c';
   const bloc = el(`<div class="groupe" data-sorte="${sorte}"><div class="sur">
-    <button type="button" class="montrer" aria-pressed="true" title="N’afficher que : ${g.nom}">${medaillon(g.icone, coul, sorte === 'lieu')}<b>${g.nom}</b><span>${compter(c => sorteDe(c.famille) === sorte)}</span></button>
-    <button type="button" class="ouvre" aria-expanded="false" aria-label="Déplier les familles : ${g.nom}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></div>
+    <button type="button" class="montrer" aria-pressed="true" data-cle="sorte-${sorte}">${medaillon(g.icone, coul, sorte === 'lieu')}<b>${g.nom}</b><span>${compter(c => sorteDe(c.famille) === sorte)}</span></button>
+    <button type="button" class="ouvre" aria-expanded="false" aria-label="Déplier les familles"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></div>
     <div class="dedans" hidden></div></div>`);
   const pli = bloc.querySelector('.ouvre'), dedans_ = bloc.querySelector('.dedans');
   pli.onclick = () => { const o = dedans_.hidden; dedans_.hidden = !o; pli.setAttribute('aria-expanded', o); Ambiance.bruit('page'); };
@@ -295,12 +303,13 @@ $('#hasard').onclick = () => {
 const tete = c => VIGNETTES[c.id] ? `<img src="${VIGNETTES[c.id]}" alt="" width="52" height="52"${estLieu(c) ? ' class="lieu"' : ''}>` : medaillon(c.icone, FAMILLES[c.famille].couleur, estLieu(c));
 /* ---------- Fond « départements » ---------- */
 const CLASSES = [[0, '#171d1d', 'aucune'], [1, '#3d2a21', '1 ou 2'], [3, '#6b3825', '3'], [4, '#a5482a', '4 ou 5'], [6, '#e2602c', '6 et plus']];
-$('.cle-dep').innerHTML = `<p>Nombre de légendes par département : créatures (régionales comprises) et lieux</p><div>${CLASSES.map(([, c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>`;
+const legender = () => { $('.cle-dep').innerHTML = `<p>${T('Nombre de légendes par département : créatures (régionales comprises) et lieux')}</p><div>${CLASSES.map(([, c, t]) => `<span><i style="background:${c}"></i>${T(t)}</span>`).join('')}</div>`; };
+legender();
 const combien = code => visibles.reduce((n, c) => n + c.deps.has(code), 0);
 // « 3 créatures, 1 lieu »
 const decompte = liste => {
   const l = liste.filter(estLieu).length, c = liste.length - l;
-  return [c && `${c} créature${c > 1 ? 's' : ''}`, l && `${l} lieu${l > 1 ? 'x' : ''}`].filter(Boolean).join(', ') || 'rien, pour l’instant';
+  return [c && T(c > 1 ? '{n} créatures' : '{n} créature', { n: c }), l && T(l > 1 ? '{n} lieux' : '{n} lieu', { n: l })].filter(Boolean).join(', ') || T('rien, pour l’instant');
 };
 const racontees = code => visibles.filter(c => c.deps.has(code));
 function peindreDeps() {
@@ -331,7 +340,11 @@ function choisirDep(code, bouger = true) {
   if (bouger) cadrerDep();
 }
 function changerFond(f) {
-  if (f === fond) return;
+  if (f === fond) { // onglet déjà choisi : on ressort de la fiche ou du département, vers la France entière
+    if (depChoisi) return choisirDep(null);
+    if (selection) fermer();
+    return touteLaFrance();
+  }
   if (selection) fermer(false);
   Ambiance.bruit('page');
   fond = f; depChoisi = null; $('#recherche').value = '';
@@ -352,7 +365,7 @@ $('#tous-deps').onclick = () => choisirDep(null);
 function listerDeps(q) { // liste des départements, à la place des créatures
   const trouves = listeDeps.map(d => ({ d, n: combien(d.code), parNom: q && sansAccent(d.nom + ' ' + d.code).includes(q) })).filter(x => q ? x.parNom || x.n : actives.size === CLES.length || x.n);
   if (q) trouves.sort((a, b) => b.parNom - a.parNom);
-  $('#compte').textContent = trouves.length ? 'Choisissez un département' : 'Aucun département ne correspond.';
+  $('#compte').textContent = T(trouves.length ? 'Choisissez un département' : 'Aucun département ne correspond.');
   $('#liste').replaceChildren(...trouves.map(({ d, n }) => {
     const li = el(`<li><button type="button" class="item dep"><i style="background:${CLASSES.findLast(c => n >= c[0])[1]}">${d.code}</i><span><b>${txt(d.nom)}</b><small>${decompte(racontees(d.code))}</small></span></button></li>`);
     li.firstChild.onclick = () => choisirDep(d.code);
@@ -370,12 +383,12 @@ function filtrer() {
   });
   $('#toutes').hidden = actives.size === CLES.length && !q;
   peindreDeps(); dessiner();
-  $('#recherche').placeholder = fond === 'deps' && !depChoisi ? 'Département, créature, lieu' : 'Créature, lieu ou commune';
+  $('#recherche').placeholder = T(fond === 'deps' && !depChoisi ? 'Département, créature, lieu' : 'Créature, lieu ou commune');
   $('#titre-dep').hidden = !depChoisi;
   if (depChoisi) $('#titre-dep h2').textContent = deps.get(depChoisi).nom;
   if (fond === 'deps' && !depChoisi) return listerDeps(q);
   const ici = affichees();
-  $('#compte').textContent = ici.length ? decompte(ici) : depChoisi && visibles.length === creatures.length ? 'Rien de recensé ici. Du moins, personne n’est revenu en parler.' : 'Rien ne correspond. Essayez une commune ou un département voisin.';
+  $('#compte').textContent = ici.length ? decompte(ici) : T(depChoisi && visibles.length === creatures.length ? 'Rien de recensé ici. Du moins, personne n’est revenu en parler.' : 'Rien ne correspond. Essayez une commune ou un département voisin.');
   $('#liste').replaceChildren(...ici.map(c => {
     const li = el(`<li><button type="button" class="item">${tete(c)}<span><b>${txt(c.nom)}</b><small>${txt(c.lieu)}</small></span></button></li>`);
     li.firstChild.onclick = () => ouvrir(c.id);
@@ -392,10 +405,10 @@ const PRECISIONS = {
   commune: 'Repère au centre de la commune citée',
   indicatif: 'Repère indicatif : l’endroit exact n’est pas donné',
 };
-const position = c => !c.zone ? PRECISIONS[c.precision]
-  : c.zone === 'BB' ? 'Créature régionale\u00a0: la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée'
-  : c.zone === 'PB' ? 'Créature régionale\u00a0: la zone éclairée est le Pays basque français, tracé à main levée'
-  : 'Créature régionale\u00a0: la zone éclairée montre les départements où on la raconte';
+const position = c => !c.zone ? T(PRECISIONS[c.precision])
+  : c.zone === 'BB' ? T('Créature régionale\u00a0: la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée')
+  : c.zone === 'PB' ? T('Créature régionale\u00a0: la zone éclairée est le Pays basque français, tracé à main levée')
+  : T('Créature régionale\u00a0: la zone éclairée montre les départements où on la raconte');
 const OUVRAGES = {
   lefolkloredefran01sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. I', lefolkloredefran02sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. II', lefolkloredefran03sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. III',
   'Chapiseau': 'Félix Chapiseau, Le Folk-lore de la Beauce et du Perche',
@@ -405,8 +418,7 @@ const titre = u => Object.entries(OUVRAGES).find(([k]) => u.includes(k))?.[1] ||
 let defilement = 0;
 function ouvrir(id, bouger = true) {
   const c = parId.get(id); if (!c) return;
-  const deja = selection;
-  Ambiance.crier(c);
+  if (bouger !== 'muet') Ambiance.crier(c);
   if (!selection) defilement = $('#panneau').scrollTop;
   selection = id;
   if (fond === 'deps' && !(depChoisi && c.deps.has(depChoisi))) { // la fiche ouvre le département de la créature
@@ -417,29 +429,29 @@ function ouvrir(id, bouger = true) {
   const voisines = creatures.filter(x => x !== c).map(x => [distance(c.lngLat, x.lngLat), x]).sort((a, b) => a[0] - b[0]).slice(0, 3);
   const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? 'Wikipédia, «\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
   $('#fiche').innerHTML = `
-    <div class="portrait"><button type="button" id="retour">Retour</button><button type="button" id="agrandir">Agrandir</button></div>
+    <div class="portrait"><button type="button" id="retour">${T('Retour')}</button><button type="button" id="agrandir">${T('Agrandir')}</button></div>
     <div class="corps">
-      <p class="credit"><a href="${txt(c.lien_oeuvre)}" target="_blank" rel="noopener">${txt(c.oeuvre)}</a>, ${txt(c.artiste)}, ${txt(c.annee)}. ${txt(c.licence)}.${c.equivalent ? `<br><b>Image équivalente\u00a0:</b> ${txt(c.equivalent)}.` : ''}</p>
+      <p class="credit"><a href="${txt(c.lien_oeuvre)}" target="_blank" rel="noopener">${txt(c.oeuvre)}</a>, ${txt(c.artiste)}, ${txt(Langue.siecle(c.annee))}. ${txt(Langue.siecle(c.licence))}.${c.equivalent ? `<br>${Langue.code() === 'fr' ? `<b>Image équivalente\u00a0:</b> ${txt(c.equivalent)}.` : `<b>${T('equivalent')}</b>`}` : ''}</p>
       <h2 class="nom">${txt(c.nom)}</h2>
       ${c.autres_noms ? `<p class="alias">${txt(c.autres_noms)}</p>` : ''}
       <p class="texte">${txt(c.texte)}</p>
-      ${c.survie ? `<p class="survie"><b>${estLieu(c) ? 'Si vous y allez' : 'Si vous le croisez'}</b>${txt(c.survie)}</p>` : ''}
-      ${c.verite ? `<p class="vrai"><b>Ce qu’on en sait.</b> ${txt(c.verite)}</p>` : ''}
+      ${c.survie ? `<p class="survie"><b>${T(estLieu(c) ? 'Si vous y allez' : 'Si vous le croisez')}</b>${txt(c.survie)}</p>` : ''}
+      ${c.verite ? `<p class="vrai"><b>${T('Ce qu’on en sait.')}</b> ${txt(c.verite)}</p>` : ''}
       <dl>
-        <div><dt>Lieu</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
-        <div><dt>Famille</dt><dd>${f.nom}</dd></div>
-        ${c.attestation ? `<div><dt>Repère</dt><dd>${txt(c.attestation)}</dd></div>` : ''}
-        <div><dt>Position</dt><dd>${position(c)}</dd></div>
-        <div><dt>Source</dt><dd>${liens}</dd></div>
+        <div><dt>${T('Lieu')}</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
+        <div><dt>${T('Famille')}</dt><dd>${f.nom}</dd></div>
+        ${c.attestation ? `<div><dt>${T('Repère')}</dt><dd>${txt(Langue.siecle(c.attestation))}</dd></div>` : ''}
+        <div><dt>${T('Position')}</dt><dd>${position(c)}</dd></div>
+        <div><dt>${T('Source')}</dt><dd>${liens}</dd></div>
       </dl>
-      <h2>Ce qui rôde à côté</h2><ul class="voisines"></ul>
+      <h2>${T('Ce qui rôde à côté')}</h2><ul class="voisines"></ul>
     </div>`;
   const boite = $('.portrait');
   Portrait.montrer(boite, c.id, c.nom);
-  $('#agrandir').onclick = () => { $('#agrandir').textContent = boite.classList.toggle('plein') ? 'Réduire' : 'Agrandir'; };
+  $('#agrandir').onclick = () => { $('#agrandir').textContent = T(boite.classList.toggle('plein') ? 'Réduire' : 'Agrandir'); };
   $('#retour').onclick = () => boite.classList.contains('plein') ? $('#agrandir').click() : fermer();
   $('.voisines').append(...voisines.map(([d, x]) => {
-    const li = el(`<li><button type="button" class="item">${tete(x)}<span><b>${txt(x.nom)}</b><small>${d < 1 ? 'au même endroit' : 'à ' + Math.round(d) + ' km à vol d’oiseau'}</small></span></button></li>`);
+    const li = el(`<li><button type="button" class="item">${tete(x)}<span><b>${txt(x.nom)}</b><small>${d < 1 ? T('au même endroit') : T('à {n} km à vol d’oiseau', { n: Math.round(d) })}</small></span></button></li>`);
     li.firstChild.onclick = () => ouvrir(x.id);
     return li;
   }));
@@ -448,12 +460,9 @@ function ouvrir(id, bouger = true) {
   deplier(false);
   $('#panneau').scrollTop = 0;
   $('#fiche').focus({ preventScroll: true });
-  // Au téléphone, la touche « retour » referme la fiche au lieu de quitter le site
-  if (mobile() && !deja && location.hash !== '#' + id) history.pushState({ fiche: true }, '', '#' + id);
-  else history.replaceState(history.state, '', '#' + id);
   dessiner(); eclairer(c);
   if (mobile()) carte.resize();
-  if (bouger) viser(c);
+  if (bouger === true) viser(c);
 }
 function viser(c) {
   if (fond === 'deps') return cadrerDep();
@@ -473,8 +482,6 @@ function fermer(bruit = true) {
   $('#fiche').hidden = true; $('#accueil').hidden = false;
   deplier(false);
   $('#panneau').scrollTop = mobile() ? 0 : defilement;
-  if (history.state?.fiche && location.hash) history.back();
-  else history.replaceState(null, '', location.pathname + location.search);
   if (mobile()) { carte.resize(); if (depChoisi) cadrerDep(); }
   dessiner(); eclairer(null);
 }
@@ -505,6 +512,14 @@ function deplier(oui) {
 }
 addEventListener('hashchange', depuisAdresse);
 filtrer();
+addEventListener('langue', () => { // tout ce que la carte écrit, dans la nouvelle langue
+  traduireFiches();
+  for (const k of CLES) { FAMILLES[k].fr ??= FAMILLES[k].nom; FAMILLES[k].nom = T(FAMILLES[k].fr); document.querySelector(`.famille[data-cle="${k}"] b`).textContent = FAMILLES[k].nom; }
+  for (const [k, g] of Object.entries(SORTES)) document.querySelector(`[data-cle="sorte-${k}"] b`).textContent = T(g.nom);
+  document.querySelectorAll('.ouvre').forEach(b => b.setAttribute('aria-label', T('Déplier les familles')));
+  legender(); filtrer();
+  if (selection) { const p = $('#panneau').scrollTop; ouvrir(selection, 'muet'); $('#panneau').scrollTop = p; }
+});
 
 /* La nuit s'écarte autour du curseur */
 if (matchMedia('(hover: hover) and (pointer: fine)').matches) {

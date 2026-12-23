@@ -118,38 +118,41 @@
   const CACHES = new Set(['chairsalee']);
   const boite = document.querySelector('#quiz'), $$ = s => boite.querySelector(s);
   const melanger = t => { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
-  const nomDe = id => CREATURES.features.find(f => f.properties.id === id).properties;
+  const nomDe = id => parId.get(id);
+  const questions = () => LANGUES[Langue.code()]?.quiz || Q, verdicts = () => LANGUES[Langue.code()]?.verdicts || VERDICTS;
   let serie = [], rang = 0, doigts = 10, dernieres = new Set();
 
   function tirer() {
     const textes = [], pris = new Set();
-    for (const q of [...melanger(Q.filter(q => !dernieres.has(q[1]))), ...melanger(Q)]) { // d'abord celles que la partie précédente n'a pas posées
+    for (const q of [...melanger(questions().filter(q => !dernieres.has(q[1]))), ...melanger(questions())]) { // d'abord celles que la partie précédente n'a pas posées
       if (textes.length === 7) break;
       if (!pris.has(q[0])) { pris.add(q[0]); textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] }); }
     }
     dernieres = new Set(textes.map(t => t.q));
     // Portraits : seulement les œuvres qui montrent la créature elle-même, avec des intrus de la même famille
-    const tous = CREATURES.features.map(f => f.properties);
+    const tous = [...creatures];
     const sorte = c => FAMILLES[c.famille].sorte || 'bete';
     const portraits = melanger(tous.filter(c => !c.equivalent && !pris.has(c.id))).slice(0, 3).map(c => {
       const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).slice(0, 3);
-      return { id: c.id, portrait: true, q: sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?', ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
+      return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
     });
     const s = melanger(textes);
     [2, 5, 8].forEach((p, i) => s.splice(p, 0, portraits[i]));
     return s;
   }
-  const main = () => `<p class="doigts" aria-label="Il vous reste ${doigts} doigts sur 10">${Array.from({ length: 10 }, (_, i) => `<i class="${i < doigts ? '' : 'perdu'}"></i>`).join('')}</p>`;
+  const main = () => `<p class="doigts" aria-label="${T('Il vous reste {n} doigts sur 10', { n: doigts })}">${Array.from({ length: 10 }, (_, i) => `<i class="${i < doigts ? '' : 'perdu'}"></i>`).join('')}</p>`;
 
   // La créature dont on parle : son œuvre, et son nom quand il ne donne pas la réponse
   function tableau(s, muette) {
     const c = nomDe(s.id), [x, y] = CADRAGES[s.id] || [50, 30];
-    return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? 'Image à reconnaître' : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
+    return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? T('Image à reconnaître') : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
   }
-  function commencer() { Ambiance.bruit('page'); serie = tirer(); rang = 0; doigts = 10; poser(); }
+  let langueJouee, attente = false;
+  function commencer() { langueJouee = Langue.code(); Ambiance.bruit('page'); serie = tirer(); rang = 0; doigts = 10; poser(); }
   function poser() {
+    attente = false;
     const s = serie[rang];
-    $$('.feuille').innerHTML = `${main()}<p class="rang">Question ${rang + 1} sur 10</p>
+    $$('.feuille').innerHTML = `${main()}<p class="rang">${T('Question {n} sur 10', { n: rang + 1 })}</p>
       ${tableau(s, s.portrait || CACHES.has(s.id))}
       <h2 tabindex="-1">${s.q}</h2><div class="reponses"></div><div class="suite" aria-live="polite"></div>`;
     for (const r of melanger([s.ok, ...s.non])) {
@@ -165,23 +168,26 @@
     $$('figcaption').hidden = false; $$('figure').classList.add(juste ? 'juste' : 'faux');
     if (!juste) { doigts--; b.classList.add('faux'); $$('.doigts').outerHTML = main(); $$('.doigts').classList.add('coupe'); }
     boite.querySelectorAll('.reponses button').forEach(x => { x.disabled = true; if (x.textContent === s.ok) x.classList.add('juste'); });
-    $$('.suite').innerHTML = `<p><b>${juste ? 'Exact.' : 'Raté, un doigt en moins.'}</b> ${s.dire}</p><button type="button" class="continuer">${rang === 9 ? 'Voir le verdict' : 'Question suivante'}</button>`;
-    const c = $$('.continuer'); c.onclick = () => { rang++; rang < 10 ? poser() : finir(); };
+    $$('.suite').innerHTML = `<p><b>${T(juste ? 'Exact.' : 'Raté, un doigt en moins.')}</b> ${s.dire}</p><button type="button" class="continuer">${T(rang === 9 ? 'Voir le verdict' : 'Question suivante')}</button>`;
+    const c = $$('.continuer'); c.onclick = () => { attente = false; rang++; rang < 10 ? poser() : finir(); };
+    setTimeout(() => { attente = true; }, 350); // le toucher qui vient de répondre ne compte pas
     c.focus({ preventScroll: true }); c.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
   function finir() {
-    const [, titre, texte] = VERDICTS.find(v => doigts >= v[0]);
+    const [, titre, texte] = verdicts().find(v => doigts >= v[0]);
     const voir = melanger(serie)[0].id;
-    $$('.feuille').innerHTML = `${main()}<p class="rang">Il vous reste ${doigts} doigt${doigts > 1 ? 's' : ''} sur 10</p><h2 tabindex="-1">${titre}</h2><p class="verdict">${texte}</p>
+    $$('.feuille').innerHTML = `${main()}<p class="rang">${T(doigts > 1 ? 'Il vous reste {n} doigts sur 10' : 'Il vous reste {n} doigt sur 10', { n: doigts })}</p><h2 tabindex="-1">${titre}</h2><p class="verdict">${texte}</p>
       ${tableau({ id: voir })}
-      <div class="reponses"><button type="button" class="continuer">Rejouer</button><button type="button" id="voir"></button></div>`;
+      <div class="reponses"><button type="button" class="continuer">${T('Rejouer')}</button><button type="button" id="voir"></button></div>`;
     $$('.continuer').onclick = commencer;
-    $$('#voir').textContent = 'Lire la fiche : ' + nomDe(voir).nom;
+    $$('#voir').textContent = T('Lire la fiche : {n}', { n: nomDe(voir).nom });
     $$('#voir').onclick = () => { boite.close(); ouvrir(voir); };
     $$('h2').focus({ preventScroll: true });
   }
-  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9) commencer(); };
+  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9 || langueJouee !== Langue.code()) commencer(); };
   boite.addEventListener('close', () => Ambiance.attenuer(false));
+  // Une fois la réponse donnée, toucher n'importe où passe à la suite, comme le bouton
+  boite.addEventListener('click', e => { if (attente && !e.target.closest('button, a')) $$('.suite .continuer')?.click(); });
   $$('#fermer-quiz').onclick = () => boite.close();
   boite.addEventListener('keydown', e => { if (e.key === 'Escape') e.stopPropagation(); }); // ne referme pas aussi la fiche
 })();

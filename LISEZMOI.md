@@ -22,11 +22,15 @@ Carte web de 157 créatures du folklore et 58 lieux hantés ou magiques de Franc
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
 | `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
 | `js/ecran.js` | Le plein écran : la façon d'en sortir est expliquée avant d'y entrer (sur iPhone, on propose l'ajout à l'écran d'accueil) |
-| `js/tutoriel.js` | Le petit tutoriel fléché : 4 étapes, 13 secondes, à la première visite ; le bouton « ? » le relance |
-| `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture ; recharger la page pour changer) |
+| `js/retour.js` | La touche « retour » du téléphone : elle défait la dernière action sur la carte, étape par étape, jusqu'au menu de départ, sans quitter le plein écran |
+| `js/reglages.js` | Le bouton Paramètres : langue, affichage ordinateur ou téléphone, musique, bruitages, tutoriel, menu de départ |
+| `js/langues.js`, `langues/` | Français, anglais, espagnol, allemand, breton, chinois. Les fichiers de `langues/` sont générés |
+| `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt`. Puis lancer `python construire_langues.py` |
+| `js/tutoriel.js` | Le petit tutoriel fléché : 4 étapes, 13 secondes, à la première visite ; les Paramètres le relancent |
+| `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture, modifiable dans les Paramètres) |
 | `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
-| `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `composer_lieux.py` fait les sons des lieux et les petits bruitages (`departement.mp3`, `page.mp3`...), `sons/CREDITS.txt` cite les prises. Deux boutons sur la carte : la note coupe la musique, le loup coupe tous les bruitages |
+| `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `composer_lieux.py` fait les sons des lieux et les petits bruitages (`departement.mp3`, `page.mp3`...), `sons/CREDITS.txt` cite les prises. Deux boutons dans les Paramètres : la note coupe la musique, le loup coupe tous les bruitages |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
 
 ## Ajouter ou corriger une créature ou un lieu
@@ -36,7 +40,8 @@ Carte web de 157 créatures du folklore et 58 lieux hantés ou magiques de Franc
 ```python
 exec(open('C:/Users/zakk4/Documents/Creatures_folklore_francais/construire_donnees.py', encoding='utf8').read())
 ```
-3. Recharger la page.
+3. Ajouter la fiche dans chaque `donnees/langues/fiches_xx.txt` (et une question dans `js/quiz.js` et `quiz_xx.txt`), puis lancer `python construire_langues.py` : il signale les fiches qui manquent. Une fiche non traduite s'affiche en français.
+4. Recharger la page.
 
 Colonnes de la fiche : `texte` (récit), `survie` (« Si vous le croisez »), `verite` (« Ce qu'on en sait »), `oeuvre`, `artiste`, `annee`, `licence`, `lien_oeuvre`, `equivalent` (à remplir quand l'image montre une créature d'une autre tradition).
 

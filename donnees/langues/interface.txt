@@ -1,0 +1,123 @@
+# français | English | Español | Deutsch | Brezhoneg | 中文
+titre-seuil | Bestiary <small>and haunted places<br>of France</small> | Bestiario <small>y lugares encantados<br>de Francia</small> | Bestiarium <small>und Spukorte<br>Frankreichs</small> | Loened <small>ha lec’hioù skrijus<br>Bro-C’hall</small> | 怪兽志 <small>法国传说与<br>闹鬼之地</small>
+titre-carte | Bestiary <small>and haunted places <span>of France</span></small> | Bestiario <small>y lugares encantados <span>de Francia</span></small> | Bestiarium <small>und Spukorte <span>Frankreichs</span></small> | Loened <small>ha lec’hioù skrijus <span>Bro-C’hall</span></small> | 怪兽志 <small>法国传说 <span>与闹鬼之地</span></small>
+auteur | Author: Zacharie Bonnin | Autor: Zacharie Bonnin | Autor: Zacharie Bonnin | Aozer: Zacharie Bonnin | 作者：Zacharie Bonnin
+Langue | Language | Idioma | Sprache | Yezh | 语言
+Sur quoi regardez-vous la carte ? | What are you viewing the map on? | ¿Dónde está viendo el mapa? | Worauf sehen Sie sich die Karte an? | War betra emaoc’h o sellet ouzh ar gartenn? | 您用什么设备看这张地图？
+Ordinateur | Computer | Ordenador | Computer | Urzhiataer | 电脑
+Téléphone | Phone | Teléfono | Handy | Pellgomzer | 手机
+Plein écran | Full screen | Pantalla completa | Vollbild | Skramm a-bezh | 全屏
+Quitter le plein écran | Exit full screen | Salir de pantalla completa | Vollbild beenden | Kuitaat ar skramm a-bezh | 退出全屏
+Passer en plein écran | Go full screen | Pasar a pantalla completa | Zum Vollbild | Mont d’ar skramm a-bezh | 进入全屏
+Compris | Got it | Entendido | Verstanden | Komprenet | 知道了
+Annuler | Cancel | Cancelar | Abbrechen | Nullañ | 取消
+Mettez un casque, il y a du son. | Put on headphones, there is sound. | Póngase auriculares, hay sonido. | Setzen Sie Kopfhörer auf, es gibt Ton. | Lakait ur selaouell, son a zo. | 请戴上耳机，有声音。
+Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis « Sur l’écran d’accueil » : la carte s’ouvrira en grand. | Your phone does not allow this from a web page. Tap Share, then “Add to Home Screen”: the map will open full size. | Su teléfono no lo permite desde una página. Toque Compartir y luego «Añadir a pantalla de inicio»: el mapa se abrirá en grande. | Ihr Handy erlaubt das auf einer Webseite nicht. Tippen Sie auf „Teilen“, dann „Zum Home-Bildschirm“: Die Karte öffnet sich dann groß. | N’haller ket en ober diouzh ur bajenn war ho pellgomzer. Pouezit war Rannañ, ha goude war « War ar skramm degemer »: digoret e vo ar gartenn e bras. | 您的手机不允许网页全屏。请点“分享”，再点“添加到主屏幕”，地图就会全屏打开。
+Pour en sortir : retouchez le petit bouton cadre sur la carte. La touche Retour du téléphone, elle, revient à l’action précédente. | To leave: tap the small frame button on the map again. Your phone’s Back button goes to the previous step instead. | Para salir: toque otra vez el botoncito del marco en el mapa. El botón Atrás del teléfono vuelve a la acción anterior. | Zum Beenden: noch einmal auf den kleinen Rahmen-Knopf der Karte tippen. Die Zurück-Taste des Handys führt zum vorigen Schritt. | Evit mont kuit: pouezit en-dro war an nozelenn stern war ar gartenn. Nozelenn Distro ar pellgomzer a gas d’an ober a-raok. | 退出方法：再点一次地图上的小方框按钮。手机的返回键则回到上一步操作。
+Pour en sortir : touche Échap, ou le même bouton sur la carte. | To leave: press Esc, or the same button on the map. | Para salir: tecla Esc, o el mismo botón en el mapa. | Zum Beenden: Esc-Taste oder derselbe Knopf auf der Karte. | Evit mont kuit: stokell Achap, pe ar memes nozelenn war ar gartenn. | 退出方法：按 Esc 键，或再点地图上的同一按钮。
+Agrandir ou réduire le panneau | Expand or shrink the panel | Ampliar o reducir el panel | Bereich vergrößern oder verkleinern | Brasaat pe bihanaat ar panell | 展开或收起面板
+Ce que l’on évitait de nommer après la tombée du jour, et les endroits où il valait mieux ne pas s’attarder. | What people avoided naming after dark, and the places where it was better not to linger. | Lo que nadie nombraba al caer la noche, y los lugares donde más valía no entretenerse. | Was man nach Einbruch der Dunkelheit lieber nicht beim Namen nannte, und die Orte, an denen man besser nicht verweilte. | Ar pezh na veze ket anvet goude kuzh-heol, hag al lec’hioù ma oa gwelloc’h chom hep daleañ. | 天黑后人们不敢提起的名字，以及最好不要久留的地方。
+Tous les départements | All departments | Todos los departamentos | Alle Départements | An holl zepartamantoù | 所有省份
+Chercher une créature, un lieu ou une commune | Search for a creature, a place or a town | Buscar una criatura, un lugar o un municipio | Kreatur, Ort oder Gemeinde suchen | Klask ur c’hrouadur, ul lec’h pe ur gumun | 搜索怪物、地点或市镇
+Créature, lieu ou commune | Creature, place or town | Criatura, lugar o municipio | Kreatur, Ort oder Gemeinde | Krouadur, lec’h pe kumun | 怪物、地点或市镇
+Département, créature, lieu | Department, creature, place | Departamento, criatura, lugar | Département, Kreatur, Ort | Departamant, krouadur, lec’h | 省份、怪物、地点
+Au hasard | Random | Al azar | Zufall | Dre zegouezh | 随机
+Familles | Families | Familias | Familien | Familhoù | 类别
+Tout afficher | Show all | Mostrar todo | Alles zeigen | Diskouez pep tra | 全部显示
+Déplier les familles | Unfold the families | Desplegar las familias | Familien aufklappen | Displegañ ar familhoù | 展开类别
+Bestiaire | Bestiary | Bestiario | Bestiarium | Loened | 怪物
+Lieux | Places | Lugares | Orte | Lec’hioù | 地点
+Dragons et serpents | Dragons and serpents | Dragones y serpientes | Drachen und Schlangen | Aerevent ha naered | 龙与蛇
+Loups et bêtes étranges | Wolves and strange beasts | Lobos y bestias extrañas | Wölfe und seltsame Bestien | Bleizi ha loened iskis | 狼与怪兽
+Chevaux enchantés | Enchanted horses | Caballos encantados | Verzauberte Pferde | Kezeg hud | 魔马
+Lutins et petit peuple | Goblins and little folk | Duendes y gente menuda | Kobolde und kleines Volk | Korriganed ha tud vihan | 小精灵
+Fées et dames des eaux | Fairies and water ladies | Hadas y damas del agua | Feen und Wasserfrauen | Boudiged hag itronezed an dour | 仙女与水中女子
+Géants et ogres | Giants and ogres | Gigantes y ogros | Riesen und Oger | Ramzed hag ogred | 巨人与食人魔
+Revenants et croque-mitaines | Ghosts and bogeymen | Aparecidos y cocos | Wiedergänger und Butzemänner | Tasmantoù ha spontailhoù | 亡魂与妖怪
+Figures de roman et d’histoire | Figures from novels and history | Figuras de novela y de historia | Gestalten aus Roman und Geschichte | Tud eus ar romantoù hag an istor | 小说与历史人物
+Châteaux et prisons | Castles and prisons | Castillos y prisiones | Burgen und Gefängnisse | Kestell ha toulloù-bac’h | 城堡与监狱
+Abbayes et cimetières | Abbeys and graveyards | Abadías y cementerios | Abteien und Friedhöfe | Abatioù ha beredoù | 修道院与墓地
+Forêts enchantées | Enchanted forests | Bosques encantados | Verwunschene Wälder | Koadoù hud | 魔法森林
+Lacs, fontaines et phares | Lakes, springs and lighthouses | Lagos, fuentes y faros | Seen, Quellen und Leuchttürme | Lennoù, feunteunioù ha tourioù-tan | 湖、泉与灯塔
+Grottes et rochers du Diable | Caves and Devil’s rocks | Cuevas y rocas del Diablo | Höhlen und Teufelsfelsen | Mougevioù ha kerreg an Diaoul | 洞穴与魔鬼岩
+Rues et maisons maudites | Cursed streets and houses | Calles y casas malditas | Verfluchte Straßen und Häuser | Straedoù ha tiez milliget | 诅咒的街道与房屋
+Créature, là où la légende la place | Creature, where the legend puts it | Criatura, donde la sitúa la leyenda | Kreatur, wo die Sage sie ansiedelt | Krouadur, el lec’h ma lak ar vojenn anezhañ | 怪物（传说所在地）
+Lieu hanté ou magique | Haunted or magical place | Lugar encantado o mágico | Spukort oder magischer Ort | Lec’h skrijus pe hud | 闹鬼或神奇之地
+Créature régionale | Regional creature | Criatura regional | Regionale Kreatur | Krouadur ur vro a-bezh | 地区性怪物
+: choisissez-la pour éclairer la zone où on la raconte | : select it to light up the area where it is told | : selecciónela para iluminar la zona donde se cuenta | : auswählen, um ihr Erzählgebiet zu beleuchten | : dibabit anezhañ evit sklaeriañ ar vro ma vez kontet | ：点选可照亮其流传地区
+Zacharie Bonnin, géomaticien-cartographe, 2026. | Zacharie Bonnin, GIS specialist and cartographer, 2026. | Zacharie Bonnin, geomático y cartógrafo, 2026. | Zacharie Bonnin, Geomatiker und Kartograf, 2026. | Zacharie Bonnin, geomatikour ha kartennour, 2026. | Zacharie Bonnin，地理信息与制图师，2026。
+pied | Stories retold from Wikipedia and the sources given on each page, translated from French. Images: free works from Wikimedia Commons, cropped, darkened and animated; author and licence under each. Where no free image of the creature was found, a similar creature from another tradition stands in, and the page says so. Base map: IGN Plan IGN, Natural Earth, france-geojson. Soundtrack: original composition. Cries and place sounds: edited from free recordings by Wildfire Games (0 A.D.), VoxeLibre and Freesound, <a href="sons/CREDITS.txt">authors and licences</a> (CC BY-SA 4.0). Icons: game-icons.net (CC BY 3.0). | Relatos recreados a partir de Wikipedia y de las fuentes citadas en cada ficha, traducidos del francés. Imágenes: obras libres de Wikimedia Commons, recortadas, oscurecidas y animadas; autor y licencia bajo cada una. Si no había imagen libre de la criatura, la sustituye otra parecida de otra tradición, y la ficha lo indica. Fondos: IGN Plan IGN, Natural Earth, france-geojson. Música: composición original. Gritos y sonidos: montajes de grabaciones libres de Wildfire Games (0 A.D.), VoxeLibre y Freesound, <a href="sons/CREDITS.txt">autores y licencias</a> (CC BY-SA 4.0). Pictogramas: game-icons.net (CC BY 3.0). | Nacherzählt nach Wikipedia und den Quellen auf jeder Seite, aus dem Französischen übersetzt. Bilder: freie Werke von Wikimedia Commons, beschnitten, abgedunkelt und animiert; Urheber und Lizenz jeweils darunter. Gab es kein freies Bild der Kreatur, steht dort eine ähnliche aus einer anderen Tradition, und die Seite sagt es. Kartengrundlage: IGN Plan IGN, Natural Earth, france-geojson. Musik: Originalkomposition. Schreie und Ortsklänge: nach freien Aufnahmen von Wildfire Games (0 A.D.), VoxeLibre und Freesound, <a href="sons/CREDITS.txt">Urheber und Lizenzen</a> (CC BY-SA 4.0). Symbole: game-icons.net (CC BY 3.0). | Danevelloù adkontet diwar Wikipedia hag ar mammennoù meneget e pep fichenn, troet diwar ar galleg. Skeudennoù: oberennoù frank eus Wikimedia Commons, didroc’het, teñvalaet ha buhezekaet; aozer hag aotre dindan pep hini. Pa n’eus ket bet kavet skeudenn frank eus ar c’hrouadur e weler unan heñvel eus ur vro all, ha lavaret eo er fichenn. Kartennoù: IGN Plan IGN, Natural Earth, france-geojson. Sonerezh: oberenn orin. Garmoù ha sonioù: diwar enrolladennoù frank Wildfire Games (0 A.D.), VoxeLibre ha Freesound, <a href="sons/CREDITS.txt">aozerien hag aotreoù</a> (CC BY-SA 4.0). Arlunioù: game-icons.net (CC BY 3.0). | 故事根据维基百科及各页所列资料改写，译自法语。图片：维基共享资源的自由作品，经裁剪、调暗和动画处理，作者与许可见图下。若没有该怪物的自由图片，则以其他传统中的类似形象代替，并在页面注明。底图：IGN Plan IGN、Natural Earth、france-geojson。配乐：原创。叫声与环境音：改编自 Wildfire Games (0 A.D.)、VoxeLibre 与 Freesound 的自由录音，<a href="sons/CREDITS.txt">作者与许可</a>（CC BY-SA 4.0）。图标：game-icons.net（CC BY 3.0）。
+Paramètres | Settings | Ajustes | Einstellungen | Arventennoù | 设置
+Affichage | Display | Vista | Ansicht | Diskwel | 显示方式
+Son | Sound | Sonido | Ton | Son | 声音
+Musique | Music | Música | Musik | Sonerezh | 音乐
+Bruitages | Sound effects | Efectos de sonido | Geräusche | Trouzioù | 音效
+activé | on | activado | an | enaouet | 开
+coupé | off | silenciado | aus | lazhet | 关
+Aide | Help | Ayuda | Hilfe | Skoazell | 帮助
+Revoir le tutoriel | Replay the tutorial | Ver de nuevo el tutorial | Einführung noch einmal zeigen | Adwelet an displegadenn | 重看教程
+Revenir au menu de départ | Back to the start menu | Volver al menú inicial | Zurück zum Startmenü | Distreiñ d’al lañser degemer | 返回开始菜单
+Fermer | Close | Cerrar | Schließen | Serriñ | 关闭
+Carte | Map | Mapa | Karte | Kartenn | 地图
+Départements | Departments | Departamentos | Départements | Departamantoù | 省份
+Quiz | Quiz | Test | Quiz | Kwiz | 问答
+Passer | Skip | Saltar | Überspringen | Tremen | 跳过
+Touchez un médaillon | Tap a medallion | Toque un medallón | Ein Medaillon antippen | Pouezit war ur medalenn | 点一个圆章
+une créature | a creature | una criatura | eine Kreatur | ur c’hrouadur | 怪物
+un lieu | a place | un lugar | ein Ort | ul lec’h | 地点
+Son histoire s’ouvre, avec son bruit. | Its story opens, with its sound. | Se abre su historia, con su sonido. | Die Geschichte öffnet sich, mit Geräusch. | Digeriñ a ra e istor, gant e drouz. | 故事随声音一起打开。
+Triez | Filter | Filtre | Filtern | Diuzit | 筛选
+Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles. | Tap Bestiary or Places to see just one. The small arrow unfolds the families. | Toque Bestiario o Lugares para ver solo uno. La flechita despliega las familias. | Tippen Sie auf Bestiarium oder Orte, um nur eines zu sehen. Der kleine Pfeil klappt die Familien auf. | Pouezit war Loened pe Lec’hioù evit gwelet unan hepken. Ar bir bihan a zispleg ar familhoù. | 点“怪物”或“地点”只看其中一类。小箭头可展开类别。
+Cherchez près de chez vous | Look near home | Busque cerca de casa | In Ihrer Nähe suchen | Klaskit tost d’ho ti | 看看您附近
+« Départements » : choisissez le vôtre, la nuit tombe sur les autres. | “Departments”: pick one, and night falls on the others. | «Departamentos»: elija uno y la noche cae sobre los demás. | „Départements“: Wählen Sie eines, über die anderen fällt die Nacht. | « Departamantoù »: dibabit unan, an noz a gouezh war ar re all. | “省份”：选一个，其余便陷入黑夜。
+Réglez | Adjust | Ajuste | Einstellen | Reizhit | 调整
+Paramètres : la langue, l’affichage, la musique et les bruitages. À côté, le plein écran. | Settings: language, display, music and sound effects. Next to it, full screen. | Ajustes: idioma, vista, música y efectos. Al lado, la pantalla completa. | Einstellungen: Sprache, Ansicht, Musik und Geräusche. Daneben das Vollbild. | Arventennoù: ar yezh, an diskwel, ar sonerezh hag an trouzioù. E-kichen, ar skramm a-bezh. | 设置：语言、显示方式、音乐和音效。旁边是全屏。
+{n} créature | {n} creature | {n} criatura | {n} Kreatur | {n} c’hrouadur | {n} 个怪物
+{n} créatures | {n} creatures | {n} criaturas | {n} Kreaturen | {n} krouadur | {n} 个怪物
+{n} lieu | {n} place | {n} lugar | {n} Ort | {n} lec’h | {n} 个地点
+{n} lieux | {n} places | {n} lugares | {n} Orte | {n} lec’h | {n} 个地点
+rien, pour l’instant | nothing, for now | nada, por ahora | nichts, vorerst | netra, evit poent | 暂时没有
+Choisissez un département | Choose a department | Elija un departamento | Wählen Sie ein Département | Dibabit un departamant | 请选择一个省份
+Aucun département ne correspond. | No department matches. | Ningún departamento coincide. | Kein passendes Département. | Departamant ebet ne glot. | 没有匹配的省份。
+Rien de recensé ici. Du moins, personne n’est revenu en parler. | Nothing on record here. At least, nobody came back to tell. | Nada registrado aquí. Al menos, nadie volvió para contarlo. | Hier ist nichts verzeichnet. Zumindest kam niemand zurück, um davon zu erzählen. | N’eus netra amañ. D’an nebeutañ, den n’eo deuet en-dro da gontañ. | 此处没有记录。至少，没人回来讲过。
+Rien ne correspond. Essayez une commune ou un département voisin. | No match. Try a nearby town or department. | Sin resultados. Pruebe con un municipio o departamento vecino. | Kein Treffer. Versuchen Sie es mit einem Nachbarort. | Netra ne glot. Klaskit gant ur gumun pe un departamant tost. | 没有结果。试试附近的市镇或省份。
+Nombre de légendes par département : créatures (régionales comprises) et lieux | Number of legends per department: creatures (regional ones included) and places | Número de leyendas por departamento: criaturas (incluidas las regionales) y lugares | Zahl der Sagen je Département: Kreaturen (auch regionale) und Orte | Niver a vojennoù dre zepartamant: krouadurien (re ar broioù ivez) ha lec’hioù | 各省传说数量：怪物（含地区性怪物）与地点
+aucune | none | ninguna | keine | hini ebet | 无
+1 ou 2 | 1 or 2 | 1 o 2 | 1 oder 2 | 1 pe 2 | 1–2
+4 ou 5 | 4 or 5 | 4 o 5 | 4 oder 5 | 4 pe 5 | 4–5
+6 et plus | 6 or more | 6 o más | 6 und mehr | 6 ha muioc’h | 6 及以上
+Retour | Back | Volver | Zurück | Distro | 返回
+Agrandir | Enlarge | Ampliar | Vergrößern | Brasaat | 放大
+Réduire | Shrink | Reducir | Verkleinern | Bihanaat | 缩小
+equivalent | Stand-in image: a similar creature or place from another tradition. | Imagen equivalente: una criatura o un lugar parecido de otra tradición. | Ersatzbild: eine ähnliche Kreatur oder ein ähnlicher Ort aus einer anderen Tradition. | Skeudenn genglot: ur c’hrouadur pe ul lec’h heñvel eus un hengoun all. | 替代图片：其他传统中的类似怪物或地点。
+Si vous y allez | If you go there | Si va usted allí | Wenn Sie hingehen | Mar it di | 如果您前去
+Si vous le croisez | If you meet it | Si se lo cruza | Wenn Sie ihm begegnen | Mar kejit gantañ | 如果您遇到它
+Ce qu’on en sait. | What is known. | Lo que se sabe. | Was man weiß. | Ar pezh a ouzer. | 已知的事实。
+Lieu | Place | Lugar | Ort | Lec’h | 地点
+Famille | Family | Familia | Familie | Familh | 类别
+Repère | Date | Época | Zeit | Amzer | 年代
+Position | Location | Ubicación | Lage | Lec’hiadur | 位置
+Source | Source | Fuente | Quelle | Mammenn | 来源
+Ce qui rôde à côté | What prowls nearby | Lo que ronda cerca | Was in der Nähe umgeht | Ar pezh a red tro-dro | 附近游荡之物
+au même endroit | in the same place | en el mismo lugar | am selben Ort | el memes lec’h | 就在同一处
+à {n} km à vol d’oiseau | {n} km away as the crow flies | a {n} km en línea recta | {n} km Luftlinie | {n} km ac’hann dre nij | 直线距离 {n} 公里
+Site précis cité par la légende | Exact site named by the legend | Sitio exacto citado por la leyenda | Genauer, in der Sage genannter Ort | Lec’h resis meneget er vojenn | 传说所指的确切地点
+Repère au centre de la commune citée | Marker at the centre of the town named | Marca en el centro del municipio citado | Markierung in der Mitte der genannten Gemeinde | Merk e kreiz ar gumun meneget | 标记位于所述市镇中心
+Repère indicatif : l’endroit exact n’est pas donné | Approximate marker: the exact spot is not given | Marca aproximada: no se da el lugar exacto | Ungefähre Markierung: Der genaue Ort ist nicht überliefert | Merk dre vras: n’eo ket roet al lec’h resis | 大致位置：确切地点未载明
+siecle | {a}{e} century | siglo {A} | {a}. Jahrhundert | {a}vet kantved | {a}世纪
+siecles | {a}th–{b}th century | siglos {A}-{B} | {a}.–{b}. Jahrhundert | {a}vet-{b}vet kantved | {a}–{b}世纪
+Où êtes-vous ? | Where are you? | ¿Dónde está usted? | Wo sind Sie? | Pelec’h emaoc’h? | 您在哪里？
+Qui vous regarde ? | Who is looking at you? | ¿Quién le mira? | Wer sieht Sie an? | Piv a sell ouzhoc’h? | 是谁在看着您？
+Il vous reste {n} doigts sur 10 | You have {n} fingers left out of 10 | Le quedan {n} dedos de 10 | Ihnen bleiben {n} von 10 Fingern | {n} biz a chom ganeoc’h diwar 10 | 您还剩 {n} 根手指（共10根）
+Il vous reste {n} doigt sur 10 | You have {n} finger left out of 10 | Le queda {n} dedo de 10 | Ihnen bleibt {n} von 10 Fingern | {n} biz a chom ganeoc’h diwar 10 | 您还剩 {n} 根手指（共10根）
+Image à reconnaître | Picture to identify | Imagen por reconocer | Zu erkennendes Bild | Skeudenn da anavezout | 待辨认的图片
+Question {n} sur 10 | Question {n} of 10 | Pregunta {n} de 10 | Frage {n} von 10 | Goulenn {n} diwar 10 | 第 {n} 题，共 10 题
+Exact. | Correct. | Exacto. | Richtig. | Mat eo. | 正确。
+Raté, un doigt en moins. | Wrong, one finger gone. | Falló: un dedo menos. | Falsch, ein Finger weniger. | C’hwitet, ur biz nebeutoc’h. | 答错了，少一根手指。
+Voir le verdict | See the verdict | Ver el veredicto | Urteil ansehen | Gwelet ar varnadenn | 查看结果
+Question suivante | Next question | Siguiente pregunta | Nächste Frage | Goulenn da-heul | 下一题
+Rejouer | Play again | Jugar otra vez | Noch einmal | C’hoari en-dro | 再玩一次
+Lire la fiche : {n} | Read the page: {n} | Leer la ficha: {n} | Seite lesen: {n} | Lenn ar fichenn: {n} | 阅读：{n}
+Créature régionale : la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée | Regional creature: the lit area is Lower Brittany, traditional boundary drawn freehand | Criatura regional: la zona iluminada es la Baja Bretaña, límite tradicional trazado a mano alzada | Regionale Kreatur: Beleuchtet ist die Niederbretagne, traditionelle Grenze, freihändig gezeichnet | Krouadur ur vro: Breizh-Izel eo an tachad sklaeriet, tresadenn dre zorn eus an harzoù hengounel | 地区性怪物：照亮的是下布列塔尼，传统边界为手绘
+Créature régionale : la zone éclairée est le Pays basque français, tracé à main levée | Regional creature: the lit area is the French Basque Country, drawn freehand | Criatura regional: la zona iluminada es el País Vasco francés, trazado a mano alzada | Regionale Kreatur: Beleuchtet ist das französische Baskenland, freihändig gezeichnet | Krouadur ur vro: Euskal Herri C’hall eo an tachad sklaeriet, treset dre zorn | 地区性怪物：照亮的是法国巴斯克地区，手绘边界
+Créature régionale : la zone éclairée montre les départements où on la raconte | Regional creature: the lit area shows the departments where it is told | Criatura regional: la zona iluminada muestra los departamentos donde se cuenta | Regionale Kreatur: Beleuchtet sind die Départements, in denen man von ihr erzählt | Krouadur ur vro: diskouez a ra an tachad sklaeriet an departamantoù ma vez kontet | 地区性怪物：照亮的是流传该传说的省份

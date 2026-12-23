@@ -1,14 +1,14 @@
 /* Petit tutoriel : quatre flèches, trois secondes chacune (12 s). « Passer » l'arrête, un clic ailleurs avance.
-   Il part tout seul à la première visite ; le bouton « ? » le relance. */
+   Il part tout seul à la première visite ; les Paramètres le relancent. */
 const Tutoriel = (() => {
   const DUREE = 3200, calme = matchMedia('(prefers-reduced-motion: reduce)').matches, $t = s => document.querySelector(s);
   const boite = $t('#tutoriel'), trou = boite.querySelector('.trou'), carton = boite.querySelector('.carton'), fleche = boite.querySelector('.fleche path'), pointe = boite.querySelector('.pointe');
   const marque = lieu => `<i class="rond${lieu ? ' carre' : ''}"></i>`;
   const ETAPES = [
-    { ou: medaillonVu, texte: () => `<b>Touchez un médaillon</b><span>${marque()} une créature</span><span>${marque(1)} un lieu</span><small>Son histoire s’ouvre, avec son bruit.</small>` },
-    { ou: () => cadre($t('#familles')), texte: () => '<b>Triez</b>Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles.' },
-    { ou: () => cadre($t('#fond')), texte: () => '<b>Cherchez près de chez vous</b>«\u00a0Départements\u00a0»\u00a0: choisissez le vôtre, la nuit tombe sur les autres.' },
-    { ou: () => cadre($t('#son'), $t('#bruitages'), $t('#plein-ecran')), texte: () => '<b>Réglez</b>La note coupe la musique, le loup coupe les bruitages. À côté, le plein écran.' },
+    { ou: medaillonVu, texte: () => `<b>${T('Touchez un médaillon')}</b><span>${marque()} ${T('une créature')}</span><span>${marque(1)} ${T('un lieu')}</span><small>${T('Son histoire s’ouvre, avec son bruit.')}</small>` },
+    { ou: () => cadre($t('#familles')), texte: () => `<b>${T('Triez')}</b>${T('Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles.')}` },
+    { ou: () => cadre($t('#fond')), texte: () => `<b>${T('Cherchez près de chez vous')}</b>${T('«\u00a0Départements\u00a0»\u00a0: choisissez le vôtre, la nuit tombe sur les autres.')}` },
+    { ou: () => cadre($t('#parametres'), $t('#plein-ecran')), texte: () => `<b>${T('Réglez')}</b>${T('Paramètres\u00a0: la langue, l’affichage, la musique et les bruitages. À côté, le plein écran.')}` },
   ];
   let rang = -1, minuterie, fini = true;
   function cadre(...els) { const r = els.filter(e => e && !e.hidden).map(e => e.getBoundingClientRect()), g = Math.max(6, Math.min(...r.map(x => x.left))), h = Math.min(...r.map(x => x.top)), d = Math.min(innerWidth - 6, Math.max(...r.map(x => x.right))), b = Math.max(...r.map(x => x.bottom)); return { x: g - 5, y: h - 5, l: d - g + 10, h: b - h + 10 }; }
@@ -51,7 +51,7 @@ const Tutoriel = (() => {
   function arreter() { fini = true; clearTimeout(minuterie); boite.hidden = true; document.body.classList.remove('en-tuto'); try { localStorage.setItem('tutoriel-vu', '1'); } catch {} }
   function lancer() {
     if (selection) fermer(); if (depChoisi || fond === 'deps') changerFond('creatures');
-    deplier(false); $t('#panneau').scrollTop = 0; $t('#bulle-plein').hidden = true;
+    deplier(false); $t('#panneau').scrollTop = 0; $t('#bulle-plein').hidden = true; Reglages.fermer();
     fini = false; rang = -1; boite.hidden = false; document.body.classList.add('en-tuto'); suivant();
   }
   boite.onclick = e => { if (e.target.closest('.passer')) arreter(); else suivant(); };
@@ -64,5 +64,5 @@ const Tutoriel = (() => {
     const attendre = () => document.body.dataset.pret ? setTimeout(lancer, 1100) : setTimeout(attendre, 200); // la carte doit être dessinée
     attendre();
   }));
-  return { lancer };
+  return { lancer, arreter, ouvert: () => !fini };
 })();

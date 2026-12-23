@@ -146,15 +146,34 @@ dt{color:var(--cendre)}dd{margin:0}
 .entree .casque{font-size:17px;color:var(--cendre);margin:20px 0 0}
 @media (max-height:520px){.entree p{margin:12px 0 10px}.portes button{padding:12px 8px;gap:8px}.portes svg{height:46px}.entree .casque{margin:10px 0 0}}
 
-/* Son, fond de carte, quiz */
+/* Langues : au menu de départ et dans les paramètres */
+#seuil[hidden]{display:none}
+.langues{display:flex;flex-wrap:wrap;gap:6px}
+.langues button,.vues button{padding:9px 12px;border:1px solid var(--trait);background:var(--tourbe);font:800 16px/1 "Alegreya Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.cle em{font-style:normal}
+#seuil .langues button[aria-pressed=true],#commandes .langues button[aria-pressed=true],#commandes .vues button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
+.entree .langues{justify-content:center;max-width:460px;margin:26px auto 0}
+
+/* Paramètres */
+#reglages{position:absolute;top:50px;left:0;width:min(360px,calc(100vw - 16px));max-height:calc(100dvh - 76px);overflow:auto;padding:16px 18px 18px;border:1px solid var(--braise);background:var(--tourbe);box-shadow:0 14px 40px #000}
+#reglages h2{margin:0 90px 0 0;font:700 32px/1 "Grenze Gotisch",serif}
+#reglages h3{margin:18px 0 8px;font:500 16px/1 "Alegreya Sans",sans-serif;color:var(--cendre)}
+#commandes #fermer-reglages{position:absolute;top:12px;right:12px}
+#commandes #reglages button{height:44px}
+#son,#bruitages{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
+#son i,#bruitages i{margin-left:auto;font-style:normal;font-weight:500;color:var(--cendre)}
+#bruitages,#menu-depart{margin-top:6px}
+.vues{display:flex}.vues button{flex:1}.vues button+button{border-left:0}
+#aide,#menu-depart{display:block;width:100%;text-align:left}
+
+/* Commandes : paramètres, plein écran, fond de carte, quiz */
 #commandes{position:fixed;z-index:4;top:10px;left:454px;display:flex;gap:8px}
 #commandes button{height:40px;padding:0 14px;border:1px solid var(--trait);background:var(--tourbe);font-weight:800;white-space:nowrap}
 #commandes button:hover{background:#1d2527}
 #fond{display:flex}
 #fond button+button{border-left:0}
 #fond button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
-#son,#bruitages,#plein-ecran,#aide{display:grid;place-items:center;width:44px;padding:0!important}
-#aide{font-size:19px}
+#parametres,#plein-ecran{display:grid;place-items:center;width:44px;padding:0!important}
 #bulle-plein{position:absolute;top:50px;left:0;width:min(330px,calc(100vw - 16px));padding:16px;border:1px solid var(--braise);background:var(--tourbe);box-shadow:0 14px 40px #000}
 #bulle-plein p{margin:0 0 14px;font:400 18px/1.35 "Alegreya",serif}
 #commandes #bulle-plein .oui{background:var(--braise);border-color:var(--braise);color:var(--nuit);margin-right:8px}
@@ -238,10 +257,10 @@ html:not(.tel) body{min-width:860px}
 .tel #commandes button{height:44px;padding:0 13px}
 /* tout tient sur un rang ; la fiche ouverte a besoin de la place */
 .tel #commandes{gap:5px;flex-wrap:wrap;right:58px}.tel #commandes #fond button,.tel #commandes #ouvrir-quiz{padding:0 9px;font-size:15px}
-.tel #son,.tel #bruitages,.tel #plein-ecran,.tel #aide{width:44px}
-.tel .lecture #commandes #aide,.tel .lecture #commandes #ouvrir-quiz{display:none}
-.tel #bulle-plein{top:100px}.tel #bulle-plein button{margin-bottom:6px}
-.tel .lecture #fond,.tel .lecture .credit-carte{display:none}
+.tel #parametres,.tel #plein-ecran{width:44px}
+.tel .lecture #commandes #ouvrir-quiz{display:none}
+.tel #bulle-plein,.tel #reglages{top:52px}.tel #reglages{max-height:calc(100dvh - 70px)}.tel:has(#reglages:not([hidden])) #commandes{z-index:8}.tel #bulle-plein button{margin-bottom:6px}
+.tel .lecture .credit-carte{display:none}
 .tel .dans-dep header{display:none}
 .tel #titre-dep:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0}
 .tel #titre-dep h2{font-size:30px}

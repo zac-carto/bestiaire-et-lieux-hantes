@@ -1,0 +1,25 @@
+quasimodo|¿Por qué es sordo Quasimodo?|Por las campanas|Por las palomas|Por un golpe de báculo|Lo finge|Le quitaron el oído a los catorce años.
+fantomeopera|¿Qué palco hay que dejar vacío en la Ópera?|El palco 5|El palco 13|El palco real|El de detrás de la columna|Existe, con su placa.
+dragonmarcel|¿Cómo echó san Marcelo al dragón de París?|Con tres golpes de báculo|Con una carta certificada|Con un cubo de agua|Con un sermón de cuatro horas|Luego lo sacó con su estola.
+squadra|¿Qué le tiende el aparecido corso?|Un cirio que se vuelve brazo de niño|Una llave oxidada|Un vaso de licor|Un formulario|Llene los cántaros en noviembre.
+carcas|¿Qué arrojó la Dama Carcas por la muralla?|Una cerda llena de trigo|A su marido|Un guiso hirviendo|Una carta de insultos|Carlomagno creyó que tenían comida para diez años.
+corbinien|¿Qué lleva el oso de san Corbiniano?|El equipaje del burro que se comió|Una corona|Un barril de cerveza|Al santo dormido|Hasta Roma, a pie.
+nideck|¿Qué trajo la pequeña giganta en su delantal?|Un labrador con su arado|Cerezas|Un campanario|Un oso manso|Su padre la obligó a devolverlo.
+trianon|¿A quién creyeron ver dos inglesas en Trianon?|A María Antonieta|A Napoleón|A Molière|A sus propios fantasmas|Dibujaba en la hierba.
+greifenstein|¿Qué tiene en la boca el sapo de Greifenstein?|Una llave de oro|Un anillo|Un ojo|Otro sapo|Un beso, con los ojos abiertos.
+valsr|¿Quién queda preso en el Valle sin retorno?|Los amantes infieles|Los excursionistas sin mapa|Los ladrones de manzanas|Los reyes de Bretaña|Aunque sea de pensamiento.
+tevennec|¿Qué grita la voz del faro de Tévennec?|«¡Vete!»|«¡Tierra!»|«¡Otra copa!»|«¡Cierra la puerta!»|Sin farero desde 1910.
+rochechouart|¿Qué le hizo el león a la vizcondesa Alix?|Se durmió a sus pies|Se la comió al segundo día|Le habló|Huyó|El intendente tuvo menos suerte.
+velue|¿Dónde hay que golpear a la Peluda?|En la cola|En el corazón|Entre los ojos|En el talón|En otro sitio la hoja no sirve.
+basilic|¿Cómo nace un basilisco?|De un huevo de gallo viejo, incubado por un sapo|De un pelo en vinagre|De una serpiente que comió una hostia|De una semilla con luna llena|Vigile a los gallos viejos.
+vivre|¿Cada cuánto hay que volver a matar a la Vivre?|Cada veinte años|Cada Carnaval|Cada siete años|Cada luna llena|Próxima vez: 2028.
+drac|¿Por qué no hay que saludar al Drac en el mercado?|Arranca el ojo que lo ve|Lo sigue a casa|Le hace pagar|Le quita la voz|Mire las verduras.
+ankou|¿Quién se convierte en Ankou?|El último muerto del año|El enterrador|El ahorcado más viejo|El que juega con el cura|Evite morir el 31 de diciembre.
+melusine|¿Qué día no hay que mirar a Melusina?|El sábado|El lunes|El viernes 13|El día de Navidad|Es día de baño.
+bugarach|¿Qué debía pasar en Bugarach el 21 de diciembre de 2012?|Ser el único lugar salvado del fin del mundo|Una erupción|La llegada de una carrera|Su venta|Hubo más periodistas que creyentes.
+padirac|¿Quién saltó la sima de Padirac?|Una mula|El Diablo|Una cabra|Un paracaidista|Fíese de la mula.
+=|10|Diez dedos, cero miedo|O lo ha leído todo, o es uno de ellos. Enseñe los pies.
+=|8|Pasará el invierno|Un guía de lobos le daría pan. El basilisco lo espera en la esquina.
+=|5|Mitad aldeano, mitad merienda|Sabe que hay que huir. No siempre sabe hacia dónde.
+=|2|Ha seguido la lucecita|En medio del pantano, alguien le hace señas con cinco velas.
+=|0|El Ankou ha anotado su dirección|Wig ha wag. Al eje le falta aceite. A usted, dedos.

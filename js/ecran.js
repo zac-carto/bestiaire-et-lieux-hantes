@@ -7,11 +7,13 @@ const Ecran = (() => {
   const dedans = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
   const installee = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone;
   const tactile = matchMedia('(pointer: coarse)').matches;
-  const sortie = () => !possible ? 'Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis «\u00a0Sur l’écran d’accueil\u00a0»\u00a0: la carte s’ouvrira en grand.'
-    : tactile ? 'Pour en sortir\u00a0: glissez le doigt du haut vers le bas, puis touchez «\u00a0Retour\u00a0». Ou retouchez le bouton de la carte.'
-    : 'Pour en sortir\u00a0: touche Échap, ou le même bouton sur la carte.';
-  const entrer = () => { try { const p = demande.call(racine, { navigationUI: 'hide' }); p?.catch?.(() => {}); } catch {} };
-  const sortir = () => (document.exitFullscreen || document.webkitExitFullscreen)?.call(document);
+  const sortie = () => T(!possible ? 'Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis «\u00a0Sur l’écran d’accueil\u00a0»\u00a0: la carte s’ouvrira en grand.'
+    : tactile ? 'Pour en sortir\u00a0: retouchez le petit bouton cadre sur la carte. La touche Retour du téléphone, elle, revient à l’action précédente.'
+    : 'Pour en sortir\u00a0: touche Échap, ou le même bouton sur la carte.');
+  // Au doigt, on garde la barre de navigation du téléphone (retour, accueil, applis)
+  const entrer = () => { try { const p = demande.call(racine, { navigationUI: tactile ? 'show' : 'hide' }); p?.catch?.(() => {}); } catch {} };
+  let parBouton = false, reprendre = false;
+  const sortir = () => { parBouton = true; return (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); };
 
   // Sur le seuil : un interrupteur, lu quand on choisit ordinateur ou téléphone
   const choix = $e('#seuil-plein'), note = $e('#seuil-note');
@@ -26,19 +28,29 @@ const Ecran = (() => {
   function afficher() {
     const d = dedans();
     bouton.innerHTML = `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><path d="${d ? 'M9 3v6H3M15 3v6h6M9 21v-6H3M15 21v-6h6' : 'M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6'}"/></svg>`;
-    bouton.title = d ? 'Quitter le plein écran' : 'Plein écran'; bouton.setAttribute('aria-label', bouton.title);
+    bouton.title = T(d ? 'Quitter le plein écran' : 'Plein écran'); bouton.setAttribute('aria-label', bouton.title);
   }
   if (installee) bouton.hidden = true;
   bouton.onclick = () => {
     if (dedans()) return sortir();
     if (!bulle.hidden) return fermer();
     bulle.querySelector('p').textContent = sortie();
-    bulle.querySelector('.oui').textContent = possible ? 'Passer en plein écran' : 'Compris';
+    bulle.querySelector('.oui').textContent = T(possible ? 'Passer en plein écran' : 'Compris');
     bulle.hidden = false; bouton.setAttribute('aria-expanded', true); bulle.querySelector('.oui').focus({ preventScroll: true });
   };
   bulle.querySelector('.oui').onclick = () => { fermer(); if (possible) entrer(); };
-  bulle.querySelector('.non').onclick = fermer;
+  bulle.querySelector('.non').onclick = () => { reprendre = false; fermer(); };
   for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, afficher);
-  afficher();
+  // Sur Android, la touche Retour quitte d'office le plein écran, sans prévenir la page. On en fait un vrai retour
+  // (l'action précédente), et le plein écran revient au toucher suivant. Seul le bouton cadre le quitte pour de bon.
+  document.addEventListener('fullscreenchange', () => {
+    if (dedans()) { parBouton = reprendre = false; return; }
+    if (parBouton) { parBouton = false; return; }
+    if (!Retour.doigt()) return;
+    reprendre = true;
+    setTimeout(() => { if (!document.hidden && !Retour.recent()) history.back(); }, 120);
+  });
+  addEventListener('click', e => { if (reprendre && !dedans() && !e.target.closest?.('#plein-ecran, #bulle-plein, a')) { reprendre = false; entrer(); } }, true);
+  afficher(); addEventListener('langue', () => { afficher(); note.textContent = sortie(); fermer(); });
   return { dedans };
 })();

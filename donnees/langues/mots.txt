@@ -1,0 +1,46 @@
+# mots des dates et des licences : français | English | Español | Deutsch | Brezhoneg | 中文
+Conte recueilli au | Tale collected in the | Cuento recogido en el | Märchen, gesammelt im | Kontadenn dastumet en | 故事采录于
+Début du | Early | Principios del | Anfang des | Deroù an | 初期，
+début du | early | principios del | Anfang des | deroù an | 初期，
+Fin du | End of the | Finales del | Ende des | Dibenn ar | 末期，
+fin du | late | finales del | Ende des | dibenn an | 末期，
+Vers l'an mil | Around the year 1000 | Hacia el año mil | Um das Jahr 1000 | War-dro ar bloaz mil | 约公元1000年
+Vers | Around | Hacia | Um | War-dro | 约
+vers | c. | hacia | um | war-dro | 约
+avant J.-C. | BC | a. C. | v. Chr. | kent J.-K. | （公元前）
+Avant | Before | Antes de | Vor | A-raok | 早于
+avant | before | antes de | vor | a-raok | 早于
+Depuis | Since | Desde | Seit | Abaoe | 始于
+Moyen Âge | Middle Ages | Edad Media | Mittelalter | Krennamzer | 中世纪
+Tradition orale | Oral tradition | Tradición oral | Mündliche Überlieferung | Hengoun dre gomz | 口头传说
+Tradition provençale | Provençal tradition | Tradición provenzal | Provenzalische Überlieferung | Hengoun Provañs | 普罗旺斯传说
+Tradition lorraine | Lorraine tradition | Tradición de Lorena | Lothringische Überlieferung | Hengoun Loren | 洛林传说
+Tradition alsacienne | Alsatian tradition | Tradición alsaciana | Elsässische Überlieferung | Hengoun Elzas | 阿尔萨斯传说
+Tradition pyrénéenne | Pyrenean tradition | Tradición pirenaica | Überlieferung der Pyrenäen | Hengoun ar Pireneoù | 比利牛斯传说
+Tradition comtoise | Franche-Comté tradition | Tradición del Franco Condado | Überlieferung der Franche-Comté | Hengoun Frañch-Kontelezh | 弗朗什-孔泰传说
+Tradition bretonne | Breton tradition | Tradición bretona | Bretonische Überlieferung | Hengoun Breizh | 布列塔尼传说
+Tradition bigourdane | Bigorre tradition | Tradición de Bigorra | Überlieferung der Bigorre | Hengoun Bigorra | 比戈尔传说
+Tradition corse | Corsican tradition | Tradición corsa | Korsische Überlieferung | Hengoun Korsika | 科西嘉传说
+Tradition normande | Norman tradition | Tradición normanda | Normannische Überlieferung | Hengoun Normandi | 诺曼底传说
+Tradition morvandelle | Morvan tradition | Tradición del Morvan | Überlieferung des Morvan | Hengoun ar Morvan | 莫尔旺传说
+Tradition quercynoise | Quercy tradition | Tradición del Quercy | Überlieferung des Quercy | Hengoun Quercy | 凯尔西传说
+Tradition locale | Local tradition | Tradición local | Örtliche Überlieferung | Hengoun al lec’h | 当地传说
+Antiquité | Antiquity | Antigüedad | Antike | Henamzer | 古代
+selon la légende | according to legend | según la leyenda | der Sage nach | hervez ar vojenn | 据传说
+Légende dorée | Golden Legend | Leyenda dorada | Legenda aurea | Mojenn Aour | 《黄金传说》
+légende | legend | leyenda | Sage | mojenn | 传说
+tradition | tradition | tradición | Überlieferung | hengoun | 传统
+publication | published | publicación | Veröffentlichung | embannadur | 出版
+premier texte | first text | primer texto | erster Text | testenn gentañ | 首见文献
+premier témoignage | first account | primer testimonio | erstes Zeugnis | testeni kentañ | 首次记载
+effigie en bois | wooden effigy | efigie de madera | Holzfigur | skeudenn goad | 木像
+construction | construction | construcción | Bau | savidigezh | 建造
+ballade publiée | ballad published | balada publicada | Ballade veröffentlicht | gwerz embannet | 叙事诗发表
+procès de Nantes | trial in Nantes | proceso de Nantes | Prozess von Nantes | prosez Naoned | 南特审判
+frères Grimm | Brothers Grimm | hermanos Grimm | Brüder Grimm | breudeur Grimm | 格林兄弟
+Date inconnue | Unknown date | Fecha desconocida | Datum unbekannt | Deiziad dianav | 日期不详
+sans date | undated | sin fecha | undatiert | hep deiziad | 无日期
+Domaine public | Public domain | Dominio público | Gemeinfrei | Domani foran | 公有领域
+Sans restriction connue | No known restrictions | Sin restricciones conocidas | Keine bekannten Einschränkungen | Hep harz anavezet | 无已知限制
+Licence Art Libre | Free Art License | Licencia Arte Libre | Lizenz Freie Kunst | Aotre Arz Frank | 自由艺术许可证
+années | the | años | die Jahre | bloavezhioù | 年代
