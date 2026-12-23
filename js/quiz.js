@@ -4,6 +4,29 @@
    L'image de la créature accompagne chaque question ; CACHES liste celles dont le nom donnerait la réponse. */
 (() => {
   const Q = [
+    ['quasimodo', 'Pourquoi Quasimodo est-il sourd ?', 'À cause des cloches', ['À cause des pigeons', 'D’un coup de crosse', 'Il fait semblant'], 'Elles lui ont pris l’oreille à quatorze ans. Il ne leur en a jamais voulu.'],
+    ['fantomeopera', 'Quelle loge faut-il laisser vide au Palais Garnier ?', 'La loge n° 5', ['La loge n° 13', 'La loge royale', 'Celle derrière le pilier'], 'Elle existe, avec une plaque. Personne ne vérifie s’il vient.'],
+    ['belphegor', 'Dans quel musée Belphégor se promène-t-il la nuit ?', 'Le Louvre', ['Le musée Grévin', 'Orsay', 'Le musée de la Carte à jouer'], 'Les gardiens de 1927 n’étaient pas assez payés pour ça.'],
+    ['dragonmarcel', 'Avec quoi saint Marcel a-t-il chassé le dragon de Paris ?', 'Trois coups de crosse', ['Une lettre recommandée', 'Un seau d’eau de la Bièvre', 'Un sermon de quatre heures'], 'Puis il l’a mené hors de la ville, par son étole. Le stationnement était déjà difficile.'],
+    ['loupsparis', 'Quel était le nom du chef des loups entrés dans Paris en 1439 ?', 'Courtaud', ['Isengrin', 'Gros-Louis', 'Croc-Blanc'], 'Il avait perdu sa queue. On l’a promené mort dans une brouette.'],
+    ['squadra', 'Que tend le revenant corse à celui qui croise la Squadra d’Arroza ?', 'Un cierge, qui devient un bras d’enfant', ['Une clé rouillée', 'Un verre de myrte', 'Un formulaire'], 'Il fallait remplir les cruches des morts en novembre. Il avait oublié.'],
+    ['vivariu', 'Qui était vraiment la Bête de Vivariu ?', 'Un enfant resté seul dans la forêt', ['Un ours échappé d’un cirque', 'Le curé', 'Un sanglier très mécontent'], 'Il est mort au bout de trois mois parmi les hommes.'],
+    ['fullettu', 'De quoi sont faites les mains du Fullettu ?', 'Une en étoupe, une en plomb', ['Deux en bois de châtaignier', 'Une en fromage, une en fer', 'Il n’en a pas'], 'Il frappe les dormeurs. Vous saurez vite laquelle.'],
+    ['carcas', 'Qu’a jeté Dame Carcas par-dessus les remparts ?', 'Une truie gavée de blé', ['Son mari', 'Un cassoulet bouillant', 'Une lettre d’insultes'], 'Charlemagne a cru qu’ils avaient trop à manger. Il est reparti.'],
+    ['corbinien', 'Que porte l’ours de saint Corbinien ?', 'Les bagages de l’âne qu’il a mangé', ['Une couronne', 'Un tonneau de bière', 'Le saint endormi'], 'Jusqu’à Rome, à pied. Mangé, remplacé.'],
+    ['garoubeauce', 'Que met le vacher de Beauce pour devenir loup ?', 'Une large ceinture', ['Un manteau de fourrure', 'Un masque de cuir', 'Rien du tout'], 'Un coup jusqu’au sang l’a délivré. Il en avait encore pour trois ans.'],
+    ['nideck', 'Qu’a rapporté la petite géante du Nideck dans son tablier ?', 'Un laboureur avec sa charrue', ['Des cerises', 'Le clocher de Strasbourg', 'Un ours apprivoisé'], 'Son père l’a obligée à tout remettre en place.'],
+    ['trianon', 'Qui les deux Anglaises croient-elles avoir vu à Trianon, en 1901 ?', 'Marie-Antoinette', ['Napoléon', 'Molière', 'Leur propre fantôme'], 'Elle dessinait dans l’herbe. Elle a levé la tête.'],
+    ['greifenstein', 'Que tient dans sa bouche le crapaud du Greifenstein ?', 'Une clé en or', ['Une bague de fiançailles', 'Un œil', 'Un autre crapaud'], 'Il faut l’embrasser pour l’avoir. Le trésor est toujours là.'],
+    ['catacombes', 'Qu’a-t-on retrouvé sur Philibert Aspairt, perdu dans les Catacombes ?', 'Ses clés de portier', ['Une carte du métro', 'Une bougie encore allumée', 'Un crâne à son nom'], 'Onze ans plus tard, à quelques mètres d’une sortie.'],
+    ['valsr', 'Qui reste prisonnier du Val sans retour ?', 'Les amants infidèles', ['Les randonneurs sans carte', 'Les voleurs de pommes', 'Les rois de Bretagne'], 'Même en pensée. Ils étaient deux cent cinquante-trois.'],
+    ['barenton', 'Que se passe-t-il si l’on verse de l’eau sur la pierre de Barenton ?', 'Un orage éclate', ['Un chêne pousse', 'On devient sourd', 'Rien, c’est une pierre'], 'Et ensuite, un chevalier vient demander des comptes.'],
+    ['mees', 'Pourquoi les Pénitents des Mées sont-ils en pierre ?', 'Ils ont trop regardé des prisonnières', ['Ils ont parlé pendant la messe', 'Ils ont mangé de la viande un vendredi', 'Ils attendaient l’autocar'], 'Saint Donat a levé la main. Cent mètres de haut, pour l’éternité.'],
+    ['tevennec', 'Que crie la voix du phare de Tévennec ?', '« Va-t’en ! »', ['« Terre ! »', '« Encore un verre ! »', '« Fermez la porte ! »'], 'Plus aucun gardien depuis 1910. Le message est passé.'],
+    ['ardente', 'Que cuisait-on parfois sur la Fontaine ardente ?', 'Des œufs', ['Des crapauds', 'Le gratin des moines', 'Des hérétiques'], 'C’est du gaz naturel. Première merveille du Dauphiné.'],
+    ['bugarach', 'Que devait-il arriver à Bugarach le 21 décembre 2012 ?', 'Être le seul endroit sauvé de la fin du monde', ['Une éruption volcanique', 'L’arrivée du Tour de France', 'La vente du trésor des cathares'], 'Il y eut surtout des journalistes. La montagne n’a rien fait.'],
+    ['masque', 'Selon Voltaire, qu’a jeté le Masque de fer par la fenêtre ?', 'Un plat d’argent avec quelques mots', ['Son masque', 'Une corde', 'Une pomme'], 'Le pêcheur qui l’a trouvé ne savait pas lire. Il a eu de la chance.'],
+    ['rochechouart', 'Qu’a fait le lion à la vicomtesse Alix ?', 'Il s’est endormi à ses pieds', ['Il l’a mangée le deuxième jour', 'Il lui a parlé', 'Il s’est enfui par la tour'], 'Avec l’intendant qui avait menti, il a été plus rapide.'],
     ['velue', 'Pourquoi la Velue en veut-elle à tout le monde ?', 'On ne l’a pas prise sur l’Arche de Noé', ['On s’est moqué de sa coupe', 'Un moine lui a volé son œuf', 'Elle a raté le dernier bac sur l’Huisne'], 'Refusée à bord, elle a survécu au Déluge dans une grotte. Rancunière, on la comprend.'],
     ['velue', 'Où frapper la Velue pour la tuer ?', 'À la queue', ['Au cœur', 'Entre les deux yeux', 'Au talon'], 'Partout ailleurs, la lame ne sert à rien.'],
     ['chairsalee', 'Qu’ont fait les Troyens du dragon une fois mort ?', 'Ils l’ont salé, comme un porc', ['Ils l’ont enterré sous la cathédrale', 'Ils l’ont offert au roi', 'Ils l’ont fumé au bois de hêtre'], 'D’où son nom : la Chair-Salée.'],
@@ -43,7 +66,7 @@
     ['lupeux', 'Le Lupeux ricane dans le noir. Que faut-il faire ?', 'Se taire', ['Lui demander ce qu’il y a', 'Rire plus fort que lui', 'Applaudir'], 'À la troisième question, il vous emmène voir l’étang. De près.'],
     ['argouges', 'Quel mot fallait-il ne jamais dire devant la fée d’Argouges ?', '« Mort »', ['« Balai »', '« Belle-mère »', '« Samedi »'], 'Son mari l’a lâché un jour de fête, par impatience.'],
     ['vaudricourt', 'Combien de garçons montent sur l’âne de Vaudricourt ?', 'Vingt', ['Deux', 'Sept', 'Aucun, il mord'], 'Son échine s’allonge à chaque passager. Terminus : l’abreuvoir.'],
-    ['melusinevouvant', 'En combien de temps Mélusine a-t-elle bâti la tour de Vouvant ?', 'En une nuit', ['En sept ans', 'En un samedi', 'Les travaux sont en cours'], 'Avec trois brassées de pierres et une gorgée d’eau. Votre maçon n’a plus d’excuse.'],
+    ['melusine', 'En combien de temps Mélusine a-t-elle bâti la tour de Vouvant ?', 'En une nuit', ['En sept ans', 'En un samedi', 'Les travaux sont en cours'], 'Avec trois brassées de pierres et une gorgée d’eau. Votre maçon n’a plus d’excuse.'],
     ['tarasque', 'Qu’a noué sainte Marthe au cou de la Tarasque ?', 'Une ceinture', ['Une cloche', 'Un collier d’ail', 'Une laisse à enrouleur'], 'La bête l’a suivie, douce comme un chien. C’est la foule qui l’a tuée.'],
     ['graoully', 'Où vivaient les serpents du Graoully, à Metz ?', 'Dans l’amphithéâtre romain', ['Dans les caves à mirabelle', 'Sous la gare', 'Dans le chœur de la cathédrale'], 'Leur souffle empoisonnait l’air jusqu’aux portes de la ville.'],
     ['gargouille', 'Qui a aidé saint Romain contre la Gargouille de Rouen ?', 'Un condamné à mort', ['Le bourreau', 'Trois moines ivres', 'Un marchand de cidre'], 'Il n’avait plus rien à perdre. En souvenir, le clergé graciait un condamné chaque année, jusqu’en 1790.'],
@@ -66,7 +89,7 @@
     ['hommerouge', 'Quel palais parisien le Petit Homme rouge hantait-il ?', 'Les Tuileries', ['Versailles', 'L’Élysée', 'Le palais de Tokyo'], 'Il apparaissait avant chaque malheur. Le palais a brûlé en 1871.'],
     ['houeran', 'Que porte le Houéran à l’endroit où il s’assoit ?', 'Une tête de bouc', ['Une queue de renard', 'Un coussin', 'Une bouche qui parle'], 'Et il ramasse les braises à pleines mains.'],
     ['reuze', 'Qu’a fait l’évêque Éloi du géant Allowyn, blessé sur la plage de Dunkerque ?', 'Il l’a soigné et baptisé', ['Il l’a salé', 'Il l’a vendu aux Flamands', 'Il l’a transformé en phare'], 'Le géant a ensuite construit les remparts contre son propre peuple.'],
-    ['melusinesassenage', 'Qu’annonçaient les cris de Mélusine à Sassenage ?', 'Une mort dans la famille', ['Une avalanche', 'Un mariage', 'L’heure du bain'], 'Ses larmes, elles, soignaient les yeux.'],
+    ['melusine', 'Qu’annonçaient les cris de Mélusine à Sassenage ?', 'Une mort dans la famille', ['Une avalanche', 'Un mariage', 'L’heure du bain'], 'Ses larmes, elles, soignaient les yeux.'],
     ['dahut', 'Qu’a volé Dahut à son père pendant qu’il dormait ?', 'La clé des portes de la mer', ['Sa couronne', 'Son cheval', 'Sa part de kouign-amann'], 'La ville d’Ys était plus basse que l’océan. Mauvaise idée.'],
     ['leberou', 'Combien de clochers le Lébérou doit-il passer en une nuit ?', 'Sept', ['Un seul, mais très haut', 'Treize', 'Aucun, il a le vertige'], 'S’il n’y arrive pas avant l’aube, il ne redevient pas un homme.'],
     ['simiot', 'À quoi ressemblaient les Simiots d’Arles-sur-Tech ?', 'À des singes', ['À des chèvres', 'À des chats volants', 'À des champignons'], 'Personne n’a jamais expliqué ce qu’ils faisaient dans les Pyrénées.'],
@@ -107,9 +130,10 @@
     dernieres = new Set(textes.map(t => t.q));
     // Portraits : seulement les œuvres qui montrent la créature elle-même, avec des intrus de la même famille
     const tous = CREATURES.features.map(f => f.properties);
+    const sorte = c => FAMILLES[c.famille].sorte || 'bete';
     const portraits = melanger(tous.filter(c => !c.equivalent && !pris.has(c.id))).slice(0, 3).map(c => {
-      const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille))).slice(0, 3);
-      return { id: c.id, portrait: true, q: 'Qui vous regarde ?', ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
+      const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).slice(0, 3);
+      return { id: c.id, portrait: true, q: sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?', ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.departement}.` };
     });
     const s = melanger(textes);
     [2, 5, 8].forEach((p, i) => s.splice(p, 0, portraits[i]));
@@ -120,9 +144,9 @@
   // La créature dont on parle : son œuvre, et son nom quand il ne donne pas la réponse
   function tableau(s, muette) {
     const c = nomDe(s.id), [x, y] = CADRAGES[s.id] || [50, 30];
-    return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? 'Créature à reconnaître' : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
+    return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? 'Image à reconnaître' : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
   }
-  function commencer() { serie = tirer(); rang = 0; doigts = 10; poser(); }
+  function commencer() { Ambiance.bruit('page'); serie = tirer(); rang = 0; doigts = 10; poser(); }
   function poser() {
     const s = serie[rang];
     $$('.feuille').innerHTML = `${main()}<p class="rang">Question ${rang + 1} sur 10</p>

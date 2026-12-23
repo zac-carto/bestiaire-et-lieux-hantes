@@ -1,4 +1,4 @@
-/* Bestiaire de France. Données : js/donnees.js (CREATURES, ICONES, FONDS, VIGNETTES). */
+/* Bestiaire et lieux hantés de France. Données : js/donnees.js (CREATURES, ICONES, FONDS, VIGNETTES). */
 const FAMILLES = {
   dragon:  { nom: 'Dragons et serpents',           couleur: '#c8402c', icone: 'spiked-dragon-head' },
   bete:    { nom: 'Loups et bêtes étranges',       couleur: '#a06a3a', icone: 'direwolf' },
@@ -7,7 +7,18 @@ const FAMILLES = {
   fee:     { nom: 'Fées et dames des eaux',        couleur: '#c0588c', icone: 'mermaid' },
   geant:   { nom: 'Géants et ogres',               couleur: '#d08a26', icone: 'giant' },
   spectre: { nom: 'Revenants et croque-mitaines',  couleur: '#8d93a8', icone: 'grim-reaper' },
+  figure:  { nom: 'Figures de roman et d’histoire', couleur: '#d9c36a', icone: 'duality-mask' },
+  // Lieux : mêmes règles, mais un médaillon carré
+  chateau: { nom: 'Châteaux et prisons',            couleur: '#e08a7d', icone: 'castle',        sorte: 'lieu' },
+  sacre:   { nom: 'Abbayes et cimetières',          couleur: '#a98be0', icone: 'tombstone',     sorte: 'lieu' },
+  foret:   { nom: 'Forêts enchantées',              couleur: '#8fbf3f', icone: 'evil-tree',     sorte: 'lieu' },
+  eau:     { nom: 'Lacs, fontaines et phares',      couleur: '#43c0c4', icone: 'well',          sorte: 'lieu' },
+  pierre:  { nom: 'Grottes et rochers du Diable',   couleur: '#c79b72', icone: 'cave-entrance', sorte: 'lieu' },
+  ville:   { nom: 'Rues et maisons maudites',       couleur: '#efe3c0', icone: 'spooky-house',  sorte: 'lieu' },
 };
+const SORTES = { bete: { nom: 'Bestiaire', icone: 'spiked-dragon-head' }, lieu: { nom: 'Lieux', icone: 'castle' } };
+const sorteDe = cle => FAMILLES[cle].sorte || 'bete', estLieu = c => sorteDe(c.famille) === 'lieu';
+const CLES = Object.keys(FAMILLES), clesDe = sorte => CLES.filter(k => sorteDe(k) === sorte);
 const OS = '#e4ddcc', NUIT = '#07090c', TERRE = '#202725', MER = '#0a1219', EAU = '#6ea9c9', RIVE = '#2a5468';
 const VUE_FRANCE = [[-5.4, 41.3], [9.7, 51.2]];
 const Z_IGN = 8; // au-delà, le fond dessiné laisse place aux tuiles de l'IGN
@@ -38,7 +49,8 @@ creatures.forEach(c => { c.deps = new Set(`${c.code_dep},${ENTIERS[c.zone] || c.
 const listeDeps = [...deps.values()].sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
 const dedans = ([x, y], anneaux) => anneaux.some(a => { let d = false; for (let i = 0, j = a.length - 1; i < a.length; j = i++) if ((a[i][1] > y) !== (a[j][1] > y) && x < (a[j][0] - a[i][0]) * (y - a[i][1]) / (a[j][1] - a[i][1]) + a[i][0]) d = !d; return d; });
 
-const actives = new Set(Object.keys(FAMILLES));
+const actives = new Set(CLES);
+const toutActiver = () => CLES.forEach(k => actives.add(k));
 let carte, touteLaFrance, pretes = false;
 let selection = null, visibles = creatures;
 let fond = 'creatures', depChoisi = null; // fond « départements » : aucune créature tant qu'on n'a pas choisi un département
@@ -50,19 +62,28 @@ const mobile = () => Version.tel();
 const couche = () => matchMedia('(max-height: 520px)').matches; // téléphone tenu à l'horizontale
 // Partie de la carte que le volet et les boutons laissent libre
 function marges() {
-  if (!mobile()) return { top: 44, right: 66, bottom: 44, left: 84 }; // place pour les noms de Bretagne et de Corse
+  if (!mobile()) return { top: 44, right: 108, bottom: 44, left: 84 }; // place pour les noms de Bretagne et de Corse
   const b = document.body;
   if (couche()) return { top: 10, right: 12, bottom: 10, left: b.clientWidth * 0.44 + 12 };
-  return { top: 58, right: 8, bottom: selection ? 8 : 200, left: 8 };
+  return { top: 104, right: 8, bottom: selection ? 8 : 200, left: 8 };
 }
 
 /* ---------- Pictogrammes ---------- */
-function medaillon(icone, couleur) { // pictogramme d'une famille
+function medaillon(icone, couleur, lieu) { // pictogramme d'une famille : rond pour une créature, carré pour un lieu
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
-    <circle cx="32" cy="32" r="29" fill="${NUIT}" stroke="${couleur}" stroke-width="4"/>
+    ${lieu ? `<rect x="5" y="5" width="54" height="54" rx="7" fill="${NUIT}" stroke="${couleur}" stroke-width="4"/>` : `<circle cx="32" cy="32" r="29" fill="${NUIT}" stroke="${couleur}" stroke-width="4"/>`}
     <svg x="14" y="14" width="36" height="36" viewBox="0 0 512 512">${ICONES[icone].replaceAll('currentColor', couleur)}</svg></svg>`;
 }
-function jeton(c, choisi) { // médaillon de la carte : le visage du monstre, cerclé de la couleur de sa famille
+function jetonLieu(c, choisi) { // un lieu : même habillage, en carré
+  const coul = FAMILLES[c.famille].couleur, r = 43, carre = (d, reste) => `<rect x="${64 - d}" y="${64 - d}" width="${2 * d}" height="${2 * d}" rx="${d / 5}" ${reste}/>`;
+  const image = VIGNETTES[c.id]
+    ? `<clipPath id="k">${carre(r, '')}</clipPath><image href="${VIGNETTES[c.id]}" x="${64 - r}" y="${64 - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#k)" preserveAspectRatio="xMidYMid slice"/>`
+    : `<svg x="34" y="34" width="60" height="60" viewBox="0 0 512 512">${ICONES[c.icone].replaceAll('currentColor', coul)}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">${carre(57, `fill="${choisi ? '#e2602c' : NUIT}"`)}${image}
+    ${carre(47, `fill="none" stroke="${NUIT}" stroke-width="10"`)}${carre(48, `fill="none" stroke="${choisi ? '#ffd9b8' : coul}" stroke-width="7" ${c.precision === 'indicatif' ? 'stroke-dasharray="11.5 6.65"' : ''}`)}</svg>`;
+}
+function jeton(c, choisi) {
+  if (estLieu(c)) return jetonLieu(c, choisi); // médaillon de la carte : le visage du monstre, cerclé de la couleur de sa famille
   const coul = FAMILLES[c.famille].couleur, r = 46;
   const image = VIGNETTES[c.id]
     ? `<clipPath id="k"><circle cx="64" cy="64" r="${r}"/></clipPath><image href="${VIGNETTES[c.id]}" x="${64 - r}" y="${64 - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#k)" preserveAspectRatio="xMidYMid slice"/>`
@@ -170,12 +191,16 @@ const style = {
 /* ---------- Écartement des médaillons ----------
    Deux créatures peuvent partager un lieu (Metz) ou se toucher à petite échelle.
    Les médaillons s'écartent alors, et un filet les relie à leur vrai point. */
-const rayon = z => z < 4.8 ? Math.max(9, 17 - (4.8 - z) * 12) : 17 + 15 * Math.min(1, (z - 4.8) / 3.8);
+// Rayon selon le zoom. Quand un filtre laisse peu de monde, les médaillons grandissent.
+const PALIERS = [[3.6, 5.5], [4.2, 7], [4.8, 10.5], [5.6, 14.5], [6.6, 19], [8.6, 32]];
+const ampleur = () => affichees().length > 130 ? 1 : affichees().length > 60 ? 1.18 : 1.35;
+const paliers = () => PALIERS.map(([z, r]) => [z, Math.min(32, r * ampleur())]);
+const rayon = z => { const p = paliers(); if (z <= p[0][0]) return p[0][1]; for (let i = 1; i < p.length; i++) if (z < p[i][0]) return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (z - p[i - 1][0]) / (p[i][0] - p[i - 1][0]); return 32; };
 const versPixel = ([lon, lat], ech) => [(lon + 180) / 360 * ech, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * ech];
 const versLngLat = ([x, y], ech) => [x / ech * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y / ech))) * 180 / Math.PI];
 
 function placer(z) {
-  const ech = 512 * 2 ** z, mini = 2 * rayon(z) + 2;
+  const ech = 512 * 2 ** z, mini = 2 * rayon(z) + 2, mini2 = mini * mini;
   const pts = affichees().map((c, i) => {
     const a = versPixel(lieuDe(c), ech);
     return { c, a, p: [a[0] + 0.01 * Math.cos(i * 2.4), a[1] + 0.01 * Math.sin(i * 2.4)] };
@@ -183,8 +208,9 @@ function placer(z) {
   for (let k = 0; k < 160; k++) {
     if (k < 120) for (const q of pts) { q.p[0] += (q.a[0] - q.p[0]) * 0.06; q.p[1] += (q.a[1] - q.p[1]) * 0.06; }
     for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
-      const dx = pts[j].p[0] - pts[i].p[0], dy = pts[j].p[1] - pts[i].p[1], d = Math.hypot(dx, dy) || 0.001;
-      if (d >= mini) continue;
+      const dx = pts[j].p[0] - pts[i].p[0], dy = pts[j].p[1] - pts[i].p[1];
+      if (dx * dx + dy * dy >= mini2) continue;
+      const d = Math.sqrt(dx * dx + dy * dy) || 0.001;
       const e = (mini - d) / 2 / d;
       pts[i].p[0] -= dx * e; pts[i].p[1] -= dy * e; pts[j].p[0] += dx * e; pts[j].p[1] += dy * e;
     }
@@ -199,8 +225,11 @@ function placer(z) {
   }
   return { points: { type: 'FeatureCollection', features: points }, filets: { type: 'FeatureCollection', features: filets } };
 }
+const tailleIcone = () => ['interpolate', ['linear'], ['zoom'], ...paliers().flatMap(([z, r]) => [z, r / 32])];
+let ampleurVue = 0;
 function dessiner() {
   if (!pretes) return;
+  if (ampleurVue !== ampleur()) { ampleurVue = ampleur(); carte.setLayoutProperty('creatures', 'icon-size', tailleIcone()); }
   const d = placer(carte.getZoom());
   carte.getSource('creatures').setData(d.points);
   carte.getSource('filets').setData(d.filets);
@@ -223,31 +252,57 @@ const el = (html) => { const t = document.createElement('template'); t.innerHTML
 const txt = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
   .replace(/« /g, '«\u00a0').replace(/ ([»:;!?])/g, '\u00a0$1'); // pas de guillemet ni de deux-points seul en début de ligne
 
-for (const [cle, f] of Object.entries(FAMILLES)) {
-  const b = el(`<button type="button" class="famille" aria-pressed="true">${medaillon(f.icone, f.couleur)}<b>${f.nom}</b><span>${creatures.filter(c => c.famille === cle).length}</span></button>`);
-  b.dataset.cle = cle;
-  b.onclick = () => {
-    // Premier clic : isoler la famille. Ensuite : ajouter ou retirer.
-    if (actives.size === 7) { actives.clear(); actives.add(cle); }
-    else if (actives.has(cle)) { actives.delete(cle); if (!actives.size) Object.keys(FAMILLES).forEach(k => actives.add(k)); }
-    else actives.add(cle);
-    filtrer();
+// Deux grandes familles, Bestiaire et Lieux ; chacune se déplie sur ses familles
+const compter = f => creatures.filter(f).length;
+for (const [sorte, g] of Object.entries(SORTES)) {
+  const cles = clesDe(sorte), coul = sorte === 'lieu' ? '#e08a7d' : '#c8402c';
+  const bloc = el(`<div class="groupe" data-sorte="${sorte}"><div class="sur">
+    <button type="button" class="montrer" aria-pressed="true" title="N’afficher que : ${g.nom}">${medaillon(g.icone, coul, sorte === 'lieu')}<b>${g.nom}</b><span>${compter(c => sorteDe(c.famille) === sorte)}</span></button>
+    <button type="button" class="ouvre" aria-expanded="false" aria-label="Déplier les familles : ${g.nom}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></div>
+    <div class="dedans" hidden></div></div>`);
+  const pli = bloc.querySelector('.ouvre'), dedans_ = bloc.querySelector('.dedans');
+  pli.onclick = () => { const o = dedans_.hidden; dedans_.hidden = !o; pli.setAttribute('aria-expanded', o); Ambiance.bruit('page'); };
+  bloc.querySelector('.montrer').onclick = () => {
+    const seule = cles.every(k => actives.has(k)) && actives.size === cles.length;
+    // Premier clic : cette grande famille seule. Second clic : tout revient.
+    if (seule) toutActiver();
+    else if (actives.size === CLES.length || !cles.some(k => actives.has(k))) { if (actives.size === CLES.length) actives.clear(); cles.forEach(k => actives.add(k)); }
+    else cles.forEach(k => actives.delete(k));
+    if (!actives.size) toutActiver();
+    Ambiance.bruit('famille'); filtrer();
   };
-  $('#familles').append(b);
+  for (const cle of cles) {
+    const f = FAMILLES[cle], b = el(`<button type="button" class="famille" aria-pressed="true">${medaillon(f.icone, f.couleur, sorte === 'lieu')}<b>${f.nom}</b><span>${compter(c => c.famille === cle)}</span></button>`);
+    b.dataset.cle = cle;
+    b.onclick = () => {
+      // Premier clic : isoler la famille. Ensuite : ajouter ou retirer.
+      if (actives.size === CLES.length) { actives.clear(); actives.add(cle); }
+      else if (actives.has(cle)) { actives.delete(cle); if (!actives.size) toutActiver(); }
+      else actives.add(cle);
+      Ambiance.bruit('famille'); filtrer();
+    };
+    dedans_.append(b);
+  }
+  $('#familles').append(bloc);
 }
-$('#toutes').onclick = () => { Object.keys(FAMILLES).forEach(k => actives.add(k)); $('#recherche').value = ''; filtrer(); };
+$('#toutes').onclick = () => { toutActiver(); $('#recherche').value = ''; Ambiance.bruit('famille'); filtrer(); };
 $('#recherche').oninput = filtrer;
 $('#hasard').onclick = () => {
   const choix = visibles.length ? visibles : creatures;
   ouvrir(choix[Math.floor(Math.random() * choix.length)].id);
 };
 
-const tete = c => VIGNETTES[c.id] ? `<img src="${VIGNETTES[c.id]}" alt="" width="52" height="52">` : medaillon(c.icone, FAMILLES[c.famille].couleur);
+const tete = c => VIGNETTES[c.id] ? `<img src="${VIGNETTES[c.id]}" alt="" width="52" height="52"${estLieu(c) ? ' class="lieu"' : ''}>` : medaillon(c.icone, FAMILLES[c.famille].couleur, estLieu(c));
 /* ---------- Fond « départements » ---------- */
-const CLASSES = [[0, '#171d1d', 'aucune'], [1, '#3d2a21', '1'], [2, '#6b3825', '2 ou 3'], [4, '#a5482a', '4 ou 5'], [6, '#e2602c', '6 et plus']];
-$('.cle-dep').innerHTML = `<p>Nombre de créatures racontées dans chaque département, créatures régionales comprises</p><div>${CLASSES.map(([, c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>`;
+const CLASSES = [[0, '#171d1d', 'aucune'], [1, '#3d2a21', '1 ou 2'], [3, '#6b3825', '3'], [4, '#a5482a', '4 ou 5'], [6, '#e2602c', '6 et plus']];
+$('.cle-dep').innerHTML = `<p>Nombre de légendes par département : créatures (régionales comprises) et lieux</p><div>${CLASSES.map(([, c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>`;
 const combien = code => visibles.reduce((n, c) => n + c.deps.has(code), 0);
-const pluriel = (n, vide = 'aucune créature') => n ? `${n} créature${n > 1 ? 's' : ''}` : vide;
+// « 3 créatures, 1 lieu »
+const decompte = liste => {
+  const l = liste.filter(estLieu).length, c = liste.length - l;
+  return [c && `${c} créature${c > 1 ? 's' : ''}`, l && `${l} lieu${l > 1 ? 'x' : ''}`].filter(Boolean).join(', ') || 'rien, pour l’instant';
+};
+const racontees = code => visibles.filter(c => c.deps.has(code));
 function peindreDeps() {
   if (!pretes) return;
   const actif = fond === 'deps', comptes = new Map(listeDeps.map(d => [d.code, combien(d.code)]));
@@ -268,7 +323,8 @@ function cadrerDep() {
   else touteLaFrance();
 }
 function choisirDep(code, bouger = true) {
-  if (selection) fermer();
+  if (selection) fermer(false);
+  Ambiance.bruit(code ? 'departement' : 'fermer');
   depChoisi = code; survolerDep(''); $('#recherche').value = '';
   document.body.classList.toggle('dans-dep', !!code);
   filtrer(); $('#panneau').scrollTop = 0; if (mobile()) deplier(false);
@@ -276,7 +332,8 @@ function choisirDep(code, bouger = true) {
 }
 function changerFond(f) {
   if (f === fond) return;
-  if (selection) fermer();
+  if (selection) fermer(false);
+  Ambiance.bruit('page');
   fond = f; depChoisi = null; $('#recherche').value = '';
   document.body.classList.toggle('deps', f === 'deps'); document.body.classList.remove('dans-dep');
   document.querySelectorAll('#fond button').forEach(b => b.setAttribute('aria-pressed', b.value === f));
@@ -287,17 +344,17 @@ function survolerDep(code) {
   if (!pretes || code === depSurvole) return;
   depSurvole = code; carte.setFilter('dep-survol', ['==', ['get', 'code'], code]);
   const d = deps.get(code); $('#bulle').hidden = !d;
-  if (d) $('#bulle').innerHTML = `<b>${txt(d.nom)}</b> ${pluriel(combien(code))}`;
+  if (d) $('#bulle').innerHTML = `<b>${txt(d.nom)}</b> ${decompte(racontees(code))}`;
 }
 document.querySelectorAll('#fond button').forEach(b => { b.onclick = () => changerFond(b.value); });
 $('#tous-deps').onclick = () => choisirDep(null);
 
 function listerDeps(q) { // liste des départements, à la place des créatures
-  const trouves = listeDeps.map(d => ({ d, n: combien(d.code), parNom: q && sansAccent(d.nom + ' ' + d.code).includes(q) })).filter(x => q ? x.parNom || x.n : actives.size === 7 || x.n);
+  const trouves = listeDeps.map(d => ({ d, n: combien(d.code), parNom: q && sansAccent(d.nom + ' ' + d.code).includes(q) })).filter(x => q ? x.parNom || x.n : actives.size === CLES.length || x.n);
   if (q) trouves.sort((a, b) => b.parNom - a.parNom);
   $('#compte').textContent = trouves.length ? 'Choisissez un département' : 'Aucun département ne correspond.';
   $('#liste').replaceChildren(...trouves.map(({ d, n }) => {
-    const li = el(`<li><button type="button" class="item dep"><i style="background:${CLASSES.findLast(c => n >= c[0])[1]}">${d.code}</i><span><b>${txt(d.nom)}</b><small>${pluriel(n)}</small></span></button></li>`);
+    const li = el(`<li><button type="button" class="item dep"><i style="background:${CLASSES.findLast(c => n >= c[0])[1]}">${d.code}</i><span><b>${txt(d.nom)}</b><small>${decompte(racontees(d.code))}</small></span></button></li>`);
     li.firstChild.onclick = () => choisirDep(d.code);
     return li;
   }));
@@ -307,14 +364,18 @@ function filtrer() {
   const q = sansAccent($('#recherche').value.trim());
   visibles = creatures.filter(c => actives.has(c.famille) && q.split(/\s+/).every(m => c.index.includes(m)));
   document.querySelectorAll('.famille').forEach(b => b.setAttribute('aria-pressed', actives.has(b.dataset.cle)));
-  $('#toutes').hidden = actives.size === 7 && !q;
+  document.querySelectorAll('.groupe').forEach(g => {
+    const n = clesDe(g.dataset.sorte).filter(k => actives.has(k)).length, b = g.querySelector('.montrer');
+    b.setAttribute('aria-pressed', n ? n === clesDe(g.dataset.sorte).length ? 'true' : 'mixed' : 'false');
+  });
+  $('#toutes').hidden = actives.size === CLES.length && !q;
   peindreDeps(); dessiner();
-  $('#recherche').placeholder = fond === 'deps' && !depChoisi ? 'Département ou créature' : 'Créature ou lieu';
+  $('#recherche').placeholder = fond === 'deps' && !depChoisi ? 'Département, créature, lieu' : 'Créature, lieu ou commune';
   $('#titre-dep').hidden = !depChoisi;
   if (depChoisi) $('#titre-dep h2').textContent = deps.get(depChoisi).nom;
   if (fond === 'deps' && !depChoisi) return listerDeps(q);
   const ici = affichees();
-  $('#compte').textContent = ici.length ? pluriel(ici.length) : depChoisi && visibles.length === creatures.length ? 'Aucune créature recensée ici. Du moins, personne n’est revenu en parler.' : 'Aucune créature ne correspond. Essayez une commune ou un département voisin.';
+  $('#compte').textContent = ici.length ? decompte(ici) : depChoisi && visibles.length === creatures.length ? 'Rien de recensé ici. Du moins, personne n’est revenu en parler.' : 'Rien ne correspond. Essayez une commune ou un département voisin.';
   $('#liste').replaceChildren(...ici.map(c => {
     const li = el(`<li><button type="button" class="item">${tete(c)}<span><b>${txt(c.nom)}</b><small>${txt(c.lieu)}</small></span></button></li>`);
     li.firstChild.onclick = () => ouvrir(c.id);
@@ -328,15 +389,16 @@ const distance = (a, b) => {
 };
 const PRECISIONS = {
   site: 'Site précis cité par la légende',
-  commune: 'Placée au centre de la commune citée',
-  indicatif: 'Repère indicatif : la créature est connue dans toute la région',
+  commune: 'Repère au centre de la commune citée',
+  indicatif: 'Repère indicatif : l’endroit exact n’est pas donné',
 };
 const position = c => !c.zone ? PRECISIONS[c.precision]
   : c.zone === 'BB' ? 'Créature régionale\u00a0: la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée'
   : c.zone === 'PB' ? 'Créature régionale\u00a0: la zone éclairée est le Pays basque français, tracé à main levée'
   : 'Créature régionale\u00a0: la zone éclairée montre les départements où on la raconte';
 const OUVRAGES = {
-  lefolkloredefran01sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. I', lefolkloredefran02sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. II',
+  lefolkloredefran01sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. I', lefolkloredefran02sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. II', lefolkloredefran03sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. III',
+  'Chapiseau': 'Félix Chapiseau, Le Folk-lore de la Beauce et du Perche',
   'ebooks/17911': 'George Sand, Légendes rustiques', 'abookofcreatures.com': 'A Book of Creatures (en anglais)',
 };
 const titre = u => Object.entries(OUVRAGES).find(([k]) => u.includes(k))?.[1] || new URL(u).hostname.replace('www.', '');
@@ -350,18 +412,18 @@ function ouvrir(id, bouger = true) {
   if (fond === 'deps' && !(depChoisi && c.deps.has(depChoisi))) { // la fiche ouvre le département de la créature
     depChoisi = [...c.deps][0]; document.body.classList.add('dans-dep'); filtrer();
   }
-  if (!visibles.includes(c)) { Object.keys(FAMILLES).forEach(k => actives.add(k)); $('#recherche').value = ''; filtrer(); }
+  if (!visibles.includes(c)) { toutActiver(); $('#recherche').value = ''; filtrer(); }
   const f = FAMILLES[c.famille];
   const voisines = creatures.filter(x => x !== c).map(x => [distance(c.lngLat, x.lngLat), x]).sort((a, b) => a[0] - b[0]).slice(0, 3);
   const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? 'Wikipédia, «\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
   $('#fiche').innerHTML = `
-    <div class="portrait"><button type="button" id="retour">Retour</button><button type="button" id="agrandir">Plein écran</button></div>
+    <div class="portrait"><button type="button" id="retour">Retour</button><button type="button" id="agrandir">Agrandir</button></div>
     <div class="corps">
       <p class="credit"><a href="${txt(c.lien_oeuvre)}" target="_blank" rel="noopener">${txt(c.oeuvre)}</a>, ${txt(c.artiste)}, ${txt(c.annee)}. ${txt(c.licence)}.${c.equivalent ? `<br><b>Image équivalente\u00a0:</b> ${txt(c.equivalent)}.` : ''}</p>
       <h2 class="nom">${txt(c.nom)}</h2>
       ${c.autres_noms ? `<p class="alias">${txt(c.autres_noms)}</p>` : ''}
       <p class="texte">${txt(c.texte)}</p>
-      ${c.survie ? `<p class="survie"><b>Si vous le croisez</b>${txt(c.survie)}</p>` : ''}
+      ${c.survie ? `<p class="survie"><b>${estLieu(c) ? 'Si vous y allez' : 'Si vous le croisez'}</b>${txt(c.survie)}</p>` : ''}
       ${c.verite ? `<p class="vrai"><b>Ce qu’on en sait.</b> ${txt(c.verite)}</p>` : ''}
       <dl>
         <div><dt>Lieu</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
@@ -374,7 +436,7 @@ function ouvrir(id, bouger = true) {
     </div>`;
   const boite = $('.portrait');
   Portrait.montrer(boite, c.id, c.nom);
-  $('#agrandir').onclick = () => { $('#agrandir').textContent = boite.classList.toggle('plein') ? 'Réduire' : 'Plein écran'; };
+  $('#agrandir').onclick = () => { $('#agrandir').textContent = boite.classList.toggle('plein') ? 'Réduire' : 'Agrandir'; };
   $('#retour').onclick = () => boite.classList.contains('plein') ? $('#agrandir').click() : fermer();
   $('.voisines').append(...voisines.map(([d, x]) => {
     const li = el(`<li><button type="button" class="item">${tete(x)}<span><b>${txt(x.nom)}</b><small>${d < 1 ? 'au même endroit' : 'à ' + Math.round(d) + ' km à vol d’oiseau'}</small></span></button></li>`);
@@ -403,8 +465,9 @@ function viser(c) {
   const offset = mobile() ? [(m.left - m.right) / 2, (m.top - m.bottom) / 2] : [0, 0];
   carte.flyTo({ center: c.lngLat, offset, zoom: Math.max(carte.getZoom(), 8.6), animate: !calme, duration: 1400 });
 }
-function fermer() {
+function fermer(bruit = true) {
   if (!selection) return;
+  Ambiance.taire(); if (bruit) Ambiance.bruit('fermer');
   selection = null;
   Portrait.arreter(); document.body.classList.remove('lecture');
   $('#fiche').hidden = true; $('#accueil').hidden = false;
@@ -469,7 +532,7 @@ carte.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-
 carte.addControl({ // retour à la France entière
   onAdd() {
     const d = document.createElement('div'); d.className = 'maplibregl-ctrl maplibregl-ctrl-group';
-    d.innerHTML = '<button type="button" title="Voir toute la France" aria-label="Voir toute la France"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" style="margin:auto;display:block"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>';
+    d.innerHTML = '<button type="button" title="Voir toute la France" aria-label="Voir toute la France"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" style="margin:auto;display:block"><path d="M13 2.5l2.5 2 5 2-1 5 1 3.5-1.5 4.5-4.5 .5-2 1.5-5-1.5 .5-6.5-5-4 5-1.5 1.5-2.5z"/></svg></button>';
     d.firstChild.onclick = () => { fermer(); if (depChoisi) choisirDep(null); else touteLaFrance(); };
     return d;
   }, onRemove() {},
@@ -478,7 +541,7 @@ carte.addControl({ onAdd: () => el('<div class="maplibregl-ctrl credit-carte">Cr
 carte.addControl(new maplibregl.ScaleControl({ maxWidth: 130 }), 'bottom-left');
 touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: marges(), animate: !calme });
 
-/* ---------- Couches des créatures ---------- */
+/* ---------- Couches des créatures et des lieux ---------- */
 carte.on('load', async () => {
   Brume.attacher(carte, $('#scene'), calme);
   carte.addImage('mer', motifMer(), { pixelRatio: 2 });
@@ -490,18 +553,17 @@ carte.on('load', async () => {
   const vide = { type: 'FeatureCollection', features: [] };
   carte.addSource('filets', { type: 'geojson', data: vide });
   carte.addSource('creatures', { type: 'geojson', data: vide });
-  const taille = ['interpolate', ['linear'], ['zoom'], 4.13, 18 / 64, 4.8, 34 / 64, 8.6, 1];
   carte.addLayer({ id: 'filets', type: 'line', source: 'filets', paint: { 'line-color': '#b9b4a4', 'line-width': 1 } });
   carte.addLayer({ id: 'ancres', type: 'circle', source: 'filets', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 2.6, 'circle-color': OS } });
-  carte.addLayer({ id: 'lueurs', type: 'circle', source: 'creatures', paint: { 'circle-color': ['case', ['get', 'choisi'], '#e2602c', ['get', 'couleur']], 'circle-blur': 1, 'circle-opacity': ['case', ['get', 'choisi'], 0.75, 0.3], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4.2, 16, 4.8, 30, 8.6, 62] } });
+  carte.addLayer({ id: 'lueurs', type: 'circle', source: 'creatures', paint: { 'circle-color': ['case', ['get', 'choisi'], '#e2602c', ['get', 'couleur']], 'circle-blur': 1, 'circle-opacity': ['case', ['get', 'choisi'], 0.75, 0.3], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4.2, 12, 4.8, 19, 6.6, 36, 8.6, 62] } });
   carte.addLayer({ id: 'noms', type: 'symbol', source: 'creatures', layout: {
-    'text-field': ['get', 'nom'], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4.8, 13.5, 8.6, 17],
-    'text-variable-anchor': ['left', 'right', 'top', 'bottom', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': ['interpolate', ['linear'], ['zoom'], 4.8, 1.55, 8.6, 2.25], 'text-justify': 'auto', 'text-max-width': 8, 'text-line-height': 1, 'text-padding': 3,
+    'text-field': ['get', 'nom'], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4.8, 12.5, 8.6, 17],
+    'text-variable-anchor': ['left', 'right', 'top', 'bottom', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': ['interpolate', ['linear'], ['zoom'], 4.8, 1.25, 6.6, 1.7, 8.6, 2.25], 'text-justify': 'auto', 'text-max-width': 8, 'text-line-height': 1, 'text-padding': 3,
     'symbol-sort-key': ['case', ['get', 'choisi'], 0, 1] },
     paint: { 'text-color': OS, 'text-halo-color': 'rgba(7,9,12,.92)', 'text-halo-width': 1.8 } });
   carte.addLayer({ id: 'creatures', type: 'symbol', source: 'creatures', layout: {
     'icon-image': ['case', ['get', 'choisi'], ['concat', ['get', 'image'], '-choisi'], ['get', 'image']],
-    'icon-size': taille, 'icon-allow-overlap': true, 'icon-padding': 0, 'symbol-sort-key': ['case', ['get', 'choisi'], 1, 0] } });
+    'icon-size': tailleIcone(), 'icon-allow-overlap': true, 'icon-padding': 0, 'symbol-sort-key': ['case', ['get', 'choisi'], 1, 0] } });
   // Le fond IGN détaillé remplace le fond dessiné quand on s'approche
   carte.setPaintProperty('mer', 'background-pattern', ['step', ['zoom'], 'mer', Z_IGN, 'terre']);
   pretes = true;

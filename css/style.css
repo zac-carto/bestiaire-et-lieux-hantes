@@ -26,6 +26,7 @@ button{cursor:pointer}
 #accueil{padding:30px 32px 28px}
 h1,.nom{font-family:"Grenze Gotisch",serif;font-weight:700;line-height:.86;margin:0;text-wrap:balance}
 h1{font-size:84px;color:var(--os);text-shadow:0 0 34px rgba(226,96,44,.35)}
+h1 small{display:block;font-size:.56em;line-height:.95;margin-top:8px}
 header p{font:400 19px/1.35 "Alegreya",serif;color:var(--cendre);margin:18px 0 24px}
 h2{font-size:17px;font-weight:800;margin:26px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
 .outils{display:flex;gap:8px}
@@ -35,7 +36,18 @@ h2{font-size:17px;font-weight:800;margin:26px 0 8px;display:flex;justify-content
 #hasard:hover{background:var(--braise);color:var(--nuit)}
 #toutes{border:0;background:none;padding:0;text-decoration:underline;text-underline-offset:3px;font-weight:500;font-size:15px}
 
-#familles{display:grid}
+#familles{display:grid;gap:8px}
+.sur{display:grid;grid-template-columns:1fr 48px;border:1px solid var(--trait);background:var(--nuit)}
+.montrer{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;min-height:50px;padding:4px 10px 4px 8px;border:0;background:none;text-align:left}
+.montrer b{font:700 27px/1 "Grenze Gotisch",serif}
+.montrer svg{display:block;width:34px;height:34px}
+.montrer span{font-variant-numeric:tabular-nums;color:var(--cendre)}
+.montrer[aria-pressed=false]{color:#7e8785}.montrer[aria-pressed=false] svg{opacity:.25}.montrer[aria-pressed=false] b{text-decoration:line-through}
+.montrer[aria-pressed=mixed] svg{opacity:.6}
+.ouvre{display:grid;place-items:center;border:0;border-left:1px solid var(--trait);background:none;color:#f08a5c}
+.ouvre svg{transition:transform .2s}.ouvre[aria-expanded=true] svg{transform:rotate(180deg)}
+.montrer:hover,.ouvre:hover{background:#171d1f}
+.dedans{display:grid;padding:4px 0 6px 8px}
 .famille{display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;min-height:38px;padding:2px 6px 2px 0;border:0;background:none;text-align:left}
 .famille:hover,.item:hover{background:#171d1f}
 .famille svg{display:block;width:28px;height:28px}
@@ -47,11 +59,14 @@ h2{font-size:17px;font-weight:800;margin:26px 0 8px;display:flex;justify-content
 .cle{display:grid;gap:5px;margin-top:10px;padding-top:12px;border-top:1px solid var(--trait);font-size:15px;line-height:1.3;color:var(--cendre)}
 .cle span{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start}
 .rond{width:18px;height:18px;margin-left:5px;border-radius:50%;border:2.5px solid var(--os)}
+
+.rond.carre{border-radius:3px}
 .rond.tirets{border-style:dashed;border-width:2px}
 
 #liste,.voisines{list-style:none;margin:0;padding:0}
 .item{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;width:100%;padding:8px 6px 8px 0;border:0;border-top:1px solid var(--trait);background:none;text-align:left;line-height:1.2}
 .item img{display:block;width:52px;height:52px;border-radius:50%;filter:saturate(.7) brightness(.85);transition:filter .3s}
+.item img.lieu{border-radius:8px}
 .item:hover img{filter:none}
 .item b{display:block;font:700 23px/1 "Grenze Gotisch",serif}
 .item small{font-size:14.5px;color:var(--cendre)}
@@ -115,7 +130,14 @@ dt{color:var(--cendre)}dd{margin:0}
 #seuil .brume{opacity:.5}
 .entree{position:relative;z-index:2;padding:24px 20px;text-align:center;font:400 21px/1.35 "Alegreya",serif}
 .entree .titre{margin:0;font:700 clamp(64px,min(17vw,17vh),124px)/.86 "Grenze Gotisch",serif;text-shadow:0 0 44px rgba(226,96,44,.45)}
+.entree .titre small{display:block;font-size:.5em;line-height:.95;margin-top:.14em}
 .entree p{margin:26px 0 18px}
+.plein-seuil{margin-top:16px}
+#seuil-plein{display:inline-flex;align-items:center;gap:12px;height:48px;padding:0 16px;border:1px solid var(--trait);background:var(--tourbe);font:800 17px/1 "Alegreya Sans",sans-serif}
+#seuil-plein i{position:relative;width:42px;height:24px;border-radius:12px;background:var(--trait);transition:background .2s}
+#seuil-plein i::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--os);transition:transform .2s}
+#seuil-plein[aria-checked=true]{border-color:var(--braise)}#seuil-plein[aria-checked=true] i{background:var(--braise)}#seuil-plein[aria-checked=true] i::after{transform:translateX(18px)}
+.entree #seuil-note{max-width:430px;margin:12px auto 0;font-size:17px;line-height:1.3;color:#f3c4ab}
 .portes{display:flex;justify-content:center;gap:14px}
 .portes button{display:grid;justify-items:center;gap:14px;width:min(220px,42vw);padding:26px 8px 20px;border:1px solid var(--trait);background:var(--tourbe);font:800 19px/1 "Alegreya Sans",sans-serif}
 .portes svg{width:96px;height:72px;fill:none;stroke:currentColor;stroke-width:3}
@@ -131,9 +153,29 @@ dt{color:var(--cendre)}dd{margin:0}
 #fond{display:flex}
 #fond button+button{border-left:0}
 #fond button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
-#son{display:grid;place-items:center;width:44px;padding:0!important}
+#son,#bruitages,#plein-ecran,#aide{display:grid;place-items:center;width:44px;padding:0!important}
+#aide{font-size:19px}
+#bulle-plein{position:absolute;top:50px;left:0;width:min(330px,calc(100vw - 16px));padding:16px;border:1px solid var(--braise);background:var(--tourbe);box-shadow:0 14px 40px #000}
+#bulle-plein p{margin:0 0 14px;font:400 18px/1.35 "Alegreya",serif}
+#commandes #bulle-plein .oui{background:var(--braise);border-color:var(--braise);color:var(--nuit);margin-right:8px}
 #ouvrir-quiz{border-color:var(--braise)!important;color:#f08a5c}
 #commandes #ouvrir-quiz:hover{background:var(--braise);color:var(--nuit)}
+
+/* Tutoriel */
+#tutoriel{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer}
+.trou{position:absolute;box-shadow:0 0 0 3px var(--braise),0 0 0 200vmax rgba(3,5,8,.74);transition:all .45s cubic-bezier(.2,.8,.2,1)}
+.fleche{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#f08a5c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.carton{position:absolute;width:min(300px,calc(100% - 24px));padding:16px 18px 14px;background:var(--tourbe);border:1px solid var(--braise);box-shadow:0 14px 40px #000;transition:left .45s cubic-bezier(.2,.8,.2,1),top .45s cubic-bezier(.2,.8,.2,1);font:400 19px/1.3 "Alegreya",serif}
+.carton b{display:block;margin-bottom:6px;font:700 30px/1 "Grenze Gotisch",serif}
+.dire span{display:flex;align-items:center;gap:10px;margin:4px 0}.dire .rond{flex:none;margin:0}
+.dire small{display:block;margin-top:6px;font-size:17px;color:var(--cendre)}
+.bas{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px}
+.pas{display:flex;gap:5px;flex:1}
+.pas i{flex:1;height:4px;background:linear-gradient(var(--braise),var(--braise)) left/0 100% no-repeat var(--trait)}
+.pas .vu{background-size:100% 100%}.pas .en-cours{animation:avance 3.2s linear forwards}
+@keyframes avance{to{background-size:100% 100%}}
+.passer{height:44px;padding:0 16px;border:1px solid var(--os);background:none;font:800 16px/1 "Alegreya Sans",sans-serif}
+.passer:hover{background:var(--os);color:var(--nuit)}
 
 /* Fond par départements */
 .cle-dep{display:none;margin-top:16px;padding-top:14px;border-top:1px solid var(--trait);color:var(--cendre);font-size:15px;line-height:1.3}
@@ -195,7 +237,10 @@ html:not(.tel) body{min-width:860px}
 .tel #commandes{position:absolute;top:calc(8px + var(--haut));left:8px}
 .tel #commandes button{height:44px;padding:0 13px}
 /* tout tient sur un rang ; la fiche ouverte a besoin de la place */
-.tel #commandes{gap:6px}.tel #commandes #fond button,.tel #commandes #ouvrir-quiz{padding:0 8px;font-size:15px}
+.tel #commandes{gap:5px;flex-wrap:wrap;right:58px}.tel #commandes #fond button,.tel #commandes #ouvrir-quiz{padding:0 9px;font-size:15px}
+.tel #son,.tel #bruitages,.tel #plein-ecran,.tel #aide{width:44px}
+.tel .lecture #commandes #aide,.tel .lecture #commandes #ouvrir-quiz{display:none}
+.tel #bulle-plein{top:100px}.tel #bulle-plein button{margin-bottom:6px}
 .tel .lecture #fond,.tel .lecture .credit-carte{display:none}
 .tel .dans-dep header{display:none}
 .tel #titre-dep:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0}
@@ -216,16 +261,22 @@ html:not(.tel) body{min-width:860px}
 .tel #poignee::after{content:"";position:absolute;left:50%;top:9px;width:52px;height:5px;margin-left:-26px;background:var(--os);opacity:.75;box-shadow:0 0 6px #000}
 
 .tel #accueil{position:relative;padding:30px 16px calc(28px + env(safe-area-inset-bottom,0px))}
-.tel h1{font-size:38px;white-space:nowrap}
-.tel h1 br{display:none}
+.tel h1{font-size:29px;white-space:nowrap}
+.tel h1 small{display:inline;font-size:1em}.tel h1 span{display:none}
 .tel header p{display:none}
 .tel .outils{margin-top:12px}
 .tel #recherche{height:46px;font-size:16px}
 .tel #hasard{height:46px}
 .tel section h2{margin:0;font-size:0}
-.tel #toutes{position:absolute;right:16px;top:30px;height:36px;font-size:15px}
+.tel #toutes{z-index:1;background:var(--tourbe);padding-left:12px;position:absolute;right:16px;top:30px;height:36px;font-size:15px}
 .tel #familles{display:flex;gap:8px;margin:10px -16px 0;padding:0 16px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
 .tel #familles::-webkit-scrollbar,.tel #panneau::-webkit-scrollbar{display:none}
+.tel .groupe{display:flex;flex:none;gap:8px}
+.tel .sur{flex:none;grid-template-columns:auto 40px}
+.tel .montrer{grid-template-columns:28px auto auto;gap:6px;min-height:44px;padding:0 6px 0 6px;white-space:nowrap}
+.tel .montrer svg{width:26px;height:26px}.tel .montrer b{font-size:21px}
+.tel .ouvre svg{transform:rotate(-90deg)}.tel .ouvre[aria-expanded=true] svg{transform:rotate(90deg)}
+.tel .dedans:not([hidden]){display:flex;gap:8px;padding:0}
 .tel .famille{flex:none;grid-template-columns:26px auto auto;gap:8px;min-height:44px;padding:0 12px 0 8px;border:1px solid var(--trait);white-space:nowrap}
 .tel .famille svg{width:26px;height:26px}
 .tel .famille span{color:var(--cendre)}
@@ -244,7 +295,7 @@ html:not(.tel) body{min-width:860px}
   .tel #panneau,.tel .lecture #panneau,.tel .deplie #panneau{top:0;right:auto;width:44%;height:100%;overflow-y:auto;box-shadow:14px 0 50px #000}
   .tel .lecture #scene{bottom:0}
   .tel #poignee{display:none}
-  .tel #accueil{padding-top:14px}.tel #toutes{top:14px}
+  .tel #accueil{padding-top:14px}.tel #toutes{z-index:1;background:var(--tourbe);padding-left:12px;top:14px}
   .tel #commandes{left:calc(44% + 8px)}
   .tel .maplibregl-ctrl-bottom-left,.tel .lecture .maplibregl-ctrl-bottom-left{left:44%;bottom:0}
   .tel .maplibregl-ctrl-bottom-right,.tel .lecture .maplibregl-ctrl-bottom-right{bottom:0}
@@ -255,4 +306,4 @@ html:not(.tel) body{min-width:860px}
   .tel{background:#000}
   .tel body{width:412px;height:min(100vh,892px);margin:max(0px,(100vh - 892px)/2) auto 0;transform:translateZ(0);overflow:hidden;box-shadow:0 0 0 1px var(--trait)}
 }
-@media (prefers-reduced-motion:reduce){.brume i,.portrait.simple img{animation:none!important}.doigts.coupe{animation:none}.tel #panneau{transition:none}}
+@media (prefers-reduced-motion:reduce){.trou,.carton{transition:none}.pas .en-cours{animation:none;background-size:100% 100%}.brume i,.portrait.simple img{animation:none!important}.doigts.coupe{animation:none}.tel #panneau{transition:none}}

@@ -3,10 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bestiaire de France, carte des monstres du folklore</title>
-<meta name="description" content="Carte interactive des dragons, revenants, ogres et bêtes du folklore de France métropolitaine, avec leurs représentations anciennes animées.">
+<title>Bestiaire et lieux hantés de France, la carte des légendes</title>
+<meta name="description" content="Carte interactive des créatures du folklore et des lieux hantés de France métropolitaine : dragons, revenants, ogres, châteaux, forêts et lacs maudits, avec leurs images anciennes animées.">
 <meta name="theme-color" content="#07090c">
 <script src="js/version.js"></script>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bestiaire">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone.png">
 <link rel="icon" href="icone.webp" type="image/webp">
 <link rel="stylesheet" href="lib/maplibre-gl.css">
 <link rel="stylesheet" href="css/style.css">
@@ -15,13 +21,14 @@
 <div id="seuil" role="dialog" aria-modal="true" aria-labelledby="seuil-titre">
   <div class="brume" aria-hidden="true"><i></i><i></i></div>
   <div class="entree">
-    <p class="titre" id="seuil-titre">Bestiaire<br>de France</p>
+    <p class="titre" id="seuil-titre">Bestiaire <small>et lieux hantés<br>de France</small></p>
     <p class="auteur">Auteur : Zacharie Bonnin</p>
     <p>Sur quoi regardez-vous la carte ?</p>
     <div class="portes">
       <button type="button" value="ordi"><svg viewBox="0 0 96 72" aria-hidden="true"><path d="M14 8h68v44H14zM4 62h88"/></svg>Ordinateur</button>
       <button type="button" value="tel"><svg viewBox="0 0 96 72" aria-hidden="true"><path d="M32 4h32v64H32zM43 60h10"/></svg>Téléphone</button>
     </div>
+    <div class="plein-seuil"><button type="button" id="seuil-plein" role="switch" aria-checked="false"><i></i>Plein écran</button><p id="seuil-note" aria-live="polite" hidden></p></div>
     <p class="casque">Mettez un casque, il y a du son.</p>
   </div>
 </div>
@@ -29,13 +36,13 @@
   <button id="poignee" type="button" aria-expanded="false" aria-label="Agrandir ou réduire le panneau"></button>
   <div id="accueil">
     <header>
-      <h1>Bestiaire <br>de France</h1>
-      <p>Cent choses que l’on évitait de nommer après la tombée du jour, là où elles rôdaient.</p>
+      <h1>Bestiaire <small>et lieux hantés <span>de France</span></small></h1>
+      <p>Ce que l’on évitait de nommer après la tombée du jour, et les endroits où il valait mieux ne pas s’attarder.</p>
     </header>
     <div id="titre-dep" hidden><h2></h2><button id="tous-deps" type="button">Tous les départements</button></div>
     <div class="outils">
-      <label class="invisible" for="recherche">Chercher une créature ou un lieu</label>
-      <input id="recherche" type="search" placeholder="Créature ou lieu" autocomplete="off">
+      <label class="invisible" for="recherche">Chercher une créature, un lieu ou une commune</label>
+      <input id="recherche" type="search" placeholder="Créature, lieu ou commune" autocomplete="off">
       <button id="hasard" type="button">Au hasard</button>
     </div>
     <section aria-label="Légende et filtres">
@@ -43,7 +50,8 @@
       <div id="familles"></div>
       <div class="cle-dep"></div>
       <div class="cle">
-        <span><i class="rond"></i> Lieu cité par la légende</span>
+        <span><i class="rond"></i> Créature, là où la légende la place</span>
+        <span><i class="rond carre"></i> Lieu hanté ou magique</span>
         <span><i class="rond tirets"></i> <div>Créature régionale<b class="hors-dep"> : choisissez-la pour éclairer la zone où on la raconte</b></div></span>
       </div>
     </section>
@@ -51,20 +59,29 @@
     <ul id="liste"></ul>
     <footer>
       <p>Zacharie Bonnin, géomaticien-cartographe, 2026.</p>
-      <p>Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sous chacune. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la fiche le dit. Fonds : IGN Plan IGN, Natural Earth, france-geojson. Ambiance sonore : composition originale. Cris : montages d’après des prises de son libres de Wildfire Games (0 A.D.), VoxeLibre et Freesound, <a href="sons/CREDITS.txt">auteurs et licences</a> (CC BY-SA 4.0). Pictogrammes : game-icons.net (CC BY 3.0).</p>
+      <p>Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sous chacune. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la fiche le dit. Fonds : IGN Plan IGN, Natural Earth, france-geojson. Ambiance sonore : composition originale. Cris et sons des lieux : montages d’après des prises de son libres de Wildfire Games (0 A.D.), VoxeLibre et Freesound, <a href="sons/CREDITS.txt">auteurs et licences</a> (CC BY-SA 4.0). Pictogrammes : game-icons.net (CC BY 3.0).</p>
     </footer>
   </div>
   <article id="fiche" hidden tabindex="-1"></article>
 </aside>
 <main id="scene">
-  <div id="carte" aria-label="Carte des créatures"></div>
+  <div id="carte" aria-label="Carte des créatures et des lieux hantés"></div>
   <div class="lanterne" aria-hidden="true"></div>
   <div id="bulle" hidden></div>
 </main>
 <div id="commandes">
-  <button id="son" type="button" aria-label="Couper le son"></button>
-  <div id="fond" role="group" aria-label="Fond de carte"><button type="button" value="creatures" aria-pressed="true">Créatures</button><button type="button" value="deps" aria-pressed="false">Départements</button></div>
+  <button id="son" type="button" aria-label="Couper la musique"></button>
+  <button id="bruitages" type="button" aria-label="Couper les bruitages"></button>
+  <button id="plein-ecran" type="button" aria-label="Plein écran" aria-expanded="false" aria-controls="bulle-plein"></button>
+  <div id="fond" role="group" aria-label="Fond de carte"><button type="button" value="creatures" aria-pressed="true">Carte</button><button type="button" value="deps" aria-pressed="false">Départements</button></div>
   <button id="ouvrir-quiz" type="button">Quiz</button>
+  <button id="aide" type="button" aria-label="Revoir le tutoriel" title="Revoir le tutoriel">?</button>
+  <div id="bulle-plein" role="dialog" aria-label="Plein écran" hidden><p></p><button type="button" class="oui"></button><button type="button" class="non">Annuler</button></div>
+</div>
+<div id="tutoriel" role="dialog" aria-label="Petit tutoriel" hidden>
+  <div class="trou"></div>
+  <svg class="fleche" aria-hidden="true"><path/><g class="pointe"><path d="M-15 -9L0 0L-15 9"/></g></svg>
+  <div class="carton"><div class="dire" aria-live="polite"></div><div class="bas"><div class="pas"><i></i><i></i><i></i><i></i></div><button type="button" class="passer">Passer</button></div></div>
 </div>
 <dialog id="quiz" aria-label="Questionnaire sur le bestiaire">
   <button id="fermer-quiz" type="button">Fermer</button>
@@ -78,5 +95,7 @@
 <script src="js/brume.js"></script>
 <script src="js/carte.js"></script>
 <script src="js/quiz.js"></script>
+<script src="js/ecran.js"></script>
+<script src="js/tutoriel.js"></script>
 </body>
 </html>

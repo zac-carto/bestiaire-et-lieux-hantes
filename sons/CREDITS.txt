@@ -68,3 +68,7 @@ FREESOUND, extraits repris du corpus ESC-50 (https://github.com/karolpiczak/ESC-
 - Water_dripping_echoing.wav, Adam_N : https://freesound.org/people/Adam_N/sounds/166326/ (CC0)
 - wooden panel footstep 3, Yoyodaman234 : https://freesound.org/people/Yoyodaman234/sounds/223162/ (CC0)
 - Young girl laughing uncontrollably.mp3, caculo : https://freesound.org/people/caculo/sounds/164243/ (CC0)
+
+SONS DES LIEUX ET BRUITAGES DE LA CARTE (composer_lieux.py)
+
+Prises CC0 de la liste Freesound ci-dessus (portes, vent, eau, cloches, pas, corbeaux, feuilles, mer). Chouettes, gouttes, cloches graves, chœurs, orgue, roulements de pierre et bruitages (clic, page, departement, fermer, famille) sont fabriqués par le script. Mêmes conditions : CC BY-SA 4.0.

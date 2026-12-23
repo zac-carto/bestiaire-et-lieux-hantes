@@ -1,6 +1,6 @@
-# Bestiaire de France : webmap des créatures du folklore
+# Bestiaire et lieux hantés de France
 
-Carte web de 100 créatures du folklore de France métropolitaine, Corse comprise.
+Carte web de 157 créatures du folklore et 58 lieux hantés ou magiques de France métropolitaine, Corse comprise. Chaque département a au moins deux légendes.
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé de l'IGN, qui apparaît quand on zoome.
 
 ## Organisation
@@ -21,13 +21,15 @@ Carte web de 100 créatures du folklore de France métropolitaine, Corse compris
 | `donnees/vignettes.json` | Le détail de l'œuvre affiché dans les médaillons |
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
 | `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
+| `js/ecran.js` | Le plein écran : la façon d'en sortir est expliquée avant d'y entrer (sur iPhone, on propose l'ajout à l'écran d'accueil) |
+| `js/tutoriel.js` | Le petit tutoriel fléché : 4 étapes, 13 secondes, à la première visite ; le bouton « ? » le relance |
 | `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture ; recharger la page pour changer) |
-| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi 80 questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
+| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
-| `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `sons/CREDITS.txt` cite les prises |
+| `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `composer_lieux.py` fait les sons des lieux et les petits bruitages (`departement.mp3`, `page.mp3`...), `sons/CREDITS.txt` cite les prises. Deux boutons sur la carte : la note coupe la musique, le loup coupe tous les bruitages |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
 
-## Ajouter ou corriger une créature
+## Ajouter ou corriger une créature ou un lieu
 
 1. Modifier `donnees/creatures.csv`.
 2. Lancer `python construire_donnees.py`, ou dans la console Python de QGIS :
@@ -40,13 +42,13 @@ Colonnes de la fiche : `texte` (récit), `survie` (« Si vous le croisez »), `v
 
 Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page montre un simple zoom lent : l'animation complète a besoin du site en ligne.
 
-Familles admises : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `spectre`. L'icône doit exister dans `icones.json`.
+Familles du bestiaire : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `spectre`, `figure`. Familles de lieux : `chateau`, `sacre`, `foret`, `eau`, `pierre`, `ville`. Un lieu a un médaillon carré. L'icône doit exister dans `icones.json`.
 
 ## Choix cartographiques
 
 - **Précision** (`precision`) : `site` = lieu exact ; `commune` = centre de la commune citée ; `indicatif` = créature connue dans toute une région, le point n'est qu'un repère (cercle pointillé sur la carte).
 - **Zones** (`zone`) : les départements où une créature régionale est racontée, séparés par des virgules et dans l'ordre du CSV. `BB` désigne la Basse-Bretagne (limite linguistique traditionnelle, de Plouha à la presqu'île de Rhuys, tracée à main levée) et `PB` le Pays basque français (tracé à main levée). Une nouvelle combinaison demande d'ajouter son polygone à `zones.geojson`, avec la même valeur dans l'attribut `zone`.
-- **Fond « Départements »** : la teinte donne le nombre de créatures racontées dans le département, créatures régionales comprises. Une créature régionale compte donc dans chacun de ses départements, et le total dépasse 100. Dans un département, une créature régionale dont le repère est ailleurs est placée au centre.
+- **Fond « Départements »** : la teinte donne le nombre de créatures racontées dans le département, créatures régionales comprises. Une créature régionale compte donc dans chacun de ses départements, et le total dépasse le nombre de fiches. Dans un département, une créature régionale dont le repère est ailleurs est placée au centre.
 - **Médaillons écartés** : quand deux créatures se touchent, elles s'écartent et un filet les relie à leur vrai point.
 - **Noms** : l'eau est en bleu italique, les noms de cours d'eau suivent le tracé, aucun nom ne recouvre un médaillon.
 - **Deux fonds** : un fond dessiné pour la vue d'ensemble, puis les tuiles vectorielles Plan IGN restylées à partir du zoom 8.
@@ -60,12 +62,12 @@ Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Page
 
 - Légendes : textes réécrits d'après Wikipédia et les pages listées dans la colonne `sources`. Ce sont des synthèses : remonter aux collectes d'origine (Sébillot, Le Braz, Luzel, Sand...) avant tout usage savant.
 - Images : œuvres de Wikimedia Commons, domaine public ou licences Creative Commons et Art Libre. Titre, auteur, licence et lien sont dans le CSV et sous chaque image. Elles ont été recadrées, assombries et parfois teintées en parchemin. Celle de l'Ankou (gravure d'Alfred Rethel, 1849) a été recolorée en nuit, avec un ciel, une lune et une brume ajoutés. Les versions tirées d'œuvres CC BY-SA ou Art Libre restent sous la même licence.
-- 52 images sur 100 montrent une créature équivalente (hydre grecque, Krampus autrichien, trolls de Kittelsen...), signalée dans la fiche.
-- Récits : mise en scène assumée ; la partie « Ce qu'on en sait » donne ce que disent les sources.
+- Quand aucune image libre du sujet n'existe, une image équivalente la remplace (hydre grecque, Krampus autrichien, trolls de Kittelsen...) et la fiche le dit. Les photos de lieux prises de jour ont été assombries en nuit de lune.
+- Récits : mise en scène assumée, détails inventés compris ; la partie « Ce qu'on en sait » donne ce que disent les sources.
 - Positions : service de géocodage de la Géoplateforme IGN.
 - Fonds : IGN Plan IGN, Natural Earth (domaine public), france-geojson de Grégoire David.
 - Pictogrammes : game-icons.net, CC BY 3.0 (mention à conserver).
-- Cris : montages sous CC BY-SA 4.0, sources dans `sons/CREDITS.txt`.
+- Cris et sons des lieux : montages sous CC BY-SA 4.0, sources dans `sons/CREDITS.txt`.
 - MapLibre GL JS, licence BSD 3 clauses.
 
 Zacharie Bonnin, géomaticien-cartographe, 2026.

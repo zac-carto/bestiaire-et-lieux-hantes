@@ -19,7 +19,7 @@ const Version = (() => {
   document.addEventListener('DOMContentLoaded', () => {
     const seuil = document.querySelector('#seuil'), derriere = document.querySelectorAll('#panneau, #scene, #commandes');
     derriere.forEach(e => { e.inert = true; });
-    seuil.querySelectorAll('button').forEach(b => {
+    seuil.querySelectorAll('.portes button').forEach(b => {
       b.classList.toggle('conseil', b.value === actuelle);
       b.onclick = () => {
         appliquer(b.value);
