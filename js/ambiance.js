@@ -1,9 +1,10 @@
 /* Ambiance sonore : sons/angoisse.mp3 en boucle, lancée à l'ouverture de la page.
    Les navigateurs refusent souvent le son avant un premier geste : dans ce cas, elle part au clic qui choisit la version.
    Le morceau commence et finit en fondu de 8 s ; deux lecteurs se relaient pour que la boucle ne s'entende pas.
+   Les cris des créatures (js/cris.js) passent par-dessus : la musique baisse le temps du cri.
    Pendant le questionnaire, la musique passe à l'arrière-plan : Ambiance.attenuer(true). */
 const Ambiance = (() => {
-  const FONDU = 8, VOLUME = 0.85, VOLUME_BAS = 0.16;
+  const FONDU = 8, VOLUME = 0.85, VOLUME_BAS = 0.16, VOLUME_CRI = 0.38;
   const bouton = document.querySelector('#son');
   const lecteurs = [0, 1].map(() => { const a = new Audio(); a.preload = 'auto'; a.src = 'sons/angoisse.mp3'; a.volume = VOLUME; return a; });
   const effets = Object.fromEntries(['juste', 'faux'].map(n => { const a = new Audio(); a.preload = 'auto'; a.src = `sons/${n}.mp3`; return [n, a]; }));
@@ -30,26 +31,42 @@ const Ambiance = (() => {
     enCours = false;
   }
   function couper() { joue = false; lecteurs.forEach(a => a.pause()); }
-  function attenuer(oui) {
-    if (bas === oui) return;
-    bas = oui;
-    if (!reglable) { if (bas) couper(); else lancer(); return; } // iPhone : la musique se tait le temps du questionnaire
-    const depart = lecteurs[0].volume, but = bas ? VOLUME_BAS : VOLUME, t0 = performance.now();
+  const cri = new Audio(), tours = new Map(); // un seul lecteur : un nouveau cri coupe le précédent
+  let crie = false;
+  function fondre() {
+    if (!reglable) return;
+    const depart = lecteurs[0].volume, but = bas ? VOLUME_BAS : crie ? VOLUME_CRI : VOLUME, duree = crie ? 200 : 900, t0 = performance.now();
     clearInterval(minuterie);
     minuterie = setInterval(() => {
-      const k = Math.min(1, (performance.now() - t0) / 900);
+      const k = Math.min(1, (performance.now() - t0) / duree);
       lecteurs.forEach(a => { a.volume = depart + (but - depart) * k; });
       if (k === 1) clearInterval(minuterie);
     }, 40);
   }
+  ['ended', 'pause', 'error'].forEach(e => cri.addEventListener(e, () => { if (crie && (e !== 'pause' || cri.paused)) { crie = false; fondre(); } }));
+  function crier(c) {
+    if (muet || !document.querySelector('#seuil.franchi') && document.querySelector('#seuil')) return;
+    const liste = CRIS_PROPRES[c.id] || CRIS[c.famille];
+    const n = tours.get(c.id) ?? (CRIS_PROPRES[c.id] ? 0 : Math.floor(Math.random() * liste.length));
+    tours.set(c.id, n + 1);
+    cri.src = `sons/cris/${liste[n % liste.length]}.mp3`;
+    cri.play().then(() => { crie = true; fondre(); }).catch(() => {});
+  }
+  function attenuer(oui) {
+    if (bas === oui) return;
+    bas = oui;
+    if (!reglable) { if (bas) couper(); else lancer(); return; } // iPhone : la musique se tait le temps du questionnaire
+    cri.pause(); fondre();
+  }
   function effet(nom) { if (muet) return; const a = effets[nom]; a.currentTime = 0; a.play().catch(() => {}); }
   GESTES.forEach(g => addEventListener(g, lancer, true));
-  bouton.onclick = () => { muet = !muet; if (muet) couper(); else lancer(); afficher(); };
+  bouton.onclick = () => { muet = !muet; if (muet) { couper(); cri.pause(); } else lancer(); afficher(); };
   document.addEventListener('visibilitychange', () => { // silence quand l'onglet est caché
+    if (document.hidden) cri.pause();
     if (!joue) return;
     if (document.hidden) lecteurs.forEach(a => a.pause()); else lecteurs[actuel].play().catch(() => {});
   });
   afficher();
   lancer();
-  return { attenuer, effet };
+  return { attenuer, effet, crier };
 })();

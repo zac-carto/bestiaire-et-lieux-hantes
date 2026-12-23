@@ -1,0 +1,70 @@
+CRÉDITS DES CRIS (dossier sons/cris)
+
+Les cris sont des montages : prises ralenties ou accélérées, superposées, filtrées et réverbérées par composer_cris.py. Ils sont diffusés sous licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+Sifflements, sonnette du crotale, hurlements de loup, voix des fées, cors, chaînes et sabots sont fabriqués par le script.
+
+WILDFIRE GAMES, JEU 0 A.D. (CC BY-SA 3.0)
+
+Chevaux, lions, éléphants, chèvres, pas, feu, tonnerre. Auteur : Wildfire Games, https://www.wildfiregames.com/ ; licence : https://creativecommons.org/licenses/by-sa/3.0/
+
+VOXELIBRE (https://github.com/VoxeLibre/VoxeLibre, dossier mobs_mc)
+
+- Ours : tbsounddesigns, https://freesound.org/people/tbsounddesigns/ et YleArkisto, https://freesound.org/people/YleArkisto/sounds/249441/ (CC BY 3.0)
+- Cheval : GoodListener, https://freesound.org/people/GoodListener/sounds/322454/ (CC BY 3.0)
+- Âne : Garuda1982, https://freesound.org/people/Garuda1982/sounds/539505/ (CC BY 3.0) et JarredGibb, https://freesound.org/people/JarredGibb/sounds/233131/ (CC0)
+- Sifflement : columbia23, https://freesound.org/people/columbia23/sounds/395395/ (CC BY 3.0) et Darsycho, https://freesound.org/people/Darsycho/sounds/505185/ (CC0)
+- Loup : Hybrid Dog (CC0) ; rires de sorcière : DarkReaven et Herowl (CC0)
+
+SFX KIT PAR WYZOWL (paquet npm @fastmotion/sfx, CC0)
+
+Chocs, grondements, scintillements, fouet, éclaboussure.
+
+FREESOUND, extraits repris du corpus ESC-50 (https://github.com/karolpiczak/ESC-50)
+
+- A dog barking (close recording), felix.blume : https://freesound.org/people/felix.blume/sounds/199261/ (CC0)
+- A Murder of Crows, Frankie01234 : https://freesound.org/people/Frankie01234/sounds/214869/ (CC0)
+- A pig grunting, grumbling and falling asleep (France, Limousin), felix.blume : https://freesound.org/people/felix.blume/sounds/158746/ (CC0)
+- angry_dogs.wav, polipa : https://freesound.org/people/polipa/sounds/117271/ (CC0)
+- Bells inside Church.mp3, melarancida : https://freesound.org/people/melarancida/sounds/48298/ (CC0)
+- Cackling Laugh.mp3, fattirewhitey : https://freesound.org/people/fattirewhitey/sounds/259514/ (CC0)
+- catAttack.wav, Zabuhailo : https://freesound.org/people/Zabuhailo/sounds/146972/ (CC0)
+- catHowling1.wav, Zabuhailo : https://freesound.org/people/Zabuhailo/sounds/146964/ (CC0)
+- catHowling2.wav, Zabuhailo : https://freesound.org/people/Zabuhailo/sounds/146965/ (CC0)
+- CFX-20130331-UK-DorsetSeaBeach02.wav, Carlvus : https://freesound.org/people/Carlvus/sounds/182613/ (CC0)
+- Church Bells.wav, sarson : https://freesound.org/people/sarson/sounds/150364/ (CC0)
+- creak.door.wav, UncleSigmund : https://freesound.org/people/UncleSigmund/sounds/132839/ (CC0)
+- crow 1, pepv : https://freesound.org/people/pepv/sounds/188287/ (CC0)
+- crow.wav, nigelcoop : https://freesound.org/people/nigelcoop/sounds/75162/ (CC0)
+- Distressed Mother Cow and Calves.wav, lolamadeus : https://freesound.org/people/lolamadeus/sounds/194899/ (CC0)
+- door hinge squeak creak o,c.aiff, kyles : https://freesound.org/people/kyles/sounds/51805/ (CC0)
+- door knock.wav, XxBirdoxX : https://freesound.org/people/XxBirdoxX/sounds/52290/ (CC0)
+- Essen schluerfen schmatzgen ruelpsen trinken Stuhl schieben 2.WAV, diggy : https://freesound.org/people/diggy/sounds/207836/ (CC0)
+- evil-laugh.wav, dlovere : https://freesound.org/people/dlovere/sounds/167571/ (CC0)
+- female deep breathing.aif, Walter_Odington : https://freesound.org/people/Walter_Odington/sounds/18631/ (CC0)
+- FemaleLaughing.wav, morningfrost : https://freesound.org/people/morningfrost/sounds/118487/ (CC0)
+- Fire Crackling 01.mp3, kingsrow : https://freesound.org/people/kingsrow/sounds/182369/ (CC0)
+- Fire Crackling 01.wav, kingsrow : https://freesound.org/people/kingsrow/sounds/181563/ (CC0)
+- Footsteps Wooden Stairs Squeaking 1.wav, RutgerMuller : https://freesound.org/people/RutgerMuller/sounds/51149/ (CC0)
+- Fotsteg i på våta löv.wav, Ryding : https://freesound.org/people/Ryding/sounds/94342/ (CC0)
+- Gulp.mp3, Alvinwhatup2 : https://freesound.org/people/Alvinwhatup2/sounds/133977/ (CC0)
+- gurgles.aif, alienistcog : https://freesound.org/people/alienistcog/sounds/122763/ (CC0)
+- kast_extreem_kraken.mp3, stijnjobse : https://freesound.org/people/stijnjobse/sounds/103401/ (CC0)
+- laugh.mp3, smartxxd : https://freesound.org/people/smartxxd/sounds/244526/ (CC0)
+- laugh5_woman.wav, sagetyrtle : https://freesound.org/people/sagetyrtle/sounds/72695/ (CC0)
+- Laughing Man, scottemoil : https://freesound.org/people/scottemoil/sounds/263775/ (CC0)
+- laughs2.wav, sagetyrtle : https://freesound.org/people/sagetyrtle/sounds/36164/ (CC0)
+- MAD CAT !.wav, temawas : https://freesound.org/people/temawas/sounds/133047/ (CC0)
+- Pig - Scream 5 - 96kHz.wav, JarredGibb : https://freesound.org/people/JarredGibb/sounds/233151/ (CC0)
+- Pig Squealing.mp3, TheAcidRomance : https://freesound.org/people/TheAcidRomance/sounds/260640/ (CC0)
+- roaring wind.aiff, klangfabrik : https://freesound.org/people/klangfabrik/sounds/117773/ (CC0)
+- Rooster - Crow 2 - 96kHz.wav, JarredGibb : https://freesound.org/people/JarredGibb/sounds/233160/ (CC0)
+- sea waves atmo.wav, monotraum : https://freesound.org/people/monotraum/sounds/208810/ (CC0)
+- snore.wav, sirplus : https://freesound.org/people/sirplus/sounds/20545/ (CC0)
+- Two bulls singing in the desert of Arizona, felix.blume : https://freesound.org/people/felix.blume/sounds/202111/ (CC0)
+- Water Drop, willstepp : https://freesound.org/people/willstepp/sounds/188293/ (CC0)
+- Water splash 1.wav, Adam_N : https://freesound.org/people/Adam_N/sounds/164594/ (CC0)
+- Water splash 2.wav, Adam_N : https://freesound.org/people/Adam_N/sounds/164593/ (CC0)
+- Water splash 3.wav, Adam_N : https://freesound.org/people/Adam_N/sounds/164592/ (CC0)
+- Water_dripping_echoing.wav, Adam_N : https://freesound.org/people/Adam_N/sounds/166326/ (CC0)
+- wooden panel footstep 3, Yoyodaman234 : https://freesound.org/people/Yoyodaman234/sounds/223162/ (CC0)
+- Young girl laughing uncontrollably.mp3, caculo : https://freesound.org/people/caculo/sounds/164243/ (CC0)

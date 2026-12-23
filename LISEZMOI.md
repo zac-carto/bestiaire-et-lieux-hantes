@@ -24,6 +24,7 @@ Carte web de 100 créatures du folklore de France métropolitaine, Corse compris
 | `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture ; recharger la page pour changer) |
 | `js/quiz.js` | Le questionnaire : dix questions au hasard parmi 80 questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
+| `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `sons/CREDITS.txt` cite les prises |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
 
 ## Ajouter ou corriger une créature
@@ -64,6 +65,7 @@ Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Page
 - Positions : service de géocodage de la Géoplateforme IGN.
 - Fonds : IGN Plan IGN, Natural Earth (domaine public), france-geojson de Grégoire David.
 - Pictogrammes : game-icons.net, CC BY 3.0 (mention à conserver).
+- Cris : montages sous CC BY-SA 4.0, sources dans `sons/CREDITS.txt`.
 - MapLibre GL JS, licence BSD 3 clauses.
 
 Zacharie Bonnin, géomaticien-cartographe, 2026.

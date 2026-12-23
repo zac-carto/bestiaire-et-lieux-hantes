@@ -344,6 +344,7 @@ let defilement = 0;
 function ouvrir(id, bouger = true) {
   const c = parId.get(id); if (!c) return;
   const deja = selection;
+  Ambiance.crier(c);
   if (!selection) defilement = $('#panneau').scrollTop;
   selection = id;
   if (fond === 'deps' && !(depChoisi && c.deps.has(depChoisi))) { // la fiche ouvre le département de la créature
