@@ -1,6 +1,6 @@
 # Bestiaire de France : webmap des créatures du folklore
 
-Carte web de 70 créatures du folklore de France métropolitaine, Corse comprise.
+Carte web de 100 créatures du folklore de France métropolitaine, Corse comprise.
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé de l'IGN, qui apparaît quand on zoome.
 
 ## Organisation
@@ -11,14 +11,16 @@ Carte web de 70 créatures du folklore de France métropolitaine, Corse comprise
 | `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
 | `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
 | `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
+| `donnees/zones.geojson` | Zones des créatures régionales, éclairées sur la carte quand on en choisit une |
 | `donnees/icones.json` | Pictogrammes |
 | `construire_donnees.py` | Regénère `creatures.geojson` et `js/donnees.js` depuis le CSV |
 | `js/donnees.js` | Fichier généré, à ne pas modifier |
 | `portraits/` | Une œuvre par créature (`id.webp`, 832 × 1024) et sa carte de profondeur (`id_profondeur.webp`), qui sert à donner le relief |
 | `donnees/vignettes.json` | Le détail de l'œuvre affiché dans les médaillons |
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
+| `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
 | `js/version.js` | Choix entre la version ordinateur et la version téléphone (demandé à l'ouverture, modifiable avec les boutons en haut de la carte) |
-| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi 32 questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier |
+| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi 40 questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
 
@@ -40,6 +42,7 @@ Familles admises : `dragon`, `bete`, `cheval`, `lutin`, `fee`, `geant`, `spectre
 ## Choix cartographiques
 
 - **Précision** (`precision`) : `site` = lieu exact ; `commune` = centre de la commune citée ; `indicatif` = créature connue dans toute une région, le point n'est qu'un repère (cercle pointillé sur la carte).
+- **Zones** (`zone`) : les départements où une créature régionale est racontée, séparés par des virgules et dans l'ordre du CSV. `BB` désigne la Basse-Bretagne (limite linguistique traditionnelle, de Plouha à la presqu'île de Rhuys, tracée à main levée) et `PB` le Pays basque français (tracé à main levée). Une nouvelle combinaison demande d'ajouter son polygone à `zones.geojson`, avec la même valeur dans l'attribut `zone`.
 - **Médaillons écartés** : quand deux créatures se touchent, elles s'écartent et un filet les relie à leur vrai point.
 - **Noms** : l'eau est en bleu italique, les noms de cours d'eau suivent le tracé, aucun nom ne recouvre un médaillon.
 - **Deux fonds** : un fond dessiné pour la vue d'ensemble, puis les tuiles vectorielles Plan IGN restylées à partir du zoom 8.
@@ -53,7 +56,7 @@ Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Page
 
 - Légendes : textes réécrits d'après Wikipédia et les pages listées dans la colonne `sources`. Ce sont des synthèses : remonter aux collectes d'origine (Sébillot, Le Braz, Luzel, Sand...) avant tout usage savant.
 - Images : œuvres de Wikimedia Commons, domaine public ou licences Creative Commons et Art Libre. Titre, auteur, licence et lien sont dans le CSV et sous chaque image. Elles ont été recadrées, assombries et parfois teintées en parchemin. Les versions tirées d'œuvres CC BY-SA ou Art Libre restent sous la même licence.
-- 35 images sur 70 montrent une créature équivalente (hydre grecque, Krampus autrichien, trolls de Kittelsen...), signalée dans la fiche.
+- 51 images sur 100 montrent une créature équivalente (hydre grecque, Krampus autrichien, trolls de Kittelsen...), signalée dans la fiche.
 - Récits : mise en scène assumée ; la partie « Ce qu'on en sait » donne ce que disent les sources.
 - Positions : service de géocodage de la Géoplateforme IGN.
 - Fonds : IGN Plan IGN, Natural Earth (domaine public), france-geojson de Grégoire David.

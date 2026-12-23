@@ -26,7 +26,8 @@
     "annee": "vers 1500",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Taming_the_Tarasque%2C_from_Hours_of_Henry_VIII.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -61,7 +62,8 @@
     "annee": "1872",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Graoully.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -96,7 +98,8 @@
     "annee": "2011",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saint_Romain_et_la_gargouille.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -131,7 +134,8 @@
     "annee": "vers 1900",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Clouzot%281900%29-p165-Grand%27Goule-BnF-Gallica.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -166,7 +170,8 @@
     "annee": "1904",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_The_Water_Sprite_-_NG.M.00863_%28113357%29_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
-    "equivalent": "Nøkk, esprit des eaux de Norvège"
+    "equivalent": "Nøkk, esprit des eaux de Norvège",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -201,7 +206,8 @@
     "annee": "1658",
     "licence": "CC0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:WingedDragon-bw.png",
-    "equivalent": "dragon des bestiaires anciens"
+    "equivalent": "dragon des bestiaires anciens",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -236,7 +242,8 @@
     "annee": "1640",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ulyssis_Aldrovandi_BHL41765473.jpg",
-    "equivalent": "dragon des bestiaires anciens"
+    "equivalent": "dragon des bestiaires anciens",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -271,7 +278,8 @@
     "annee": "2010",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Babau.JPG",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -306,7 +314,8 @@
     "annee": "2020",
     "licence": "CC BY-SA 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_Velue.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -341,7 +350,8 @@
     "annee": "1608",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Amphiptere.jpg",
-    "equivalent": "amphiptère, serpent ailé des bestiaires"
+    "equivalent": "amphiptère, serpent ailé des bestiaires",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -376,7 +386,8 @@
     "annee": "2013",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Vouivre_01444.JPG",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -411,7 +422,8 @@
     "annee": "1588",
     "licence": "CC0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Dragon_Devouring_the_Companions_of_Cadmus_MET_DP832056.jpg",
-    "equivalent": "dragon de Cadmos, mythologie grecque"
+    "equivalent": "dragon de Cadmos, mythologie grecque",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -446,7 +458,8 @@
     "annee": "1848",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_great_sea_serpent._The_sea_serpent_when_first_seen_from_H%28er%29_M%28ajesty%27s%29_S%28hip%29_DAEDALUS_LCCN2003680172.jpg",
-    "equivalent": "serpent de mer des marins anglais"
+    "equivalent": "serpent de mer des marins anglais",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -481,7 +494,8 @@
     "annee": "1790",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Fussli-Tor_and_Jormundgandr.jpg",
-    "equivalent": "Jörmungand, serpent géant nordique"
+    "equivalent": "Jörmungand, serpent géant nordique",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -516,7 +530,8 @@
     "annee": "1876",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_Hercules_and_the_Lernaean_Hydra_-_1964.231_-_Art_Institute_of_Chicago.jpg",
-    "equivalent": "Hydre de Lerne, mythologie grecque"
+    "equivalent": "Hydre de Lerne, mythologie grecque",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -551,7 +566,8 @@
     "annee": "2021",
     "licence": "CC BY-SA 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aujeurres_La_fontaine_de_la_Pe%C3%BBte_B%C3%AAte_1.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -586,7 +602,8 @@
     "annee": "XVIIe siècle",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_The_basilisk_and_the_weasel.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -621,7 +638,8 @@
     "annee": "vers 1765",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gevaudan_Monster.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -656,7 +674,8 @@
     "annee": "1867",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Little_Red_Riding_Hood_%28136547615%29.jpg",
-    "equivalent": "loup des contes de Perrault"
+    "equivalent": "loup des contes de Perrault",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -691,7 +710,8 @@
     "annee": "XIXe siècle",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sinbad_the_Sailor_%285th_Voyage%29.jpg",
-    "equivalent": "oiseau Roc des Mille et Une Nuits"
+    "equivalent": "oiseau Roc des Mille et Une Nuits",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -726,7 +746,8 @@
     "annee": "2016",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Maleb%C3%AAte_de_l%E2%80%99%C3%A9glise_Notre-Dame-des-Anges_d%E2%80%99Angles_%28%C3%89duarel%2C_23_ao%C3%BBt_2016%29.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -761,7 +782,8 @@
     "annee": "2023",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Carcohl.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -796,7 +818,8 @@
     "annee": "XIXe siècle",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_galipote.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "17,16,79,86,85,33,24"
    },
    "geometry": {
     "type": "Point",
@@ -831,7 +854,8 @@
     "annee": "2024",
     "licence": "CC BY 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Voirloup.png",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -866,7 +890,8 @@
     "annee": "vers 1512",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Werwolf.png",
-    "equivalent": "loup-garou germanique"
+    "equivalent": "loup-garou germanique",
+    "zone": "43,63,15"
    },
    "geometry": {
     "type": "Point",
@@ -901,7 +926,8 @@
     "annee": "2011",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lutin_by_godo.jpg",
-    "equivalent": "lutin"
+    "equivalent": "lutin",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -916,13 +942,13 @@
    "properties": {
     "id": "dahu",
     "nom": "Le Dahu",
-    "autres_noms": "Daru, darou, dairi",
+    "autres_noms": "Dari, dairi (Jura), darou (Vosges), tamarou (Aubrac), daru (Savoie), couriau (Drôme)",
     "famille": "bete",
     "icone": "goat",
-    "lieu": "Les Échelles",
+    "lieu": "Toutes les montagnes de France",
     "commune": "Les Échelles",
     "code_insee": "73105",
-    "departement": "Savoie",
+    "departement": "Repère en Savoie",
     "code_dep": "73",
     "region": "Auvergne-Rhône-Alpes",
     "precision": "indicatif",
@@ -936,7 +962,8 @@
     "annee": "2009",
     "licence": "CC BY 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dahu_by_Philippe_Semeria.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "73,74,38,05,26,39,25,88,12,64,65,31,09,66"
    },
    "geometry": {
     "type": "Point",
@@ -971,7 +998,8 @@
     "annee": "2023",
     "licence": "CC BY-SA 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_V%C3%A9n%C3%A9r%C3%A9_Bitard_%28L.S.T.%21%29..jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1006,7 +1034,8 @@
     "annee": "1893",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ranson_-_La_Sorci%C3%A8re_au_chat_noir_01.jpg",
-    "equivalent": "chat de sorcière"
+    "equivalent": "chat de sorcière",
+    "zone": "32,40,47,65,33"
    },
    "geometry": {
     "type": "Point",
@@ -1041,7 +1070,8 @@
     "annee": "2009",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ChevalMallet.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1076,7 +1106,8 @@
     "annee": "1929",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Chenin_Moselly-1929-Les_Quatre_Fils_Aymon-14.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1111,7 +1142,8 @@
     "annee": "2009",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Blanquejument.JPG",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1146,7 +1178,8 @@
     "annee": "1909",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gutt_p%C3%A5_hvit_hest.jpg",
-    "equivalent": "Nøkk changé en cheval, Norvège"
+    "equivalent": "Nøkk changé en cheval, Norvège",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1181,7 +1214,8 @@
     "annee": "2010",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ChevalGauvin.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1199,7 +1233,7 @@
     "autres_noms": "Poulpiquets",
     "famille": "lutin",
     "icone": "dolmen",
-    "lieu": "Carnac",
+    "lieu": "Toute la Bretagne, repère à Carnac",
     "commune": "Carnac",
     "code_insee": "56034",
     "departement": "Morbihan",
@@ -1216,7 +1250,8 @@
     "annee": "1844",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Souvestre_-_Les_merveilles_de_la_nuit_de_No%C3%ABl.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "29,22,56,35,44"
    },
    "geometry": {
     "type": "Point",
@@ -1251,7 +1286,8 @@
     "annee": "XVIIe siècle",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ryckaert%2C_David_III_-_La_ronde_des_Farfadets_de_Les_Farfadets_-_17th_c.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "85"
    },
    "geometry": {
     "type": "Point",
@@ -1286,7 +1322,8 @@
     "annee": "vers 1900",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Forest_Troll_-_NG.K%26H.B.03222_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
-    "equivalent": "troll de Norvège"
+    "equivalent": "troll de Norvège",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1321,7 +1358,8 @@
     "annee": "sans date",
     "licence": "Licence Art Libre",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kobold_artlibre_jnl.jpg",
-    "equivalent": "kobold germanique"
+    "equivalent": "kobold germanique",
+    "zone": "08"
    },
    "geometry": {
     "type": "Point",
@@ -1356,7 +1394,8 @@
     "annee": "1790-1791",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Nightmare_%281790-1791%29_-_Johann_Heinrich_F%C3%BCssli.jpg",
-    "equivalent": "cauchemar qui s’assied sur le dormeur"
+    "equivalent": "cauchemar qui s’assied sur le dormeur",
+    "zone": "88,54,57,55"
    },
    "geometry": {
     "type": "Point",
@@ -1391,7 +1430,8 @@
     "annee": "début du XXe siècle",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_Bauer-D%C3%A5_och_d%C3%A5_tog_tomten_tag_i_tyglarna.jpg",
-    "equivalent": "tomte, lutin d’écurie suédois"
+    "equivalent": "tomte, lutin d’écurie suédois",
+    "zone": "73,74"
    },
    "geometry": {
     "type": "Point",
@@ -1426,7 +1466,8 @@
     "annee": "sans date",
     "licence": "CC BY 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sea_Draugr_by_Kim_Diaz_Holm_1_%28cropped%29.jpg",
-    "equivalent": "draugr, noyé des côtes nordiques"
+    "equivalent": "draugr, noyé des côtes nordiques",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1461,7 +1502,8 @@
     "annee": "1890",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Goblin_illustration_from_19th_century.png",
-    "equivalent": "goblin anglais"
+    "equivalent": "goblin anglais",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1496,7 +1538,8 @@
     "annee": "1862",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Das_Irrlicht_-1882.jpeg",
-    "equivalent": "feu follet"
+    "equivalent": "feu follet",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1531,7 +1574,8 @@
     "annee": "2010",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lamina1.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1566,7 +1610,8 @@
     "annee": "1844",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:JuliusHubner_Melusine.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1601,7 +1646,8 @@
     "annee": "1873",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Elisabeth_Jerichau_Baumann_havfruen.jpg",
-    "equivalent": "sirène danoise"
+    "equivalent": "sirène danoise",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1636,7 +1682,8 @@
     "annee": "1891",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Th%C3%A9ophile_Busnel_Groac%27h13.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1671,7 +1718,8 @@
     "annee": "1934",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Vodyanoy.jpg",
-    "equivalent": "vodianoï, noyeur des eaux slaves"
+    "equivalent": "vodianoï, noyeur des eaux slaves",
+    "zone": "62"
    },
    "geometry": {
     "type": "Point",
@@ -1706,7 +1754,8 @@
     "annee": "1780",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Douai_chartreuse_louis_watteau_gayant.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1741,7 +1790,8 @@
     "annee": "2013",
     "licence": "CC BY 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:0_Dunkerque_-_Le_Reuze.JPG",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1776,7 +1826,8 @@
     "annee": "1858",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:G%C3%A9ants_de_Lille_%C3%A9douard_Boldoduc.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1811,7 +1862,8 @@
     "annee": "vers 1914",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg",
-    "equivalent": "cyclope, mythologie grecque"
+    "equivalent": "cyclope, mythologie grecque",
+    "zone": "PB"
    },
    "geometry": {
     "type": "Point",
@@ -1846,7 +1898,8 @@
     "annee": "1820-1823",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg",
-    "equivalent": "Saturne, mythologie romaine"
+    "equivalent": "Saturne, mythologie romaine",
+    "zone": "65,32"
    },
    "geometry": {
     "type": "Point",
@@ -1881,7 +1934,8 @@
     "annee": "2008",
     "licence": "CC BY-SA 3.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Basajaun.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1916,7 +1970,8 @@
     "annee": "1845",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Moritz_von_Schwind_008.jpg",
-    "equivalent": "Rübezahl, esprit des montagnes d’Europe centrale"
+    "equivalent": "Rübezahl, esprit des montagnes d’Europe centrale",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -1951,7 +2006,8 @@
     "annee": "1872",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_caza_salvaje_de_Od%C3%ADn%2C_por_Peter_Nicolai_Arbo.jpg",
-    "equivalent": "chasse sauvage nordique"
+    "equivalent": "chasse sauvage nordique",
+    "zone": "85,79,86,17"
    },
    "geometry": {
     "type": "Point",
@@ -1966,33 +2022,34 @@
    "properties": {
     "id": "ankou",
     "nom": "L'Ankou",
-    "autres_noms": "",
+    "autres_noms": "An Ankoù",
     "famille": "spectre",
     "icone": "grim-reaper",
-    "lieu": "La Martyre",
-    "commune": "La Martyre",
-    "code_insee": "29144",
-    "departement": "Finistère",
-    "code_dep": "29",
+    "lieu": "Toute la Basse-Bretagne",
+    "commune": "",
+    "code_insee": "",
+    "departement": "Finistère, ouest des Côtes-d'Armor et du Morbihan",
+    "code_dep": "29, 22, 56",
     "region": "Bretagne",
-    "precision": "commune",
+    "precision": "indicatif",
     "attestation": "",
     "texte": "Wig ha wag. C'est le bruit de l'essieu. Si vous l'entendez, quelqu'un va mourir dans la maison ; si vous le croisez, c'est vous. Il passe debout sur sa charrette, un linceul sur les os, et sa faux est montée à l'envers : il ne la ramène pas, il la lance devant lui. Il a été un homme de la paroisse, le dernier mort de l'année. Il connaît donc toutes les portes. Il s'arrête. On entend tomber une pierre dans la charrette. Il repart, plus lourd.",
     "survie": "Rien. Ne pas regarder par la fenêtre.",
-    "verite": "Anatole Le Braz a recueilli ces récits en Basse-Bretagne. À La Martyre, il est sculpté en squelette sur le bénitier.",
+    "verite": "Il n'est attaché à aucun lieu : Anatole Le Braz a recueilli ces récits dans toute la Basse-Bretagne. On le voit sculpté en squelette dans plusieurs enclos paroissiaux, comme à La Martyre ou à Ploumilliau.",
     "sources": "https://fr.wikipedia.org/wiki/Ankou",
     "oeuvre": "L’Ankou de Ploumilliau, statue de bois",
     "artiste": "photo Tilly Antoine",
     "annee": "2019",
     "licence": "CC BY-SA 4.0",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ankou_Ploumilliau.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "BB"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -4.16598,
-     48.43585
+     -3.45,
+     48.17
     ]
    }
   },
@@ -2021,7 +2078,8 @@
     "annee": "1901",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Houn-05_-_Hound_of_Baskervilles%2C_page_24.jpg",
-    "equivalent": "chien noir du Devon, d’après Conan Doyle"
+    "equivalent": "chien noir du Devon, d’après Conan Doyle",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -2056,7 +2114,8 @@
     "annee": "1863",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Yan-gant-y-tan.png",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "29"
    },
    "geometry": {
     "type": "Point",
@@ -2091,7 +2150,8 @@
     "annee": "vers 1861",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Yan%27_Dargent_-_Les_Lavandi%C3%A8res_de_la_nuit_%281888%29_-_Google_Art_Project.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "BB"
    },
    "geometry": {
     "type": "Point",
@@ -2126,7 +2186,8 @@
     "annee": "1858",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_10_Le_Moine_des_Etangs-Brisses.png",
-    "equivalent": "spectre géant du Berry"
+    "equivalent": "spectre géant du Berry",
+    "zone": "56"
    },
    "geometry": {
     "type": "Point",
@@ -2161,7 +2222,8 @@
     "annee": "1814",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bodleian_Libraries%2C_Le_petit_homme_rouge_ber%C3%A7ant_son_fils.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -2196,7 +2258,8 @@
     "annee": "1797-1799",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Here_Comes_the_Bogey-Man_%28Que_viene_el_Coco%29_-_Francisco_de_Goya_y_Lucientes_crop.jpg",
-    "equivalent": "El Coco, croquemitaine espagnol"
+    "equivalent": "El Coco, croquemitaine espagnol",
+    "zone": "18,36"
    },
    "geometry": {
     "type": "Point",
@@ -2231,7 +2294,8 @@
     "annee": "1858",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_8_Le_Meneu%27_de_loups.png",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": "18,36"
    },
    "geometry": {
     "type": "Point",
@@ -2266,7 +2330,8 @@
     "annee": "1892",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Apparition_Ch%C3%A2teau_des_Carpathes.jpg",
-    "equivalent": "dame blanche d’un roman de Jules Verne"
+    "equivalent": "dame blanche d’un roman de Jules Verne",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -2301,7 +2366,8 @@
     "annee": "1863",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ill_dict_infernal_p0100-86_behemoth.jpg",
-    "equivalent": "démon à trompe d’éléphant"
+    "equivalent": "démon à trompe d’éléphant",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -2336,7 +2402,8 @@
     "annee": "1493",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Strange_People_-_Umbrella_Foot_%28XIIr%29.jpg",
-    "equivalent": "sciapode, homme à une seule jambe"
+    "equivalent": "sciapode, homme à une seule jambe",
+    "zone": "40,33,32,47"
    },
    "geometry": {
     "type": "Point",
@@ -2371,7 +2438,8 @@
     "annee": "1858",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Christkindel_et_Hans_Trapp_Th%C3%A9ophile_Schuler_1858.jpg",
-    "equivalent": ""
+    "equivalent": "",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -2406,7 +2474,8 @@
     "annee": "vers 1900",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gruss_vom_Krampus.jpg",
-    "equivalent": "Krampus, compagnon de saint Nicolas en Autriche"
+    "equivalent": "Krampus, compagnon de saint Nicolas en Autriche",
+    "zone": ""
    },
    "geometry": {
     "type": "Point",
@@ -2441,13 +2510,1094 @@
     "annee": "1799",
     "licence": "Domaine public",
     "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_%28No._43%29%2C_from_Los_Caprichos_-_Google_Art_Project.jpg",
-    "equivalent": "rêveur assailli par les bêtes de la nuit"
+    "equivalent": "rêveur assailli par les bêtes de la nuit",
+    "zone": "2A,2B"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      8.9146,
      41.55765
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "melusinevouvant",
+    "nom": "Mélusine de Vouvant",
+    "autres_noms": "La fée bâtisseuse",
+    "famille": "fee",
+    "icone": "castle",
+    "lieu": "Tour Mélusine, Vouvant",
+    "commune": "Vouvant",
+    "code_insee": "85305",
+    "departement": "Vendée",
+    "code_dep": "85",
+    "region": "Pays de la Loire",
+    "precision": "site",
+    "attestation": "XIIe-XIIIe siècle (tour)",
+    "texte": "Une nuit a suffi. Le soir, il n'y avait qu'un éperon de roche au-dessus de la rivière. Au matin, un donjon de trente-six mètres regardait le village. On sait ce qu'elle a mis dedans : trois brassées de pierres et une gorgée d'eau. On ne sait pas pourquoi elle travaillait seule, sans lumière, ni pourquoi personne n'a osé ouvrir ses volets malgré le bruit. Elle a bâti ainsi dans tout le pays. Il suffit d'un regard, d'un témoin, d'un coq trop matinal, pour qu'elle laisse là son ouvrage. Et ce qu'elle abandonne finit toujours par tomber.",
+    "survie": "Garder les volets fermés jusqu'au matin.",
+    "verite": "La tour Mélusine, à Vouvant, date du tournant des XIIe et XIIIe siècles. La tradition la dit bâtie en une nuit, « de trois dornées de pierres et d'une goulée d'Ève ». La fée surprise au travail est un motif courant de sa légende.",
+    "sources": "https://fr.wikipedia.org/wiki/Tour_M%C3%A9lusine",
+    "oeuvre": "Mélusine, triptyque (détail)",
+    "artiste": "Heinrich Vogeler",
+    "annee": "1912",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heinrich_Vogeler_%28German%2C_1872_-_1942%29_-_Melusine_Triptych.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.771853,
+     46.573535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "melusinesassenage",
+    "nom": "Mélusine de Sassenage",
+    "autres_noms": "La fée des Cuves",
+    "famille": "fee",
+    "icone": "stalagtite",
+    "lieu": "Cuves de Sassenage",
+    "commune": "Sassenage",
+    "code_insee": "38474",
+    "departement": "Isère",
+    "code_dep": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Il avait juré, lui aussi. Il a regardé, lui aussi. Alors elle a quitté le lit du seigneur et s'est enfoncée dans la montagne, là où le torrent sort de la roche. Elle n'en est jamais ressortie. On l'entend pleurer au fond des Cuves. Ses larmes durcissent en tombant ; on les ramassait autrefois pour guérir les yeux malades. Mais certaines nuits, ses cris montent jusqu'au château. Ces nuits-là, dans la famille, on se compte. Quelqu'un va mourir.",
+    "survie": "Ne pas descendre de la famille de Sassenage.",
+    "verite": "La famille Bérenger-Sassenage se disait issue de la fée et portait son image. Ses cris annonçaient la mort d'un des siens. Ses larmes, de petites pierres, étaient réputées soigner les yeux.",
+    "sources": "https://www.alpes-isere.com/fantastique-isere/ ; https://www.showcaves.com/english/fr/showcaves/Sassenage.html",
+    "oeuvre": "Mélusine s’envolant du château, page de titre du roman (détail)",
+    "artiste": "graveur anonyme, chez Michel Le Noir",
+    "annee": "1517",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Melusine_%28Paris%2C_Michel_Le_Noir%2C_1517%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.651334,
+     45.208557
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "machecroute",
+    "nom": "La Mâchecroute",
+    "autres_noms": "Mâche-Croûte",
+    "famille": "dragon",
+    "icone": "sea-creature",
+    "lieu": "Pont de la Guillotière, Lyon",
+    "commune": "Lyon",
+    "code_insee": "69123",
+    "departement": "Rhône",
+    "code_dep": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "site",
+    "attestation": "1552 (Rabelais, Quart Livre)",
+    "texte": "Quand le Rhône gonfle sans pluie, c'est qu'elle se retourne. Elle vit sous le pont de la Guillotière, les yeux plus grands que le ventre, la tête plus grosse que tout le reste, et des mâchoires qui claquent sous l'eau. Une crue, et le bas quartier disparaît avec ceux qui dorment. Une sécheresse, et l'on meurt aussi. Au Carnaval, les Lyonnais promenaient son effigie, dents battantes, au nez des petits enfants. Puis ils la jetaient au fleuve. On n'a jamais su si c'était pour la tuer, ou pour la nourrir.",
+    "survie": "Ne pas dormir au bord du Rhône quand l'eau monte.",
+    "verite": "Rabelais décrit cette effigie de carnaval en 1552. La légende s'est effacée après l'endiguement du Rhône, en 1856. Une Mâchecroute géante a refait surface dans le fleuve en 2022.",
+    "sources": "https://fr.wikipedia.org/wiki/M%C3%A2checroute",
+    "oeuvre": "Le Réveil de la Mâchecroute, dans le Rhône à Lyon",
+    "artiste": "photo Sebleouf",
+    "annee": "2022",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:R%C3%A9veil_de_la_M%C3%A2checroute_dans_le_Rh%C3%B4ne_%28jul_2022%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8408,
+     45.7547
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tantearie",
+    "nom": "La Tante Arie",
+    "autres_noms": "Tainte Airie",
+    "famille": "fee",
+    "icone": "donkey",
+    "lieu": "Pays de Montbéliard",
+    "commune": "Montbéliard",
+    "code_insee": "25388",
+    "departement": "Doubs",
+    "code_dep": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Une vieille paysanne frappe un soir de neige et demande l'hospitalité. Elle regarde tout : la vaisselle, le berceau, la quenouille. À Noël, elle revient avec son âne chargé de cadeaux, et l'on dit que c'est une bonne fée. Chez les travailleuses, oui. Mais chez celles qui laissent traîner leur ouvrage, elle entre pendant leur sommeil et emmêle les fils un à un. Des jeunes gens curieux ont répandu de la cendre derrière elle, pour savoir. Au matin, ils ont lu ses traces. Elle avait des pieds d'oie.",
+    "survie": "Finir sa quenouille avant d'aller dormir.",
+    "verite": "Bonne fée du pays de Montbéliard et du Jura voisin, liée au souvenir de la comtesse Henriette, morte en 1444. La cendre et les pieds d'oie ont été notés par Paul Sébillot.",
+    "sources": "https://fr.wikipedia.org/wiki/Tante_Arie ; https://archive.org/details/lefolkloredefran01sbuoft",
+    "oeuvre": "La Tante Arie et son âne",
+    "artiste": "C. Weisser",
+    "annee": "1920",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tante_Arie_%28Weisser%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.794689,
+     47.508197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "moinesaire",
+    "nom": "Le Moine de Saire",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Rade de Cherbourg",
+    "commune": "Cherbourg-en-Cotentin",
+    "code_insee": "50129",
+    "departement": "Manche",
+    "code_dep": "50",
+    "region": "Normandie",
+    "precision": "site",
+    "attestation": "",
+    "texte": "« Sauve la vie ! » Un homme se noie dans la rade. On voit ses bras, sa bouche ouverte. Un matelot saute dans la barque, rame, tend la main. Elle se referme. Elle est froide et beaucoup trop forte. Pendant qu'il coule, le marin a le temps d'entendre rire. C'est un damné, et il s'ennuie en enfer. D'autres soirs, il marche sur la grève en froc blanc, bavarde aimablement, propose une course. On accepte. On court. On ne remarque pas qu'à chaque foulée, la mer se rapproche.",
+    "survie": "Ne pas tendre la main. Rejoindre la côte, sans répondre.",
+    "verite": "Esprit appeleur bien connu en Basse-Normandie. Le cri, la main, le rire et le froc blanc sont rapportés par Paul Sébillot.",
+    "sources": "https://fr.wikipedia.org/wiki/Moine_de_Saire ; https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "Draugr des mers",
+    "artiste": "Kim Diaz Holm",
+    "annee": "2014",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sea_Draugr_by_Kim_Diaz_Holm_2_%28cropped%29.jpg",
+    "equivalent": "draugr, noyé revenant de Norvège",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.61,
+     49.656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "simiot",
+    "nom": "Les Simiots",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "monkey",
+    "lieu": "Arles-sur-Tech, Vallespir",
+    "commune": "Arles-sur-Tech",
+    "code_insee": "66009",
+    "departement": "Pyrénées-Orientales",
+    "code_dep": "66",
+    "region": "Occitanie",
+    "precision": "commune",
+    "attestation": "Vers l'an mil (selon la légende)",
+    "texte": "Aux approches de l'an mil, la vallée du Tech cesse d'être habitable. La grêle hache les récoltes. Les bêtes sauvages emportent les enfants. Et puis il y a les autres, ceux que le chroniqueur n'arrive pas à nommer : des espèces de singes, qui ne devraient pas être là. L'abbé Arnulphe part à Rome chercher des reliques. Quand elles passent la porte de l'église, des hurlements s'élèvent au loin et s'éloignent. C'était fini. Jusqu'en 1465, où un berger surprit deux sorcières dans la montagne. Elles étaient en train de les rappeler.",
+    "survie": "Les reliques des saints Abdon et Sennen, et une chandelle de vingt mètres.",
+    "verite": "Une peinture du XVIe siècle, sur l'armoire aux reliques d'Arles, montre un simiot. Chaque 30 juillet, Montbolo offre encore aux saints une longue cire enroulée, la Rodella.",
+    "sources": "https://fr.wikipedia.org/wiki/Simiot",
+    "oeuvre": "Simiot",
+    "artiste": "Axelmur",
+    "annee": "2019",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Simiot.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.627354,
+     42.454604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "leberou",
+    "nom": "Le Lébérou",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Périgord",
+    "commune": "Périgueux",
+    "code_insee": "24322",
+    "departement": "Dordogne",
+    "code_dep": "24",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Le jour, c'est un voisin. Il salue, il travaille, il a l'air fatigué. La nuit, quelque chose l'appelle, et il va chercher la peau. Renard, lièvre ou loup, il ne choisit pas. Il plonge dans une fontaine, il en ressort sur quatre pattes, et il court. Sept clochers avant l'aube, sans s'arrêter, sinon il ne redeviendra pas un homme. S'il vous croise sur la route, il monte sur votre dos et se fait porter. Ne le maudissez pas trop. Ce n'est pas lui qui l'a voulu. Et demain, il vous tendra la main, la paume tournée vers le bas.",
+    "survie": "Regarder comment vos voisins vous serrent la main.",
+    "verite": "Loup-garou du Périgord, vu comme une victime plus que comme un monstre. La peau, la fontaine et les sept clochers viennent de la tradition. Se faire porter sur le dos est un trait commun aux garous de l'Ouest.",
+    "sources": "https://www.dordogne-perigord-tourisme.fr/",
+    "oeuvre": "Le Loup-garou",
+    "artiste": "graveur anonyme",
+    "annee": "1765",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Loup_garou.jpg",
+    "equivalent": "loup-garou d’une gravure du XVIIIe siècle",
+    "zone": "24"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.711299,
+     45.193072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ro",
+    "nom": "Le Rô",
+    "autres_noms": "Le dragon d'Aytré",
+    "famille": "dragon",
+    "icone": "sea-dragon",
+    "lieu": "Pointe de Roux, Aytré",
+    "commune": "Aytré",
+    "code_insee": "17028",
+    "departement": "Charente-Maritime",
+    "code_dep": "17",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Il avait une caverne face à la mer et presque l'intelligence d'un homme. Il tendait des pièges. Un jour, la marée apporta sept guerriers dans une barque. Il recula, les yeux fixés sur eux, jusqu'au pont de la Pierre. Sept flèches : deux dans les yeux, deux dans les oreilles, deux dans les narines, et la dernière pour lui clouer les lèvres. Il n'est pas mort. On l'a jeté dans un puits et posé des pierres dessus. Aveugle, sourd, la gueule fermée, il hurle encore. C'est ce qu'on entend, quand la mer s'agite sans vent.",
+    "survie": "Sept flèches. Et ne jamais déplacer les pierres.",
+    "verite": "Paul Sébillot signale sept blocs de granit en cercle autour d'une cavité, à la pointe du Chay. On y voyait la prison de la bête.",
+    "sources": "https://abookofcreatures.com/2021/05/14/ro/ ; https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "La Destruction de Léviathan",
+    "artiste": "Gustave Doré",
+    "annee": "1865",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Destruction_of_Leviathan.png",
+    "equivalent": "Léviathan, monstre marin de la Bible",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.147077,
+     46.127686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mahwot",
+    "nom": "Le Mahwot",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "croc-jaws",
+    "lieu": "La Meuse à Givet",
+    "commune": "Givet",
+    "code_insee": "08190",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Il est gros comme un veau et il marche au fond de la Meuse. De Revin à Liège, il va et vient, sans remonter. Tant qu'il reste en bas, il ne prend que les enfants qui jouent trop près. Ce sont les nuits où il sort qu'il faut craindre. On trouve des traces mouillées dans la rue, trop larges, qui viennent de l'eau et qui y retournent. Alors les vieux ferment la porte et attendent. La guerre, la peste, ou un deuil. Il ne se dérange jamais pour rien.",
+    "survie": "Tenir les enfants loin de la berge. S'il sort, il est trop tard.",
+    "verite": "Lézard géant des Ardennes, cité par Albert Meyrac en 1890. On menaçait les enfants désobéissants de l'appeler. Les traces dans la rue sont notre mise en scène.",
+    "sources": "https://abookofcreatures.com/2020/11/06/mahwot/ ; https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "Dragon d’Éthiopie, Serpentum et draconum historiae (détail)",
+    "artiste": "Ulisse Aldrovandi",
+    "annee": "1640",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ulyssis_Aldrovandi_BHL41765475.jpg",
+    "equivalent": "dragon des bestiaires anciens",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.825778,
+     50.140873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "arassas",
+    "nom": "L'Arassas",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "gecko",
+    "lieu": "Lagrand",
+    "commune": "Garde-Colombe",
+    "code_insee": "05053",
+    "departement": "Hautes-Alpes",
+    "code_dep": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Ne fouillez pas les ruines de Lagrand. Entre deux pierres d'un mur tombé, il y a une ombre grise, et dans l'ombre, deux yeux de chat. Le corps derrière est celui d'un lézard. Vous n'aurez pas le temps de vous en étonner : son regard tue, tout de suite, sans bruit. On retrouve le curieux debout, parfois, la main encore posée sur la pierre qu'il soulevait. Personne ne peut dire de quelle taille il est. Pour le savoir, il faudrait l'avoir vu.",
+    "survie": "Laisser les vieilles pierres où elles sont.",
+    "verite": "Tradition de Lagrand, notée par Arnold Van Gennep dans son Folklore des Hautes-Alpes. Tête de chat, corps de lézard, regard mortel : tout ce qu'on en sait tient là. La victime debout est notre ajout.",
+    "sources": "https://abookofcreatures.com/2019/11/18/arassas/",
+    "oeuvre": "Serpent à tête de chat, Itinera alpina",
+    "artiste": "Johann Jakob Scheuchzer",
+    "annee": "1723",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Scheuchzer%281723%29-vol2-p378a-catheaded-serpent.jpg",
+    "equivalent": "serpent à tête de chat des Alpes suisses",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.756807,
+     44.340362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dard",
+    "nom": "Le Dard",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "horned-reptile",
+    "lieu": "Montmorillonnais",
+    "commune": "Montmorillon",
+    "code_insee": "86165",
+    "departement": "Vienne",
+    "code_dep": "86",
+    "region": "Nouvelle-Aquitaine",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Les vaches rentrent du pré le pis vide, et tremblantes. Le fermier se cache dans la haie. Au crépuscule, il entend un sifflement, si aigu qu'il se plaque les mains sur les oreilles. Puis ça sort des ronces : un serpent, mais avec quatre pattes. Une crinière lui court le long du dos. Il se dresse sous le ventre de la bête et il tète, les yeux ouverts, avec une tête de chat. Il n'a pas de venin. Il n'en a pas besoin. Il mord, et il ne lâche pas.",
+    "survie": "Ne pas le provoquer. Il n'aime que le lait.",
+    "verite": "Créature du folklore de la Vienne, étudié par Henri Ellenberger en 1949. Le fermier dans la haie est notre mise en scène. Les serpents buveurs de lait sont une vieille croyance rurale.",
+    "sources": "https://abookofcreatures.com/2019/11/22/dard/",
+    "oeuvre": "Dragon à tête de chat, Itinera alpina",
+    "artiste": "Johann Jakob Scheuchzer",
+    "annee": "1723",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Houghton_Swi_607.23_-_Ouresipho%C3%ADtes_helveticus%2C_fig_X_%28cropped%29.jpg",
+    "equivalent": "dragon à tête de chat des Alpes suisses",
+    "zone": "86"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.865647,
+     46.429426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chicheface",
+    "nom": "Chicheface",
+    "autres_noms": "Chichevache",
+    "famille": "bete",
+    "icone": "direwolf",
+    "lieu": "Château de Villeneuve-Lembron",
+    "commune": "Villeneuve",
+    "code_insee": "63458",
+    "departement": "Puy-de-Dôme",
+    "code_dep": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "site",
+    "attestation": "Fin du Moyen Âge",
+    "texte": "Elle n'a que la peau et les os. Une tête de loup, des côtes qu'on peut compter, des griffes devant, des sabots derrière. C'est qu'elle ne mange qu'une seule viande : les femmes qui obéissent à leur mari en tout. Elle en a trouvé une, enfin. Elle la tient dans sa gueule depuis des siècles et n'ose pas l'avaler. Car après celle-là, combien de temps faudra-t-il attendre la suivante ? La femme, entre ses dents, n'est pas morte. Elle a tout le temps de réfléchir.",
+    "survie": "Répondre non, au moins une fois.",
+    "verite": "Farce misogyne de la fin du Moyen Âge, connue jusqu'en Angleterre, où Chaucer la cite. Elle est peinte au château de Villeneuve-Lembron, face à la Bigorne.",
+    "sources": "https://abookofcreatures.com/2017/05/05/chicheface/",
+    "oeuvre": "Bigorne et Scherminckel (détail)",
+    "artiste": "graveur anonyme, édité par Hugo Allard",
+    "annee": "vers 1650",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bigorne_en_Scherminckel%2C_RP-P-1951-337.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.185,
+     45.4775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bigorne",
+    "nom": "La Bigorne",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "gluttony",
+    "lieu": "Château de Villeneuve-Lembron",
+    "commune": "Villeneuve",
+    "code_insee": "63458",
+    "departement": "Puy-de-Dôme",
+    "code_dep": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "site",
+    "attestation": "Fin du Moyen Âge",
+    "texte": "Sa cousine meurt de faim. Elle, elle ne peut presque plus marcher. Elle se nourrit des maris qui obéissent à leur femme, et le garde-manger ne désemplit pas. Un homme se présente devant elle. Il n'en peut plus, il la supplie de le manger. Elle a encore une jambe entre les dents. Elle lui fait signe de patienter, finit son repas, lèche ses griffes, et se tourne vers lui avec un visage presque humain. Il ferme les yeux. On dit qu'il souriait.",
+    "survie": "Ne pas demander la permission.",
+    "verite": "Pendant de Chicheface dans la même satire. En Saintonge, le même nom désigne une bête noire bien plus sérieuse, qui rôde la nuit.",
+    "sources": "https://abookofcreatures.com/2017/05/01/bigorne/",
+    "oeuvre": "Bigorne et Scherminckel (détail)",
+    "artiste": "graveur anonyme, édité par Hugo Allard",
+    "annee": "vers 1650",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bigorne_en_Scherminckel%2C_RP-P-1951-337.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.185,
+     45.4775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lebraude",
+    "nom": "Le Souffle",
+    "autres_noms": "Lebraude, Enfle-bœuf",
+    "famille": "dragon",
+    "icone": "salamander",
+    "lieu": "Mares d'Auvergne",
+    "commune": "Issoire",
+    "code_insee": "63178",
+    "departement": "Puy-de-Dôme",
+    "code_dep": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "precision": "indicatif",
+    "attestation": "",
+    "texte": "Elle ne respire qu'une fois par jour. C'est une salamandre, noire et jaune, immobile au fond d'un puits ou sous la margelle. Toute la journée, elle retient son souffle. Puis elle le lâche. L'herbe roussit. Le bœuf qui passait enfle, enfle encore, et tombe sur le flanc, les pattes raides. L'homme qu'elle a vu la première est déjà mort et il ne le sait pas. Quand on se penche sur un puits d'Auvergne, on ignore toujours à quelle heure elle a respiré la dernière fois.",
+    "survie": "La voir avant qu'elle ne vous voie.",
+    "verite": "Mares et puits d'Auvergne avaient leur « souffle ». La salamandre tachetée sécrète bien un poison par la peau, mais son haleine n'a jamais tué personne.",
+    "sources": "https://abookofcreatures.com/2017/05/08/lebraude/ ; https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "La Salamandre dans le feu, Atalanta fugiens",
+    "artiste": "Matthäus Merian, livre de Michael Maier",
+    "annee": "1617",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Michael_Maier_Atalanta_Fugiens_Emblem_29.jpeg",
+    "equivalent": "salamandre des alchimistes",
+    "zone": "63,15,43,03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.24313,
+     45.542007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lupeux",
+    "nom": "Le Lupeux",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Étangs de la Brenne",
+    "commune": "Mézières-en-Brenne",
+    "code_insee": "36123",
+    "departement": "Indre",
+    "code_dep": "36",
+    "region": "Centre-Val de Loire",
+    "precision": "indicatif",
+    "attestation": "1858 (George Sand)",
+    "texte": "« Ah ! ah ! » La voix est douce, amusée, tout près. Personne. « Ah ! ah ! » Vous souriez, et vous demandez ce qu'il y a. C'est la première fois. À la troisième, il ne vous lâche plus. Il sait tout de vos voisins, de votre femme, des rendez-vous cachés. Il promet de vous montrer. Vous le suivez jusqu'au bord de l'étang. Regarde, dit-il. Vous vous penchez, et vous voyez, en effet. Une main dans le dos. Quand l'eau se referme, il est déjà remonté sur sa branche : « Hé bien, voilà ce que c'est ! »",
+    "survie": "Se taire. Ne jamais lui répondre, même pour rire.",
+    "verite": "Démon de la Brenne décrit par George Sand, qui dit tenir le récit d'un ami et de son guide. Les répliques sont les siennes.",
+    "sources": "https://www.gutenberg.org/ebooks/17911",
+    "oeuvre": "Le Lupeux, Légendes rustiques (détail)",
+    "artiste": "Maurice Sand",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_9_Le_Lupeux.png",
+    "equivalent": "",
+    "zone": "36"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.252759,
+     46.826285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "grandbete",
+    "nom": "La Grand'Bête",
+    "autres_noms": "Bigorne, chien blanc, bête navette",
+    "famille": "bete",
+    "icone": "cow",
+    "lieu": "Vieux chemin de Verneuil, Berry",
+    "commune": "Verneuil-sur-Igneraie",
+    "code_insee": "36234",
+    "departement": "Indre",
+    "code_dep": "36",
+    "region": "Centre-Val de Loire",
+    "precision": "indicatif",
+    "attestation": "1858 (George Sand)",
+    "texte": "Tous les oiseaux du bois crient en même temps, puis se taisent. Les enfants lâchent leurs fagots. Dans la clairière, il y a une bête. Faite comme un veau, disent-ils, et comme un lièvre aussi. D'autres ont vu une chienne grande comme une génisse, avec des cornes et des yeux de feu. Les gens raisonnables parlent d'une levrette blanche. Tous sont d'accord sur la suite : les jours d'après, au pré, les bœufs se mettent à souffler et à maigrir. Si l'on cherche bien, on trouve un crapaud sous une motte de gazon. Quelqu'un l'y a mis.",
+    "survie": "Chercher sous l'herbe ce qu'elle a laissé.",
+    "verite": "Récit berrichon publié par George Sand, qui signalait une apparition « il n'y a pas plus de cinq ou six ans ».",
+    "sources": "https://www.gutenberg.org/ebooks/17911",
+    "oeuvre": "La Grand’ bête, Légendes rustiques (détail)",
+    "artiste": "Maurice Sand",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_4_La_Grand%27_b%C3%AAte.png",
+    "equivalent": "",
+    "zone": "36,18"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.012054,
+     46.655758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "casseubois",
+    "nom": "Le Casseu' de bois",
+    "autres_noms": "Coupeu', batteu', homme de feu",
+    "famille": "spectre",
+    "icone": "burning-tree",
+    "lieu": "La Berthenoux, Berry",
+    "commune": "La Berthenoux",
+    "code_insee": "36017",
+    "departement": "Indre",
+    "code_dep": "36",
+    "region": "Centre-Val de Loire",
+    "precision": "indicatif",
+    "attestation": "1858 (George Sand)",
+    "texte": "Dans la brume, quelqu'un abat des arbres. Les coups sont réguliers, énormes. Le garde court au bruit, sûr de tenir ses voleurs, et il voit briller la cognée. Puis plus rien. Au matin, il revient : pas une entaille, pas un copeau. L'homme de fer rouge choisit ses arbres comme ça. Ceux qu'il a frappés sont à lui. Une ramasseuse de bois en a pris une branche, un soir. Il était debout dans les feuilles, tout en feu, sans rien brûler autour de lui. Pas encore.",
+    "survie": "Laisser le bois mort où il est tombé.",
+    "verite": "Fantôme forestier du Berry, tantôt incendiaire, tantôt gardien. George Sand y voit les reflets du couchant et la lueur des troncs pourris.",
+    "sources": "https://www.gutenberg.org/ebooks/17911 ; https://archive.org/details/lefolkloredefran01sbuoft",
+    "oeuvre": "Le Casseu’ de bois, Légendes rustiques (détail)",
+    "artiste": "Maurice Sand",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_7_Le_Casseu%27_de_bois.png",
+    "equivalent": "",
+    "zone": "36,18"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.056053,
+     46.695001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lupins",
+    "nom": "Les Lupins",
+    "autres_noms": "Lubins",
+    "famille": "bete",
+    "icone": "wolf-howl",
+    "lieu": "Murs de cimetières, Berry",
+    "commune": "Nohant-Vic",
+    "code_insee": "36143",
+    "departement": "Indre",
+    "code_dep": "36",
+    "region": "Centre-Val de Loire",
+    "precision": "indicatif",
+    "attestation": "1858 (George Sand)",
+    "texte": "Ils sont debout le long du mur du cimetière, bien alignés, et ils parlent entre eux une langue que personne ne comprend. Les plus doux s'enfuient quand on passe, en criant : « Robert est mort ! » Les autres vont ronger ce qu'il y a derrière le mur. Un petit tailleur bossu passa devant toute la file, le dos courbé. Le deuxième soir, il siffla. Ils se mirent à quatre pattes et le suivirent, un par un, en le flairant. Il promit un mouton pour qu'on le laisse vivre. Toute la semaine, leurs ombres dansèrent sur sa maison. Il n'y avait rien devant pour les projeter.",
+    "survie": "Ne pas siffler. Tenir la promesse du mouton.",
+    "verite": "Histoire recueillie par George Sand. Elle distingue les lubins, craintifs, des lupins, qui déterrent les morts.",
+    "sources": "https://www.gutenberg.org/ebooks/17911",
+    "oeuvre": "Les Lupins, Légendes rustiques (détail)",
+    "artiste": "Maurice Sand",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:L%C3%A9gendes_rustiques%2C_de_George_Sand%2C_illustr%C3%A9es_par_Maurice_Sand%2C_Paris%2C_Morel%2C_1858%2C_12_Les_Lupins.png",
+    "equivalent": "",
+    "zone": "36,18"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.959227,
+     46.640588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dahut",
+    "nom": "Dahut",
+    "autres_noms": "Dahud, Ahès",
+    "famille": "fee",
+    "icone": "big-wave",
+    "lieu": "Baie de Douarnenez",
+    "commune": "Douarnenez",
+    "code_insee": "29046",
+    "departement": "Finistère",
+    "code_dep": "29",
+    "region": "Bretagne",
+    "precision": "site",
+    "attestation": "1637 (Albert Le Grand)",
+    "texte": "La ville d'Ys était plus basse que la mer. Une seule porte la tenait au sec, et le roi en gardait la clé autour du cou. Dahut, sa fille, la prit pendant qu'il dormait. L'eau est entrée dans les rues, puis dans les chambres. Gradlon s'enfuit à cheval, sa fille en croupe, et la mer court plus vite que le cheval. Une voix lui ordonne de lâcher ce qui l'alourdit. Il a obéi. Elle vit encore, moitié femme, moitié poisson. Quand elle chante au large, les marins du Trégor savent qu'il faut rentrer.",
+    "survie": "Rentrer au port dès qu'on l'entend chanter.",
+    "verite": "Albert Le Grand est le premier à la nommer, en 1637. La clé volée et la nuit avec le Diable viennent surtout des écrivains du XIXe siècle.",
+    "sources": "https://fr.wikipedia.org/wiki/Dahut ; https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "La Fuite du roi Gradlon (détail)",
+    "artiste": "Évariste-Vital Luminais",
+    "annee": "1884",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Flight_of_King_Gradlon_by_Evariste_Vital_Luminais%2C_Mus%C3%A9e_des_Beaux-Arts_de_Rennes.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.33,
+     48.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "comminges",
+    "nom": "Le Crocodile de Comminges",
+    "autres_noms": "Le monstre de saint Bertrand",
+    "famille": "dragon",
+    "icone": "croc-sword",
+    "lieu": "Cathédrale de Saint-Bertrand-de-Comminges",
+    "commune": "Saint-Bertrand-de-Comminges",
+    "code_insee": "31472",
+    "departement": "Haute-Garonne",
+    "code_dep": "31",
+    "region": "Occitanie",
+    "precision": "commune",
+    "attestation": "XIe-XIIe siècle (selon la légende)",
+    "texte": "Un bébé pleure au bord de la Garonne. Une jeune fille s'approche, écarte les roseaux. Il n'y a pas de bébé. C'est la voix qu'il prend pour les faire venir. Il en a mangé beaucoup, et de préférence celles qui allaient se marier. L'évêque Bertrand descendit seul au fleuve, avec sa crosse, et la bête le suivit jusqu'à la cathédrale. Elle y est toujours. Levez la tête, dans la nef : il est là, pendu au mur par une ceinture de fer, la gueule ouverte vers le bas.",
+    "survie": "Ne pas suivre les pleurs près de l'eau.",
+    "verite": "Le crocodile empaillé existe bel et bien. Ce serait plutôt l'offrande d'un pèlerin revenu d'Orient.",
+    "sources": "https://fr.aleteia.org/2024/05/31/un-crocodile-dans-une-eglise-legende-ou-ex-voto/",
+    "oeuvre": "Le Crocodile de la cathédrale Sainte-Marie (détail)",
+    "artiste": "photo René Hourdry",
+    "annee": "2021",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Saint-Bertrand_de_Comminges_le_crocodile.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.565901,
+     43.026498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "argouges",
+    "nom": "La Fée d'Argouges",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Manoir d'Argouges",
+    "commune": "Vaux-sur-Aure",
+    "code_insee": "14732",
+    "departement": "Calvados",
+    "code_dep": "14",
+    "region": "Normandie",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Elle accepta de l'épouser à une condition : il ne prononcerait jamais, devant elle, le mot « mort ». Pendant des années, dans cette maison, on a dit autrement. On enterrait les gens sans le dire. Un jour de fête, elle tarde à s'habiller. Il s'impatiente et plaisante : elle serait bonne à aller chercher la mort. Le mot est sorti. Elle pousse un cri, passe par la fenêtre et disparaît. Il reste une trace dans la pierre, là où elle a pris appui. Et une question, que le sire d'Argouges n'a jamais osé poser : qu'avait-elle à craindre de ce mot ?",
+    "survie": "Choisir ses mots. Surtout les jours de fête.",
+    "verite": "Légende de la famille d'Argouges, racontée aussi à Gratot et à Rânes, où l'on montre l'empreinte de la fée. La question finale est de nous.",
+    "sources": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_R%C3%A2nes ; https://en.wikipedia.org/wiki/Argouges",
+    "oeuvre": "La Belle Dame sans merci (détail)",
+    "artiste": "Frank Dicksee",
+    "annee": "vers 1901",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dicksee_Frank%2C_La_Belle_Dame_Sans_Merci.jpg",
+    "equivalent": "fée d’un poème de John Keats",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.709683,
+     49.301928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "orcu",
+    "nom": "L'Orcu",
+    "autres_noms": "L'Ogre du Revincu",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Casa di l'Orcu, Monte Revincu",
+    "commune": "Santo-Pietro-di-Tenda",
+    "code_insee": "2B314",
+    "departement": "Haute-Corse",
+    "code_dep": "2B",
+    "region": "Corse",
+    "precision": "site",
+    "attestation": "",
+    "texte": "Il habite une maison de pierre au milieu des Agriates, une seule dalle pour toit. La nuit, il descend, et il manque des brebis. Parfois aussi un berger. Les hommes finissent par lui tendre un piège et le tiennent enfin. Alors l'ogre propose un marché : sa vie contre un secret, celui du fromage qu'on tire du petit-lait. Les bergers écoutent. Ils apprennent chaque geste. Ils le remercient. Et quand ils sont bien sûrs d'avoir tout retenu, ils le tuent. C'est le brocciu. Vous en avez peut-être mangé.",
+    "survie": "Lui promettre la vie sauve. Il y a déjà cru une fois.",
+    "verite": "La « maison de l'Ogre » est un dolmen de Haute-Corse, classé dès 1889. Le piège et la tromperie des bergers appartiennent au conte. Le berger disparu est notre ajout.",
+    "sources": "https://androuet.com/fromage.php?id=5 ; https://museedupatrimoine.fr/",
+    "oeuvre": "L’Ogre et le Petit Poucet",
+    "artiste": "Gustave Doré",
+    "annee": "1867",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Petit_Poucet_%28136547918%29.jpg",
+    "equivalent": "ogre des contes de Perrault",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.256913,
+     42.670193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tonneville",
+    "nom": "La Demoiselle de Tonneville",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Lande à la Dame, La Hague",
+    "commune": "La Hague",
+    "code_insee": "50041",
+    "departement": "Manche",
+    "code_dep": "50",
+    "region": "Normandie",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "« Où coucherai-je cette nuit ? » La voix est douce. Le cavalier voit une belle dame en blanc au milieu de la lande. « Avec moi », dit-il. Elle saute en croupe. Il se retourne pour l'embrasser, et elle sourit. Ses dents sont longues comme la main. Puis il n'y a plus personne derrière lui, et le cheval a de l'eau jusqu'au poitrail : elle l'a mené au milieu de l'étang. De son vivant, elle avait juré qu'elle renoncerait au ciel pour garder cette lande. Elle a été prise au mot.",
+    "survie": "Dormir seul.",
+    "verite": "La légende vient d'un procès entre deux paroisses pour une lande. Paul Sébillot a publié le dialogue et les dents « d'une longueur démesurée ».",
+    "sources": "https://archive.org/details/lefolkloredefran01sbuoft ; https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "La Dame blanche",
+    "artiste": "Gabriel von Max",
+    "annee": "1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gabriel_von_Max_-_Die_wei%C3%9Fe_Frau%2C_1900.jpg",
+    "equivalent": "dame blanche des châteaux allemands",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.7139,
+     49.642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vaudricourt",
+    "nom": "Le Baudet de Vaudricourt",
+    "autres_noms": "L'âne de Noël",
+    "famille": "cheval",
+    "icone": "donkey",
+    "lieu": "Place de Vaudricourt",
+    "commune": "Vaudricourt",
+    "code_insee": "62836",
+    "departement": "Pas-de-Calais",
+    "code_dep": "62",
+    "region": "Hauts-de-France",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Nuit de Noël. Les garçons jouent dehors pendant la messe. Un grand âne gris arrive sur la place, tend le cou, se laisse caresser. Le plus hardi monte. Il y a de la place pour un deuxième. L'échine s'allonge. Un troisième. Encore. Ils sont vingt, à présent, sur le même dos, et l'âne tourne, tourne, de plus en plus vite. L'église s'ouvre, les parents sortent. Il bondit dans l'abreuvoir. L'abreuvoir n'est pas si profond. On n'en a pourtant retrouvé aucun. Certains Noëls, il repasse avec eux. Ils sont toujours assis.",
+    "survie": "Aller à la messe. Ou compter les places avant de monter.",
+    "verite": "Légende d'Artois rapportée par Paul Sébillot : les vingt garçons noyés reviennent bien, certaines nuits de Noël, et semblent souffrir. L'abreuvoir trop petit est de nous.",
+    "sources": "https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "Miren que grabes ! (Voyez comme ils sont graves !), Les Caprices",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Plate_63_from_%27Los_Caprichos%27-_Look_how_solemn_they_are%21_%28Miren_que_grabes%21%29_MET_DP817115.jpg",
+    "equivalent": "monture infernale de Goya",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.625251,
+     50.502444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "grandveneur",
+    "nom": "Le Grand Veneur",
+    "autres_noms": "Monsieur de Laforêt, le Chasseur noir",
+    "famille": "spectre",
+    "icone": "hunting-horn",
+    "lieu": "Forêt de Fontainebleau",
+    "commune": "Fontainebleau",
+    "code_insee": "77186",
+    "departement": "Seine-et-Marne",
+    "code_dep": "77",
+    "region": "Île-de-France",
+    "precision": "site",
+    "attestation": "Règne d'Henri IV",
+    "texte": "Le roi Henri IV chasse à Fontainebleau. Il entend des chiens, des cors, une autre chasse, très loin. En un instant, elle est à vingt pas. Un homme noir se tient dans les broussailles et parle d'une voix rauque. « M'attendez-vous ? » Ou bien « M'entendez-vous ? » Ou peut-être « Amendez-vous ! » Les courtisans n'ont jamais pu se mettre d'accord. Aucun n'a voulu y retourner. Il revient avant les grands malheurs : on dit qu'il a prévenu Louis XVI. Les nuits de tempête, des gardes l'entendent encore sonner.",
+    "survie": "Répondre à la question. Encore faut-il l'avoir comprise.",
+    "verite": "L'apparition est rapportée par plusieurs contemporains d'Henri IV, dont l'historien Pierre Matthieu. La distance franchie d'un coup vient de la version la plus connue du récit.",
+    "sources": "https://archive.org/details/lefolkloredefran01sbuoft",
+    "oeuvre": "La Chasse sauvage",
+    "artiste": "Franz von Stuck",
+    "annee": "1899",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Franz_von_Stuck_-_Wilde_Jagd_-_Musee_d_Orsay_-_Paris_-_1899.jpg",
+    "equivalent": "Wotan menant la chasse sauvage",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.66,
+     48.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hellequin",
+    "nom": "La Mesnie Hellequin",
+    "autres_noms": "Chasse Hennequin, chasse Hèlelchien",
+    "famille": "spectre",
+    "icone": "horned-helm",
+    "lieu": "Courcy, pays d'Auge",
+    "commune": "Courcy",
+    "code_insee": "14190",
+    "departement": "Calvados",
+    "code_dep": "14",
+    "region": "Normandie",
+    "precision": "commune",
+    "attestation": "1er janvier 1091 (Orderic Vital)",
+    "texte": "Dans la nuit du 1er janvier 1091, le prêtre Walchelin rentre de chez un malade. Il entend une armée. Il se cache, et il la voit passer. D'abord des gens à pied, que des démons font hurler. Puis des évêques et des abbés, en noir. Puis des chevaliers, sans fin. Il les regarde mieux. Il les connaît. Il les a enterrés. L'un d'eux sort du rang, l'appelle par son nom et le saisit à la gorge. La main brûle. Walchelin en garda la marque toute sa vie, et le soin de raconter ce qu'il avait vu.",
+    "survie": "Se coucher au sol, et ne reconnaître personne.",
+    "verite": "C'est la plus ancienne mention connue de la troupe d'Hellequin, écrite par le moine Orderic Vital vers 1133. Le nom aurait donné celui d'Arlequin.",
+    "sources": "https://fr.wikipedia.org/wiki/Mesnie_Hellequin",
+    "oeuvre": "La Chasse sauvage (détail)",
+    "artiste": "Johann Wilhelm Cordes",
+    "annee": "1856-1857",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:CordesWildeJagd.jpg",
+    "equivalent": "chasse sauvage des légendes germaniques",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.043149,
+     48.971422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gargantua",
+    "nom": "Gargantua",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "gluttonous-smile",
+    "lieu": "Saint-Suliac, bords de la Rance",
+    "commune": "Saint-Suliac",
+    "code_insee": "35314",
+    "departement": "Ille-et-Vilaine",
+    "code_dep": "35",
+    "region": "Bretagne",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Oubliez le bon vivant de Rabelais. Au bord de la Rance, on racontait autre chose. Le géant avait juré de dévorer son propre enfant. La nourrice lui apporta le paquet bien emmailloté. Il l'enfourna sans regarder et mordit de toutes ses forces. C'était un caillou. Il hurla, lança un coup de pied à la femme, la manqua, et le sol s'enfonça si profond que la rivière en fit une plaine d'eau. La dent cassée est restée plantée dans un champ de Saint-Suliac. On a du mal à croire qu'elle appartenait à quelqu'un.",
+    "survie": "L'emmailloter. Prier pour qu'il ne regarde pas.",
+    "verite": "La « dent » est un menhir de Saint-Suliac. Paul Sébillot a consacré un livre au Gargantua des traditions populaires. La plaine d'eau est celle de Mordreuc, sur la Rance.",
+    "sources": "https://archive.org/details/lefolkloredefran02sbuoft",
+    "oeuvre": "Gargantua à table",
+    "artiste": "Gustave Doré",
+    "annee": "1873",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Gargantua.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.97129,
+     48.569022
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dameverte",
+    "nom": "La Dame verte de la Vologne",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "willow-tree",
+    "lieu": "Saut des Cuves, Hautes Vosges",
+    "commune": "Gérardmer",
+    "code_insee": "88196",
+    "departement": "Vosges",
+    "code_dep": "88",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "À minuit, sur le pont de la Vologne, il ne faut pas s'arrêter. À peine le pied posé, elle est devant vous, toute verte, sans qu'on l'ait vue venir. Elle vous entraîne jusqu'au Saut des Cuves, là où l'eau tombe. Elle vous prend par les cheveux et vous tient au-dessus du vide, d'une seule main, en vous balançant. Elle attend. Quand vous avez fini de recommander votre âme à Dieu, elle vous repose exactement où elle vous avait trouvé. Et elle rit. Certains ont eu les cheveux blancs ensuite.",
+    "survie": "Passer avant minuit. Ou raccourcir ses cheveux.",
+    "verite": "Récit vosgien résumé par Paul Sébillot. Les Dames vertes de Franche-Comté sont plus dangereuses : elles séduisent, puis pourchassent. Les cheveux blancs sont de nous.",
+    "sources": "https://archive.org/details/lefolkloredefran02sbuoft ; https://archive.org/details/lefolkloredefran01sbuoft",
+    "oeuvre": "Vila",
+    "artiste": "Andy Paciorek",
+    "annee": "2011",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Vila_by_Andy_Paciorek.jpg",
+    "equivalent": "vila, dame des forêts slaves",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.89,
+     48.088
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "traicousse",
+    "nom": "La Traîcousse",
+    "autres_noms": "Trécouche",
+    "famille": "bete",
+    "icone": "crab",
+    "lieu": "La Semoy aux Hautes-Rivières",
+    "commune": "Les Hautes-Rivières",
+    "code_insee": "08218",
+    "departement": "Ardennes",
+    "code_dep": "08",
+    "region": "Grand Est",
+    "precision": "commune",
+    "attestation": "",
+    "texte": "Là où la Semoy est la plus profonde, le courant ne fait plus de bruit. C'est qu'il passe sur elle. Un crabe, si l'on veut, mais d'un mètre de large, couvert d'écailles brunes, les yeux injectés de sang et une gueule pleine de dents de requin. Elle ne chasse pas. Elle attend que ça vienne : un mouton, un pêcheur, un enfant qui a perdu pied. On ne cherche pas longtemps. Quelques jours plus tard, elle recrache ce qu'elle n'a pas digéré.",
+    "survie": "Se baigner là où l'on voit le fond.",
+    "verite": "Croque-mitaine des eaux, connu aux Hautes-Rivières et à Bohan, en Belgique. Il servait à éloigner les enfants des trous d'eau.",
+    "sources": "https://abookofcreatures.com/category/france/page/3/",
+    "oeuvre": "Décapodes, Formes artistiques de la nature (détail)",
+    "artiste": "Ernst Haeckel",
+    "annee": "1904",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Haeckel_Decapoda.jpg",
+    "equivalent": "crabe épineux d’une planche de zoologie",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.835467,
+     49.88917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "valentre",
+    "nom": "Le Diable du pont Valentré",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "devil-mask",
+    "lieu": "Pont Valentré, Cahors",
+    "commune": "Cahors",
+    "code_insee": "46042",
+    "departement": "Lot",
+    "code_dep": "46",
+    "region": "Occitanie",
+    "precision": "site",
+    "attestation": "1308-1378 (construction)",
+    "texte": "Le pont n'avançait pas. Le maître d'œuvre signa. Le Diable porterait les pierres, et prendrait son âme à la fin, s'il exécutait tous les ordres. Les arches montèrent à une vitesse que les gens de Cahors préféraient ne pas commenter. Au dernier jour, l'homme lui demanda d'aller chercher l'eau des ouvriers. Dans un crible. Le Diable a perdu, et il n'a pas oublié. Chaque nuit, quelqu'un montait desceller la dernière pierre de la tour du milieu. Au matin, le trou était de nouveau là. Il n'y avait qu'une seule échelle.",
+    "survie": "Lire le contrat jusqu'au bout. Prévoir un crible.",
+    "verite": "Les travaux ont duré de 1308 à 1378. En 1879, l'architecte Paul Gout fit combler le trou par une pierre sculptée d'un diablotin, qu'on voit encore. L'échelle est de nous.",
+    "sources": "https://fr.wikipedia.org/wiki/Pont_Valentr%C3%A9",
+    "oeuvre": "Méphistophélès dans les airs, Faust",
+    "artiste": "Eugène Delacroix",
+    "annee": "1828",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Faust_MET_DP370289.jpg",
+    "equivalent": "Méphistophélès, le diable de Faust",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.431726,
+     44.445063
     ]
    }
   }

@@ -20,6 +20,13 @@ creatures.forEach(c => { c.index = sansAccent([c.nom, c.autres_noms, c.lieu, c.c
 const cleTri = c => sansAccent(c.nom).replace(/^(les |la |le |lou |l')/, '');
 creatures.sort((a, b) => cleTri(a).localeCompare(cleTri(b), 'fr'));
 
+// Créatures régionales : la zone où on les raconte, et son étendue
+const zones = new Map(FONDS.zones.features.map(f => {
+  const b = [[180, 90], [-180, -90]];
+  f.geometry.coordinates.flat(2).forEach(([x, y]) => { b[0][0] = Math.min(b[0][0], x); b[0][1] = Math.min(b[0][1], y); b[1][0] = Math.max(b[1][0], x); b[1][1] = Math.max(b[1][1], y); });
+  return [f.properties.zone, b];
+}));
+
 const actives = new Set(Object.keys(FAMILLES));
 let carte, touteLaFrance, pretes = false;
 let selection = null, visibles = creatures;
@@ -84,7 +91,7 @@ const style = {
   sources: {
     voisins: source(FONDS.pays_voisins_ne), france: source(FONDS.france),
     departements: source(FONDS.limites_departements), frontieres: source(FONDS.frontieres_ne),
-    fleuves: source(FONDS.cours_eau_ne),
+    fleuves: source(FONDS.cours_eau_ne), zones: source(FONDS.zones),
     // Tracés lissés, invisibles : ils portent les noms des cours d'eau
     'fleuves-noms': source(FONDS.cours_eau_etiquettes),
     mers: source({ type: 'FeatureCollection', features: [
@@ -115,6 +122,11 @@ const style = {
       paint: { 'line-color': RIVE, 'line-width': ['match', ['get', 'rang'], 4, 2, 5, 2, 6, 1.8, 1.1] } },
     { id: 'frontieres', type: 'line', source: 'frontieres', maxzoom: Z_IGN, paint: { 'line-color': '#2b3335', 'line-width': 1 } },
     { id: 'france-trait', type: 'line', source: 'france', maxzoom: Z_IGN, layout: { 'line-join': 'round' }, paint: { 'line-color': '#7d9296', 'line-width': 1.1 } },
+
+    // Étendue d'une créature régionale, éclairée quand on la choisit ou qu'on la survole
+    { id: 'zone-halo', type: 'line', source: 'zones', filter: ['==', ['get', 'zone'], ''], layout: { 'line-join': 'round' }, paint: { 'line-color': OS, 'line-width': 16, 'line-blur': 14, 'line-opacity': 0.5 } },
+    { id: 'zone-fond', type: 'fill', source: 'zones', filter: ['==', ['get', 'zone'], ''], paint: { 'fill-color': OS, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.24, 10, 0.08], 'fill-antialias': false } },
+    { id: 'zone-trait', type: 'line', source: 'zones', filter: ['==', ['get', 'zone'], ''], layout: { 'line-join': 'round' }, paint: { 'line-color': OS, 'line-width': 1.6, 'line-dasharray': [3, 2], 'line-opacity': 0.9 } },
 
     { id: 'nom-mers', type: 'symbol', source: 'mers', maxzoom: Z_IGN, layout: { 'text-field': ['get', 'nom'], 'text-font': ['Eau Italic'], 'text-size': 20, 'text-letter-spacing': 0.08, 'text-max-width': 7 }, paint: { 'text-color': EAU, 'text-halo-color': MER, 'text-halo-width': 2 } },
     { id: 'nom-fleuves', type: 'symbol', source: 'fleuves-noms', maxzoom: Z_IGN,
@@ -166,9 +178,21 @@ function dessiner() {
   carte.getSource('filets').setData(d.filets);
 }
 
+let zoneVue = '';
+function eclairer(c) { // allume la zone d'une créature régionale, ou l'éteint
+  const cle = c?.zone ? c.id : '';
+  if (!pretes || cle === zoneVue) return;
+  zoneVue = cle;
+  for (const id of ['zone-halo', 'zone-fond', 'zone-trait']) {
+    carte.setFilter(id, ['==', ['get', 'zone'], c?.zone || '']);
+    if (cle) carte.setPaintProperty(id, (id === 'zone-fond' ? 'fill' : 'line') + '-color', FAMILLES[c.famille].couleur);
+  }
+}
+
 /* ---------- Panneau ---------- */
 const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; };
-const txt = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const txt = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+  .replace(/« /g, '«\u00a0').replace(/ ([»:;!?])/g, '\u00a0$1'); // pas de guillemet ni de deux-points seul en début de ligne
 
 for (const [cle, f] of Object.entries(FAMILLES)) {
   const b = el(`<button type="button" class="famille" aria-pressed="true">${medaillon(f.icone, f.couleur)}<b>${f.nom}</b><span>${creatures.filter(c => c.famille === cle).length}</span></button>`);
@@ -213,6 +237,15 @@ const PRECISIONS = {
   commune: 'Placée au centre de la commune citée',
   indicatif: 'Repère indicatif : la créature est connue dans toute la région',
 };
+const position = c => !c.zone ? PRECISIONS[c.precision]
+  : c.zone === 'BB' ? 'Créature régionale\u00a0: la zone éclairée est la Basse-Bretagne, limite traditionnelle tracée à main levée'
+  : c.zone === 'PB' ? 'Créature régionale\u00a0: la zone éclairée est le Pays basque français, tracé à main levée'
+  : 'Créature régionale\u00a0: la zone éclairée montre les départements où on la raconte';
+const OUVRAGES = {
+  lefolkloredefran01sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. I', lefolkloredefran02sbuoft: 'Paul Sébillot, Le Folk-lore de France, t. II',
+  'ebooks/17911': 'George Sand, Légendes rustiques', 'abookofcreatures.com': 'A Book of Creatures (en anglais)',
+};
+const titre = u => Object.entries(OUVRAGES).find(([k]) => u.includes(k))?.[1] || new URL(u).hostname.replace('www.', '');
 let defilement = 0;
 function ouvrir(id, bouger = true) {
   const c = parId.get(id); if (!c) return;
@@ -222,7 +255,7 @@ function ouvrir(id, bouger = true) {
   if (!visibles.includes(c)) { Object.keys(FAMILLES).forEach(k => actives.add(k)); $('#recherche').value = ''; filtrer(); }
   const f = FAMILLES[c.famille];
   const voisines = creatures.filter(x => x !== c).map(x => [distance(c.lngLat, x.lngLat), x]).sort((a, b) => a[0] - b[0]).slice(0, 3);
-  const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? 'Wikipédia, «\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(new URL(u).hostname.replace('www.', ''))}</a>`).join('<br>');
+  const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? 'Wikipédia, «\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
   $('#fiche').innerHTML = `
     <div class="portrait"><button type="button" id="retour">Retour</button><button type="button" id="agrandir">Plein écran</button></div>
     <div class="corps">
@@ -236,7 +269,7 @@ function ouvrir(id, bouger = true) {
         <div><dt>Lieu</dt><dd>${txt(c.lieu)}<br>${txt(c.departement)} (${txt(c.code_dep)})</dd></div>
         <div><dt>Famille</dt><dd>${f.nom}</dd></div>
         ${c.attestation ? `<div><dt>Repère</dt><dd>${txt(c.attestation)}</dd></div>` : ''}
-        <div><dt>Position</dt><dd>${PRECISIONS[c.precision]}</dd></div>
+        <div><dt>Position</dt><dd>${position(c)}</dd></div>
         <div><dt>Source</dt><dd>${liens}</dd></div>
       </dl>
       <h2>Ce qui rôde à côté</h2><ul class="voisines"></ul>
@@ -258,12 +291,17 @@ function ouvrir(id, bouger = true) {
   // Au téléphone, la touche « retour » referme la fiche au lieu de quitter le site
   if (mobile() && !deja && location.hash !== '#' + id) history.pushState({ fiche: true }, '', '#' + id);
   else history.replaceState(history.state, '', '#' + id);
-  dessiner();
+  dessiner(); eclairer(c);
   if (mobile()) carte.resize();
   if (bouger) viser(c);
 }
 function viser(c) {
-  const m = marges(), offset = mobile() ? [(m.left - m.right) / 2, (m.top - m.bottom) / 2] : [0, 0];
+  const m = marges();
+  if (c.zone) { // on cadre toute la région
+    const b = mobile() ? 14 : 50;
+    return carte.fitBounds(zones.get(c.zone), { padding: { top: m.top + b, right: m.right + b, bottom: m.bottom + b, left: m.left + b }, maxZoom: 9, animate: !calme, duration: 1400 });
+  }
+  const offset = mobile() ? [(m.left - m.right) / 2, (m.top - m.bottom) / 2] : [0, 0];
   carte.flyTo({ center: c.lngLat, offset, zoom: Math.max(carte.getZoom(), 8.6), animate: !calme, duration: 1400 });
 }
 function fermer() {
@@ -276,7 +314,7 @@ function fermer() {
   if (history.state?.fiche && location.hash) history.back();
   else history.replaceState(null, '', location.pathname + location.search);
   if (mobile()) carte.resize();
-  dessiner();
+  dessiner(); eclairer(null);
 }
 addEventListener('keydown', e => { if (e.key !== 'Escape') return; const p = $('.portrait.plein'); if (p) $('#agrandir').click(); else fermer(); });
 const depuisAdresse = () => { const id = decodeURIComponent(location.hash.slice(1)); if (parId.has(id)) { if (id !== selection) ouvrir(id); } else if (selection) fermer(); };
@@ -342,6 +380,7 @@ touteLaFrance = () => carte.fitBounds(VUE_FRANCE, { padding: marges(), animate: 
 
 /* ---------- Couches des créatures ---------- */
 carte.on('load', async () => {
+  Brume.attacher(carte, $('#scene'), calme);
   carte.addImage('mer', motifMer(), { pixelRatio: 2 });
   carte.addImage('terre', { width: 8, height: 8, data: new Uint8Array(256).map((_, i) => [0x20, 0x27, 0x25, 255][i % 4]) });
   await Promise.all(creatures.flatMap(c => [
@@ -368,8 +407,8 @@ carte.on('load', async () => {
   pretes = true;
   dessiner();
   carte.on('zoom', dessiner);
-  carte.on('mousemove', 'creatures', () => { carte.getCanvas().style.cursor = 'pointer'; });
-  carte.on('mouseleave', 'creatures', () => { carte.getCanvas().style.cursor = ''; });
+  carte.on('mousemove', 'creatures', e => { carte.getCanvas().style.cursor = 'pointer'; const c = parId.get(e.features[0].properties.id); eclairer(c.zone ? c : parId.get(selection)); });
+  carte.on('mouseleave', 'creatures', () => { carte.getCanvas().style.cursor = ''; eclairer(parId.get(selection)); });
   carte.on('click', e => {
     const m = mobile() ? 20 : 4; // un doigt est moins précis qu'une souris : on prend le médaillon le plus proche
     const ecart = f => { const p = carte.project(f.geometry.coordinates); return Math.hypot(p.x - e.point.x, p.y - e.point.y); };

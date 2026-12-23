@@ -89,6 +89,7 @@ dt{color:var(--cendre)}dd{margin:0}
 /* Carte */
 #scene{position:relative;height:100vh;overflow:hidden;background:var(--nuit)}
 #carte{position:absolute;inset:0}
+.brume-carte{position:absolute;left:0;top:0;pointer-events:none;z-index:1}
 .brume,.lanterne{position:absolute;inset:0;pointer-events:none;z-index:1}
 .brume{overflow:hidden;opacity:.36}
 .brume i{position:absolute;inset:-768px;background:url(../textures/brume1.webp);animation:derive 95s linear infinite}

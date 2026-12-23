@@ -35,6 +35,14 @@
     ['tartaro', 'Comment s’échappe-t-on de la grotte du Tartaro ?', 'Caché sous une peau de mouton', ['En lui racontant une histoire', 'Par la cheminée', 'En disant merci et au revoir'], 'Après lui avoir crevé l’œil avec sa propre broche.'],
     ['meneur', 'Un mendiant du Berry vous demande du pain. Pourquoi accepter ?', 'Il commande peut-être aux loups', ['C’est le roi qui voyage incognito', 'Il vous dira l’heure de votre mort', 'Il fait de très bons sandwichs'], 'Et si deux loups vous raccompagnent, ne trébuchez pas.'],
     ['damepalavas', 'Que crie la Dame blanche de Palavas en 1981 ?', '« Attention au virage ! »', ['« Rendez-moi mon enfant ! »', '« Trop tard ! »', '« Prenez l’autoroute ! »'], 'Puis elle disparaît, portières fermées. Les quatre témoins sont allés tout raconter aux gendarmes.'],
+    ['machecroute', 'D’où vient la Mâchecroute, à Lyon ?', 'Du Rhône, sous le pont de la Guillotière', ['D’une boulangerie de Fourvière', 'Des égouts de la Croix-Rousse', 'Du dernier métro'], 'Au Carnaval, on promenait son effigie, puis on la jetait à l’eau.'],
+    ['chicheface', 'Pourquoi Chicheface est-elle si maigre ?', 'Elle ne mange que des épouses obéissantes', ['Elle ne mange que le vendredi', 'Elle a perdu ses dents contre une armure', 'Elle partage tout avec la Bigorne'], 'La Bigorne, elle, mange les maris obéissants. Elle est énorme.'],
+    ['valentre', 'Qu’a-t-on demandé au Diable pour finir le pont Valentré ?', 'De porter de l’eau dans un crible', ['De compter les pierres à voix haute', 'D’aller à la messe', 'De signer en bas de chaque page'], 'Il a perdu. Pour se venger, il faisait desceller une pierre chaque nuit.'],
+    ['orcu', 'Quel secret l’ogre corse a-t-il livré aux bergers ?', 'La recette du brocciu', ['L’emplacement d’un trésor', 'Le moyen de voler', 'Un raccourci vers Bastia'], 'Ils l’ont écouté jusqu’au bout, puis ils l’ont tué. Bon appétit.'],
+    ['lupeux', 'Le Lupeux ricane dans le noir. Que faut-il faire ?', 'Se taire', ['Lui demander ce qu’il y a', 'Rire plus fort que lui', 'Applaudir'], 'À la troisième question, il vous emmène voir l’étang. De près.'],
+    ['argouges', 'Quel mot fallait-il ne jamais dire devant la fée d’Argouges ?', '« Mort »', ['« Balai »', '« Belle-mère »', '« Samedi »'], 'Son mari l’a lâché un jour de fête, par impatience.'],
+    ['vaudricourt', 'Combien de garçons montent sur l’âne de Vaudricourt ?', 'Vingt', ['Deux', 'Sept', 'Aucun, il mord'], 'Son échine s’allonge à chaque passager. Terminus : l’abreuvoir.'],
+    ['melusinevouvant', 'En combien de temps Mélusine a-t-elle bâti la tour de Vouvant ?', 'En une nuit', ['En sept ans', 'En un samedi', 'Les travaux sont en cours'], 'Avec trois brassées de pierres et une gorgée d’eau. Votre maçon n’a plus d’excuse.'],
   ];
   const VERDICTS = [
     [10, 'Dix doigts, zéro peur', 'Soit vous avez tout lu, soit vous êtes l’un d’eux. Montrez vos pieds.'],
