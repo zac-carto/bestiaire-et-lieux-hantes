@@ -1,0 +1,941 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-kludde",
+    "nom": "Kludde",
+    "autres_noms": "Kledden",
+    "famille": "bete",
+    "icone": "hound",
+    "lieu": "Rives de la Dendre, repère à Merchtem",
+    "commune": "Merchtem",
+    "code_insee": "",
+    "departement": "Brabant flamand",
+    "code_dep": "VBR",
+    "region": "Belgique",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "On l'entend avant de le voir : une chaîne qui traîne, à la cheville gauche. C'est un grand chien noir, et il marche debout. Plus vous courez, plus il va vite. Il vous saute sur le dos, il s'installe, et vous le portez toute la nuit. Au matin, il descend sans dire merci. Parfois il est un oiseau énorme qui passe au-dessus des fermes et qui crie son propre nom, quatre fois, pour qu'on le retienne.",
+    "survie": "Ne pas courir. Ne pas s'attendrir devant un chat, non plus.",
+    "verite": "Il est connu dans tout le Brabant flamand et le long de la Dendre. Les gens d'Alost disent l'avoir chassé vers Termonde.",
+    "sources": "https://nl.wikipedia.org/wiki/Kludde",
+    "oeuvre": "Kludde, à Wijnegem",
+    "artiste": "photo Van Dijck",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kludde_in_Wijnegem_-_256397_-_onroerenderfgoed.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.232,
+     50.956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-langewapper",
+    "nom": "Lange Wapper",
+    "autres_noms": "Le Long Wapper",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Het Steen, Anvers",
+    "commune": "Anvers",
+    "code_insee": "",
+    "departement": "Anvers",
+    "code_dep": "VAN",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Un petit homme suit un ivrogne, la nuit, au bord de l'eau. À chaque réverbère, il est un peu plus grand. L'ivrogne presse le pas. Le petit homme a maintenant la taille d'une porte, puis d'un étage, puis de la maison. L'ivrogne rentre, il pousse le verrou, il monte se coucher, il est sauvé. Il regarde par la fenêtre du deuxième. Un visage le regarde, sans se hausser sur la pointe des pieds.",
+    "survie": "Prendre une chambre sans fenêtre.",
+    "verite": "Il se changeait aussi en nourrisson affamé pour être allaité. Sa statue attend à l'entrée du Steen depuis 1963. Un projet de grand viaduc a porté son nom ; les Anversois l'ont refusé.",
+    "sources": "https://nl.wikipedia.org/wiki/Lange_Wapper_(reus)",
+    "oeuvre": "Lange Wapper, bronze d’Albert Poels",
+    "artiste": "photo CEphoto",
+    "annee": "1963",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Antwerp_Belgium_Lange-Wapper-01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3973,
+     51.2227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-antigoon",
+    "nom": "Druon Antigoon",
+    "autres_noms": "Le Géant à la main coupée",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Fontaine de Brabo, Grand-Place d'Anvers",
+    "commune": "Anvers",
+    "code_insee": "",
+    "departement": "Anvers",
+    "code_dep": "VAN",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Il tenait le péage sur l'Escaut. C'était cher. Ceux qui discutaient le tarif y laissaient une main : il la coupait, et il la lançait dans le fleuve. Un soldat romain, Brabo, est venu discuter le tarif. Il lui a pris la sienne et l'a jetée très loin. « Hand werpen », jeter la main : Antwerpen, Anvers. La ville a gardé le nom, la main, et le goût des péages.",
+    "survie": "Avoir la monnaie.",
+    "verite": "Le nom vient plutôt de « aanwerp », un terrain formé par les alluvions. En 1534, Pieter Coecke van Aelst a fabriqué un Antigoon de procession dont la tête existe toujours.",
+    "sources": "https://nl.wikipedia.org/wiki/Druon_Antigoon",
+    "oeuvre": "Tête d’Antigoon",
+    "artiste": "photo Pieter Coecke van Aelst",
+    "annee": "1534",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pieter_Coecke_van_Aelst_%281502-1550%29_-_hoofd_van_Druon_Antigoon_%281534-1535%29_-_MAS_30-05-2012_14-46-22.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3997,
+     51.2212
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-nutons",
+    "nom": "Les Nutons",
+    "autres_noms": "Lutons, Sotês",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "Grottes de l'Ardenne, repère à Han-sur-Lesse",
+    "commune": "Rochefort",
+    "code_insee": "",
+    "departement": "Namur",
+    "code_dep": "WNA",
+    "region": "Belgique",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils vivent au fond des grottes, et ils savent tout réparer. Le soir, vous posez à l'entrée le chaudron percé, les souliers fatigués, et une galette. Au matin, c'est prêt. Personne ne les a jamais vus travailler, et c'est là-dessus que repose l'arrangement. Un jour, un petit malin a mis de la cendre dans la galette. Ils n'ont pas crié. Ils ont rendu les souliers, cousus ensemble, et on ne les a plus revus.",
+    "survie": "Payer en galettes, et ne pas tricher sur la farine.",
+    "verite": "Presque chaque grotte d'Ardenne a son « trou des Nutons ». On a pensé que le souvenir d'anciens habitants des cavernes pouvait être à l'origine du récit.",
+    "sources": "https://fr.wikipedia.org/wiki/Nuton",
+    "oeuvre": "Un nuton endormi",
+    "artiste": "photo Lucyin",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:N%C3%BBton_doirmant.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.187,
+     50.125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-bayard",
+    "nom": "Le Cheval Bayard",
+    "autres_noms": "Ros Beiaard",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Rocher Bayard, Dinant",
+    "commune": "Dinant",
+    "code_insee": "",
+    "departement": "Namur",
+    "code_dep": "WNA",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Quatre frères sur un seul cheval, et l'armée de Charlemagne derrière. Devant, le vide, et la Meuse en bas. Les soldats ont ralenti : c'était fini. Bayard a frappé le rocher et il a sauté le fleuve avec ses quatre cavaliers. La pierre s'est fendue. Plus tard, l'empereur l'a fait jeter à l'eau avec une meule au cou. Il a cassé la meule, il est remonté sur l'autre rive, et il est parti dans la forêt. Chaque été, à la Saint-Jean, on l'entend.",
+    "survie": "Se serrer un peu.",
+    "verite": "L'aiguille fait environ quarante mètres. Ce sont les soldats de Louis XIV qui ont ouvert le passage, pour y faire tenir une route. À Termonde, un Bayard de procession porte quatre vrais frères.",
+    "sources": "https://fr.wikipedia.org/wiki/Rocher_Bayard",
+    "oeuvre": "Le Rocher Bayard, à Dinant",
+    "artiste": "Gustave Courbet",
+    "annee": "1856",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Rocher_%C3%A0_Bayard%2C_%C3%A0_Dinant.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9205,
+     50.2447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-doudou",
+    "nom": "Le Doudou",
+    "autres_noms": "Le Dragon de Mons",
+    "famille": "dragon",
+    "icone": "dragon-head",
+    "lieu": "Grand-Place de Mons",
+    "commune": "Mons",
+    "code_insee": "",
+    "departement": "Hainaut",
+    "code_dep": "WHT",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "1440",
+    "texte": "Une fois l'an, le dragon entre sur la place. Il a une queue de dix mètres, avec du crin au bout. Il est en osier, et tout le monde le sait, et tout le monde se jette dessus quand même, parce qu'un crin arraché porte bonheur jusqu'à l'année suivante. Saint Georges le charge à la lance, qui se brise. Il sort alors un pistolet. Le dragon meurt vers une heure moins le quart. On va déjeuner.",
+    "survie": "Avoir les ongles longs et le souffle court.",
+    "verite": "Le combat s'appelle le Lumeçon. Il est joué le dimanche de la Trinité, après la procession du Car d'Or, et l'Unesco l'a inscrit au patrimoine de l'humanité en 2005.",
+    "sources": "https://fr.wikipedia.org/wiki/Ducasse_de_Mons",
+    "oeuvre": "Saint Georges tue le dragon",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1866",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_fight-_St_George_kills_the_dragon_VI_-_Google_Art_ProjectFXD.jpg",
+    "equivalent": "saint Georges et le dragon, tableau anglais",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.9523,
+     50.4546
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-macralles",
+    "nom": "Les Macralles",
+    "autres_noms": "Sorcières wallonnes",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Vielsalm",
+    "commune": "Vielsalm",
+    "code_insee": "",
+    "departement": "Luxembourg",
+    "code_dep": "WLX",
+    "region": "Belgique",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Elles se retrouvent la nuit dans la lande, avec un balai, un fichu et de mauvaises intentions. Elles tournent le lait, elles nouent les crinières, elles font boiter celui qui a mal parlé. Elles arrivent par la cheminée. À Vielsalm, la veille de la fête des myrtilles, elles tiennent encore leur sabbat, en public, et elles font monter les notables sur la scène pour leur dire ce qu'elles pensent d'eux. En wallon. Ils sourient sans être sûrs.",
+    "survie": "Apprendre un peu de wallon.",
+    "verite": "« Macralle » veut dire sorcière en wallon de Liège et d'Ardenne. Plusieurs villages ont leur groupe : Haccourt, Ellezelles, Stambruges, Vielsalm.",
+    "sources": "https://fr.wikipedia.org/wiki/Macrale",
+    "oeuvre": "Les Macralles du Val de Salm",
+    "artiste": "photo Hugo.3329",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Les_macralles_du_Val_de_Salm_%28Vielsalm%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.915,
+     50.284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-tchantches",
+    "nom": "Tchantchès",
+    "autres_noms": "Le Prince d'Outremeuse",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Outremeuse, Liège",
+    "commune": "Liège",
+    "code_insee": "",
+    "departement": "Liège",
+    "code_dep": "WLG",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "vers 1860",
+    "texte": "Il est né entre deux pavés, en chantant. Il avait un grand nez, qu'une chute sur un bout de fer n'a pas arrangé. Au premier biberon d'eau, il a fait la grimace ; au biscuit trempé dans le genièvre, il a souri. Charlemagne passait. Il l'a pris avec lui. Tchantchès a fait Roncevaux à coups de tête, puis il est rentré boire un verre. Il est en bois. Il a toujours raison.",
+    "survie": "Ne pas accepter le concours de coups de tête.",
+    "verite": "C'est une marionnette, apparue vers 1860 dans le théâtre de Léopold Leloup, rue Roture. On la plaçait entre deux scènes pour amuser les étudiants en médecine.",
+    "sources": "https://fr.wikipedia.org/wiki/Tchantchès",
+    "oeuvre": "Tchantchès",
+    "artiste": "photo Fauconnier01",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tchantch%C3%A8s.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.581,
+     50.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-manneken",
+    "nom": "Manneken-Pis",
+    "autres_noms": "Le petit Julien",
+    "famille": "figure",
+    "icone": "imp-laugh",
+    "lieu": "Rue de l'Étuve, Bruxelles",
+    "commune": "Bruxelles",
+    "code_insee": "",
+    "departement": "Bruxelles",
+    "code_dep": "BRU",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "L'ennemi avait posé des explosifs sous les remparts, et la mèche brûlait. Un petit garçon passait. Il avait justement envie. La ville a été sauvée, et on n'a jamais eu le courage de lui dire d'arrêter. Une autre version parle d'une sorcière qui l'a trouvé sur son seuil et qui l'a changé en pierre. Dans les deux cas, il y est encore, il ne vous regarde pas, et il a plus de mille costumes dans son armoire.",
+    "survie": "Ne pas se tenir juste devant.",
+    "verite": "Il mesure 55 centimètres et demi. Des soldats de Louis XV l'ont enlevé en 1747 ; le roi s'est excusé par un habit de gentilhomme. L'original est au musée depuis des années.",
+    "sources": "https://fr.wikipedia.org/wiki/Manneken-Pis",
+    "oeuvre": "Manneken-Pis",
+    "artiste": "photo Eva.gut.lop",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Manneken_Pis_%28Bruselas%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.35,
+     50.845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-blancmoussis",
+    "nom": "Les Blancs-Moussis",
+    "autres_noms": "Les Moines au long nez",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Stavelot",
+    "commune": "Stavelot",
+    "code_insee": "",
+    "departement": "Liège",
+    "code_dep": "WLG",
+    "region": "Belgique",
+    "precision": "commune",
+    "attestation": "1502",
+    "texte": "Ils sont tout blancs, ils ont une cape, un capuchon et un nez rouge long comme une carotte. Ils ne parlent pas. Ils grognent. Ils avancent par centaines, au milieu du carême, et ils frappent la tête des gens avec une vessie de porc gonflée. Si vous êtes à la fenêtre, ils ont une échelle. Les moines de l'abbaye avaient interdit la fête aux religieux. Le village y est allé déguisé en religieux.",
+    "survie": "Fermer aussi les fenêtres du premier étage.",
+    "verite": "La fête a lieu le quatrième dimanche du carême. Le prince-abbé a interdit l'habit de moine ; les habitants ont trouvé le costume blanc en 1502, et il a bien fallu l'accepter.",
+    "sources": "https://fr.wikipedia.org/wiki/Laetare_de_Stavelot",
+    "oeuvre": "Cortège des Blancs-Moussis",
+    "artiste": "photo David Edgar",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:BlancsMoussisProcession.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.931,
+     50.395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-goliath",
+    "nom": "Goliath d'Ath",
+    "autres_noms": "Gouyasse",
+    "famille": "geant",
+    "icone": "visored-helm",
+    "lieu": "Grand-Place d'Ath",
+    "commune": "Ath",
+    "code_insee": "",
+    "departement": "Hainaut",
+    "code_dep": "WHT",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "1481",
+    "texte": "Il fait quatre mètres, il pèse autour de cent trente kilos, et le samedi il se marie. Le mariage est célébré à l'église, avec la mariée, qui est aussi grande que lui. En sortant, il croise un petit berger. Le berger récite son texte, il lance sa balle, et il vise la lucarne par où regarde le porteur. S'il touche, on dit que l'année sera bonne. Goliath tombe rarement. Il doit encore danser.",
+    "survie": "Ne pas rester sous la mariée.",
+    "verite": "Les géants d'Ath sortent le quatrième week-end d'août, avec le cheval Bayard et Samson. Goliath marche en ville depuis le XVe siècle.",
+    "sources": "https://fr.wikipedia.org/wiki/Ducasse_d'Ath",
+    "oeuvre": "Ambiorix, géant d’Ath",
+    "artiste": "photo Cedoki",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ambiorixath7800.jpg",
+    "equivalent": "un autre géant du cortège, Ambiorix",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.778,
+     50.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-jandelichte",
+    "nom": "Jan de Lichte",
+    "autres_noms": "Le Bandit du pays d'Alost",
+    "famille": "figure",
+    "icone": "meat-cleaver",
+    "lieu": "Velzeke, près de Zottegem",
+    "commune": "Zottegem",
+    "code_insee": "",
+    "departement": "Flandre-Orientale",
+    "code_dep": "VOV",
+    "region": "Belgique",
+    "precision": "commune",
+    "attestation": "1748",
+    "texte": "La guerre avait mangé la région. Il y avait des soldats dans les granges et plus rien dans les huches. Il avait vingt-cinq ans et une bande. Ils entraient de nuit, ils prenaient le lard, les chemises et les sous, et de temps en temps la vie. On les a rabattus comme du gibier. Il est mort sur la roue, à Alost. Depuis, chaque vieux trou de la région est sa cachette, et chaque butin manquant est le sien.",
+    "survie": "Ne pas creuser chez les gens pour vérifier.",
+    "verite": "Né en 1723, exécuté en 1748. Une bonne partie de « sa » bande ne se connaissait pas. Louis Paul Boon en a fait un roman, et la télévision une série.",
+    "sources": "https://nl.wikipedia.org/wiki/Jan_de_Lichte_(bendeleider)",
+    "oeuvre": "Jan de Lichte, statue à Alost",
+    "artiste": "photo Henxter",
+    "annee": "1981",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jan_de_Lichte_D%27Haese_02.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.78,
+     50.883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-uilenspiegel",
+    "nom": "Till l'Espiègle",
+    "autres_noms": "Tijl Uilenspiegel",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Damme, près de Bruges",
+    "commune": "Damme",
+    "code_insee": "",
+    "departement": "Flandre-Occidentale",
+    "code_dep": "VWV",
+    "region": "Belgique",
+    "precision": "commune",
+    "attestation": "1867",
+    "texte": "Il fait toujours ce qu'on lui dit, et c'est là que les ennuis commencent. On lui dit de surveiller le feu : il le regarde. On lui dit d'aller au diable : il demande la route. Il se moque du prince, de l'évêque et du boulanger. Le jour où l'on brûle son père, il cesse de rire un moment, il met un peu de cendre dans un sachet, et il porte ce sachet sur la poitrine. Puis il recommence, mieux.",
+    "survie": "Préciser les consignes.",
+    "verite": "Le farceur allemand date des années 1500. Charles De Coster l'a fait naître à Damme en 1867 et en a fait un rebelle flamand contre l'Espagne. La ville lui a bâti un musée.",
+    "sources": "https://nl.wikipedia.org/wiki/Tijl_Uilenspiegel",
+    "oeuvre": "Till l’Espiègle, page de titre",
+    "artiste": "anonyme",
+    "annee": "1515",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Till_Eulenspiegel.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.281,
+     51.252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-berthe",
+    "nom": "Berthe de La Roche",
+    "autres_noms": "La Dame du château",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Château de La Roche-en-Ardenne",
+    "commune": "La Roche-en-Ardenne",
+    "code_insee": "",
+    "departement": "Luxembourg",
+    "code_dep": "WLX",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Son père l'avait promise au vainqueur d'un tournoi. Le vainqueur est arrivé en noir, le visage caché, et il l'a emmenée dans la chambre haute. Au matin, la porte était ouverte sur le vide. En bas, dans l'Ourthe, il y avait la robe de noces. L'autre fiancée, celle d'avant, avait fait un pacte, et elle se battait bien. Les soirs d'été, une forme blanche passe sur le rempart. Elle vient à l'heure annoncée sur l'affiche.",
+    "survie": "Se renseigner sur les anciennes fiancées.",
+    "verite": "Le château domine une boucle de l'Ourthe. En juillet et en août, un spectacle fait apparaître Berthe presque chaque soir. L'autre Berthe, elle, n'a pas d'horaire.",
+    "sources": "https://fr.wikipedia.org/wiki/Château_de_La_Roche-en-Ardenne",
+    "oeuvre": "Le Château de La Roche-en-Ardenne",
+    "artiste": "photo Nenea hartia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castle_of_La_Roche-en-Ardenne.02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.5765,
+     50.182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-nekker",
+    "nom": "Le Nekker",
+    "autres_noms": "Nikker",
+    "famille": "lutin",
+    "icone": "fish-monster",
+    "lieu": "Dyle et quartier du Nekkerspoel, Malines",
+    "commune": "Malines",
+    "code_insee": "",
+    "departement": "Anvers",
+    "code_dep": "VAN",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "Il habite l'eau noire, sous le pont. Il est vieux, il est mouillé, et il est toujours de bonne humeur. On l'a vu sortir la tête, siffler un air, rire aux éclats, puis replonger, comme quelqu'un qui en connaît une bien bonne. Il ne raconte jamais la fin. Les enfants se penchent pour l'entendre. C'est à ce moment-là que les mères crient, et elles crient très fort.",
+    "survie": "Écouter la musique depuis le milieu du chemin.",
+    "verite": "À Malines, une rue et tout un quartier portent son nom. Il servait surtout à tenir les petits loin des canaux.",
+    "sources": "https://nl.wikipedia.org/wiki/Nikker_(folklore)",
+    "oeuvre": "Nøkken",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1904",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kittelsen_-_N%C3%B8kken_%28Nasjonalmuseet%292.jpg",
+    "equivalent": "le Nøkken, ondin norvégien",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.49,
+     51.027
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-weerwolf",
+    "nom": "Le Loup-garou de Flandre",
+    "autres_noms": "Weerwolf",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Campagnes flamandes, repère à Courtrai",
+    "commune": "Courtrai",
+    "code_insee": "",
+    "departement": "Flandre-Occidentale",
+    "code_dep": "VWV",
+    "region": "Belgique",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il a une peau, et la peau fait tout. Il la garde dans un arbre creux ou dans le four à pain. La nuit, il l'enfile, et il doit courir, qu'il en ait envie ou non. Le jour, il est poli, il est fatigué, il a de la boue sur les coudes. Un voisin a trouvé la peau et l'a jetée au feu. De l'autre bout du village, l'homme s'est mis à hurler, comme si l'on brûlait la sienne. Puis il a dormi, enfin.",
+    "survie": "Vérifier le four avant de l'allumer.",
+    "verite": "En Flandre, on devient loup par une peau reçue du diable plutôt que par une morsure. La brûler délivre l'homme, à condition qu'il soit loin.",
+    "sources": "https://nl.wikipedia.org/wiki/Weerwolf",
+    "oeuvre": "Un loup-garou à Genève",
+    "artiste": "From collection of en:Johann Jakob Wick",
+    "annee": "1580",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Werewolf_in_Geneva_%281580%29.png",
+    "equivalent": "un loup-garou genevois",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.265,
+     50.828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-fiances",
+    "nom": "La Croix des Fiancés",
+    "autres_noms": "François et Marie",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Hautes Fagnes, entre Jalhay et Baraque Michel",
+    "commune": "Jalhay",
+    "code_insee": "",
+    "departement": "Liège",
+    "code_dep": "WLG",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "1871",
+    "texte": "Il leur manquait un papier pour se marier. Il fallait aller le chercher de l'autre côté, en Prusse, par la fagne, un dimanche de janvier. On leur a dit que la neige venait. Ils ont dit que c'était pour le mariage. On les a retrouvés au dégel, à deux kilomètres l'un de l'autre. Lui n'avait plus son manteau. Elle avait un billet glissé dans le corsage, écrit au crayon : « Marie vient de mourir, et moi je vais le faire. »",
+    "survie": "Remettre le mariage au printemps.",
+    "verite": "François Reiff et Marie Solheid sont partis de Jalhay le 22 janvier 1871. La croix actuelle date de 1931. Des promeneurs y déposent encore des fleurs.",
+    "sources": "https://fr.wikipedia.org/wiki/Croix_des_Fiancés",
+    "oeuvre": "La Croix des Fiancés",
+    "artiste": "photo J. Thurion",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0 BE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Be_Fagnes_Croix_fiances_borne.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0444,
+     50.5117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-miranda",
+    "nom": "Le Château Miranda",
+    "autres_noms": "Château de Noisy",
+    "famille": "chateau",
+    "icone": "spooky-house",
+    "lieu": "Celles, près de Houyet",
+    "commune": "Houyet",
+    "code_insee": "",
+    "departement": "Namur",
+    "code_dep": "WNA",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Il avait une tour d'horloge, plus de fenêtres que l'année n'a de jours, et plus personne derrière. On venait la nuit, avec une lampe, par un trou de la clôture. Le plancher cédait un peu. Dans l'escalier, on entendait quelqu'un monter, et comme on était venus à deux, on ne s'inquiétait pas. C'était après, dehors, qu'on en parlait. Et l'autre disait qu'il n'était pas monté.",
+    "survie": "Trop tard : il a été rasé en 2017. L'escalier, on ne sait pas.",
+    "verite": "Construit entre 1866 et 1907, le château a servi de colonie de vacances pour les enfants de cheminots. Abandonné depuis les années 1990, il a été démoli à partir d'octobre 2016.",
+    "sources": "https://fr.wikipedia.org/wiki/Château_de_Noisy",
+    "oeuvre": "Le Château Miranda",
+    "artiste": "photo Jambon d Ardenne",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Chateau_Noisy_110823_124.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9902,
+     50.2222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-tombeau",
+    "nom": "Le Tombeau du Géant",
+    "autres_noms": "Botassart",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Méandre de la Semois, Botassart",
+    "commune": "Bouillon",
+    "code_insee": "",
+    "departement": "Luxembourg",
+    "code_dep": "WLX",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le géant était un Trévire, et César avait gagné. On allait l'emmener à Rome, pour le montrer dans une cage. Il a regardé la rivière en bas, il a regardé les soldats, et il a sauté. Les siens sont venus la nuit. Il n'y avait pas de fosse à sa taille. Ils l'ont couché dans la boucle de la Semois, ils ont mis de la terre, puis des arbres, puis encore des arbres. Il a toute la colline pour lui.",
+    "survie": "Parler bas au belvédère. Il y a quelqu'un en dessous.",
+    "verite": "C'est un méandre presque refermé autour d'une butte boisée. En 2016, environ cent mille visiteurs sont venus la regarder d'en haut.",
+    "sources": "https://fr.wikipedia.org/wiki/Botassart",
+    "oeuvre": "Le Tombeau du Géant",
+    "artiste": "photo LimoWreck",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Botassart_-_Le_Tombeau_du_G%C3%A9ant_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.006,
+     49.818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-orval",
+    "nom": "L'Abbaye d'Orval",
+    "autres_noms": "La Truite et l'Anneau",
+    "famille": "sacre",
+    "icone": "well",
+    "lieu": "Abbaye d'Orval, Villers-devant-Orval",
+    "commune": "Florenville",
+    "code_insee": "",
+    "departement": "Luxembourg",
+    "code_dep": "WLX",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "La comtesse Mathilde trempait sa main dans la source, et son alliance a glissé. C'était l'anneau de son mari mort. Elle est allée prier un moment. Quand elle est revenue, une truite est montée à la surface avec l'anneau dans la bouche. « C'est ici le val d'or », a-t-elle dit, et elle a fait bâtir un monastère. La truite n'a rien demandé. On l'a mise sur les bouteilles de bière.",
+    "survie": "Garder les mains dans les poches près de la fontaine.",
+    "verite": "Le blason de l'abbaye porte un anneau d'or qui sort de l'eau. Le bassin s'appelle toujours fontaine Mathilde, et les moines brassent depuis 1931.",
+    "sources": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_d'Orval",
+    "oeuvre": "La Fontaine Mathilde, à Orval",
+    "artiste": "photo F5ZV",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:BE-LX-Orval_Abbaye_Fontaine_Mathilde.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3489,
+     49.6397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-villers",
+    "nom": "L'Abbaye de Villers",
+    "autres_noms": "Les Cachots de Villers",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Villers-la-Ville",
+    "commune": "Villers-la-Ville",
+    "code_insee": "",
+    "departement": "Brabant wallon",
+    "code_dep": "WBR",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Les moines sont partis à la Révolution, et les arbres sont entrés. Il reste des arches, des corneilles, et une prison. Victor Hugo y est descendu avec une bougie. Il a compté quatre cachots de pierre, chacun avec un reste de porte de fer, une lucarne trop haute, et de l'eau au sol. Celui qu'on y mettait n'avait pas la place de se tenir couché. Hugo est remonté très en colère. On dit qu'il a gravé son nom sur le mur, comme tout le monde.",
+    "survie": "Garder la bougie pour le retour.",
+    "verite": "Il a décrit ces cachots dans « Les Misérables ». L'abbaye cistercienne, fondée en 1146, est l'une des plus grandes ruines du pays.",
+    "sources": "https://fr.wikipedia.org/wiki/Abbaye_de_Villers",
+    "oeuvre": "L’Abbaye de Villers",
+    "artiste": "photo Jean-Pol GRANDMONT",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:0_Villers-la-Ville_050910_%2824%29.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.5295,
+     50.591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-gravensteen",
+    "nom": "Le Gravensteen",
+    "autres_noms": "Château des comtes de Flandre",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Gand",
+    "commune": "Gand",
+    "code_insee": "",
+    "departement": "Flandre-Orientale",
+    "code_dep": "VOV",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "1180",
+    "texte": "Le comte Philippe revenait d'Orient. Il l'a bâti pour que les Gantois lèvent la tête et se taisent. En dessous, il y avait des salles qui n'ont pas de fenêtre. Les Gantois ne se sont jamais tus très longtemps. Une nuit de 1949, des étudiants ont fermé la porte derrière eux et ont tenu le château contre la police, avec des fruits pourris. Ils protestaient contre le prix de la bière. Personne n'a été écartelé. Les outils étaient là, pourtant.",
+    "survie": "Ne pas toucher aux instruments. Ils marchent.",
+    "verite": "Le château de 1180 a servi de tribunal et de prison, puis de filature. Il abrite aujourd'hui une collection d'armes et d'instruments de torture.",
+    "sources": "https://fr.wikipedia.org/wiki/Château_des_comtes_de_Flandre",
+    "oeuvre": "Le Gravensteen",
+    "artiste": "photo Davidh820",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:25890_Gravensteen%2C_Gent.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.7205,
+     51.0572
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-minnewater",
+    "nom": "Le Minnewater",
+    "autres_noms": "Le Lac d'Amour",
+    "famille": "eau",
+    "icone": "willow-tree",
+    "lieu": "Bruges",
+    "commune": "Bruges",
+    "code_insee": "",
+    "departement": "Flandre-Occidentale",
+    "code_dep": "VWV",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Minna aimait Stromberg, qui était parti se battre contre les Romains. Son père lui a trouvé quelqu'un d'autre, et un jour pour la noce. La veille, elle s'est enfuie dans les bois. Stromberg est revenu, il l'a cherchée, il l'a trouvée au bord d'un ruisseau. Elle avait encore la force de le reconnaître, pas beaucoup plus. Il a construit une digue, il a mis Minna au fond, et il a laissé l'eau revenir. C'est un joli lac. Il y a des cygnes.",
+    "survie": "Traverser le pont à deux. On dit que l'amour dure. On ne dit pas combien.",
+    "verite": "Le bassin servait de réserve d'eau aux canaux de Bruges. L'histoire de Minna est une explication tardive de son nom.",
+    "sources": "https://nl.wikipedia.org/wiki/Minnewater",
+    "oeuvre": "Le Minnewater",
+    "artiste": "photo DELAHJ",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%22Het_Minnewater_in_Brugge%22_%283%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.224,
+     51.1995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-doel",
+    "nom": "Doel",
+    "autres_noms": "Le Village vide",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Doel, sur l'Escaut",
+    "commune": "Beveren",
+    "code_insee": "",
+    "departement": "Flandre-Orientale",
+    "code_dep": "VOV",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "1999",
+    "texte": "Le port d'Anvers devait s'agrandir, et le village était à la place des conteneurs. On a prié les gens de partir. Ils sont partis, presque tous. Les murs se sont couverts de peintures : un rat géant, un corbeau, des visages. Il reste un moulin, une église penchée, une poignée d'habitants, et derrière, les deux tours de la centrale qui fument sans bruit. Les conteneurs, eux, ne sont jamais venus. Pas encore.",
+    "survie": "Sonner avant d'entrer. Il y a peut-être quelqu'un.",
+    "verite": "Doel a compté plus de mille habitants. L'église penche parce que ses fondations sont trop courtes. Le sort du village a changé plusieurs fois.",
+    "sources": "https://fr.wikipedia.org/wiki/Doel",
+    "oeuvre": "Une rue de Doel",
+    "artiste": "photo Marcel Oosterwijk",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:2017_Belgium_ghost_town_Doel.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.265,
+     51.3104
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-weris",
+    "nom": "La Pierre Haina",
+    "autres_noms": "Les Mégalithes de Wéris",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Wéris, près de Durbuy",
+    "commune": "Durbuy",
+    "code_insee": "",
+    "departement": "Luxembourg",
+    "code_dep": "WLX",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Au-dessus du village, une grosse pierre blanche ferme un trou, et le trou descend jusqu'en bas. La nuit, le Diable la pousse et sort faire sa tournée dans les fermes. Il la remet en rentrant. Il est soigneux. Plus loin, il y a son lit, en pierre aussi, avec la marque du dos. Un matin, il a trop dormi. Les gens l'ont vu courir vers la colline, les mains sur les oreilles, pendant que les cloches sonnaient.",
+    "survie": "Ne pas déplacer la pierre pour voir.",
+    "verite": "Le bloc est blanchi à la chaux chaque automne. Vue de là, la vallée aligne deux dolmens et plusieurs menhirs vieux d'environ cinq mille ans.",
+    "sources": "https://fr.wikipedia.org/wiki/Pierre_Haina ; https://fr.wikipedia.org/wiki/Wéris",
+    "oeuvre": "La Pierre Haina",
+    "artiste": "photo Lucyin",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pire_Hain%C3%A5.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.542,
+     50.326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "be-bouillon",
+    "nom": "Le Château de Bouillon",
+    "autres_noms": "Le Fort de Godefroy",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Bouillon",
+    "commune": "Bouillon",
+    "code_insee": "",
+    "departement": "Luxembourg",
+    "code_dep": "WLX",
+    "region": "Belgique",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "Godefroy voulait partir pour Jérusalem, et il lui fallait de l'argent. Il a mis son château en gage, chez l'évêque de Liège, avec promesse de le reprendre au retour. Il n'est pas rentré. L'évêque a gardé le château. Dans le fauteuil taillé dans le roc, là-haut, on dit que quelqu'un s'assoit encore les soirs de vent et regarde la route, comme on attend un acheteur, ou un propriétaire.",
+    "survie": "Rapporter l'argent, si c'est vous.",
+    "verite": "Godefroy a pris la tête de la première croisade et il est mort à Jérusalem en 1100. Il avait vendu ou engagé ses terres à l'évêque Otbert pour payer le voyage.",
+    "sources": "https://fr.wikipedia.org/wiki/Château_de_Bouillon",
+    "oeuvre": "Le Château de Bouillon",
+    "artiste": "photo Basvb",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bouillon_%28158%29.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0662,
+     49.7932
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+li-wildmannli|On which days did the Wildmandli not come to feed the cows?|Foehn days|Sundays|Friday the 13th|At full moon|Once, someone forgot to tell the valley.
+li-schwestern|What did the Three Sisters refuse the beautiful lady?|A few berries|A kiss|The way|A dance|Their hearts were already made of stone.
+li-schimmel|Why is the knight of the Malanser still galloping?|He has to pay back what he took|He has lost his key|He is training|The horse will not stop|At one night per night.
+li-tobelhocker|Who are the Tobelhocker, sitting in the ravine?|Those who denounced the witches|The witches|Solicitors|Lost herdsmen|Their descendants too, to the ninth generation.
+li-gutenberg|What do the walls of Balzers want to do, people say?|Go back up to the castle|Fall on the mayor|See the sea|Sleep|Their stones were taken from up there.
+li-schalun|What was left in the Wildschloss when it burned?|Hardly anything, it had been emptied|Treasure|Thirty guests|A dragon|The walls are two metres thick.
+li-schellenberg|How many ruined castles are there at Schellenberg?|Two|One|Thirteen|One and a half|They turned their backs on each other.
+=|10|The cows are fed|Ten fingers. Biizi and Baazi would be proud.
+=|8|Your wall is still there|It moved a little last night. It is the foehn.
+=|5|You missed mass for some berries|A lady is coming. Share.
+=|2|A seat is kept for you at the stone table|For nine generations. Tell the children.
+=|0|You are the fourth sister|You have no fingers left, but a superb view.

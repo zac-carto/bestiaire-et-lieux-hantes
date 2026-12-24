@@ -1,0 +1,12 @@
+mc-devote|What guided Saint Devota's boat?|A dove|A lighthouse|A dolphin|A husband|It came out of her mouth.
+mc-devote|What is burned in Monaco every 26 January?|A boat|A yacht|A bill|A straw thief|In memory of the failed theft of the relics.
+mc-malizia|What did Francesco Grimaldi disguise himself as in 1297?|A monk|A fisherman|A croupier|A bush|Two armed monks still hold the coat of arms.
+mc-hercule|What does “Monoikos”, a possible origin of the name Monaco, mean?|He who lives alone|The port of monkeys|The gaming table|The expensive rock|It was a nickname of Hercules.
+mc-wells|What was laid on the table when the bank broke?|A black cloth|A crown|An egg|The manager|An idea of François Blanc's.
+mc-wells|What was Charles Wells's real trade?|Fraudster|Mathematician|Watchmaker|Bishop|He sold inventions that did not exist.
+mc-observatoire|What is strange about the air in the Observatory Cave?|It gets warmer as you go down|It smells of lavender|It whistles the anthem|There is none|It is usually the other way round.
+=|10|The house offers you a drink|Ten fingers, and you are leaving before winter.
+=|8|The dove is flying ahead of you|Follow it. Leave the relics.
+=|5|A monk is ringing at the door|He has very fine boots.
+=|2|A black cloth is laid on your table|It is not the bank that has broken.
+=|0|They are burning your boat|Every year, on 26 January. There will be a crowd.

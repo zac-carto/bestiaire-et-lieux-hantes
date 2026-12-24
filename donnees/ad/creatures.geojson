@@ -1,0 +1,257 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-dama",
+    "nom": "La Dame blanche d'Auvinyà",
+    "autres_noms": "La Dama Blanca",
+    "famille": "fee",
+    "icone": "ghost",
+    "lieu": "Auvinyà, Sant Julià de Lòria",
+    "commune": "Sant Julià de Lòria",
+    "code_insee": "",
+    "departement": "Sant Julià de Lòria",
+    "code_dep": "SJ",
+    "region": "Andorre",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Elle gardait la route. L'évêque d'Urgell montait réclamer toujours plus d'impôts, et il est venu un soir la voir en personne. On n'a jamais revu l'évêque. Peu après, un loup noir s'est mis à égorger le pays, et il avait l'air de savoir où habitaient les gens. Le syndic a fini par le tuer. Il n'a plus dormi. Le loup venait dans ses rêves, il s'asseyait, et il réclamait l'impôt.",
+    "survie": "Payer. Ou ne pas ouvrir au loup.",
+    "verite": "Dernière d'une lignée qui tenait les passages vers l'Urgell, elle protège les Andorrans contre l'évêque. Sa statue de métal se trouve à l'entrée d'Auvinyà.",
+    "sources": "https://ca.wikipedia.org/wiki/Dama_Blanca_d'Aubinyà",
+    "oeuvre": "La Dame blanche de Rožmberk",
+    "artiste": "photo Wolfgang Sauber",
+    "annee": "XVIIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ro%C5%BEmberk_Untere_Burg_-_Rosenberger_Halle_2_Wei%C3%9Fe_Frau.jpg",
+    "equivalent": "la Dame blanche de Rožmberk, en Bohême",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.49,
+     42.452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-tamarro",
+    "nom": "Le Tamarro",
+    "autres_noms": "La Bête qu'on n'a jamais vue",
+    "famille": "bete",
+    "icone": "sasquatch",
+    "lieu": "Forêts d'Andorre, repère à La Massana",
+    "commune": "La Massana",
+    "code_insee": "",
+    "departement": "La Massana",
+    "code_dep": "MA",
+    "region": "Andorre",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Sa fourrure vaut une fortune. On le chasse la nuit, à plusieurs, et l'on a toujours besoin d'un étranger. L'étranger tient le sac, au bon endroit, sans bouger, sans parler. Les autres vont rabattre la bête. Ils partent avec leurs lampes, en criant un peu, puis moins. Vers trois heures du matin, l'étranger commence à réfléchir. Au village, il reste une place au comptoir, et tout le monde se tait quand il entre.",
+    "survie": "Demander à rabattre.",
+    "verite": "C'est le cousin du dahu français, du gamusino espagnol et du Wolpertinger bavarois. Pour l'étudier, il suffit d'être deux et d'avoir un sac.",
+    "sources": "https://ca.wikipedia.org/wiki/Tamarro",
+    "oeuvre": "Panneau de passage de dahuts",
+    "artiste": "photo Jihelpé",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Passage_de_dahut.jpg",
+    "equivalent": "un panneau pour le dahu, son cousin",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.515,
+     42.545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-menairons",
+    "nom": "Les Menairons",
+    "autres_noms": "Minairons",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Pierriers d'Ordino",
+    "commune": "Ordino",
+    "code_insee": "",
+    "departement": "Ordino",
+    "code_dep": "OR",
+    "region": "Andorre",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils tiennent par milliers dans un étui à aiguilles. Quand on l'ouvre, ils sortent tous à la fois : « Que faisons-nous ? Que disons-nous ? » Il faut répondre tout de suite. Ils rentrent le foin d'un été en une minute, puis ils reviennent : « Que faisons-nous ? » S'il n'y a plus de travail, ils tuent le patron. Un homme a ouvert la boîte sans le faire exprès. Il a montré la montagne. « Mettez ces pierres en tas. » On voit encore les tas.",
+    "survie": "Avoir une très longue liste de choses à faire.",
+    "verite": "On les récolte sous la fougère, la nuit de la Saint-Jean, dit-on. La légende explique ainsi les grands pierriers des Pyrénées, que le gel a faits plus lentement.",
+    "sources": "https://ca.wikipedia.org/wiki/Minairó",
+    "oeuvre": "Les Galtzagorri",
+    "artiste": "photo Airiartmed2",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Galtzagorriak.jpg",
+    "equivalent": "les Galtzagorri, leurs cousins basques",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.533,
+     42.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-boris",
+    "nom": "Boris Ier, roi d'Andorre",
+    "autres_noms": "Boris Skossyreff",
+    "famille": "figure",
+    "icone": "duality-mask",
+    "lieu": "Casa de la Vall, Andorre-la-Vieille",
+    "commune": "Andorre-la-Vieille",
+    "code_insee": "",
+    "departement": "Andorre-la-Vieille",
+    "code_dep": "AN",
+    "region": "Andorre",
+    "precision": "site",
+    "attestation": "1934",
+    "texte": "Il avait un monocle, une canne et un programme. Il a proposé aux Andorrans un roi, et comme ils n'avaient rien contre, il s'est proposé. Il a déclaré la guerre à l'évêque d'Urgell. Il a promis des casinos. Il a nommé des ministres. Il a régné une semaine environ, surtout depuis un hôtel. Puis l'évêque a envoyé des gardes. Il y en avait quatre. Le roi a demandé un wagon de première classe pour partir. Il n'y en avait pas.",
+    "survie": "Demander à voir la couronne.",
+    "verite": "Boris Skossyreff, aventurier né à Vilnius, s'est proclamé roi en juillet 1934. Les archives récentes doutent de la partie où le parlement aurait voté pour lui.",
+    "sources": "https://fr.wikipedia.org/wiki/Boris_Skossyreff",
+    "oeuvre": "Boris Skossyreff",
+    "artiste": "anonyme",
+    "annee": "1934",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Boris_I_Andorra_%28cropped%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5205,
+     42.5065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-engolasters",
+    "nom": "Le Lac d'Engolasters",
+    "autres_noms": "Le Lac des étoiles",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Engolasters",
+    "commune": "Encamp",
+    "code_insee": "",
+    "departement": "Encamp",
+    "code_dep": "EN",
+    "region": "Andorre",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il y avait un village là-haut. Un mendiant a frappé à toutes les portes. Une femme pétrissait le pain ; elle a dit qu'il n'y avait plus de farine, et la pâte montait derrière elle. L'eau est montée aussi. Depuis, les étoiles qui regardent le lac de trop près tombent dedans. Elles y resteront jusqu'à la fin du monde. Quand il y en aura assez, dit-on, on y verra clair, et l'on verra le village.",
+    "survie": "Donner du pain, même s'il n'est pas cuit.",
+    "verite": "On rapprochait le nom de « engolir » et « astres » : avaler les astres. Un poème de Verdaguer l'a fait connaître. Un barrage de 1934 a agrandi le lac.",
+    "sources": "https://ca.wikipedia.org/wiki/Estany_d'Engolasters",
+    "oeuvre": "Le Lac d’Engolasters",
+    "artiste": "photo Josep Maria Viñolas Esteva",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Llac_Engolasters.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.569,
+     42.519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-meritxell",
+    "nom": "La Vierge de Meritxell",
+    "autres_noms": "L'Églantier en fleur",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Meritxell, Canillo",
+    "commune": "Canillo",
+    "code_insee": "",
+    "departement": "Canillo",
+    "code_dep": "CA",
+    "region": "Andorre",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "C'était le jour des Rois, il y avait de la neige partout, et un églantier en fleur. Dessous, une petite statue de la Vierge les regardait. Ceux de Canillo l'ont portée dans leur église. Le lendemain, elle était de nouveau sous l'églantier. Ceux d'Encamp ont essayé, et ont fermé à clé. Le lendemain, elle était sous l'églantier. La neige avait fondu autour, juste la place d'une chapelle. On a compris. Elle avait choisi.",
+    "survie": "Ne pas déplacer les statues. Elles marchent mieux que nous.",
+    "verite": "La chapelle et la statue romane ont brûlé dans la nuit du 8 au 9 septembre 1972. L'actuelle est une copie. Ricardo Bofill a bâti le nouveau sanctuaire.",
+    "sources": "https://ca.wikipedia.org/wiki/Basílica_Santuari_de_Nostra_Senyora_de_Meritxell",
+    "oeuvre": "L’Ancienne Chapelle de Meritxell",
+    "artiste": "photo Albertsf1995",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Restes_del_Santuari_vell_de_Meritxell.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.591,
+     42.554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ad-charlemagne",
+    "nom": "Charlemagne et l'anneau de fer",
+    "autres_noms": "Carlemany",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Vallée du Valira, Escaldes-Engordany",
+    "commune": "Escaldes-Engordany",
+    "code_insee": "",
+    "departement": "Escaldes-Engordany",
+    "code_dep": "EE",
+    "region": "Andorre",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Son armée était perdue dans la montagne, et les gens du coin lui ont montré le chemin. Ils ont porté des torches, ils ont porté du lait, et ils se sont battus. Charlemagne leur a donné la vallée, avec un papier. L'hymne le chante encore : « Le grand Charlemagne, mon père... » Le papier est très beau. Il a été écrit trois cents ans après la mort de Charlemagne. Personne ne lui en veut.",
+    "survie": "Regarder la date en bas du papier.",
+    "verite": "La charte attribuée à l'empereur est un faux. Le vrai texte fondateur est un partage signé en 1278 entre l'évêque d'Urgell et le comte de Foix ; l'Andorre a toujours deux princes.",
+    "sources": "https://ca.wikipedia.org/wiki/Història_d'Andorra",
+    "oeuvre": "Charlemagne",
+    "artiste": "Albrecht Dürer",
+    "annee": "1512",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_047.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.534,
+     42.509
+    ]
+   }
+  }
+ ]
+}

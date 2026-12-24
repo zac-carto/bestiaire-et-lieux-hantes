@@ -1,0 +1,941 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-pilate",
+    "nom": "Ponce Pilate",
+    "autres_noms": "Le Lac du Pilate",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Oberalp, mont Pilate",
+    "commune": "Schwarzenberg",
+    "code_insee": "",
+    "departement": "Lucerne",
+    "code_dep": "LU",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "On a jeté son corps dans le Tibre, et le Tibre a débordé. On l'a jeté dans le Rhône, même chose. On a fini par trouver un petit lac noir, très haut, où il ne dérangerait personne. Il y est resté. Si l'on lance un caillou dans l'eau, il se fâche, et l'orage descend sur Lucerne. Une fois l'an, le Vendredi saint, il sort s'asseoir au milieu et il se lave les mains. Longtemps.",
+    "survie": "Ne rien jeter. Pas même une question.",
+    "verite": "La ville interdisait la montée : en 1387, six prêtres ont fini en prison. En 1585, le curé de Lucerne y a lancé des pierres devant témoins. Rien n'est arrivé. On a vidé le lac.",
+    "sources": "https://de.wikipedia.org/wiki/Pilatussee",
+    "oeuvre": "Le Mont Pilate",
+    "artiste": "Frederik Kraft",
+    "annee": "1851",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Frederik_Kraft_-_Pilatus_i_Schweitz_-_1851.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.221,
+     46.987
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-winkelried",
+    "nom": "Le Dragon de Winkelried",
+    "autres_noms": "Le Dragon d'Ennetmoos",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Drachenloch, Ennetmoos",
+    "commune": "Ennetmoos",
+    "code_insee": "",
+    "departement": "Nidwald",
+    "code_dep": "NW",
+    "region": "Suisse",
+    "precision": "commune",
+    "attestation": "XIIIe siècle",
+    "texte": "Il mangeait les vaches, puis les vachers. Struthan de Winkelried était banni pour avoir tué un homme, et il a proposé un marché : le dragon contre le pardon. Il a mis des épines au bout de sa lance et il l'a enfoncée dans la gueule. Le dragon est mort. Struthan a levé l'épée au ciel pour remercier. Une goutte de sang noir a coulé le long de la lame, jusqu'au bras. Il a eu son pardon quand même.",
+    "survie": "Essuyer la lame avant de remercier.",
+    "verite": "Un Heinrich von Winkelried, dit Schrutan, est bien attesté ; il est mort avant 1303. La grotte se visite. Un autre Winkelried deviendra le héros de Sempach.",
+    "sources": "https://de.wikipedia.org/wiki/Winkelried",
+    "oeuvre": "Saint Georges",
+    "artiste": "Gillis Coignet",
+    "annee": "1581",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gillis_Coignet_-_St_George_the_Great.jpg",
+    "equivalent": "un autre tueur de dragon, saint Georges",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.33,
+     46.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-tell",
+    "nom": "Guillaume Tell",
+    "autres_noms": "Wilhelm Tell",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Place de l'hôtel de ville, Altdorf",
+    "commune": "Altdorf",
+    "code_insee": "",
+    "departement": "Uri",
+    "code_dep": "UR",
+    "region": "Suisse",
+    "precision": "commune",
+    "attestation": "vers 1470",
+    "texte": "Il y avait un chapeau sur une perche, et il fallait le saluer. Il est passé sans le voir. Le bailli lui a dit de prendre son arbalète, de poser une pomme sur la tête de son fils, et de viser la pomme. L'enfant n'a pas bougé. La pomme est tombée en deux. « Et l'autre carreau, dans ta veste ? » a demandé le bailli. « C'était pour vous, si je manquais. » Il a servi plus tard, dans un chemin creux.",
+    "survie": "Dire bonjour aux chapeaux.",
+    "verite": "La première version écrite se trouve dans le Livre blanc de Sarnen, vers 1470. Les historiens n'ont trouvé ni Tell ni bailli Gessler. Un conte danois plus ancien raconte la même pomme.",
+    "sources": "https://fr.wikipedia.org/wiki/Guillaume_Tell",
+    "oeuvre": "Guillaume Tell, monument d’Altdorf",
+    "artiste": "Richard Kissling",
+    "annee": "1895",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wilhelm_Tell_Denkmal_Altdorf_um_1900-detail_2.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.644,
+     46.881
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-boeoegg",
+    "nom": "Le Böögg",
+    "autres_noms": "Le Bonhomme Hiver",
+    "famille": "spectre",
+    "icone": "burning-tree",
+    "lieu": "Sechseläutenplatz, Zurich",
+    "commune": "Zurich",
+    "code_insee": "",
+    "departement": "Zurich",
+    "code_dep": "ZH",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1902",
+    "texte": "C'est un bonhomme de neige, il a une pipe et un air content. On l'assoit sur un bûcher de dix mètres. À six heures du soir, les cloches sonnent, les cavaliers tournent autour, et l'on met le feu. Tout le monde regarde sa montre. Il est plein de pétards. Quand la tête explose, l'hiver est fini, et l'on sait si l'été sera beau : vite, c'est bon signe ; vingt minutes, prenez une laine.",
+    "survie": "Ne pas se tenir du côté de la tête.",
+    "verite": "La fête du Sechseläuten a lieu le troisième lundi d'avril. Le Böögg était d'abord un personnage masqué qui effrayait les enfants. Ses prévisions valent à peu près un tirage au sort.",
+    "sources": "https://fr.wikipedia.org/wiki/Sechseläuten",
+    "oeuvre": "La Crémation du Böögg",
+    "artiste": "photo Roland zh",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:2012_Sechsel%C3%A4uten_-_B%C3%B6%C3%B6g_2012-04-16_18-01-32.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5459,
+     47.3661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-tschaeggaettae",
+    "nom": "Les Tschäggättä",
+    "autres_noms": "Les Masques du Lötschental",
+    "famille": "spectre",
+    "icone": "devil-mask",
+    "lieu": "Wiler, Lötschental",
+    "commune": "Wiler",
+    "code_insee": "",
+    "departement": "Valais",
+    "code_dep": "VS",
+    "region": "Suisse",
+    "precision": "commune",
+    "attestation": "Avant 1865",
+    "texte": "Ils descendent la rue à la nuit, dès le lendemain de la Chandeleur. Ils ont des peaux de chèvre, une cloche à la ceinture, et un visage de bois avec des dents de vache. Ils attrapent celui qui traîne dehors, et ils lui frottent la figure avec de la neige. Avant, c'était de la suie. Ils sont toujours plus grands qu'on ne croyait. Au bistrot, plus tard, on cherche lequel de ses cousins c'était. Personne ne dit que c'était lui.",
+    "survie": "Rentrer avant la nuit, ou connaître ses cousins.",
+    "verite": "Le curé les a interdits au XIXe siècle ; ils sont revenus. Les masques étaient noircis dans la cheminée. L'origine reste discutée : esprits de l'hiver, ou bande de voleurs.",
+    "sources": "https://fr.wikipedia.org/wiki/Tschäggättä",
+    "oeuvre": "Un Tschäggättä",
+    "artiste": "anonyme",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tschaggata.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.783,
+     46.404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-sennentuntschi",
+    "nom": "La Sennentuntschi",
+    "autres_noms": "La Poupée des bergers",
+    "famille": "spectre",
+    "icone": "clothesline",
+    "lieu": "Weissenboden, sous le Kinzigpass",
+    "commune": "Unterschächen",
+    "code_insee": "",
+    "departement": "Uri",
+    "code_dep": "UR",
+    "region": "Suisse",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "L'été est long, là-haut. Trois bergers ont fait une poupée, avec un balai, de la paille et des chiffons. Pour rire, ils l'ont mise à table. Ils lui ont donné de la bouillie, ils lui ont parlé, ils l'ont battue quand ils s'ennuyaient. Le jour de redescendre, elle a parlé. « Vous deux, partez. Lui reste. » Ils ont marché vite. Au premier tournant, ils se sont retournés. Elle étendait quelque chose sur le toit, bien à plat, pour que ça sèche.",
+    "survie": "Emporter un livre.",
+    "verite": "On raconte l'histoire du Valais à la Carinthie. Un film suisse l'a reprise en 2010. Le musée de Coire conserve une vraie poupée de chalet, trouvée dans le val Calanca.",
+    "sources": "https://de.wikipedia.org/wiki/Sennentuntschi",
+    "oeuvre": "Poupée du val Calanca",
+    "artiste": "photo Adrian Michael",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sennentuntschi.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.75,
+     46.89
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-basilic",
+    "nom": "Le Basilic de Bâle",
+    "autres_noms": "Basilisk",
+    "famille": "dragon",
+    "icone": "rooster",
+    "lieu": "Gerberbrunnen, vieille ville de Bâle",
+    "commune": "Bâle",
+    "code_insee": "",
+    "departement": "Bâle-Ville",
+    "code_dep": "BS",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1448",
+    "texte": "Il est né d'un œuf de coq, couvé par un crapaud. Il a une crête, des ailes et une queue de serpent, et il tue en regardant. Il habitait la source, sous la rue des tanneurs, avant la ville. La ville s'est installée au-dessus, et elle l'a mis partout, sur les ponts et les fontaines, avec un écu entre les pattes. En 1474, un coq a pondu. On l'a jugé. On l'a condamné. L'œuf a été brûlé avec lui, par prudence.",
+    "survie": "Avoir un miroir. Il ne se supporte pas.",
+    "verite": "Le procès du coq est historique : 6 août 1474. Basilic et Bâle se ressemblent par le nom, c'est tout. Des dizaines de petites fontaines vertes portent encore la bête.",
+    "sources": "https://de.wikipedia.org/wiki/Basilisk_(Mythologie)",
+    "oeuvre": "Fontaine au basilic, Bâle",
+    "artiste": "photo Wladyslaw Sojka",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Basler_Basilisk.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.589,
+     47.556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-vouivre",
+    "nom": "La Vouivre du Jura",
+    "autres_noms": "Le Serpent à l'escarboucle",
+    "famille": "dragon",
+    "icone": "wyvern",
+    "lieu": "Étang de la Gruère, repère à Saignelégier",
+    "commune": "Saignelégier",
+    "code_insee": "",
+    "departement": "Jura",
+    "code_dep": "JU",
+    "region": "Suisse",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "Elle vole la nuit d'un étang à l'autre, comme une braise lancée. Au milieu du front, elle porte une pierre rouge qui lui sert d'œil. Pour se baigner, elle la pose sur la rive, dans la mousse. À ce moment-là, elle ne voit rien. Un homme malin attend dans les roseaux. Il prend la pierre, il est riche. Il se met à courir. Elle ne voit rien, mais elle entend très bien.",
+    "survie": "Attendre qu'elle ait remis son œil. Puis attendre qu'elle soit partie.",
+    "verite": "Le mot vient du latin « vipera », la vipère. La vouivre est racontée des deux côtés du Jura, et elle orne des blasons.",
+    "sources": "https://fr.wikipedia.org/wiki/Vouivre",
+    "oeuvre": "Un dragon des environs de Rome",
+    "artiste": "Cornelis Meijer",
+    "annee": "1696",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_dragon_as_it_lived_on_the_first_of_December_1691_in_the_marshes_outside_Rome.jpg",
+    "equivalent": "un dragon romain",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.048,
+     47.239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-gratzug",
+    "nom": "Le Gratzug",
+    "autres_noms": "La Procession des morts",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Haut-Valais, repère au glacier d'Aletsch",
+    "commune": "Fiesch",
+    "code_insee": "",
+    "departement": "Valais",
+    "code_dep": "VS",
+    "region": "Suisse",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils vont en file, la nuit, sur l'arête, et l'on entend des tambours et une sorte de prière. Ce sont les morts de la vallée. Ils ont tant à marcher sur le glacier avant d'être quittes. Le dernier porte ses chaussures à la main, ou n'en porte qu'une. Les vieux reconnaissent les voix. Si vous reconnaissez quelqu'un de vivant, dans la file, ne dites rien à sa femme. Laissez-la préparer la soupe.",
+    "survie": "S'écarter du côté de la montagne, et ne pas compter.",
+    "verite": "C'est la forme valaisanne de la Chasse sauvage, connue dans une bonne partie de l'Europe. Ici, on ne galope pas : on expie, à pied, dans la glace.",
+    "sources": "https://de.wikipedia.org/wiki/Wilde_Jagd",
+    "oeuvre": "Le Pèlerinage à la source de San Isidro",
+    "artiste": "Francisco de Goya",
+    "annee": "vers 1820",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Peregrinaci%C3%B3n_a_la_fuente_de_San_Isidro.jpg",
+    "equivalent": "un pèlerinage nocturne peint par Goya",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.08,
+     46.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-gall",
+    "nom": "L'Ours de saint Gall",
+    "autres_noms": "Gallus et l'ours",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Gorge de la Mülenen, Saint-Gall",
+    "commune": "Saint-Gall",
+    "code_insee": "",
+    "departement": "Saint-Gall",
+    "code_dep": "SG",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "VIIIe siècle",
+    "texte": "Le moine était tombé dans les ronces, et il a décidé que c'était un signe : il resterait là. La nuit, un ours est venu manger les restes du repas. « Avant, a dit Gall, va chercher du bois. » L'ours est allé chercher du bois. Il l'a mis sur le feu. Gall lui a donné un pain entier, et lui a demandé de ne plus revenir dans la vallée. L'ours a tenu parole. Il y a une ville, maintenant.",
+    "survie": "Donner des ordres simples.",
+    "verite": "Gall était compagnon de saint Colomban ; il s'est installé là en 612. L'ours porte toujours sa bûche sur le blason de la ville.",
+    "sources": "https://fr.wikipedia.org/wiki/Gall_(saint)",
+    "oeuvre": "Saint Gall et l’ours",
+    "artiste": "photo Fondo Antiguo de la Biblioteca de la Universidad",
+    "annee": "XIXe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Germania%2C_1882_1020027_%284358325599%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.376,
+     47.421
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-goldi",
+    "nom": "Anna Göldi",
+    "autres_noms": "La Dernière Sorcière",
+    "famille": "figure",
+    "icone": "tombstone",
+    "lieu": "Glaris",
+    "commune": "Glaris",
+    "code_insee": "",
+    "departement": "Glaris",
+    "code_dep": "GL",
+    "region": "Suisse",
+    "precision": "commune",
+    "attestation": "1782",
+    "texte": "Elle était servante chez un juge. On a trouvé des épingles dans le lait de la petite fille, puis la petite s'est mise à en cracher. On a renvoyé Anna. Puis on l'a fait revenir, avec une prime sur sa tête. Elle a dit que non. On l'a suspendue par les pouces avec des pierres aux pieds, et elle a dit oui, le Diable, un chien noir. L'arrêt ne parle pas de sorcellerie. Ils savaient ce qu'ils faisaient. Ils ont écrit : empoisonnement.",
+    "survie": "Se méfier des maîtres qui ont peur.",
+    "verite": "Elle a été décapitée le 13 juin 1782. C'est l'une des dernières condamnées d'Europe pour ce motif. Le parlement de Glaris l'a réhabilitée en 2008. Un musée lui est consacré dans le canton.",
+    "sources": "https://fr.wikipedia.org/wiki/Anna_Göldin",
+    "oeuvre": "Portrait imaginaire d’Anna Göldi",
+    "artiste": "photo Patrick Lo Giudice",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Anna_G%C3%B6ldi.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.068,
+     47.04
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-berthe",
+    "nom": "La Reine Berthe",
+    "autres_noms": "La Fileuse",
+    "famille": "figure",
+    "icone": "spinning-wheel",
+    "lieu": "Abbatiale de Payerne",
+    "commune": "Payerne",
+    "code_insee": "",
+    "departement": "Vaud",
+    "code_dep": "VD",
+    "region": "Suisse",
+    "precision": "commune",
+    "attestation": "Xe siècle",
+    "texte": "Elle parcourait le pays à cheval, et elle filait en même temps, parce qu'une reine a deux mains. Elle demandait des nouvelles des fermes. À une bergère qui filait aussi en gardant ses bêtes, elle a donné un beau cadeau. Le lendemain, toutes les dames de la cour sont arrivées avec un fuseau. « La première est venue comme Jacob, a dit la reine, et elle a eu la bénédiction. Vous venez comme Ésaü. » Elles ont dû garder les fuseaux.",
+    "survie": "Avoir l'air occupé.",
+    "verite": "Veuve du roi Rodolphe II de Bourgogne, elle est morte après 961. « Au temps où Berthe filait » veut dire, en pays romand, un temps meilleur que celui-ci.",
+    "sources": "https://fr.wikipedia.org/wiki/Berthe_de_Souabe",
+    "oeuvre": "La Reine Berthe et les fileuses",
+    "artiste": "Albert Anker",
+    "annee": "1888",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Reine_Berthe_et_les_fileueses%2C_1888.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.938,
+     46.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-royaume",
+    "nom": "La Mère Royaume",
+    "autres_noms": "Catherine Cheynel",
+    "famille": "figure",
+    "icone": "gluttony",
+    "lieu": "Porte de la Monnaie, Genève",
+    "commune": "Genève",
+    "code_insee": "",
+    "departement": "Genève",
+    "code_dep": "GE",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1602",
+    "texte": "Il est deux heures du matin et il gèle. Les Savoyards ont grimpé le mur avec des échelles peintes en noir. Ils ont bu un coup, ils sont dans la rue, et la ville dort. La mère Royaume a quatorze enfants et une soupe sur le feu. Elle entend parler avec un accent. Elle ouvre la fenêtre, elle vise, et elle lâche la marmite. Avec les légumes. L'homme n'a pas été blessé par les légumes.",
+    "survie": "Ne pas passer sous les fenêtres pendant le dîner.",
+    "verite": "L'attaque de l'Escalade date de la nuit du 11 au 12 décembre 1602. Chaque année, le plus jeune et le plus vieux brisent ensemble une marmite en chocolat : « Ainsi périrent les ennemis de la République. »",
+    "sources": "https://fr.wikipedia.org/wiki/Catherine_Royaume",
+    "oeuvre": "La Mère Royaume, sculpture",
+    "artiste": "photo Cedric52",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sculpture_of_M%C3%A8re_Royaume.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.145,
+     46.206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-paracelse",
+    "nom": "Paracelse",
+    "autres_noms": "Theophrastus von Hohenheim",
+    "famille": "figure",
+    "icone": "duality-mask",
+    "lieu": "Pont du Diable, Egg, près d'Einsiedeln",
+    "commune": "Einsiedeln",
+    "code_insee": "",
+    "departement": "Schwytz",
+    "code_dep": "SZ",
+    "region": "Suisse",
+    "precision": "commune",
+    "attestation": "XVIe siècle",
+    "texte": "Il est né près d'un pont du Diable, et cela n'a rien arrangé. Un jour, dans la forêt, une voix a parlé depuis un sapin. Quelqu'un était coincé sous un bouchon. Paracelse a demandé une goutte qui guérit tout et une goutte qui change en or. Il a ouvert. « Bravo, a-t-il dit, une si grande personne dans un si petit trou. Je n'y crois pas. Refaites-le. » Le Diable l'a refait. Paracelse a remis le bouchon.",
+    "survie": "Se vanter devant lui. Il adore vous croire.",
+    "verite": "Médecin né en 1493 à Einsiedeln, il a brûlé en public un livre de médecine à Bâle. On lui doit l'idée que c'est la dose qui fait le poison.",
+    "sources": "https://fr.wikipedia.org/wiki/Paracelse",
+    "oeuvre": "Paracelse",
+    "artiste": "anonyme",
+    "annee": "XVIIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Line_engraving%3B_portrait_of_Paracelsus%2C_Wellcome_L0012414.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.764,
+     47.153
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-frankenstein",
+    "nom": "Le Monstre de Frankenstein",
+    "autres_noms": "Villa Diodati",
+    "famille": "figure",
+    "icone": "jawless-cyclop",
+    "lieu": "Villa Diodati, Cologny",
+    "commune": "Cologny",
+    "code_insee": "",
+    "departement": "Genève",
+    "code_dep": "GE",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1816",
+    "texte": "Il pleuvait depuis des semaines. Un volcan, à l'autre bout du monde, avait mangé l'été. Dans la villa, cinq Anglais s'ennuyaient, et Byron a dit : « Que chacun écrive une histoire de fantôme. » La plus jeune n'a rien trouvé, le premier jour, ni le deuxième. Puis, une nuit, les yeux ouverts, elle a vu un étudiant à genoux près de la chose qu'il avait assemblée. La chose a bougé. Elle avait dix-huit ans. Elle s'est levée et elle a écrit.",
+    "survie": "Ne pas proposer de concours pendant la pluie.",
+    "verite": "Mary Shelley a publié « Frankenstein » en 1818. Polidori, le médecin de Byron, a tiré du même séjour « Le Vampire ». L'été 1816 a été gâché par l'éruption du Tambora.",
+    "sources": "https://fr.wikipedia.org/wiki/Villa_Diodati",
+    "oeuvre": "Frontispice de Frankenstein",
+    "artiste": "Theodor von Holst",
+    "annee": "1831",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Frankenstein.1831.inside-cover.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1833,
+     46.2202
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-toggeli",
+    "nom": "Le Toggeli",
+    "autres_noms": "Schrättli",
+    "famille": "spectre",
+    "icone": "imp-laugh",
+    "lieu": "Entlebuch, repère à Schüpfheim",
+    "commune": "Schüpfheim",
+    "code_insee": "",
+    "departement": "Lucerne",
+    "code_dep": "LU",
+    "region": "Suisse",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il passe par le trou de la serrure, ou par le nœud d'une planche. Il est petit, il pèse une tonne, et il s'assoit sur votre poitrine. Vous êtes réveillé, vous voyez la chambre, vous ne pouvez pas crier. Il vous regarde tranquillement. Quand il en a assez de vous, il va à l'étable et il s'occupe des vaches. Il déteste les souliers posés à l'envers. On ne sait pas pourquoi. Lui non plus, il y réfléchit, et le jour se lève.",
+    "survie": "Mettre ses souliers à l'envers, la pointe vers la porte.",
+    "verite": "La sensation d'être éveillé et écrasé porte un nom : la paralysie du sommeil. Pour l'étable, on conseillait une faux appuyée contre la porte, le tranchant en l'air.",
+    "sources": "https://de.wikipedia.org/wiki/Toggel",
+    "oeuvre": "La Sorcière de la nuit chez les sorcières de Laponie",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1796",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lapland_witches.jpg",
+    "equivalent": "la sorcière de la nuit, tableau du Zurichois Füssli",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.017,
+     46.952
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-vogelgryff",
+    "nom": "Le Vogel Gryff",
+    "autres_noms": "Le Griffon du Petit-Bâle",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Mittlere Brücke, Petit-Bâle",
+    "commune": "Bâle",
+    "code_insee": "",
+    "departement": "Bâle-Ville",
+    "code_dep": "BS",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1597",
+    "texte": "Trois personnages dansent sur le pont, au tambour : un lion, un griffon couvert d'écailles, et un homme sauvage qui est venu par le fleuve, sur un radeau, en agitant un sapin arraché. Ils font exactement les mêmes pas depuis des siècles. Pendant toute la descente, l'homme sauvage a gardé le dos tourné à la rive droite de la ville, celle des riches. Ce n'est pas un hasard. C'est même le sujet.",
+    "survie": "Regarder depuis la bonne rive.",
+    "verite": "La fête a lieu en janvier, à une date qui tourne sur trois ans, le 13, le 20 ou le 27. Les trois figures sont les emblèmes de sociétés du Petit-Bâle.",
+    "sources": "https://de.wikipedia.org/wiki/Vogel_Gryff",
+    "oeuvre": "Le Vogel Gryff",
+    "artiste": "photo Willy Pragher",
+    "annee": "1961",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Basel_%28Schweiz%29%3B_Der_Vogel_Gryff_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._067479.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.591,
+     47.5605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-vrenelisgaertli",
+    "nom": "Vreneli et son jardin",
+    "autres_noms": "Vrenelisgärtli",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Vrenelisgärtli, massif du Glärnisch",
+    "commune": "Glaris Sud",
+    "code_insee": "",
+    "departement": "Glaris",
+    "code_dep": "GL",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Vreneli voulait un jardin au sommet, à presque trois mille mètres. On lui a dit que c'était tenter Dieu. Elle a répondu qu'elle avait déjà la terre dans le chaudron. Il s'est mis à neiger. Elle a posé le chaudron sur sa tête pour s'abriter, et elle a continué à planter. La neige s'est entassée sur le chaudron. C'était lourd. Au printemps, d'en bas, on a vu un petit carré blanc, bien net, bien délimité. Il y est toujours.",
+    "survie": "Planter plus bas.",
+    "verite": "Le névé rectangulaire se voit de très loin dans la plaine. La légende garde peut-être le souvenir des siècles où le climat s'est refroidi et où les hauts alpages ont été perdus.",
+    "sources": "https://de.wikipedia.org/wiki/Glärnisch",
+    "oeuvre": "Le Vrenelisgärtli",
+    "artiste": "photo Martin Steiger",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Glaernisch_20100605_MartinSteiger_CCBYSA_001.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.006,
+     47.006
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-teufelsbruecke",
+    "nom": "Le Pont du Diable",
+    "autres_noms": "Teufelsbrücke",
+    "famille": "pierre",
+    "icone": "stone-bridge",
+    "lieu": "Gorges des Schöllenen",
+    "commune": "Andermatt",
+    "code_insee": "",
+    "departement": "Uri",
+    "code_dep": "UR",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "Les Uranais n'arrivaient pas à bâtir ce pont. « Que le Diable le fasse ! » a dit l'un d'eux. Il l'a fait, en trois jours. Il voulait la première âme qui passerait. Ils ont réfléchi, puis ils ont envoyé un bouc. Le Diable a pris un rocher gros comme une maison pour tout casser. En chemin, une vieille femme lui a dit qu'il avait l'air fatigué. Il l'a posé un instant. Elle a fait une croix dessus. Il n'a jamais pu le reprendre.",
+    "survie": "Voyager avec un bouc.",
+    "verite": "Le rocher pèse environ deux mille tonnes. En 1973, on l'a déplacé de cent vingt-sept mètres pour faire passer l'autoroute. Il est à Göschenen.",
+    "sources": "https://fr.wikipedia.org/wiki/Pont_du_Diable_(Schöllenen)",
+    "oeuvre": "La Construction du pont du Diable",
+    "artiste": "Carl Blechen",
+    "annee": "1833",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Carl_Blechen_-_Bau_der_Teufelsbr%C3%BCcke_%281833%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.59,
+     46.6475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-martinsloch",
+    "nom": "Le Martinsloch",
+    "autres_noms": "Le Trou de saint Martin",
+    "famille": "pierre",
+    "icone": "giant",
+    "lieu": "Tschingelhörner, au-dessus d'Elm",
+    "commune": "Elm",
+    "code_insee": "",
+    "departement": "Glaris",
+    "code_dep": "GL",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Saint Martin gardait ses moutons, et un géant est venu de l'autre côté voler les plus gros. Martin a lancé son bâton ferré. Il a manqué le géant et traversé la montagne. Depuis, il y a un trou. Deux fois par an, le matin, le soleil passe dedans et vient éclairer le clocher d'Elm pendant deux minutes. Tout le village est dehors. Puis il fait de nouveau nuit, un quart d'heure. Le géant n'est pas revenu.",
+    "survie": "Mettre un réveil. C'est vraiment deux minutes.",
+    "verite": "Le trou mesure environ dix-neuf mètres sur vingt-deux. Le soleil y passe à la mi-mars et autour du premier octobre. C'est de la géologie, avec un excellent sens de la mise en scène.",
+    "sources": "https://de.wikipedia.org/wiki/Martinsloch",
+    "oeuvre": "Le Martinsloch",
+    "artiste": "Hans Conrad Escher",
+    "annee": "1812",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Escher_Martinsloch.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.2225,
+     46.8995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-beatus",
+    "nom": "Les Grottes de saint Béat",
+    "autres_noms": "Beatushöhlen",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Beatenberg, lac de Thoune",
+    "commune": "Beatenberg",
+    "code_insee": "",
+    "departement": "Berne",
+    "code_dep": "BE",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "Le dragon crachait du feu et ne recevait pas. Béat est monté tout seul, avec un bâton et une croix. Il n'a pas crié. Il a dit quelques mots. Le dragon est sorti, il est passé à côté de lui, et il s'est jeté du haut de la falaise. Le lac a bouilli un moment. Béat a balayé, puis il s'est installé. Il avait une très belle vue. Il est mort là, à un âge qu'on n'ose pas écrire.",
+    "survie": "Laisser refroidir avant d'entrer.",
+    "verite": "Un kilomètre de galeries se visite. Le chemin de Saint-Jacques passe devant l'entrée. À la Réforme, Berne a fait murer la grotte pour décourager les pèlerins.",
+    "sources": "https://de.wikipedia.org/wiki/St._Beatus-Höhlen",
+    "oeuvre": "Les Grottes de saint Béat",
+    "artiste": "photo Dietrich Michael Weidmann",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:2011-07-22_Berna_Oberlando_%28Foto_Dietrich_Michael_Weidmann%29_039.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7823,
+     46.6847
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-derborence",
+    "nom": "Derborence",
+    "autres_noms": "L'Éboulement des Diablerets",
+    "famille": "foret",
+    "icone": "stone-pile",
+    "lieu": "Lac de Derborence",
+    "commune": "Conthey",
+    "code_insee": "",
+    "departement": "Valais",
+    "code_dep": "VS",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1714",
+    "texte": "Les bergers savaient qu'il y avait des diables là-haut : on les entendait jouer aux quilles sur le glacier, avec des blocs. Le 23 septembre 1714, l'un d'eux a tiré trop fort. La montagne est descendue sur les chalets. Trois mois plus tard, à Noël, un homme est revenu au village. Il était gris, il ne tenait pas debout. Il avait mangé du fromage dans le noir. On a sonné les cloches et l'on a fait venir le curé. On le prenait pour un mort.",
+    "survie": "Laisser un fromage dans chaque chalet.",
+    "verite": "Un second éboulement, en 1749, a créé le lac. L'histoire du survivant a inspiré le roman de Ramuz. La forêt qui a poussé sur les blocs n'a presque jamais été coupée.",
+    "sources": "https://fr.wikipedia.org/wiki/Derborence",
+    "oeuvre": "Les Blocs de Derborence",
+    "artiste": "photo Lysippos",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Derborence%2C_Blockhalde_-_ch.vs.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.2172,
+     46.2783
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-chillon",
+    "nom": "Le Château de Chillon",
+    "autres_noms": "Le Prisonnier de Chillon",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Veytaux, près de Montreux",
+    "commune": "Veytaux",
+    "code_insee": "",
+    "departement": "Vaud",
+    "code_dep": "VD",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Bonivard a passé quatre ans attaché au cinquième pilier. La chaîne faisait un mètre vingt. Il allait, il revenait, et ses pieds ont creusé la pierre, comme une vache use un sentier. On entendait le lac contre le mur, au-dessus de la tête. Quand les Bernois l'ont délivré, il est parti sans se plaindre et il s'est marié quatre fois. Lord Byron est venu, il a écouté, il a écrit un grand poème, puis il a gravé son nom sur le troisième pilier.",
+    "survie": "Ne pas graver le vôtre. C'est sous verre, maintenant.",
+    "verite": "François Bonivard y a été enfermé de 1530 à 1536. Il ne fut enchaîné que les dernières années. Le poème de Byron date de 1816, l'été de Frankenstein.",
+    "sources": "https://fr.wikipedia.org/wiki/Château_de_Chillon",
+    "oeuvre": "Le Château de Chillon",
+    "artiste": "photo Giles Laurent",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9275,
+     46.4142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-blaueseeli",
+    "nom": "Le Blausee",
+    "autres_noms": "Le Lac aux yeux bleus",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Kandergrund",
+    "commune": "Kandergrund",
+    "code_insee": "",
+    "departement": "Berne",
+    "code_dep": "BE",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Elle avait des yeux très bleus, et elle retrouvait un berger au bord de l'eau, la nuit. Le berger est mort. Elle a continué à venir. Elle ramait jusqu'au milieu et elle restait là. Un matin, la barque était au fond, et l'eau, qui était verte la veille, était devenue bleue. On voit tout, jusqu'à douze mètres : les troncs, les pierres, les truites. Une statue est couchée en bas. Elle a les yeux ouverts.",
+    "survie": "Regarder le lac. Ne pas chercher qui regarde.",
+    "verite": "L'eau est si claire qu'elle absorbe le rouge et ne rend que le bleu. Le lac est né d'un éboulement, il y a quelques milliers d'années.",
+    "sources": "https://de.wikipedia.org/wiki/Blausee_(Berner_Oberland)",
+    "oeuvre": "Le Blausee",
+    "artiste": "photo RyanK1401",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Autumn_Blausee.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.665,
+     46.532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-bern",
+    "nom": "La Maison hantée de Berne",
+    "autres_noms": "Junkerngasse 54",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Junkerngasse 54, Berne",
+    "commune": "Berne",
+    "code_insee": "",
+    "departement": "Berne",
+    "code_dep": "BE",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "C'est la plus belle rue de la ville, et il y a un trou dedans. Le numéro 54 a une façade, une porte et des fenêtres. Il n'a pas d'habitants. Personne ne se souvient de quelqu'un qui y aurait dormi. Le soir, on voit passer une robe grise derrière les vitres. Les voisins sont polis, ils parlent du temps. Une dame de l'endroit a dit seulement : « On ne loue pas. » Sur le registre, il est écrit que c'est une remise.",
+    "survie": "Ne pas demander à visiter.",
+    "verite": "Berne aime beaucoup ses fantômes et leur consacre des visites guidées. Celui de la Junkerngasse est le plus demandé. La maison a servi d'écurie et de dépôt.",
+    "sources": "https://de.wikipedia.org/wiki/Junkerngasse",
+    "oeuvre": "La Junkerngasse",
+    "artiste": "photo Aliman5040",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_cathedral-_Das_M%C3%BCnster.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4544,
+     46.9478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ch-reichenbach",
+    "nom": "Les Chutes du Reichenbach",
+    "autres_noms": "La Mort de Sherlock Holmes",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Meiringen",
+    "commune": "Meiringen",
+    "code_insee": "",
+    "departement": "Berne",
+    "code_dep": "BE",
+    "region": "Suisse",
+    "precision": "site",
+    "attestation": "1893",
+    "texte": "Le professeur Moriarty lui a laissé le temps d'écrire une lettre. C'était un homme correct. Holmes l'a posée sous son étui à cigarettes, sur un rocher. Ensuite, le sentier s'arrête. Watson est arrivé plus tard. Il a vu deux rangées de pas qui allaient jusqu'au bord, et pas de rangée qui revenait. Il a crié. La chute criait plus fort. Des lecteurs, à Londres, ont mis un crêpe noir à leur chapeau.",
+    "survie": "Bien lire les traces de pas. Il en manque une.",
+    "verite": "Conan Doyle voulait se débarrasser de son détective. Il a dû le ressusciter dix ans plus tard. Une étoile blanche marque l'endroit, et Holmes est citoyen d'honneur de Meiringen.",
+    "sources": "https://fr.wikipedia.org/wiki/Chutes_du_Reichenbach",
+    "oeuvre": "La Mort de Sherlock Holmes",
+    "artiste": "Sidney Paget",
+    "annee": "1893",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sidney_Paget_-_Original_illustration_of_The_Death_of_Sherlock_Holmes%2C_1893.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.1831,
+     46.7136
+    ]
+   }
+  }
+ ]
+}

@@ -2,8 +2,9 @@
 
 Une seule carte, un seul lien, plusieurs pays :
 
-- **France** : 157 créatures et 60 lieux, Corse comprise, en six langues. Chaque département a au moins deux légendes.
+- **France** : 176 créatures et 68 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer ont un accès direct dans le volet des pays.
 - **Allemagne** : 108 créatures et 55 lieux, en français, en anglais et en allemand. Chaque Land a au moins trois légendes.
+- **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (17 et 8), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
 - **Continents** : toucher « Europe » réunit les fiches de tous ses pays ; l'onglet des départements y montre les pays. Rien à préparer : `js/pays.js` les assemble.
 
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé (OpenStreetMap), qui apparaît quand on zoome.
@@ -15,7 +16,8 @@ Une seule carte, un seul lien, plusieurs pays :
 | `index.html`, `css/style.css`, `js/carte.js` | La page, son habillage, le code de la carte |
 | `js/pays.js`, `js/monde.js` | La liste des pays et le volet « Continent et pays ». Au départ, la page ne charge que les données d'un pays |
 | `js/monde-fond.js` | Le fond mondial (généré par `construire_monde.py`) |
-| `pays/de.js`, `donnees/de/` | L'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
+| `drapeaux.webp`, `js/drapeaux.js` | Les drapeaux et blasons, dans une seule image (`construire_drapeaux.py`) ; origine de chacun dans `donnees/drapeaux.txt` |
+| `pays/xx.js`, `donnees/xx/` | Un pays (de, be, ch, nl, ad, mc, li). Exemple, l'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
 | `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
 | `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
 | `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
@@ -32,7 +34,7 @@ Une seule carte, un seul lien, plusieurs pays :
 | `js/portrait.js` | L'animation des œuvres (relief, respiration, brume, cendres) |
 | `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
 | `js/ecran.js` | Le plein écran : la façon d'en sortir est expliquée avant d'y entrer (sur iPhone, on propose l'ajout à l'écran d'accueil) |
-| `js/retour.js` | La touche « retour » du téléphone : elle défait la dernière action sur la carte, étape par étape, jusqu'au menu de départ, sans quitter le plein écran |
+| `js/retour.js` | La touche « retour » du téléphone : elle défait la dernière action sur la carte, étape par étape, jusqu'au menu de départ. Sur Android, elle coupe d'office le plein écran : la page y revient aussitôt, ou au premier toucher. Installée sur l'écran d'accueil, la carte n'a pas ce défaut |
 | `js/reglages.js` | Le bouton Paramètres : langue, musique, bruitages, tutoriel, menu de départ |
 | `js/langues.js`, `langues/` | Français, anglais, espagnol, allemand, breton, chinois. Les fichiers de `langues/` sont générés |
 | `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt`. Puis lancer `python construire_langues.py` |
@@ -59,6 +61,7 @@ Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page mo
 
 ## Ajouter un pays
 
+0. Les fonds : un bloc dans `REGLAGES` de `preparer_fonds.py`, puis `python preparer_fonds.py DOSSIER_SOURCES xx` ; il affiche aussi le cadre et la silhouette.
 1. Une ligne dans `LISTE`, en tête de `js/pays.js` : nom, continent, langues, cadre, silhouette.
 2. Un dossier `donnees/xx/` sur le modèle de `donnees/de/` : `creatures.csv` (identifiants `xx-nom`), `anglais.txt`, `quiz_fr.txt`, `quiz_en.txt`, une autre langue si l'on veut (`allemand.txt` et `quiz_de.txt`, langue à ajouter dans `LISTE`), `pays.json` (mots propres au pays, couleurs, sons) et les fonds, préparés par `preparer_fonds.py`.
 3. Les images dans `portraits/`, puis `python construire_atlas.py xx` et `python construire_pays.py xx`, qui signale ce qui manque.

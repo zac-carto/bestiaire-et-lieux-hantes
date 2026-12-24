@@ -6,7 +6,7 @@
 <title>Bestiaire et lieux hantés, la carte des légendes</title>
 <meta name="description" content="Carte interactive des créatures du folklore et des lieux hantés de France et d’Allemagne : dragons, revenants, ogres, châteaux, forêts et lacs maudits, avec leurs images anciennes animées.">
 <meta name="theme-color" content="#07090c">
-<script src="js/version.js?v=6"></script>
+<script src="js/version.js?v=7"></script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bestiaire">
@@ -16,7 +16,7 @@
 <link rel="icon" href="icone.webp" type="image/webp">
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="stylesheet" href="lib/maplibre-gl.css">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
 <div id="seuil" role="dialog" aria-modal="true" aria-labelledby="seuil-titre">
@@ -26,9 +26,10 @@
     <div class="monde"></div>
     <div class="langues" role="group" aria-label="Langue" data-tl="Langue"></div>
     <p class="auteur" data-t="auteur">Auteur : Zacharie Bonnin</p>
+    <p class="casque"><svg viewBox="0 0 48 32" aria-hidden="true"><path class="hp" d="M4 11h7l10-8v26l-10-8H4z"/><path class="onde" d="M27 10q5 6 0 12"/><path class="onde" d="M33 6q9 10 0 20"/><path class="onde" d="M39 2q13 14 0 28"/></svg><b data-t>Mettez un casque, il y a du son.</b></p>
     <div class="portes"><button type="button" data-t>Entrer</button></div>
     <p id="seuil-note"></p>
-    <p class="casque" data-t>Mettez un casque, il y a du son.</p>
+    <button type="button" class="installer" hidden data-t>Installer la carte sur l’écran d’accueil</button>
   </div>
 </div>
 <aside id="panneau">
@@ -58,7 +59,7 @@
     <ul id="liste"></ul>
     <footer>
       <p data-t>Zacharie Bonnin, géomaticien-cartographe, 2026.</p>
-      <p data-t="pied">Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sur l’image agrandie. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la légende de l’image le dit. Fonds : OpenFreeMap, d’après OpenStreetMap, Natural Earth, france-geojson. Ambiance sonore : composition originale. Cris et sons des lieux : montages d’après des prises de son libres de Wildfire Games (0 A.D.), VoxeLibre et Freesound, <a href="sons/CREDITS.txt">auteurs et licences</a> (CC BY-SA 4.0). Pictogrammes : game-icons.net (CC BY 3.0).</p>
+      <p data-t="pied">Récits mis en scène d’après Wikipédia et les sources citées dans chaque fiche. Images : œuvres libres de Wikimedia Commons, recadrées, assombries et animées ; auteur et licence sur l’image agrandie. Quand aucune image libre de la créature n’a été trouvée, une créature équivalente d’une autre tradition la remplace, et la légende de l’image le dit. Fonds : OpenFreeMap, d’après OpenStreetMap, Natural Earth, france-geojson. Ambiance sonore : composition originale. Cris et sons des lieux : montages d’après des prises de son libres de Wildfire Games (0 A.D.), VoxeLibre et Freesound, <a href="sons/CREDITS.txt">auteurs et licences</a> (CC BY-SA 4.0). Pictogrammes : game-icons.net (CC BY 3.0). Drapeaux et blasons : Wikimedia Commons et flag-icons, <a href="donnees/drapeaux.txt">liste</a>.</p>
     </footer>
   </div>
   <article id="fiche" hidden tabindex="-1"></article>
@@ -80,6 +81,7 @@
     <h2 data-t>Paramètres</h2><button type="button" id="fermer-reglages" data-t>Fermer</button>
     <h3 data-t>Langue</h3><div class="langues" role="group"></div>
     <h3 data-t>Son</h3><button id="son" type="button"></button><button id="bruitages" type="button"></button>
+    <button type="button" class="installer" hidden data-t>Installer la carte sur l’écran d’accueil</button>
     <h3 data-t>Aide</h3><button id="aide" type="button" data-t>Revoir le tutoriel</button><button id="menu-depart" type="button" data-t>Revenir au menu de départ</button>
   </div>
 </div>
@@ -93,19 +95,20 @@
   <div class="feuille"></div>
 </dialog>
 <script src="lib/maplibre-gl.js"></script>
-<script src="js/monde-fond.js?v=6"></script>
-<script src="js/pays.js?v=6"></script>
-<script src="js/langues.js?v=6"></script>
-<script src="js/portrait.js?v=6"></script>
-<script src="js/cris.js?v=6"></script>
-<script src="js/ambiance.js?v=6"></script>
-<script src="js/brume.js?v=6"></script>
-<script src="js/carte.js?v=6"></script>
-<script src="js/quiz.js?v=6"></script>
-<script src="js/monde.js?v=6"></script>
-<script src="js/reglages.js?v=6"></script>
-<script src="js/retour.js?v=6"></script>
-<script src="js/ecran.js?v=6"></script>
-<script src="js/tutoriel.js?v=6"></script>
+<script src="js/monde-fond.js?v=7"></script>
+<script src="js/drapeaux.js?v=7"></script>
+<script src="js/pays.js?v=7"></script>
+<script src="js/langues.js?v=7"></script>
+<script src="js/portrait.js?v=7"></script>
+<script src="js/cris.js?v=7"></script>
+<script src="js/ambiance.js?v=7"></script>
+<script src="js/brume.js?v=7"></script>
+<script src="js/carte.js?v=7"></script>
+<script src="js/quiz.js?v=7"></script>
+<script src="js/monde.js?v=7"></script>
+<script src="js/reglages.js?v=7"></script>
+<script src="js/retour.js?v=7"></script>
+<script src="js/ecran.js?v=7"></script>
+<script src="js/tutoriel.js?v=7"></script>
 </body>
 </html>

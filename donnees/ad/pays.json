@@ -1,0 +1,69 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>d’Andorre</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>d’Andorre</span></small>",
+   "Tous les départements": "Toutes les paroisses",
+   "Choisissez un département": "Choisissez une paroisse",
+   "Aucun département ne correspond.": "Aucune paroisse ne correspond.",
+   "Département, créature, lieu": "Paroisse, créature, lieu",
+   "Départements": "Paroisses",
+   "Département": "Paroisse",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par paroisse : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Paroisses » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Andorra</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Andorra</span></small>",
+   "Tous les départements": "All parishes",
+   "Choisissez un département": "Choose a parish",
+   "Aucun département ne correspond.": "No parish matches.",
+   "Département, créature, lieu": "Parish, creature, place",
+   "Départements": "Parishes",
+   "Département": "Parish",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per parish: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Parishes”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Canillo": "Canillo",
+   "Encamp": "Encamp",
+   "Ordino": "Ordino",
+   "La Massana": "La Massana",
+   "Andorre-la-Vieille": "Andorra la Vella",
+   "Sant Julià de Lòria": "Sant Julià de Lòria",
+   "Escaldes-Engordany": "Escaldes-Engordany"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ],
+ "cris": {
+  "ad-dama": [
+   "loup1",
+   "spectre2"
+  ]
+ }
+}

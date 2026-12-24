@@ -1,0 +1,12 @@
+ad-dama|Que réclamait l'évêque à la Dame d'Auvinyà ?|L'impôt|Un baiser|Son château|Le passage pour son chien|On n'a jamais revu l'évêque. On a vu un loup.
+ad-tamarro|Que faut-il tenir pendant la chasse au tamarro ?|Le sac|La lampe|Sa langue seulement|Un prêtre|Les autres sont au village.
+ad-menairons|Que disent les Menairons quand on ouvre leur étui ?|« Que faisons-nous ? Que disons-nous ? »|« Fermez la porte ! »|« Encore cinq minutes ! »|« À table ! »|Sans réponse, ils vous tuent.
+ad-boris|Combien de temps environ a régné Boris Ier d'Andorre ?|Une semaine|Une heure|Dix ans|Il règne encore|Quatre gardes ont suffi.
+ad-engolasters|Que deviennent les étoiles qui regardent le lac d'Engolasters ?|Elles tombent dedans|Elles s'éteignent|Elles clignent|Elles louchent|Elles y resteront jusqu'à la fin du monde.
+ad-meritxell|Sous quoi a-t-on trouvé la Vierge de Meritxell ?|Un églantier en fleur, en plein hiver|Une vache|Un rocher fendu|Une auberge|Elle y est retournée chaque fois toute seule.
+ad-charlemagne|Quel est le défaut de la charte de Charlemagne ?|Elle est fausse|Elle est illisible|Elle est en chinois|Il manque le timbre|Elle a été écrite bien après sa mort.
+=|10|Le parlement vous propose la couronne|Dix doigts. Refusez poliment.
+=|8|Les Menairons cherchent quoi faire|Donnez-leur les pierres à compter. Vite.
+=|5|On vous a confié le sac|La forêt est calme. Très calme.
+=|2|Le loup est assis au bout de votre lit|Il a apporté la feuille d'impôt.
+=|0|Vous êtes au fond du lac|Il y a de belles étoiles, et personne pour les compter sur ses doigts.

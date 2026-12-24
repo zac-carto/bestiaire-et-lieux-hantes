@@ -1,0 +1,115 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>des Pays-Bas</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>des Pays-Bas</span></small>",
+   "Tous les départements": "Toutes les provinces",
+   "Choisissez un département": "Choisissez une province",
+   "Aucun département ne correspond.": "Aucune province ne correspond.",
+   "Département, créature, lieu": "Province, créature, lieu",
+   "Départements": "Provinces",
+   "Département": "Province",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par province : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Provinces » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of the Netherlands</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of the Netherlands</span></small>",
+   "Tous les départements": "All provinces",
+   "Choisissez un département": "Choose a province",
+   "Aucun département ne correspond.": "No province matches.",
+   "Département, créature, lieu": "Province, creature, place",
+   "Départements": "Provinces",
+   "Département": "Province",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per province: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Provinces”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Groningue": "Groningen",
+   "Frise": "Friesland",
+   "Drenthe": "Drenthe",
+   "Overijssel": "Overijssel",
+   "Flevoland": "Flevoland",
+   "Gueldre": "Gelderland",
+   "Utrecht": "Utrecht",
+   "Hollande-Septentrionale": "North Holland",
+   "Hollande-Méridionale": "South Holland",
+   "Zélande": "Zeeland",
+   "Brabant-Septentrional": "North Brabant",
+   "Limbourg": "Limburg"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#3d2a21",
+   "1"
+  ],
+  [
+   2,
+   "#6b3825",
+   "2"
+  ],
+  [
+   3,
+   "#a5482a",
+   "3 ou 4"
+  ],
+  [
+   5,
+   "#e2602c",
+   "5 et plus"
+  ]
+ ],
+ "cris": {
+  "nl-hollandais": [
+   "noyade",
+   "spectre3"
+  ],
+  "nl-bokkenrijders": [
+   "chevre2",
+   "chasse1"
+  ],
+  "nl-westenschouwen": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "nl-stavoren": [
+   "eau3",
+   "noyade"
+  ],
+  "nl-basiliek": [
+   "basilic",
+   "serpent4"
+  ],
+  "nl-kat": [
+   "chat1",
+   "chat2"
+  ],
+  "nl-lutine": [
+   "bourdon",
+   "noyade"
+  ],
+  "nl-saeftinghe": [
+   "bourdon",
+   "noyade"
+  ],
+  "nl-solsegat": [
+   "bourdon",
+   "foret2"
+  ],
+  "nl-bullebak": [
+   "noyade",
+   "eau1"
+  ]
+ }
+}

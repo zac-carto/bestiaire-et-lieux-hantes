@@ -7812,6 +7812,978 @@
      48.8435
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "soucougnan",
+    "nom": "Le Soucougnan",
+    "autres_noms": "Soukounyan, Volan",
+    "famille": "spectre",
+    "icone": "flame-claws",
+    "lieu": "Grande-Terre, repère à Morne-à-l'Eau",
+    "commune": "Morne-à-l'Eau",
+    "code_insee": "",
+    "departement": "Guadeloupe",
+    "code_dep": "971",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Le jour, c'est une voisine très convenable. La nuit, elle ôte sa peau, elle la plie, et elle l'accroche aux branches du fromager. Puis elle s'envole en boule de feu, et elle va boire un peu de sang chez les gens qui dorment la fenêtre ouverte. Au matin, vous avez un bleu et vous êtes fatigué. Si vous trouvez la peau, mettez-y du sel et du piment. Cachez-vous, et écoutez-la se rhabiller.",
+    "survie": "Laisser un tas de riz devant la porte. Elle doit compter les grains.",
+    "verite": "On le raconte dans toute la Caraïbe : soucouyant à Trinité, ol' higue au Guyana, asema au Suriname. Le fromager, arbre énorme aux racines en ailerons, passe pour son vestiaire.",
+    "sources": "https://fr.wikipedia.org/wiki/Soucougnan",
+    "oeuvre": "Feu follet russe",
+    "artiste": "anonyme",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Will-o%27-the-wisp_of_Russia.jpg",
+    "equivalent": "une flamme errante de Russie",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.45,
+     16.332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mamandlo",
+    "nom": "Manman Dlo",
+    "autres_noms": "Mamman de l'eau",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Rivières de Basse-Terre, repère à Capesterre",
+    "commune": "Capesterre-Belle-Eau",
+    "code_insee": "",
+    "departement": "Guadeloupe",
+    "code_dep": "971",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elle est assise sur une roche, au milieu de la rivière, et elle se coiffe. La moitié du bas est un poisson, ou un serpent, l'eau n'est pas assez claire pour le dire. Elle protège ce qui nage. Un pêcheur a trouvé son peigne en or, et il l'a mis dans sa poche. Il n'a plus jamais pris un poisson. La nuit, il rêvait qu'on frappait, et le plancher était mouillé. Il a rendu le peigne. Elle ne lui a pas dit merci.",
+    "survie": "Rendre le peigne. Dire bonjour à la rivière.",
+    "verite": "Elle est de la famille de Mami Wata, venue d'Afrique de l'Ouest avec les captifs, et des sirènes venues d'Europe avec les marins. La Guyane et la Martinique la connaissent aussi.",
+    "sources": "https://fr.wikipedia.org/wiki/Mami_Wata",
+    "oeuvre": "Mami Wata, sculpture",
+    "artiste": "Daderot",
+    "annee": "XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Figure_of_Mammy_Wata_in_Boat%2C_Nigeria_-_Staatliches_Museum_f%C3%BCr_V%C3%B6lkerkunde_M%C3%BCnchen_-_DSC08436.JPG",
+    "equivalent": "Mami Wata, sa parente d’Afrique",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.56,
+     16.043
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "solitude",
+    "nom": "Solitude",
+    "autres_noms": "La Mulâtresse Solitude",
+    "famille": "figure",
+    "icone": "horned-helm",
+    "lieu": "Matouba, Saint-Claude",
+    "commune": "Saint-Claude",
+    "code_insee": "",
+    "departement": "Guadeloupe",
+    "code_dep": "971",
+    "region": "Outre-mer",
+    "precision": "commune",
+    "attestation": "1802",
+    "texte": "On avait aboli l'esclavage, puis on a envoyé des soldats pour le rétablir. Elle a pris les armes avec les insurgés de Delgrès. Elle était enceinte. Au Matouba, plutôt que de se rendre, ils ont fait sauter la poudre, « vivre libre ou mourir ». Elle a survécu, blessée. On a attendu qu'elle accouche. L'enfant valait de l'argent. Le lendemain, on l'a exécutée. Sur sa statue, elle a les deux mains sur le ventre, et elle regarde devant elle.",
+    "survie": "Se souvenir de son nom. On en a surtout gardé un surnom.",
+    "verite": "Une seule page d'histoire la mentionne, écrite en 1858 par Auguste Lacour. André Schwarz-Bart en a tiré un roman en 1972. Des statues se dressent aux Abymes et à Paris.",
+    "sources": "https://fr.wikipedia.org/wiki/Solitude_(vers_1772-1802)",
+    "oeuvre": "Hommage à Solitude, Bagneux",
+    "artiste": "photo Nicolas Alquin",
+    "annee": "2007",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nicolas_Alquin_%E2%80%93_%C2%ABSolitude%2C_monument_aux_esclaves_resistants%C2%BB.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.695,
+     16.042
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "diablesse",
+    "nom": "La Diablesse",
+    "autres_noms": "Ladjablès",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Chemins du nord, repère au Morne-Rouge",
+    "commune": "Le Morne-Rouge",
+    "code_insee": "",
+    "departement": "Martinique",
+    "code_dep": "972",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elle marche au bord du chemin, à midi ou à la tombée du jour, avec une grande robe et un grand chapeau. Elle sent très bon. Elle marche un pied sur la route, un pied dans l'herbe. Celui qui la suit ne se demande pas pourquoi. Il monte, il monte encore, il n'y a plus de chemin. Elle se retourne et elle soulève un peu sa robe. Un pied est un pied. L'autre est un sabot. Derrière lui, il n'y a plus de sol.",
+    "survie": "Regarder les chaussures avant le visage.",
+    "verite": "Lafcadio Hearn a noté cette histoire en Martinique dans les années 1880. On la raconte aussi à Trinité, à Sainte-Lucie et à la Grenade.",
+    "sources": "https://en.wikipedia.org/wiki/La_Diablesse",
+    "oeuvre": "Conversation tropiques",
+    "artiste": "Paul Gauguin",
+    "annee": "1887",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gauguin_Conversation_Tropiques.jpg",
+    "equivalent": "une rencontre sur un chemin de Martinique",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.135,
+     14.775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dorlis",
+    "nom": "Le Dorlis",
+    "autres_noms": "L'Homme au bâton",
+    "famille": "spectre",
+    "icone": "imp-laugh",
+    "lieu": "Fort-de-France",
+    "commune": "Fort-de-France",
+    "code_insee": "",
+    "departement": "Martinique",
+    "code_dep": "972",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il entre la nuit, par la serrure, ou sous la forme d'un chat, d'un crapaud ou d'un courant d'air. Il s'assoit sur la poitrine des gens endormis, et il pèse. On veut crier, on ne crie pas. Il a appris son pouvoir au cimetière, sous un cercueil, un soir où il n'aurait pas dû. Contre lui, on met des ciseaux en croix et une culotte noire à l'envers. Il ne supporte pas d'être ridicule. Il repart par la serrure.",
+    "survie": "Dormir en noir, à l'envers, et sans hésiter.",
+    "verite": "C'est le cauchemar des Antilles, proche de l'incube européen. En 1978, l'affaire de « l'homme au bâton » a fait trembler Fort-de-France pendant des mois.",
+    "sources": "https://fr.wikipedia.org/wiki/Dorlis",
+    "oeuvre": "L’Incube",
+    "artiste": "Vincenz Georg Kininger",
+    "annee": "1795",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Incubus.jpg",
+    "equivalent": "un incube européen",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.073,
+     14.604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cyparis",
+    "nom": "Louis-Auguste Cyparis",
+    "autres_noms": "Le Prisonnier de Saint-Pierre",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Cachot de Saint-Pierre",
+    "commune": "Saint-Pierre",
+    "code_insee": "",
+    "departement": "Martinique",
+    "code_dep": "972",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "1902",
+    "texte": "Il s'était battu, et on l'avait mis au cachot. Quatre murs très épais, pas de fenêtre, une fente dans la porte. Le 8 mai au matin, il a fait noir. Puis un air brûlant est entré par la fente. Il a crié. Ensuite, il n'y avait plus personne pour l'entendre : trente mille habitants, en une minute. On l'a trouvé trois jours plus tard. Il a fini dans un cirque américain, assis dans une copie de son cachot. Les gens payaient pour regarder.",
+    "survie": "Se plaindre un peu moins de la cellule.",
+    "verite": "La montagne Pelée a détruit Saint-Pierre le 8 mai 1902. Cyparis fut l'un des trois rares survivants. Le cirque Barnum l'a engagé. Le cachot est toujours debout.",
+    "sources": "https://fr.wikipedia.org/wiki/Louis-Auguste_Cyparis",
+    "oeuvre": "Le Cachot de Cyparis",
+    "artiste": "photo Shroedingerskat",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Remains_of_the_cell_where_Ludger_Sylbaris_survived_the_eruption..jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.177,
+     14.745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "diamant",
+    "nom": "Le Rocher du Diamant",
+    "autres_noms": "HMS Diamond Rock",
+    "famille": "pierre",
+    "icone": "big-wave",
+    "lieu": "Le Diamant",
+    "commune": "Le Diamant",
+    "code_insee": "",
+    "departement": "Martinique",
+    "code_dep": "972",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "1804",
+    "texte": "C'est un rocher, et la marine anglaise l'a inscrit sur la liste de ses navires. On a hissé cinq canons, un par un, avec des cordes, et cent vingt marins. On y dormait dans des grottes, avec des chauves-souris et des serpents. Il tirait sur tout ce qui passait. Il ne bougeait pas, il ne coulait pas, c'était très agaçant. Les Français ont mis dix-sept mois à le prendre. On dit qu'ils ont laissé un tonneau de rhum s'échouer au pied.",
+    "survie": "Saluer le pavillon.",
+    "verite": "L'équipage s'est rendu le 2 juin 1805, faute d'eau et de poudre. On raconte que les navires de la Royal Navy saluent encore le rocher en passant.",
+    "sources": "https://fr.wikipedia.org/wiki/Rocher_du_Diamant",
+    "oeuvre": "Le Canon du fort Diamant",
+    "artiste": "John Eckstein",
+    "annee": "1805",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fort_Diamond_cannon.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.0389,
+     14.4431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "partage",
+    "nom": "Le Partage de l'île",
+    "autres_noms": "La Course autour de Saint-Martin",
+    "famille": "figure",
+    "icone": "kiwi-bird",
+    "lieu": "Frontière du mont des Accords",
+    "commune": "Marigot",
+    "code_insee": "",
+    "departement": "Saint-Martin",
+    "code_dep": "978",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "1648",
+    "texte": "Deux pays pour une petite île. On a choisi un Français et un Hollandais, on les a mis dos à dos sur la plage, et on leur a dit de marcher. Là où ils se rencontreraient, ce serait la frontière. Le Français avait bu du vin, il a marché vite. Le Hollandais avait du genièvre, et il s'est arrêté pour dormir. Le Français a eu la plus grosse part. Le Hollandais a dit que l'autre avait couru. On en parle encore, des deux côtés.",
+    "survie": "Boire de l'eau avant de négocier.",
+    "verite": "Le vrai partage a été signé le 23 mars 1648. Ce traité est toujours en vigueur, et l'on passe d'un pays à l'autre sans contrôle. La France a 53 km² sur 87.",
+    "sources": "https://fr.wikipedia.org/wiki/Traité_de_Concordia",
+    "oeuvre": "Le Monument de la frontière",
+    "artiste": "photo JB82",
+    "annee": "2008",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Border_monument_2008.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.073,
+     18.055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "montbars",
+    "nom": "Montbars l'Exterminateur",
+    "autres_noms": "Daniel Montbars",
+    "famille": "figure",
+    "icone": "croc-sword",
+    "lieu": "Gustavia",
+    "commune": "Gustavia",
+    "code_insee": "",
+    "departement": "Saint-Barthélemy",
+    "code_dep": "977",
+    "region": "Outre-mer",
+    "precision": "commune",
+    "attestation": "XVIIe siècle",
+    "texte": "C'était un jeune homme bien élevé, du Languedoc. Il avait lu un livre sur les cruautés des Espagnols aux Indes, et il n'a plus jamais pensé à autre chose. À l'école, il jouait un Français dans une pièce ; il a failli étrangler celui qui jouait l'Espagnol. Il a pris la mer. Il ne buvait pas, il ne jouait pas, il ne pardonnait pas. On dit que son trésor est à Saint-Barthélemy, entre une plage et une boutique de maillots.",
+    "survie": "Faire attention à ce qu'on donne à lire.",
+    "verite": "Son existence est attestée, le reste est très romancé. Il aurait disparu en mer vers 1707. L'île a servi de repaire aux flibustiers avant d'être suédoise.",
+    "sources": "https://en.wikipedia.org/wiki/Daniel_Montbars",
+    "oeuvre": "Le Pirate",
+    "artiste": "Howard Pyle",
+    "annee": "1905",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pyle_pirate_handsome.jpg",
+    "equivalent": "un pirate de Howard Pyle",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.851,
+     17.897
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "maskilili",
+    "nom": "Le Maskilili",
+    "autres_noms": "Le Petit Homme aux pieds à l'envers",
+    "famille": "lutin",
+    "icone": "goblin-head",
+    "lieu": "Forêt guyanaise, repère à Roura",
+    "commune": "Roura",
+    "code_insee": "",
+    "departement": "Guyane",
+    "code_dep": "973",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il a la taille d'un enfant, et de loin, c'est un enfant. Il a les pieds à l'envers. Il mange du café et du piment, ce qui explique beaucoup de choses. Les chasseurs trouvent sa trace et ils la suivent. Elle est fraîche, elle est nette, elle va vers l'est. Lui est parti vers l'ouest. Le soir, il s'assoit dans un arbre et il les écoute s'appeler entre eux. Il trouve que c'est la meilleure partie.",
+    "survie": "Suivre la trace dans le mauvais sens.",
+    "verite": "On s'en sert pour garder les enfants près de la maison le soir. Il ressemble au Curupira du Brésil, qui a les pieds tournés de la même façon.",
+    "sources": "https://fr.wikipedia.org/wiki/Maskilili",
+    "oeuvre": "Le Curupira, statue",
+    "artiste": "photo Sturm",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jardim_Bot%C3%A2nico_Plantarum_11.jpg",
+    "equivalent": "le Curupira, son cousin du Brésil",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.325,
+     4.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ceperou",
+    "nom": "Le Roi Cépérou",
+    "autres_noms": "La Légende de Cayenne",
+    "famille": "figure",
+    "icone": "horned-helm",
+    "lieu": "Fort Cépérou, Cayenne",
+    "commune": "Cayenne",
+    "code_insee": "",
+    "departement": "Guyane",
+    "code_dep": "973",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Son fils s'appelait Cayenne, et il aimait Bélem, la fille d'un roi du Brésil. Entre eux, il y avait un fleuve impossible. Le chaman Montabo a réfléchi, et il lui a prêté un taureau. Le prince a traversé sur le dos de la bête. Il est revenu avec la princesse. Le vieux roi a offert la colline, et il l'a nommée comme son fils. La ville a grandi autour. Le taureau n'a rien demandé, on n'en parle dans aucun discours.",
+    "survie": "Traverser à dos de taureau, mais prévenir le taureau.",
+    "verite": "Un chef kali'na de ce nom a bien vécu là au XVIIe siècle. Les colons français y ont planté leur fort en 1643. L'histoire d'amour est plus récente.",
+    "sources": "https://fr.wikipedia.org/wiki/Légende_du_roi_Cépérou",
+    "oeuvre": "Le Fort Cépérou",
+    "artiste": "photo Stéphane Hebler",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ancien_beffroi_Ceperou_Cayenne.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.337,
+     4.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "salut",
+    "nom": "Les Îles du Salut",
+    "autres_noms": "Le Bagne et l'île du Diable",
+    "famille": "ville",
+    "icone": "tombstone",
+    "lieu": "Îles du Salut, au large de Kourou",
+    "commune": "Cayenne",
+    "code_insee": "",
+    "departement": "Guyane",
+    "code_dep": "973",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "1852",
+    "texte": "On les a nommées ainsi parce qu'il n'y avait pas de moustiques. Ensuite, on y a mis les bagnards. L'eau est chaude, les cocotiers sont beaux, et les requins suivaient la cloche. Elle sonnait pour les enterrements en mer. Dans les cellules, le toit était une grille, et un gardien marchait dessus, en chaussons, pour qu'on ne l'entende pas. Le règlement interdisait de parler. Aujourd'hui, il y a une auberge. On dort très bien.",
+    "survie": "Se baigner loin de la cloche.",
+    "verite": "Le bagne a fonctionné de 1852 à 1953. Le capitaine Dreyfus a passé plus de quatre ans sur l'île du Diable, innocent. Des dizaines de milliers d'hommes ont été envoyés en Guyane.",
+    "sources": "https://fr.wikipedia.org/wiki/Îles_du_Salut",
+    "oeuvre": "Le Bagne de l’île Saint-Joseph",
+    "artiste": "photo davric",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ILES_et_BAGNE_046.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.588,
+     5.287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kalle",
+    "nom": "Grand-mère Kalle",
+    "autres_noms": "Granmèr Kal",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Mahavel, Saint-Pierre",
+    "commune": "Saint-Pierre",
+    "code_insee": "",
+    "departement": "La Réunion",
+    "code_dep": "974",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "« Granmèr Kal, quelle heure il est ? » Les enfants avancent d'un pas. Elle répond une heure. Ils avancent encore. Elle habite le volcan, ou le gouffre, ou l'arbre derrière chez vous, cela dépend de qui raconte. Elle est mariée au Grand Diable, certains jours. La nuit, un oiseau crie comme une vieille femme qu'on dérange, et l'on ferme les volets. « Quelle heure il est ? » « Minuit. » Il faut courir.",
+    "survie": "Avoir sa propre montre.",
+    "verite": "On la dit esclave venue de Madagascar, ou au contraire maîtresse cruelle. L'oiseau existe : c'est un puffin qui niche dans les falaises et qui crie en rentrant la nuit.",
+    "sources": "https://fr.wikipedia.org/wiki/Grand-mère_Kalle",
+    "oeuvre": "Baba Yaga",
+    "artiste": "Alexandre Benois",
+    "annee": "1904",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Baba_Yaga_by_Alexandre_Benois.jpg",
+    "equivalent": "Baba Yaga, la sorcière russe",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.5,
+     -21.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sitarane",
+    "nom": "Sitarane",
+    "autres_noms": "Simicoundza Simicourba",
+    "famille": "spectre",
+    "icone": "tombstone",
+    "lieu": "Cimetière de Saint-Pierre",
+    "commune": "Saint-Pierre",
+    "code_insee": "",
+    "departement": "La Réunion",
+    "code_dep": "974",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "1911",
+    "texte": "Ils étaient trois, et ils entraient la nuit. On disait qu'ils soufflaient une poudre par le trou de la serrure pour endormir la maison. On les a guillotinés un matin, devant la foule. Sa tombe est dans un coin du cimetière, peinte en rouge et noir. Il y a toujours des fleurs, du rhum et des cigarettes allumées. Ce ne sont pas des gens de la famille. Ils parlent bas. Ils demandent quelque chose. On ne dit pas quoi.",
+    "survie": "Ne pas prendre la cigarette.",
+    "verite": "Exécuté en 1911 pour meurtres, il n'était peut-être pas le chef : la sorcellerie était l'affaire de son complice Pierre-Élie Calendrin, gracié. Le corps ne serait même pas dans cette tombe.",
+    "sources": "https://fr.wikipedia.org/wiki/Sitarane",
+    "oeuvre": "La Tombe de Sitarane",
+    "artiste": "photo Thierry Caro",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tombe-de-Sitarane.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.468,
+     -21.342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "labuse",
+    "nom": "La Buse",
+    "autres_noms": "Olivier Levasseur",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Cimetière marin de Saint-Paul",
+    "commune": "Saint-Paul",
+    "code_insee": "",
+    "departement": "La Réunion",
+    "code_dep": "974",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "1730",
+    "texte": "Il avait pris le plus riche navire portugais de l'océan Indien, sans tirer beaucoup. Il y avait dedans une croix en or qu'il fallait trois hommes pour porter. Le 7 juillet 1730, on l'a mené à la potence. Il a jeté un papier dans la foule : « Mon trésor à qui saura le prendre ! » C'étaient des signes, des carrés et des points. On l'a déchiffré plusieurs fois. Cela parle de pigeons et de miel. On creuse toujours.",
+    "survie": "Laisser le papier. Il a déjà ruiné des gens très bien.",
+    "verite": "Pirate né à Calais, il a capturé la « Nossa Senhora do Cabo » en 1721. Le cryptogramme n'apparaît qu'en 1934, dans un livre. La tombe de Saint-Paul est un hommage.",
+    "sources": "https://fr.wikipedia.org/wiki/La_Buse",
+    "oeuvre": "La Tombe de La Buse",
+    "artiste": "photo Jöran Kortmann",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Grab_pirat_la_buse_reunion_st_paul.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.265,
+     -21.013
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "anchaing",
+    "nom": "Anchaing et Héva",
+    "autres_noms": "Le Marron du piton",
+    "famille": "figure",
+    "icone": "leg",
+    "lieu": "Piton d'Anchain, Salazie",
+    "commune": "Salazie",
+    "code_insee": "",
+    "departement": "La Réunion",
+    "code_dep": "974",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Ils se sont enfuis de la plantation, et ils ont grimpé là où personne ne grimpe. Au sommet, il y a un petit plateau, avec le vide autour. Ils ont bâti une case, ils ont eu des filles. Pendant des années, d'en bas, on voyait une fumée. Le chasseur Bronchard a fini par trouver le passage. On dit qu'Anchaing a sauté, et qu'avant de toucher le sol il était devenu un oiseau. Le papangue tourne encore au-dessus. Il surveille le sentier.",
+    "survie": "Lever la tête. Il vous a vu bien avant.",
+    "verite": "Les marrons étaient les esclaves en fuite. Beaucoup de sommets de l'île portent leurs noms. Un roman d'Eugène Dayot, au XIXe siècle, a fixé une partie de ces récits.",
+    "sources": "https://fr.wikipedia.org/wiki/Piton_d'Anchain",
+    "oeuvre": "Le Piton d’Anchain",
+    "artiste": "photo Thierry Caro",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Piton-d%27Enchaing.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.5003,
+     -21.0447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fournaise",
+    "nom": "Le Piton de la Fournaise",
+    "autres_noms": "La Marmite du Grand Diable",
+    "famille": "pierre",
+    "icone": "flame-claws",
+    "lieu": "Sainte-Rose",
+    "commune": "Sainte-Rose",
+    "code_insee": "",
+    "departement": "La Réunion",
+    "code_dep": "974",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le Grand Diable fait la cuisine, et sa femme, Grand-mère Kalle, trouve que c'est trop fort. Quand ils se disputent, la marmite déborde. En 1977, la lave est descendue jusqu'à Piton-Sainte-Rose. Elle a brûlé la gendarmerie. Elle est arrivée devant l'église, elle a fondu la porte, elle est entrée d'un mètre. Puis elle s'est arrêtée, et elle s'est écartée en deux, comme on contourne quelqu'un qui prie. On passe toujours la messe dedans.",
+    "survie": "S'asseoir au fond de l'église.",
+    "verite": "C'est l'un des volcans les plus actifs du monde. L'église s'appelle désormais Notre-Dame-des-Laves. Il n'y eut aucune victime : on avait évacué.",
+    "sources": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise",
+    "oeuvre": "Une éruption de la Fournaise",
+    "artiste": "photo Elapied",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0 FR",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:EL47p.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.7072,
+     -21.2431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "djinns",
+    "nom": "Les Djinns de Mayotte",
+    "autres_noms": "Madjini",
+    "famille": "spectre",
+    "icone": "candle-flame",
+    "lieu": "Baobabs et pointes sacrées, repère à Sada",
+    "commune": "Sada",
+    "code_insee": "",
+    "departement": "Mayotte",
+    "code_dep": "976",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils vivent à côté, dans les baobabs, les cascades et les pointes de rochers. Ils ont des familles, des goûts et des jours de mauvaise humeur. Quand l'un d'eux entre chez quelqu'un, il ne s'agit pas de le chasser. On lui demande son nom. On joue sa musique, toute la nuit s'il le faut, on lui donne le parfum qu'il aime. Il s'assoit, il parle, il discute. On trouve un arrangement. Il reste, parfois. Il est de la maison.",
+    "survie": "Demander la permission avant de s'asseoir sous l'arbre.",
+    "verite": "Les soigneurs mahorais parlent avec deux familles d'esprits, les patrosi et les trumba, venues des Comores et de Madagascar. Près des lieux sacrés, on laisse du lait, du miel et des pièces.",
+    "sources": "https://fr.wikipedia.org/wiki/Djinn",
+    "oeuvre": "Un roi entouré de djinns",
+    "artiste": "photo VenusFeuerFalle",
+    "annee": "XVIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Royal_figure_enthroned_and_surrounded_by_Jinn_of_the_Earth.png",
+    "equivalent": "des djinns de manuscrit",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.103,
+     -12.848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dziani",
+    "nom": "Le Lac Dziani",
+    "autres_noms": "Dziani Dzaha",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Petite-Terre, Pamandzi",
+    "commune": "Pamandzi",
+    "code_insee": "",
+    "departement": "Mayotte",
+    "code_dep": "976",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un voyageur avait soif. Il a demandé de l'eau à tout le village, et tout le village était occupé. Une seule vieille femme lui en a donné. « Prends ta famille et monte sur la colline », lui a-t-il dit. Elle est montée. Derrière elle, le sol s'est enfoncé. Il y a maintenant un rond vert, très vert, épais, qui fait des bulles. Rien n'y nage. Cela sent un peu la cuisine. Elle doit être toujours sur la colline.",
+    "survie": "Offrir un verre d'eau.",
+    "verite": "C'est un cratère, plus salé que la mer, vert à cause d'une algue microscopique. « Dziani dzaha » veut simplement dire lac du cratère. Le village puni est un thème raconté partout.",
+    "sources": "https://fr.wikipedia.org/wiki/Dziani_Dzaha",
+    "oeuvre": "Le Lac Dziani",
+    "artiste": "photo Peioma",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lac_dziani_vue.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.2889,
+     -12.7708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kerguelen",
+    "nom": "La Terre de Désolation",
+    "autres_noms": "Le Mensonge de Kerguelen",
+    "famille": "figure",
+    "icone": "big-wave",
+    "lieu": "Port-aux-Français, îles Kerguelen",
+    "commune": "Îles Kerguelen",
+    "code_insee": "",
+    "departement": "Terres australes et antarctiques",
+    "code_dep": "984",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "1772",
+    "texte": "Il a vu une côte dans le brouillard, et il est rentré le dire au roi. Il avait découvert la France australe ! Il y aurait du bois, des mines, des diamants peut-être. Il n'avait pas mis le pied dessus. Il avait même oublié un de ses navires. Le roi l'a renvoyé avec trois bateaux et des colons. Il y avait des cailloux, du vent et des choux. Il est revenu. On lui a demandé pour les diamants. On l'a mis en prison.",
+    "survie": "Débarquer avant de raconter.",
+    "verite": "Kerguelen, né en Bretagne, fut condamné en 1775. Cook a pensé nommer l'archipel « île de la Désolation ». Seuls des scientifiques y vivent. Le chou est bien réel : il soignait le scorbut.",
+    "sources": "https://fr.wikipedia.org/wiki/Yves_Joseph_de_Kerguelen_de_Trémarec",
+    "oeuvre": "Christmas Harbour, îles Kerguelen",
+    "artiste": "George Cooke of London",
+    "annee": "1811",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Christmas_Harbour_Kerguelens_Land%2C_1811.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.219,
+     -49.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "neel",
+    "nom": "La Guillotine de Saint-Pierre",
+    "autres_noms": "L'Affaire Néel",
+    "famille": "ville",
+    "icone": "meat-cleaver",
+    "lieu": "Saint-Pierre",
+    "commune": "Saint-Pierre",
+    "code_insee": "",
+    "departement": "Saint-Pierre-et-Miquelon",
+    "code_dep": "975",
+    "region": "Outre-mer",
+    "precision": "commune",
+    "attestation": "1889",
+    "texte": "Ils avaient bu, et ils s'étaient demandé si le père Coupard était gros ou gras. Ils ont vérifié au couteau. La loi disait la guillotine. L'île n'en avait pas. On en a fait venir une vieille, de Martinique, par bateau. Il manquait un bourreau, et personne ne voulait. Un pêcheur a fini par accepter, contre sa peine à lui. La lame était émoussée. Plus personne ne lui a parlé, ensuite. Il est mort tout seul. La guillotine est au musée. Elle est propre.",
+    "survie": "Ne pas parier sur le poids du voisin.",
+    "verite": "Joseph Néel fut exécuté le 24 août 1889. C'est la seule fois que la guillotine a servi en Amérique du Nord. L'histoire a inspiré le film « La Veuve de Saint-Pierre ».",
+    "sources": "https://fr.wikipedia.org/wiki/Peine_de_mort_en_France",
+    "oeuvre": "Une guillotine, musée de Vizille",
+    "artiste": "photo Milky",
+    "annee": "XVIIIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Guillotine%2C_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise.jpg",
+    "equivalent": "une autre guillotine",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -56.176,
+     46.778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kanake",
+    "nom": "Téâ Kanaké",
+    "autres_noms": "Le Premier Homme",
+    "famille": "figure",
+    "icone": "gecko",
+    "lieu": "Tiwaka, pays paicî, repère à Poindimié",
+    "commune": "Poindimié",
+    "code_insee": "",
+    "departement": "Nouvelle-Calédonie",
+    "code_dep": "988",
+    "region": "Outre-mer",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "La lune a posé une de ses dents sur un rocher, au soleil. La dent a pourri un peu, et des vers en sont tombés. Ceux qui sont restés sur le rocher sont devenus des lézards. Ceux qui ont glissé dans l'eau sont devenus des anguilles. L'un d'eux est devenu un homme, Téâ Kanaké, l'aîné. Les esprits l'ont fait descendre dans le monde des morts, pour qu'il apprenne. Il en est revenu par la fente d'une roche. Il a planté des ignames.",
+    "survie": "Écouter jusqu'au bout. L'histoire a des propriétaires.",
+    "verite": "C'est un récit d'origine de l'aire paicî, connu en plusieurs versions. Jean-Marie Tjibaou l'a porté à la scène en 1975. Le chemin kanak du centre Tjibaou, à Nouméa, en suit les étapes.",
+    "sources": "https://fr.wikipedia.org/wiki/Kanak",
+    "oeuvre": "Chambranle de case kanak",
+    "artiste": "anonyme",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kanak_doorpost_Inv.MH31-50-2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     165.33,
+     -20.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hienghene",
+    "nom": "La Poule couveuse",
+    "autres_noms": "Les Falaises de Lindéralique",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Baie de Hienghène",
+    "commune": "Hienghène",
+    "code_insee": "",
+    "departement": "Nouvelle-Calédonie",
+    "code_dep": "988",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Elle est assise dans la baie, elle fait soixante mètres, et elle couve. Derrière, un sphinx de la même pierre noire fait semblant de regarder ailleurs. Quand un cyclone arrive, on va voir la poule. On dit qu'elle garde la vallée. Elle a perdu un bout de tête il y a quelque temps, et elle n'a pas bougé pour autant. Personne ne sait ce qu'il y a sous elle. On n'a pas envie d'être là quand ça éclora.",
+    "survie": "Ne pas chercher les œufs.",
+    "verite": "Ce sont des falaises de calcaire noir, usées par la pluie et la mer. Vue d'un autre côté, la poule devient les tours de Notre-Dame.",
+    "sources": "https://fr.wikipedia.org/wiki/Hienghène",
+    "oeuvre": "La Poule couveuse",
+    "artiste": "photo gérard",
+    "annee": "2015",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Poule_couveuse%2C_Hiengh%C3%A8ne%2C_New_Caledonia_%E2%80%93_2015.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     164.952,
+     -20.687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hina",
+    "nom": "Hina et l'anguille",
+    "autres_noms": "L'Origine du cocotier",
+    "famille": "fee",
+    "icone": "sea-serpent",
+    "lieu": "Lac Vaihiria, Tahiti",
+    "commune": "Teva I Uta",
+    "code_insee": "",
+    "departement": "Polynésie française",
+    "code_dep": "987",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "On l'avait promise à un prince, et le prince était une anguille. Elle s'est sauvée. Le dieu Maui a pêché l'anguille et lui a coupé la tête. Il a emballé la tête dans une feuille : « Ne la pose pas par terre avant d'être chez toi. » Hina avait chaud. Il y avait une rivière. Elle l'a posée, juste un instant. La tête a pris racine. Il a poussé un arbre très droit, avec des noix. Sur chaque noix, il y a deux yeux et une bouche. Vous buvez par la bouche.",
+    "survie": "Rentrer directement à la maison.",
+    "verite": "L'histoire du cocotier né d'une tête d'anguille se raconte dans une grande partie de la Polynésie, avec des noms différents. Les trois marques de la noix sont bien là.",
+    "sources": "https://en.wikipedia.org/wiki/Hina_(goddess) ; https://en.wikipedia.org/wiki/Tuna_(Polynesian_mythology)",
+    "oeuvre": "Doux rêves (Nave nave moe)",
+    "artiste": "Paul Gauguin",
+    "annee": "1894",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gauguin%2C_Paul_-_Sacred_Spring%2C_Sweet_Dreams_%28Nave_nave_moe%29.jpg",
+    "equivalent": "des Tahitiennes de Gauguin",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -149.416,
+     -17.678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tupapau",
+    "nom": "Les Tūpāpa'u",
+    "autres_noms": "L'Esprit des morts veille",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Mataiea, Tahiti",
+    "commune": "Teva I Uta",
+    "code_insee": "",
+    "departement": "Polynésie française",
+    "code_dep": "987",
+    "region": "Outre-mer",
+    "precision": "commune",
+    "attestation": "1892",
+    "texte": "On laisse une lampe allumée toute la nuit. Ce n'est pas pour y voir. Ce sont les morts qui n'ont pas fini de partir, et ils préfèrent le noir. Ils ont une petite lueur, comme un champignon sur du vieux bois. Le soir où la lampe s'éteint, on ne bouge plus. On écoute. Quelqu'un marche dehors, et les feuilles ne font pas de bruit sous lui. On cherche les allumettes à tâtons, sans tourner la tête. On les trouve. C'est lui qui les tend.",
+    "survie": "Acheter de l'huile pour la lampe.",
+    "verite": "Gauguin a peint « Manao tupapau » en 1892. La croyance est bien plus vieille que lui et toujours vivante : on dort encore volontiers avec une lumière.",
+    "sources": "https://en.wikipedia.org/wiki/Spirit_of_the_Dead_Watching",
+    "oeuvre": "Arearea no varua ino",
+    "artiste": "Paul Gauguin",
+    "annee": "1894",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin%2C_Arearea_no_Varua_Ino_%28Words_of_the_Devil%29_%28recto%29%2C_1894%2C_NGA_11586.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -149.41,
+     -17.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "taputapuatea",
+    "nom": "Le Marae Taputapuātea",
+    "autres_noms": "La Demeure de 'Oro",
+    "famille": "sacre",
+    "icone": "stone-pile",
+    "lieu": "Ōpōa, Raiatea",
+    "commune": "Taputapuatea",
+    "code_insee": "",
+    "departement": "Polynésie française",
+    "code_dep": "987",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "vers l'an mil",
+    "texte": "C'est une grande cour de pierres au bord du lagon, et tous les chemins de la mer y mènent. Les pirogues venaient d'Hawaï, de Nouvelle-Zélande, de l'île de Pâques. En arrivant dans la passe, on se taisait. 'Oro, dieu de la guerre, aimait les offrandes, et les offrandes avaient été des hommes. On a cessé. Les pierres sont restées debout. Certaines ont voyagé : on en emportait une pour fonder ailleurs un autre marae. Elles ont toutes la même mère.",
+    "survie": "Ne pas monter sur les pierres. Ne pas en rapporter une.",
+    "verite": "L'Unesco a inscrit le site au patrimoine mondial en 2017. C'était le centre religieux de la Polynésie orientale. Des pirogues traditionnelles y reviennent encore.",
+    "sources": "https://fr.wikipedia.org/wiki/Taputapuatea",
+    "oeuvre": "Le Marae Taputapuātea",
+    "artiste": "photo Kulia Petz",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Taputapu_marae_Raiatea_little_man.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -151.373,
+     -16.836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lalolalo",
+    "nom": "Le Lac Lalolalo",
+    "autres_noms": "Le Trou parfaitement rond",
+    "famille": "eau",
+    "icone": "sea-serpent",
+    "lieu": "Wallis",
+    "commune": "Uvea",
+    "code_insee": "",
+    "departement": "Wallis-et-Futuna",
+    "code_dep": "986",
+    "region": "Outre-mer",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il est rond comme si quelqu'un l'avait découpé. Les bords tombent à pic, la forêt se penche, et l'eau est noire. À dix mètres, il n'y a plus d'air pour les poissons. Des anguilles vivent là quand même. Elles viennent de l'océan, et l'océan est de l'autre côté de la roche. On connaît le lac par cœur, on l'a mesuré, on l'a plongé. On n'a pas trouvé leur porte. Des soldats américains, dit-on, y ont jeté leurs armes en partant. Il n'a rien rendu.",
+    "survie": "Ne rien jeter. Ne pas glisser non plus.",
+    "verite": "C'est un ancien cratère profond de quatre-vingts mètres. L'eau de mer s'y infiltre par des fissures encore mal connues, et les anguilles naissent bien au large.",
+    "sources": "https://fr.wikipedia.org/wiki/Lac_Lalolalo",
+    "oeuvre": "Le Lac Lalolalo",
+    "artiste": "photo Vogensto",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wallis_le_lac_Lalolalo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.236,
+     -13.303
+    ]
+   }
   }
  ]
 }

@@ -14,7 +14,7 @@ const Tutoriel = (() => {
   let rang = -1, minuterie, fini = true;
   function cadre(...els) { const r = els.filter(e => e && !e.hidden).map(e => e.getBoundingClientRect()), g = Math.max(6, Math.min(...r.map(x => x.left))), h = Math.min(...r.map(x => x.top)), d = Math.min(innerWidth - 6, Math.max(...r.map(x => x.right))), b = Math.max(...r.map(x => x.bottom)); return { x: g - 5, y: h - 5, l: d - g + 10, h: b - h + 10 }; }
   function medaillonVu() { // un médaillon bien visible, assez loin des bords
-    const s = $t('#carte').getBoundingClientRect(), bas = mobile() ? s.bottom - 200 : s.bottom;
+    const s = $t('#carte').getBoundingClientRect(), bas = mobile() ? s.bottom - 92 : s.bottom;
     let mieux = null, note = Infinity;
     if (pretes) for (const f of placer(carte.getZoom()).points.features) {
       const p = carte.project(f.geometry.coordinates), x = s.left + p.x, y = s.top + p.y, e = Math.hypot(x - (s.left + s.right) / 2, y - (s.top + (bas - s.top) * 0.42));

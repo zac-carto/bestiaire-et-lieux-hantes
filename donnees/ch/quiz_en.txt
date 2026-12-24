@@ -1,0 +1,23 @@
+ch-pilate|Why must you throw nothing into the lake on Mount Pilatus?|It wakes Pontius Pilate and the storm|It is a trout reserve|Cows drink there|The lake throws it back|In 1585 a priest tried, before witnesses. Nothing.
+ch-winkelried|What killed Winkelried the dragon slayer?|A drop of the beast's blood|A second dragon|Joy|An avalanche|He was raising his sword to thank heaven.
+ch-tell|Who was William Tell's second bolt for?|The bailiff|A pear|The hat|His father-in-law|In case he missed the apple. It was used anyway.
+ch-boeoegg|What must the Böögg do to announce a fine summer?|Lose his head very fast|Melt in silence|Cough|Fall to the south|Twenty minutes, and out come the jumpers.
+ch-tschaeggaettae|What do the Tschäggättä rub on people's faces?|Snow|Cheese|A scrubbing glove|A set of rules|It used to be soot.
+ch-sennentuntschi|What was the Sennentuntschi made of?|Straw and rags|Butter|An old bell|Snow|She kept one of the herdsmen.
+ch-basilic|Why was a cock sentenced in Basel in 1474?|It had laid an egg|It crowed at night|It had bitten the bishop|It refused to fly|People feared a basilisk would hatch from it.
+ch-gall|What did Saint Gall ask the bear for?|Wood for the fire|Less noise|Its honey|A signature|It got a loaf in return.
+ch-royaume|What did Mère Royaume drop on the Savoyards?|A pot of soup|A stool|An insult|A roast|They smash it every year, in chocolate.
+ch-paracelse|How did Paracelsus get the Devil back in his hole?|By saying he did not believe he could do it|With a broom|By tickling him|By quoting Aristotle|The Devil cares a great deal what people think.
+ch-frankenstein|Why were Mary Shelley and her friends writing ghost stories?|It would not stop raining|They had lost a bet|They were paid by the line|There was no wine left|An Indonesian volcano had spoiled the summer of 1816.
+ch-toggeli|What should you do with your shoes against the Toggeli?|Put them the wrong way round by the bed|Fill them with water|Sleep with them|Burn them|No one knows why. It works.
+ch-vrenelisgaertli|What did Vreneli have on her head when the snow took her?|A cauldron|A crown of flowers|A cat|An umbrella|It got heavier and heavier.
+ch-teufelsbruecke|Who was first across the Devil's Bridge in the Schöllenen?|A goat|The mayor|An inspector|Napoleon|The Devil was expecting a soul. He was disappointed.
+ch-martinsloch|How long does the sun light Elm's church tower through the hole?|Two minutes|An hour|All morning|Seven seconds|Twice a year; then it vanishes for a quarter of an hour.
+ch-chillon|Who carved his name on a pillar at Chillon?|Lord Byron|Bonivard|The Devil|Freddie Mercury|On the third. Bonivard was at the fifth.
+ch-blaueseeli|Where does the colour of the Blausee come from, says the legend?|A young woman's eyes|A clumsy dyer|A fallen piece of sky|A whale|Before that the water was green.
+ch-reichenbach|What did Watson find at the edge of the Reichenbach Falls?|Two rows of footprints that do not come back|A hat and a moustache|Holmes's violin|Moriarty, soaked|And a letter under a cigarette case.
+=|10|You saluted the hat and kept the apple|Ten fingers. The bailiff found nothing to say.
+=|8|The bear brings you wood|You are a finger or two short to thank it.
+=|5|The Toggeli has sat down on you|Your shoes were the right way round. That was the mistake.
+=|2|You are in the Gratzug line|It is cold. The last one hands you his shoes.
+=|0|The Sennentuntschi is spreading something on the roof|Only the fingers are missing.

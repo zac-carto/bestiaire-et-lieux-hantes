@@ -1,0 +1,12 @@
+li-wildmannli|Quel jour les Wildmandli ne venaient-ils pas nourrir les vaches ?|Les jours de foehn|Le dimanche|Le vendredi 13|À la pleine lune|Une fois, on a oublié de prévenir la vallée.
+li-schwestern|Qu'ont refusé les Trois Sœurs à la belle dame ?|Quelques baies|Un baiser|Leur chemin|Une danse|Leur cœur était déjà en pierre.
+li-schimmel|Pourquoi le chevalier du Malanser galope-t-il encore ?|Il doit rembourser ce qu'il a pris|Il a perdu sa clé|Il s'entraîne|Le cheval ne veut pas s'arrêter|À raison d'une nuit par nuit.
+li-tobelhocker|Qui sont les Tobelhocker, assis dans le ravin ?|Les dénonciateurs des sorcières|Les sorcières|Des notaires|Des bergers perdus|Leurs descendants aussi, jusqu'à la neuvième génération.
+li-gutenberg|Que veulent faire les murs de Balzers, dit-on ?|Remonter au château|Tomber sur le maire|Voir la mer|Dormir|On a pris leurs pierres là-haut.
+li-schalun|Que restait-il au Wildschloss quand il a brûlé ?|Presque rien, il avait été vidé|Un trésor|Trente invités|Un dragon|Les murs font deux mètres d'épaisseur.
+li-schellenberg|Combien y a-t-il de châteaux en ruine à Schellenberg ?|Deux|Un|Treize|Un et demi|Ils se tournaient le dos.
+=|10|Les vaches sont nourries|Dix doigts. Biizi et Baazi seraient fiers.
+=|8|Votre mur est toujours là|Il a un peu bougé cette nuit. C'est le foehn.
+=|5|Vous avez manqué la messe pour des myrtilles|Une dame approche. Partagez.
+=|2|On vous garde une place à la table de pierre|Pour neuf générations. Prévenez les enfants.
+=|0|Vous êtes la quatrième sœur|Vous n'avez plus de doigts, mais une vue superbe.

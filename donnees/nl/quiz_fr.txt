@@ -1,0 +1,23 @@
+nl-hollandais|Que vous demande l'équipage du Hollandais volant ?|De porter son courrier|De l'eau douce|Son chemin|Une pièce pour le péage|Les destinataires sont morts depuis trois siècles.
+nl-wittewieven|Qu'est-ce qui s'est planté dans la porte derrière le garçon insolent ?|Une hache|Une flèche|Une fourchette|Une facture|Il avait jeté une broche dans le trou des Witte Wieven.
+nl-bokkenrijders|Sur quoi volent les Bokkenrijders ?|Des boucs|Des tonneaux|Des moulins|Des bicyclettes|Les juges ont fini par le faire avouer.
+nl-stavoren|Où la dame de Stavoren a-t-elle retrouvé sa bague ?|Dans un poisson|Dans le blé|Au mont-de-piété|Au doigt de sa rivale|C'était le début de la ruine.
+nl-westenschouwen|Que restera-t-il de Westenschouwen, d'après le mari de la sirène ?|La tour|Le bistrot|Rien|Un filet|Il a jeté une poignée de sable dans le chenal.
+nl-ellert|Comment Marieke s'est-elle débarrassée d'Ellert ?|En le rasant|Avec des champignons|En sonnant la cloche|En l'épousant|Puis elle a couru très vite.
+nl-spaarndam|D'où vient l'histoire du garçon au doigt dans la digue ?|D'un livre américain|D'une chronique de 1421|D'un tableau de Rembrandt|D'un vieux chant frison|Les Néerlandais ont mis une statue pour les touristes.
+nl-elegast|Que demande l'ange à Charlemagne ?|D'aller voler|De se confesser|De dormir|De raser sa barbe|Il a fallu le lui dire trois fois.
+nl-zwaanridder|Quelle question ne faut-il jamais poser au chevalier au cygne ?|Son nom|Son âge|Le nom du cygne|Le prix de la barque|Elle a tenu des années.
+nl-rixt|Où Rixt accrochait-elle sa lanterne ?|Au cou de sa vache|À un phare|À sa fenêtre|À un noyé|De la mer, cela ressemblait à un navire à l'ancre.
+nl-grutepier|Comment Grutte Pier reconnaissait-il un vrai Frison ?|À sa façon de parler de beurre et de pain|À sa taille|À ses sabots|À son cheval|Les autres passaient par-dessus bord.
+nl-kat|Que faisait le chat dans le berceau de Kinderdijk ?|Il sautait d'un bord à l'autre pour l'équilibrer|Il dormait|Il pêchait|Il appelait au secours|Le bébé était sec.
+nl-oudewater|Pourquoi venait-on se faire peser à Oudewater ?|La balance y était honnête|On y pesait en or|C'était gratuit|Pour les fromages|On repartait avec un certificat de non-sorcellerie.
+nl-loevestein|Comment Grotius s'est-il évadé de Loevestein ?|Dans un coffre à livres|Déguisé en laveuse|Par un tunnel|En ballon|Sa femme l'avait fait répéter.
+nl-hunebed|Qui a bâti les hunebeds, selon le pasteur Picardt ?|Des géants|Des Romains|Des nains|Sa paroisse|Ce sont des tombes de cinq mille ans.
+nl-lutine|Combien de coups de cloche pour un navire perdu, chez Lloyd's ?|Un|Deux|Sept|On n'ose pas|Deux coups, il est rentré.
+nl-saeftinghe|Quel signe a annoncé la fin de Saeftinghe ?|Un poisson vivant dans le puits|Une pluie de sel|Un chien qui parle|Trois lunes|L'eau douce était devenue salée.
+nl-yde|Qu'ont crié les deux hommes qui ont trouvé la fille d'Yde ?|Qu'ils avaient vu le Diable|« Un trésor ! »|« Maman ! »|Rien, ils ont chanté|Elle avait de longs cheveux roux.
+=|10|La digue tient|Dix doigts, et vous n'en avez mis aucun dans un trou.
+=|8|Votre poids est normal|Vous repartez avec un certificat. Ne perdez pas le reçu.
+=|5|Il y a une bague dans votre poisson|C'est la vôtre. Mangez quand même, tant qu'il y en a.
+=|2|Vous avez suivi une lumière qui broutait|Quelqu'un ramasse vos affaires sur la plage. Et le reste.
+=|0|On vous confie du courrier|Vous n'avez plus de doigts, mais vous avez l'éternité pour le distribuer.

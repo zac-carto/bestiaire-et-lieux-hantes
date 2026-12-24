@@ -1,0 +1,12 @@
+ad-dama|What did the bishop demand of the Lady of Auvinyà?|Taxes|A kiss|Her castle|A pass for his dog|The bishop was never seen again. A wolf was.
+ad-tamarro|What must you hold during a tamarro hunt?|The bag|The lamp|Only your tongue|A priest|The others are in the village.
+ad-menairons|What do the Menairons say when their case is opened?|“What shall we do? What shall we say?”|“Close the door!”|“Five more minutes!”|“Dinner's ready!”|Without an answer, they kill you.
+ad-boris|Roughly how long did Boris I of Andorra reign?|A week|An hour|Ten years|He still does|Four guards were enough.
+ad-engolasters|What happens to stars that look at Lake Engolasters?|They fall in|They go out|They wink|They squint|They will stay there until the end of the world.
+ad-meritxell|What was the Virgin of Meritxell found under?|A wild rose in bloom, in midwinter|A cow|A split rock|An inn|She went back there by herself every time.
+ad-charlemagne|What is wrong with Charlemagne's charter?|It is a forgery|It is illegible|It is in Chinese|The stamp is missing|It was written long after he died.
+=|10|Parliament offers you the crown|Ten fingers. Decline politely.
+=|8|The Menairons want something to do|Give them stones to count. Quickly.
+=|5|You have been given the bag|The forest is quiet. Very quiet.
+=|2|The wolf is sitting at the foot of your bed|It has brought the tax form.
+=|0|You are at the bottom of the lake|There are lovely stars, and no one to count them on their fingers.

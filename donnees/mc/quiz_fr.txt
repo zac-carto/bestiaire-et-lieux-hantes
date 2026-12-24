@@ -1,0 +1,12 @@
+mc-devote|Qu'est-ce qui a guidé la barque de sainte Dévote ?|Une colombe|Un phare|Un dauphin|Un mari|Elle est sortie de sa bouche.
+mc-devote|Que brûle-t-on à Monaco chaque 26 janvier ?|Une barque|Un yacht|Une facture|Un voleur en paille|En souvenir du vol manqué des reliques.
+mc-malizia|En quoi François Grimaldi s'est-il déguisé en 1297 ?|En moine|En pêcheur|En croupier|En buisson|Deux moines armés tiennent toujours le blason.
+mc-hercule|Que veut dire « Monoïkos », un des noms possibles de Monaco ?|Celui qui habite seul|Le port aux singes|La table de jeu|Le rocher cher|C'était un surnom d'Hercule.
+mc-wells|Que posait-on sur la table quand la banque sautait ?|Un drap noir|Une couronne|Un œuf|Le directeur|Une trouvaille de François Blanc.
+mc-wells|Quel était le vrai métier de Charles Wells ?|Escroc|Mathématicien|Horloger|Évêque|Il vendait des inventions qui n'existaient pas.
+mc-observatoire|Qu'y a-t-il d'étrange dans l'air de la grotte de l'Observatoire ?|Il se réchauffe quand on descend|Il sent la lavande|Il siffle l'hymne|Il n'y en a pas|D'habitude, c'est le contraire.
+=|10|La maison vous offre un verre|Dix doigts, et vous partez avant l'hiver.
+=|8|La colombe vole devant vous|Suivez-la. Laissez les reliques.
+=|5|Un moine sonne à la porte|Il a de très belles bottes.
+=|2|On pose un drap noir sur votre table|Ce n'est pas la banque qui a sauté.
+=|0|On brûle votre barque|Tous les ans, le 26 janvier. Il y aura du monde.

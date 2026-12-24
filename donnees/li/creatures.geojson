@@ -1,0 +1,257 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-wildmannli",
+    "nom": "Les Wildmandli",
+    "autres_noms": "Biizi et Baazi",
+    "famille": "lutin",
+    "icone": "beard",
+    "lieu": "Alpage de Sareis, Malbun",
+    "commune": "Triesenberg",
+    "code_insee": "",
+    "departement": "Triesenberg",
+    "code_dep": "TB",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Ils vivaient dans les trous de la montagne, tout nus, tout poilus, et de très bonne humeur. Quand les paysans avaient trop à faire, les Wildmandli allaient nourrir les vaches là-haut. Sauf les jours de foehn. Un jour, le foehn soufflait en haut et pas en bas. Personne n'a prévenu. Les vaches ont attendu trois jours. Un peu avant Noël, une voix a crié depuis la crête : « Biizi et Baazi sont morts ! » On n'a plus revu personne.",
+    "survie": "Monter voir les vaches soi-même.",
+    "verite": "Une grotte porte encore le nom de Wildmanschilchli, la petite église des hommes sauvages. L'histoire se retrouve dans le recueil d'Otto Seger, qui l'a recueillie avec ses élèves.",
+    "sources": "https://de.wikipedia.org/wiki/Liechtensteiner_Sagen",
+    "oeuvre": "Homme sauvage",
+    "artiste": "Albrecht Dürer",
+    "annee": "1499",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ADurerWoodwoses1499.jpg",
+    "equivalent": "un homme sauvage de Dürer",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.618,
+     47.102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-schwestern",
+    "nom": "Les Trois Sœurs",
+    "autres_noms": "Drei Schwestern",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Drei Schwestern, au-dessus de Planken",
+    "commune": "Planken",
+    "code_insee": "",
+    "departement": "Planken",
+    "code_dep": "PL",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "C'était le 15 août, les cloches sonnaient, et elles ramassaient des myrtilles. « On ira après », ont dit deux sœurs. La troisième a hésité, puis elle est restée. Le soir, une belle dame leur a demandé quelques baies. « Va les cueillir toi-même. » La dame s'est mise à briller. « Votre cœur est de pierre », a-t-elle dit. Cela a commencé par les pieds. On les voit de toute la vallée, debout, côte à côte. Les paniers étaient pleins.",
+    "survie": "Partager les myrtilles.",
+    "verite": "Du côté autrichien, à Frastanz, on raconte la même chose avec un Vénitien à la place de la Vierge. La plus haute dépasse 2 050 mètres. Un sentier taillé dans la roche y passe depuis 1898.",
+    "sources": "https://de.wikipedia.org/wiki/Drei_Schwestern_(Berg)",
+    "oeuvre": "Les Trois Sœurs",
+    "artiste": "photo svickova",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Drei_schwestern.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.576,
+     47.213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-schimmel",
+    "nom": "Le Cheval blanc du Malanser",
+    "autres_noms": "Der Gespensterschimmel",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Malanser, Eschen",
+    "commune": "Eschen",
+    "code_insee": "",
+    "departement": "Eschen",
+    "code_dep": "ES",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Le chevalier prenait tout ce qui passait sur la route, et un peu de ce qui n'y passait pas. Les paysans d'Eschen et de Mauren sont montés une nuit avec des torches. Ses hommes ont brûlé avec les murs. Lui a sauté sur son cheval blanc, dans le noir, au galop. Il n'a pas vu le bord. Depuis, il tourne là-haut, jusqu'à ce qu'il ait tout remboursé. À raison d'une nuit par nuit, il n'en est pas à la moitié.",
+    "survie": "Lui présenter la facture de loin.",
+    "verite": "Les fouilles ont trouvé au Malanser un village préhistorique, et aucun château. L'histoire se souvient sans doute du château voisin de Schellenberg, brûlé en 1405.",
+    "sources": "https://de.wikipedia.org/wiki/Liechtensteiner_Sagen",
+    "oeuvre": "La Mort sur le cheval pâle",
+    "artiste": "Gustave Doré",
+    "annee": "1865",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gustave_Dore_-_Death_on_the_Pale_Horse_resized.png",
+    "equivalent": "la Mort sur son cheval pâle",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.525,
+     47.213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-tobelhocker",
+    "nom": "Les Tobelhocker",
+    "autres_noms": "Les Dénonciateurs du ravin",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Lawenatobel, entre Triesen et Balzers",
+    "commune": "Triesen",
+    "code_insee": "",
+    "departement": "Triesen",
+    "code_dep": "TN",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "On avait brûlé des sorcières, beaucoup, pour un si petit pays. Puis on a regardé ceux qui les avaient dénoncées. Après leur mort, on a entendu du bruit dans le ravin. Ils sont assis autour d'une grande table de pierre, sur des bancs de pierre, et ils n'ont pas le droit de se lever. Ils dorment dans un trou. Leurs enfants iront aussi, et les enfants de leurs enfants, jusqu'à la neuvième génération. On savait très bien, au village, quelles familles c'était.",
+    "survie": "Se taire, en temps utile.",
+    "verite": "C'est un cas presque unique : la légende punit les accusateurs et non les accusés. Certaines familles de Triesen ont porté ce nom jusqu'au XXe siècle.",
+    "sources": "https://de.wikipedia.org/wiki/Tobelhocker",
+    "oeuvre": "Deux vieillards mangeant",
+    "artiste": "Francisco de Goya",
+    "annee": "vers 1820",
+    "licence": "CC BY-SA 2.5 ES",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Juan_Laurent%2C_Pinturas_Negras_de_Goya%2C_Dos_viejos_comiendo_sopa%2C_a%C3%B1o_1874%2C_en_la_Quinta_del_Sordo%2C_VN-a-006585_P.jpg",
+    "equivalent": "deux vieillards des Peintures noires de Goya",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.535,
+     47.087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-gutenberg",
+    "nom": "Le Château de Gutenberg",
+    "autres_noms": "La Forteresse de Balzers",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Balzers",
+    "commune": "Balzers",
+    "code_insee": "",
+    "departement": "Balzers",
+    "code_dep": "BA",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Il est assis tout seul sur sa colline, au milieu du village, avec le vide de tous les côtés. On l'a assiégé, on l'a brûlé, on a pris ses pierres pour faire des maisons. Un sculpteur l'a reconstruit plus tard, comme il se l'imaginait. À Balzers, on dit que chaque mur du village veut remonter. Les nuits où le foehn souffle, on l'entend essayer. Le vent couvre le bruit des pierres.",
+    "survie": "Vérifier que votre mur est toujours là.",
+    "verite": "La colline porte des traces d'habitat vieilles de milliers d'années. Le château fut autrichien jusqu'en 1824. Le sculpteur Egon Rheinberger l'a relevé au début du XXe siècle.",
+    "sources": "https://de.wikipedia.org/wiki/Burg_Gutenberg",
+    "oeuvre": "Le Château de Gutenberg",
+    "artiste": "photo JoachimKohler-HB",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Schloss_Gutenberg_in_Balzers%2C_Liechtenstein.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.501,
+     47.067
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-schalun",
+    "nom": "Le Wildschloss",
+    "autres_noms": "La Ruine de Schalun",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Au-dessus de Vaduz",
+    "commune": "Vaduz",
+    "code_insee": "",
+    "departement": "Vaduz",
+    "code_dep": "VA",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Tout le monde photographie l'autre château, celui du prince. Plus haut, dans la forêt, il y en a un deuxième, et il n'est à personne. On l'appelle le château sauvage. Ses habitants l'ont vidé avec soin, ils ont emporté jusqu'aux clous, puis ils y ont mis le feu. On ne sait pas pourquoi. Ils n'ont pas laissé de mot. Les murs ont deux mètres d'épaisseur. C'est beaucoup, pour des gens qui n'attendaient personne.",
+    "survie": "Redescendre avant la nuit. L'autre a l'électricité.",
+    "verite": "Le nom de Schalun apparaît en 1237. Les fouilles ont rendu très peu d'objets : la maison était vide quand elle a brûlé. La commune l'a rachetée en 1933.",
+    "sources": "https://de.wikipedia.org/wiki/Ruine_Schalun",
+    "oeuvre": "Le Wildschloss",
+    "artiste": "photo -wuppertaler",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:LIE_Vaduz%2C_Burgruine_Schalun_0003.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.531,
+     47.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "li-schellenberg",
+    "nom": "Les Châteaux de Schellenberg",
+    "autres_noms": "Obere Burg",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Schellenberg",
+    "commune": "Schellenberg",
+    "code_insee": "",
+    "departement": "Schellenberg",
+    "code_dep": "SB",
+    "region": "Liechtenstein",
+    "precision": "site",
+    "attestation": "1405",
+    "texte": "Il y en a deux, sur la même colline, et ils se tournaient le dos. Les paysans d'Appenzell sont arrivés un matin, avec des hallebardes et de bonnes raisons. Ils ont brûlé le premier. Puis ils ont vu le deuxième. Les seigneurs regardaient depuis la vallée. Personne n'a reconstruit. Les arbres sont venus s'asseoir dans les salles. Il reste des murs très épais autour de rien, et une vue excellente sur ceux qui arrivent.",
+    "survie": "Faire le tour. S'il y a un deuxième château, courir.",
+    "verite": "Les deux ruines datent du XIIIe siècle. Elles sont tombées pendant la guerre d'Appenzell. Leur seigneurie, unie au comté de Vaduz en 1719, a fait le Liechtenstein.",
+    "sources": "https://de.wikipedia.org/wiki/Burg_Schellenberg",
+    "oeuvre": "L’Obere Burg",
+    "artiste": "photo SchuetzeZH",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Obere_Burg_Schellenberg2.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.548,
+     47.232
+    ]
+   }
+  }
+ ]
+}

@@ -136,8 +136,8 @@ dt{color:var(--cendre)}dd{margin:0}
 .portes{margin-top:26px}
 .portes button{min-width:220px;height:60px;padding:0 28px;border:1px solid var(--braise);background:var(--braise);color:var(--nuit);font:800 22px/1 "Alegreya Sans",sans-serif}
 .portes button:hover{background:#f08a5c}
-.entree .casque{font-size:17px;color:var(--cendre);margin:20px 0 0}
-@media (max-height:520px){.entree p{margin:12px 0 10px}.portes{margin-top:14px}.portes button{height:48px}.entree .casque{margin:10px 0 0}}
+
+@media (max-height:520px){.entree p{margin:12px 0 10px}.portes{margin-top:14px}.portes button{height:48px}.entree .casque{margin:12px auto 0;padding:6px 14px}.casque svg{height:28px;width:42px}}
 
 /* Langues : au menu de départ et dans les paramètres */
 #seuil[hidden]{display:none}
@@ -256,7 +256,7 @@ html:not(.tel) body{min-width:860px}
 
 /* ---------- Version téléphone : carte plein écran et volet qui monte du bas ---------- */
 .tel,.tel body{overflow:hidden;overscroll-behavior:none}
-.tel body{--bas:194px;--haut:env(safe-area-inset-top,0px);display:block;position:relative;height:100vh;height:100dvh;-webkit-tap-highlight-color:transparent}
+.tel body{--repli:78;--bas:calc(78px + env(safe-area-inset-bottom,0px));--haut:env(safe-area-inset-top,0px);display:block;position:relative;height:100vh;height:100dvh;-webkit-tap-highlight-color:transparent}
 .tel #scene{position:absolute;inset:0;height:auto}
 .tel #commandes{position:absolute;top:calc(8px + var(--haut));left:8px}
 .tel #commandes button{height:44px;padding:0 13px}
@@ -278,22 +278,24 @@ html:not(.tel) body{min-width:860px}
 .tel .lecture #scene{bottom:62%} /* la carte occupe juste la place au-dessus de la fiche */
 .tel .lecture .maplibregl-ctrl-bottom-left,.tel .lecture .maplibregl-ctrl-bottom-right{bottom:0}
 
-.tel #panneau{position:absolute;z-index:5;left:0;right:0;bottom:0;height:var(--bas);overflow:hidden;overscroll-behavior:contain;box-shadow:0 -14px 50px #000;transition:height .32s cubic-bezier(.2,.8,.2,1);scrollbar-width:none}
+.tel #panneau{position:absolute;z-index:5;left:0;right:0;bottom:0;height:var(--bas);overflow:hidden;overscroll-behavior:contain;box-shadow:0 -14px 50px #000;transition:height .28s cubic-bezier(.2,.8,.2,1);scrollbar-width:none;touch-action:pan-x}
 .tel .lecture #panneau{height:62%;overflow-y:auto}
-.tel .deplie #panneau{height:calc(100% - 60px - var(--haut));overflow-y:auto}
-.tel #poignee{display:block;position:sticky;z-index:6;top:0;width:100%;height:28px;margin:0 0 -28px;padding:0;border:0;background:none;touch-action:none}
-.tel #poignee::after{content:"";position:absolute;left:50%;top:9px;width:52px;height:5px;margin-left:-26px;background:var(--os);opacity:.75;box-shadow:0 0 6px #000}
+.tel .deplie #panneau{height:calc(100% - 60px);overflow-y:auto;touch-action:pan-x pan-y}
+.tel #panneau.tenu{transition:none;will-change:height}
+.tel #poignee{display:block;position:sticky;z-index:6;top:0;width:100%;height:24px;margin:0 0 -24px;padding:0;border:0;background:none;touch-action:none}
+.tel #poignee::after{content:"";position:absolute;left:50%;top:8px;width:46px;height:5px;margin-left:-26px;background:var(--os);opacity:.75;box-shadow:0 0 6px #000}
 
-.tel #accueil{position:relative;padding:30px 16px calc(28px + env(safe-area-inset-bottom,0px))}
-.tel h1{font-size:29px;white-space:nowrap}
-.tel h1 small{display:inline;font-size:1em}.tel h1 span{display:none}
-.tel header p{display:none}
-.tel .outils{margin-top:12px}
+.tel #accueil{position:relative;padding:24px 16px calc(28px + env(safe-area-inset-bottom,0px))}
+/* Replié, le volet ne montre que Bestiaire et Lieux ; la loupe ouvre la recherche, juste en dessous */
+.tel header{display:none}.tel #accueil,.tel #accueil>section{display:flex;flex-direction:column}
+.tel #accueil>section{display:contents}
+.tel #titre-dep{order:-3}.tel #familles{order:-2}.tel .outils{order:-1;margin-top:12px}
+.tel .dans-dep{--repli:122;--bas:calc(122px + env(safe-area-inset-bottom,0px))}
 .tel #recherche{height:46px;font-size:16px}
 .tel #hasard{height:46px}
 .tel section h2{margin:0;font-size:0}
-.tel #toutes{z-index:1;background:var(--tourbe);padding-left:12px;position:absolute;right:16px;top:30px;height:36px;font-size:15px}
-.tel #familles{display:flex;gap:8px;margin:10px -16px 0;padding:0 16px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.tel section h2:has(#toutes:not([hidden])){order:0;margin-top:10px}.tel #toutes{height:40px;font-size:15px}
+.tel #familles{display:flex;gap:8px;margin:0 -16px;padding:0 16px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
 .tel #familles::-webkit-scrollbar,.tel #panneau::-webkit-scrollbar{display:none}
 .tel .groupe{display:flex;flex:none;gap:8px}
 .tel .sur{flex:none;grid-template-columns:auto 40px}
@@ -305,7 +307,7 @@ html:not(.tel) body{min-width:860px}
 .tel .famille svg{width:26px;height:26px}
 .tel .famille span{color:var(--cendre)}
 .tel .cle{margin-top:16px}
-.tel .item{min-height:68px}
+.tel .item{min-height:68px}.tel #liste li{content-visibility:auto;contain-intrinsic-size:auto 68px}
 
 .tel .corps{padding:0 18px calc(28px + env(safe-area-inset-bottom,0px))}
 .tel .nom{font-size:50px}
@@ -319,7 +321,7 @@ html:not(.tel) body{min-width:860px}
   .tel #panneau,.tel .lecture #panneau,.tel .deplie #panneau{top:0;right:auto;width:44%;height:100%;overflow-y:auto;box-shadow:14px 0 50px #000}
   .tel .lecture #scene{bottom:0}
   .tel #poignee{display:none}
-  .tel #accueil{padding-top:14px}.tel #toutes{z-index:1;background:var(--tourbe);padding-left:12px;top:14px}
+  .tel #accueil{padding-top:14px}.tel section h2:has(#toutes:not([hidden])){order:0;margin-top:10px}.tel #toutes{height:40px;font-size:15px}
   .tel #commandes{left:calc(44% + 8px)}
   .tel .maplibregl-ctrl-bottom-left,.tel .lecture .maplibregl-ctrl-bottom-left{left:44%;bottom:0}
   .tel .maplibregl-ctrl-bottom-right,.tel .lecture .maplibregl-ctrl-bottom-right{bottom:0}
@@ -328,7 +330,7 @@ html:not(.tel) body{min-width:860px}
 @media (prefers-reduced-motion:reduce){.trou,.carton{transition:none}.pas .en-cours{animation:none;background-size:100% 100%}.brume i,.portrait.simple img{animation:none!important}.doigts.coupe{animation:none}.tel #panneau{transition:none}}
 
 #mot{position:absolute;z-index:5;left:50%;bottom:64px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:11px 16px;background:var(--tourbe);border:1px solid var(--braise);font-weight:800}
-.tel #mot{bottom:250px}
+.tel #mot{bottom:calc(var(--bas) + 14px)}
 .portrait .attente{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #scene.en-voyage #carte{opacity:.5;transition:opacity .3s}
 #commandes .monde .volet .tout{margin-bottom:6px;border:1px solid var(--trait);padding:0 12px}.monde .tout svg{color:#f08a5c}
@@ -357,3 +359,24 @@ html:not(.tel) body{min-width:860px}
 .tel .en-jeu{padding:12px 14px calc(12px + env(safe-area-inset-bottom,0px))}.tel .en-jeu .doigts{height:66px}.tel .en-jeu .reponses{gap:6px}.tel .en-jeu .reponses button{min-height:46px;padding:7px 14px;font-size:17px}#quiz .en-jeu .rang{font-size:16px}
 html.tel #quiz{width:100vw;height:100dvh;border:0}html.tel #quiz .en-jeu h2{font-size:27px;margin-bottom:9px}
 @media (max-height:520px) and (min-aspect-ratio:7/5){.feuille.en-jeu{display:grid;grid-template-columns:42% 1fr;grid-template-rows:auto auto 1fr;column-gap:16px;height:100%}.en-jeu .haut{grid-column:1/3}#quiz .en-jeu figure{grid-column:1;grid-row:2/4;margin:8px 0 0}.en-jeu h2{grid-column:2;grid-row:2}.en-jeu .reponses{grid-column:2;grid-row:3;align-content:start}html.tel #quiz .en-jeu h2{font-size:23px;margin:8px 0}.tel .en-jeu .doigts{height:48px}.tel .en-jeu .reponses button{min-height:38px;font-size:15px}}
+
+/* Il y a du son : à voir avant d'entrer */
+.entree .casque{display:flex;align-items:center;justify-content:center;gap:16px;width:max-content;max-width:calc(100% - 8px);margin:24px auto 0;padding:12px 20px;border:2px solid #f08a5c;border-radius:4px;background:rgba(226,96,44,.14);color:#ffd9b8;font:800 20px/1.2 "Alegreya Sans",sans-serif;text-align:left}
+.casque svg{flex:none;width:64px;height:43px;fill:none;stroke:#f08a5c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.casque .hp{fill:#f08a5c}
+.casque .onde{animation:onde 1.5s infinite}.casque .onde:nth-child(3){animation-delay:.2s}.casque .onde:nth-child(4){animation-delay:.4s}
+@keyframes onde{0%,100%{opacity:.25}40%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.casque .onde{animation:none}}
+.entree .installer{margin-top:14px;height:44px;padding:0 16px;border:1px solid var(--trait);background:var(--tourbe);font:800 16px/1 "Alegreya Sans",sans-serif}
+.installer[hidden]{display:none!important}
+#loupe{display:none}.tel #loupe{display:grid;place-items:center;flex:none;width:44px;height:46px;padding:0;border:1px solid var(--trait);background:none}
+@media (max-height:520px) and (min-aspect-ratio:7/5){.tel #panneau{touch-action:auto}}
+
+/* Drapeaux */
+.drapeau{display:inline-block;flex:none;width:32px;height:24px;background:url(../drapeaux.webp?v=7) 0 0/448px auto no-repeat;vertical-align:middle;filter:drop-shadow(0 0 1px rgba(228,221,204,.55))}
+.un-pays .drapeau{grid-row:1/3;align-self:center}
+#titre-dep h2{display:flex;align-items:center;gap:12px}#titre-dep h2 .drapeau{zoom:1.4}.tel #titre-dep h2{font-size:26px;gap:8px}.tel #titre-dep h2 .drapeau{zoom:1}
+#bulle .drapeau{margin-right:8px}#fiche dd .drapeau{margin-right:7px}
+.item.dep{position:relative}.item.dep .drapeau{position:absolute;right:4px;top:50%;translate:0 -50%;width:32px;height:24px;border-radius:0;box-shadow:none}.item.dep>span{padding-right:44px}
+.outre-mer{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;padding-left:12px;border-left:2px solid var(--trait)}.outre-mer span{width:100%;color:var(--cendre);font-size:15px}
+#commandes .monde .volet .outre-mer button,#seuil .monde .volet .outre-mer button{width:auto;height:40px;padding:0 10px 0 7px;gap:7px;border:1px solid var(--trait);font-size:15px}
+#commandes .monde .volet .outre-mer button:hover{background:#1d2527}

@@ -1,0 +1,22 @@
+be-kludde|Que traîne Kludde à la cheville gauche ?|Une chaîne|Une casserole|Un facteur|Une laisse sans personne au bout|C'est à elle qu'on l'entend venir.
+be-langewapper|Que fait le Long Wapper quand l'ivrogne est enfin couché ?|Il le regarde par la fenêtre de l'étage|Il lui prépare une soupe|Il sonne à la porte|Il s'endort sur le toit|Il peut avoir la taille de la maison.
+be-antigoon|Que coupait Antigoon à ceux qui ne payaient pas le péage ?|Une main|La barbe|La parole|Les amarres|Il la jetait dans l'Escaut. Anvers en aurait gardé le nom.
+be-nutons|Avec quoi paie-t-on les Nutons ?|De la nourriture posée devant la grotte|Un chèque|Une chanson d'amour|Des boutons de culotte|Tricher sur la farine les a fait partir.
+be-bayard|Combien de cavaliers porte le cheval Bayard quand il saute la Meuse ?|Quatre|Un seul|Deux et un chien|Douze|Les quatre fils Aymon, serrés.
+be-doudou|Avec quoi saint Georges achève-t-il le Doudou à Mons ?|Un pistolet|Une prière|Une moule crue|Une grue|La lance se casse toujours avant.
+be-manneken|Quelle est la hauteur de Manneken-Pis ?|55 centimètres et demi|1 mètre 20|3 mètres|12 centimètres, sans le socle|Beaucoup de touristes le cherchent plus haut.
+be-blancmoussis|Pourquoi les Stavelotains se sont-ils déguisés en moines ?|Les vrais moines n'avaient plus le droit de venir à la fête|Il faisait froid|Le blanc était en solde|Pour fuir les impôts|Cela date de 1502, à peu près. Ils ont encore des vessies de porc.
+be-goliath|Que fait Goliath d'Ath le samedi, avant de se battre ?|Il se marie|Il jeûne|Il se rase|Il compte ses pierres|Puis il affronte David à la sortie de l'église.
+be-fiances|Que manquait-il à François et Marie pour se marier ?|Un papier|Une bague|Un curé|Un oui|Ils sont partis le chercher en Prusse, par la neige.
+be-orval|Qui a rendu son anneau à la comtesse Mathilde ?|Une truite|Un moine|Un corbeau|L'assurance|Elle est aujourd'hui sur la bouteille.
+be-villers|Quel écrivain a visité les cachots de Villers et en est ressorti furieux ?|Victor Hugo|Jules Verne|Simenon|Baudelaire|Il en parle dans « Les Misérables ».
+be-weerwolf|Que faut-il brûler pour délivrer un loup-garou flamand ?|Sa peau de loup|Son lit|Ses poux|Sa maison|À condition qu'il ne soit pas dedans.
+be-tombeau|Pourquoi le géant de la Semois a-t-il sauté ?|Pour ne pas être emmené à Rome|Pour impressionner une géante|Il a glissé|Pour se laver|César avait déjà prévu la cage.
+be-gravensteen|Contre quoi les étudiants de Gand ont-ils occupé le château en 1949 ?|Le prix de la bière|Les examens|Le roi|Les pigeons|Ils se défendaient avec des fruits pourris.
+be-doel|Pourquoi les habitants de Doel ont-ils dû partir ?|Pour agrandir le port d'Anvers|À cause d'un fantôme|À cause d'un dragon|Le boulanger avait fermé|Les conteneurs ne sont jamais venus.
+be-uilenspiegel|Que porte Till l'Espiègle sur la poitrine ?|Un peu de cendre de son père|Un miroir de poche|Un hibou|Une médaille|C'est De Coster qui l'a rendu sérieux.
+=|10|Vous avez fini le Doudou et votre assiette|Dix doigts, et un crin de dragon dans la poche. L'année sera bonne.
+=|8|Les Nutons ont réparé vos chaussures|Elles brillent. Ils ont aussi compté vos doigts, par politesse.
+=|5|Quelqu'un est monté sur votre dos|Il a une chaîne à la cheville. Il descendra au matin.
+=|2|Vous avez discuté le tarif du péage|Antigoon vous rend la monnaie. Il garde le reste.
+=|0|Vous applaudissez en silence|C'est toujours comme cela, à Anvers, quand on n'a pas la monnaie.

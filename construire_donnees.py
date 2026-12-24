@@ -42,7 +42,7 @@ with open(os.path.join(ICI, 'donnees', 'creatures.csv'), encoding='utf-8-sig', n
             raise ValueError(f"Ligne {n} : icône absente de icones.json ({ligne['icone']})")
         if ligne['zone'] and ligne['zone'] not in zones:
             raise ValueError(f"Ligne {n} : zone absente de zones.geojson ({ligne['zone']})")
-        if not (-6 < lon < 10 and 41 < lat < 52):
+        if ligne["code_dep"][:2] != "97" and ligne["code_dep"][:2] != "98" and not (-6 < lon < 10 and 41 < lat < 52):
             raise ValueError(f"Ligne {n} : point hors de France métropolitaine")
         vus.add(ligne['id'])
         entites.append({'type': 'Feature', 'properties': ligne,

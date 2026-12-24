@@ -41,16 +41,25 @@ const Ecran = (() => {
   bulle.querySelector('.oui').onclick = () => { fermer(); refuse = false; if (possible) entrer(); };
   bulle.querySelector('.non').onclick = () => { reprendre = false; fermer(); };
   for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, afficher);
-  // Sur Android, la touche Retour quitte d'office le plein écran, sans prévenir la page. On en fait un vrai retour
-  // (l'action précédente), et le plein écran revient au toucher suivant. Seul le bouton cadre le quitte pour de bon.
+  /* Sur Android, la touche Retour quitte d'office le plein écran : aucune page ne peut l'empêcher. On en fait un vrai retour
+     (l'action précédente) et on y revient aussitôt si le navigateur l'accorde encore (un toucher de moins de cinq secondes),
+     sinon au premier toucher, avant même que le doigt ait fini de cliquer. Seul le bouton cadre le quitte pour de bon.
+     Une fois la carte installée sur l'écran d'accueil, elle n'a plus de barre d'adresse et Retour n'y change rien. */
   document.addEventListener('fullscreenchange', () => {
     if (dedans()) { parBouton = reprendre = false; return; }
     if (parBouton) { parBouton = false; return; }
     if (!Retour.doigt()) { refuse = true; return; }
     reprendre = true;
+    if (navigator.userActivation?.isActive) entrer();
     setTimeout(() => { if (!document.hidden && !Retour.recent()) history.back(); }, 120);
   });
-  addEventListener('click', e => { if (reprendre && !dedans() && !e.target.closest?.('#plein-ecran, #bulle-plein, a')) { reprendre = false; entrer(); } }, true);
+  for (const g of ['pointerup', 'touchend', 'click']) addEventListener(g, e => { if (reprendre && !dedans() && !e.target.closest?.('#plein-ecran, #bulle-plein, a')) entrer(); }, true); // « reprendre » retombe quand le plein écran est là
+  // « Installer la carte » : proposé quand le navigateur le permet (Android, Chrome et Edge sur ordinateur)
+  let offre;
+  const installer = document.querySelectorAll('.installer');
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); offre = e; installer.forEach(b => { b.hidden = false; }); });
+  addEventListener('appinstalled', () => installer.forEach(b => { b.hidden = true; }));
+  installer.forEach(b => { b.onclick = async e => { e.stopPropagation(); await offre?.prompt(); offre = null; installer.forEach(x => { x.hidden = true; }); }; });
   afficher(); noter(); addEventListener('langue', () => { afficher(); noter(); fermer(); });
   return { dedans };
 })();

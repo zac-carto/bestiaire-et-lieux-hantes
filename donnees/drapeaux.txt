@@ -1,0 +1,188 @@
+# Drapeaux et blasons : région, fichier de Wikimedia Commons (https://commons.wikimedia.org/wiki/File:...). Ceux des pays, et ceux qui manquent ici, viennent de flag-icons (licence MIT).
+ad-AN | Escut d'Andorra la Vella.svg
+ad-CA | Escut de Canillo.svg
+ad-EE | Hypothetical flag of Escaldes-Engordany.svg
+ad-EN | Escut d'Encamp.svg
+ad-MA | Coat of Arms of La Massana.svg
+ad-OR | Hypothetical flag of Ordino.svg
+ad-SJ | Hypothetical flag of San Julián de Loria.svg
+be-BRU | Flag of the Brussels-Capital Region.svg
+be-VAN | Flag of Antwerp.svg
+be-VBR | Flag of Flemish Brabant.svg
+be-VLI | Flag of Limburg (Belgium).svg
+be-VOV | Vlag van Oost-Vlaanderen.svg
+be-VWV | Flag of West Flanders.svg
+be-WBR | Drapeau Province BE Brabant Wallon.svg
+be-WHT | Generieke vlag van Henegouwen.svg
+be-WLG | Flag of the Province of Liège.svg
+be-WLX | Flag of the Province of Luxembourg (Belgium).svg
+be-WNA | Flag of Namur Province.svg
+ch-AG | CHE Aargau Flag.svg
+ch-AI | CHE Appenzell Innerrhoden Flag.svg
+ch-AR | Flag of Canton of Appenzell Ausserrhoden.svg
+ch-BE | CHE Bern BE Flag.svg
+ch-BL | CHE Basel-Landschaft Flag.svg
+ch-BS | Flag of Canton of Basel.svg
+ch-FR | Flag of Canton of Fribourg.svg
+ch-GE | Flag of Canton of Geneva.svg
+ch-GL | CHE Kanton Glarus Flag.svg
+ch-GR | CHE Graubünden Flag.svg
+ch-JU | CHE Jura Flag.svg
+ch-LU | CHE Luzern Flag.svg
+ch-NE | Flag of Canton of Neuchâtel.svg
+ch-NW | Flag of Canton of Nidwalden.svg
+ch-OW | Flag of Canton of Obwalden.svg
+ch-SG | Flag of Canton of Sankt Gallen 2011.svg
+ch-SH | Flag of Canton of Schaffhausen.svg
+ch-SO | CHE Solothurn SO Flag.svg
+ch-SZ | Flag of Canton of Schwyz.svg
+ch-TG | CHE Thurgau Flag.svg
+ch-TI | CHE Ticino Flag.svg
+ch-UR | Flag of Canton of Uri.svg
+ch-VD | CHE Vaud Flag.svg
+ch-VS | CHE Valais Flag.svg
+ch-ZG | Flag of Canton of Zug.svg
+ch-ZH | CHE Zürich Flag.svg
+de-BB | Flag of Brandenburg.svg
+de-BE | Flag of Berlin.svg
+de-BW | Flag of Baden-Württemberg.svg
+de-BY | Flag of Bavaria (striped).svg
+de-HB | Flag of Bremen.svg
+de-HE | Flag of Hesse.svg
+de-HH | Flag of Hamburg.svg
+de-MV | Flag of Mecklenburg-Western Pomerania.svg
+de-NI | Flag of Lower Saxony.svg
+de-NW | Flag of North Rhine-Westphalia.svg
+de-RP | Flag of Rhineland-Palatinate.svg
+de-SH | Flag of Schleswig-Holstein.svg
+de-SL | Flag of Saarland.svg
+de-SN | Flag of Saxony.svg
+de-ST | Flag of Saxony-Anhalt (state).svg
+de-TH | Flag of Thuringia.svg
+fr-01 | Flag of Ain.svg
+fr-02 | Drapeau fr département Aisne.svg
+fr-03 | Drapeau fr département Allier.svg
+fr-04 | Drapeau fr département Alpes-de-Haute-Provence.svg
+fr-05 | Flag of Hautes-Alpes.svg
+fr-06 | Drapèu de la Contèa de Niça.svg
+fr-07 | Drapeau fr département Ardèche.svg
+fr-08 | Drapeau fr département Ardennes.svg
+fr-09 | Proposition de drapeau pour le département de l'Ariège.svg
+fr-10 | Drapeau fr département Aube.svg
+fr-11 | Drapeau traditionnel fr département Aude.svg
+fr-12 | Flag of Rouergue.svg
+fr-13 | Proposition de drapeau fr département Bouches-du-Rhône.svg
+fr-14 | Flag of Calvados.svg
+fr-15 | Drapeau fr département Cantal.svg
+fr-16 | Flag of Charente.svg
+fr-17 | CharenteMaritimeFlag.svg
+fr-18 | Drapeau fr département Cher.svg
+fr-19 | Drapeau département fr Corrèze.svg
+fr-21 | Drapeau non-officiel fr département Côte-d'Or.svg
+fr-22 | Flag of the Department of Côtes-d'Armor.svg
+fr-23 | Drapeau fr département Creuse.svg
+fr-24 | Drapeau fr département Dordogne.svg
+fr-25 | Proposed flag of Doubs.svg
+fr-26 | Drapeau département fr Drôme.svg
+fr-27 | Blason département fr Eure.svg
+fr-28 | Flag of Eure-et-Loir.svg
+fr-29 | Drapeau Finistère.svg
+fr-2A | Flag of Corsica.svg
+fr-2B | Flag of Corsica.svg
+fr-30 | Drapeau non-officiel fr département Gard.svg
+fr-31 | Drapeau non-officiel fr département Haute-Garonne.svg
+fr-32 | Flag of Gers.svg
+fr-33 | Flag of Gironde.svg
+fr-34 | Drapeau culturel fr département Hérault.svg
+fr-35 | Drapeau non-officiel fr département Ille-et-Vilaine.svg
+fr-36 | Drapeau département fr Indre.svg
+fr-37 | Drapeau non-officiel fr département Indre-et-Loire.svg
+fr-38 | Flag of Isère.svg
+fr-39 | Flag of Jura (department).svg
+fr-40 | Drapeau fr département Landes.svg
+fr-41 | Drapeau fr département Loir-et-Cher.svg
+fr-42 | Drapeau fr département Loire.svg
+fr-43 | Drapeau département fr Haute-Loire.svg
+fr-44 | Drapeau fr département Loire-Atlantique.svg
+fr-45 | Blason département fr Loiret.svg
+fr-46 | Cultural flag of Lot.svg
+fr-47 | Blason département fr Lot-et-Garonne2.svg
+fr-48 | Drapeau non-officiel fr département Lozère.svg
+fr-49 | Flag of Anjou.svg
+fr-50 | Drapeau non-officiel fr département Manche.svg
+fr-51 | Drapeau fr département Marne.svg
+fr-52 | Drapeau fr département Haute-Marne.svg
+fr-53 | Drapeau fr département Mayenne.svg
+fr-54 | Drapeau fr département Meurthe-et-Moselle.svg
+fr-55 | Drapeau fr département Meuse.svg
+fr-56 | Drapeau fr département Morbihan.svg
+fr-57 | MoselleFlag.gif
+fr-58 | Drapeau fr département Nièvre.svg
+fr-59 | Blason Nord-Pas-De-Calais.svg
+fr-60 | Drapeau fr département Oise.svg
+fr-61 | Flag of Orne.svg
+fr-62 | Unofficial Flag of Pas-De-Calais.svg
+fr-63 | Drapeau proposé pour le département Puy-de-Dôme.svg
+fr-64 | Blason département fr Pyrénées-Atlantiques.svg
+fr-65 | Proposed flag for Hautes-Pyrénées.svg
+fr-66 | Drapeau proposé pour le département des Pyrénées-Orientales.svg
+fr-67 | Flag of Basse-Alsace.svg
+fr-68 | Flag of Haute-Alsace.svg
+fr-69 | Flag of Rhône.svg
+fr-70 | Drapeau fr département Haute-Saône.svg
+fr-71 | Proposition de drapeau pour le département de Saône-et-Loire.svg
+fr-72 | Drapeau fr département Sarthe.svg
+fr-73 | Flag of Savoie.svg
+fr-74 | Blason département fr Haute-Savoie.svg
+fr-75 | Drapeau des armes de la ville de Paris.svg
+fr-76 | Proposed flag for Seine-Maritime.svg
+fr-77 | Drapeau culturel pour le département de Seine-et-Marne.svg
+fr-78 | Drapeau fr département Yvelines.svg
+fr-79 | Drapeau fr département Deux-Sèvres.svg
+fr-80 | Drapeau fr département Somme.svg
+fr-81 | Drapeau fr département Tarn.svg
+fr-82 | Proposed flag for Tarn-et-Garonne.gif
+fr-83 | Proposition de drapeau pour le Var.svg
+fr-84 | Drapeau fr département Vaucluse.svg
+fr-85 | Flag of Vendée.svg
+fr-86 | Drapeau fr département Vienne.svg
+fr-87 | Drapeau fr département Haute-Vienne.svg
+fr-88 | Flag of Vosges.svg
+fr-89 | Drapeau fr département Yonne.svg
+fr-90 | Drapeau fr département Territoire de Belfort.svg
+fr-91 | Drapeau fr département Essonne.svg
+fr-92 | Drapeau fr département Hauts-de-Seine.svg
+fr-93 | Proposition de drapeau fr département Seine-Saint-Denis.svg
+fr-94 | Flag of the Department of Val-de-Marne.svg
+fr-95 | Drapeau fr département Val-d'Oise.svg
+fr-973 | Coat of arms of French Guiana, according to the original displayed at the Museum Franconie, at Cayenne.svg
+fr-974 | Armoiries Réunion.svg
+fr-975 | Coat of arms of Saint Pierre and Miquelon.svg
+fr-976 | Coat of Arms of Mayotte.svg
+fr-977 | Blason St Barthélémy TOM entire.svg
+fr-978 | St Martin Coat.png
+fr-986 | BlasonWallisetFutuna.svg
+li-BA | LIE Balzers COA.svg
+li-ES | Wappen Eschen.svg
+li-GA | Wappen Gamprin.svg
+li-MA | Wappen Mauren.svg
+li-PL | Wappen Planken.svg
+li-RU | Wappen Ruggell.svg
+li-SB | Wappen Schellenberg.svg
+li-SN | Wappen Schaan.svg
+li-TB | Wappen Triesenberg.svg
+li-TN | Wappen Triesen.svg
+li-VA | LIE Vaduz COA HistLex.svg
+nl-DR | Flag of Drenthe.svg
+nl-FL | Flag of Flevoland.svg
+nl-FR | Frisian flag.svg
+nl-GE | Flag of Gelderland.svg
+nl-GR | Flag of Groningen.svg
+nl-LI | Flag of Limburg (Netherlands).svg
+nl-NB | North Brabant-Flag.svg
+nl-NH | Flag of North Holland.svg
+nl-OV | Flag of Overijssel.svg
+nl-UT | Utrecht (province)-Flag.svg
+nl-ZE | Flag of Zeeland.svg
+nl-ZH | Flag of Zuid-Holland.svg
+fr-971 | Coat of arms of Guadeloupe.svg

@@ -1,0 +1,136 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Suisse</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Suisse</span></small>",
+   "Tous les départements": "Tous les cantons",
+   "Choisissez un département": "Choisissez un canton",
+   "Aucun département ne correspond.": "Aucun canton ne correspond.",
+   "Département, créature, lieu": "Canton, créature, lieu",
+   "Départements": "Cantons",
+   "Département": "Canton",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par canton : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Cantons » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Switzerland</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Switzerland</span></small>",
+   "Tous les départements": "All cantons",
+   "Choisissez un département": "Choose a canton",
+   "Aucun département ne correspond.": "No canton matches.",
+   "Département, créature, lieu": "Canton, creature, place",
+   "Départements": "Cantons",
+   "Département": "Canton",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per canton: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Cantons”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Zurich": "Zurich",
+   "Berne": "Bern",
+   "Lucerne": "Lucerne",
+   "Uri": "Uri",
+   "Schwytz": "Schwyz",
+   "Obwald": "Obwalden",
+   "Nidwald": "Nidwalden",
+   "Glaris": "Glarus",
+   "Zoug": "Zug",
+   "Fribourg": "Fribourg",
+   "Soleure": "Solothurn",
+   "Bâle-Ville": "Basel City",
+   "Bâle-Campagne": "Basel Country",
+   "Schaffhouse": "Schaffhausen",
+   "Appenzell Rhodes-Extérieures": "Appenzell Outer Rhodes",
+   "Appenzell Rhodes-Intérieures": "Appenzell Inner Rhodes",
+   "Saint-Gall": "St. Gallen",
+   "Grisons": "Grisons",
+   "Argovie": "Aargau",
+   "Thurgovie": "Thurgau",
+   "Tessin": "Ticino",
+   "Vaud": "Vaud",
+   "Valais": "Valais",
+   "Neuchâtel": "Neuchâtel",
+   "Genève": "Geneva",
+   "Jura": "Jura"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#3d2a21",
+   "1"
+  ],
+  [
+   2,
+   "#6b3825",
+   "2"
+  ],
+  [
+   3,
+   "#a5482a",
+   "3 ou 4"
+  ],
+  [
+   5,
+   "#e2602c",
+   "5 et plus"
+  ]
+ ],
+ "cris": {
+  "ch-pilate": [
+   "noyade",
+   "eau1"
+  ],
+  "ch-boeoegg": [
+   "dragon_feu",
+   "bourdon"
+  ],
+  "ch-tschaeggaettae": [
+   "bourdon",
+   "fauve1"
+  ],
+  "ch-basilic": [
+   "basilic",
+   "serpent1"
+  ],
+  "ch-vouivre": [
+   "serpent1",
+   "dragon2"
+  ],
+  "ch-winkelried": [
+   "dragon1",
+   "dragon_feu"
+  ],
+  "ch-gratzug": [
+   "spectre3",
+   "chasse1"
+  ],
+  "ch-gall": [
+   "fauve2"
+  ],
+  "ch-vogelgryff": [
+   "corbeau1",
+   "fauve1"
+  ],
+  "ch-teufelsbruecke": [
+   "chevre2",
+   "diable"
+  ],
+  "ch-beatus": [
+   "dragon_feu",
+   "eau2"
+  ],
+  "ch-reichenbach": [
+   "noyade",
+   "eau3"
+  ]
+ }
+}

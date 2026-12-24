@@ -109,6 +109,18 @@
     ['lebraude', 'Combien de fois par jour respire la salamandre qu’on appelle le Souffle ?', 'Une seule fois', ['Sept fois', 'Toutes les heures', 'Jamais, elle boude'], 'Tout ce que touche son haleine tombe raide.'],
     ['grandveneur', 'Quel roi a entendu le Grand Veneur à Fontainebleau ?', 'Henri IV', ['Louis XIV', 'Charlemagne', 'Napoléon III'], '« M’attendez-vous ? », « M’entendez-vous ? » ou « Amendez-vous ! » : la cour n’a jamais tranché.'],
     ['drape', 'Où Lou Drapé emmène-t-il les enfants d’Aigues-Mortes ?', 'Personne ne l’a jamais su', ['À la plage', 'Chez leur grand-mère', 'Au paradis des poneys'], 'Il part vers les marais. Son dos s’allonge à chaque passager.'],
+    // Outre-mer
+    ['soucougnan', 'Où le soucougnan accroche-t-il sa peau avant de s’envoler ?', 'Aux branches d’un fromager', ['Au portemanteau', 'À la porte de l’église', 'Sur le dos d’un âne'], 'Ajoutez du sel et du piment, puis cachez-vous.'],
+    ['diablesse', 'Pourquoi la Diablesse marche-t-elle un pied dans l’herbe ?', 'Pour cacher un sabot', ['Pour ne pas user sa chaussure', 'Elle boite depuis l’enfance', 'Elle cherche une clé'], 'Regardez les chaussures avant le visage.'],
+    ['cyparis', 'Qu’est-ce qui a sauvé Cyparis en 1902 ?', 'Son cachot', ['Une barque', 'Un chapeau mouillé', 'Le curé'], 'Trente mille habitants sont morts en une minute.'],
+    ['diamant', 'Qu’est-ce que la marine anglaise a inscrit sur la liste de ses navires ?', 'Un rocher', ['Une église', 'Une baleine', 'Une auberge'], 'Il ne bougeait pas et ne coulait pas.'],
+    ['partage', 'Comment a-t-on partagé l’île de Saint-Martin, selon la légende ?', 'En marchant autour, chacun de son côté', ['Aux dés', 'À la corde', 'En la sciant'], 'Le genièvre du Hollandais n’a pas aidé.'],
+    ['maskilili', 'Où mènent les traces du Maskilili ?', 'À l’opposé de l’endroit où il est allé', ['Au trésor', 'Chez sa mère', 'Nulle part, il vole'], 'Il a les pieds à l’envers.'],
+    ['labuse', 'Qu’a lancé La Buse à la foule avant d’être pendu ?', 'Un message chiffré', ['Son chapeau', 'Des pièces', 'Son perroquet'], 'On creuse toujours.'],
+    ['fournaise', 'Où la lave s’est-elle arrêtée en 1977, à Sainte-Rose ?', 'Juste après la porte de l’église', ['Au bar', 'Devant un chien', 'À la mairie, au guichet'], 'Puis elle s’est écartée en deux.'],
+    ['kerguelen', 'Que manquait-il à la découverte de Kerguelen ?', 'Y avoir mis le pied', ['Un drapeau', 'Le roi', 'Des pingouins'], 'On lui a demandé des nouvelles des diamants.'],
+    ['hina', 'D’où vient le cocotier, en Polynésie ?', 'De la tête d’une anguille', ['D’une larme de tortue', 'D’un os de baleine', 'D’une erreur de livraison'], 'Les deux yeux et la bouche y sont encore.'],
+    ['kanake', 'Qu’a posé la lune sur le rocher, dans le récit de Téâ Kanaké ?', 'Une de ses dents', ['Son ombre', 'Un œuf', 'Une lampe'], 'Il en est sorti des lézards, des anguilles et un homme.'],
   ];
   const VERDICTS = [
     [10, 'Dix doigts, zéro peur', 'Soit vous avez tout lu, soit vous êtes l’un d’eux. Montrez vos pieds.'],
@@ -123,7 +135,7 @@
   const nomDe = id => parId.get(id);
   // La France a ses questions ici et dans langues/xx.js ; les autres pays dans leur fichier
   // Un continent mélange les questions de tous ses pays
-  const propre = p => p === 'fr' ? { questions: LANGUES[Langue.code()]?.quiz || Q, verdicts: LANGUES[Langue.code()]?.verdicts || VERDICTS } : DONNEES[p].quiz[Langue.code()];
+  const propre = p => p === 'fr' ? { questions: LANGUES[Langue.code()]?.quiz || Q, verdicts: LANGUES[Langue.code()]?.verdicts || VERDICTS } : DONNEES[p].quiz[Langue.code()] || DONNEES[p].quiz.en;
   const questions = () => Pays.membres().flatMap(p => propre(p).questions), verdicts = () => propre(melanger(Pays.membres())[0]).verdicts;
   let serie = [], rang = 0, doigts = 10, dernieres = new Set();
 
@@ -133,12 +145,14 @@
       if (textes.length === 7) break;
       if (!pris.has(q[0])) { pris.add(q[0]); textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] }); }
     }
+    for (const q of melanger(questions())) if (textes.length < 7 && !textes.some(t => t.q === q[1])) textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] });
     dernieres = new Set(textes.map(t => t.q));
     // Portraits : seulement les œuvres qui montrent la créature elle-même, avec des intrus de la même famille
     const tous = [...creatures];
     const sorte = c => FAMILLES[c.famille].sorte || 'bete';
-    const portraits = melanger(tous.filter(c => !c.equivalent && !pris.has(c.id))).slice(0, 3).map(c => {
-      const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).slice(0, 3);
+    const libres = melanger(tous).sort((a, b) => !!a.equivalent - !!b.equivalent || pris.has(a.id) - pris.has(b.id)); // un petit pays n'a pas dix fiches
+    const portraits = libres.slice(0, 3).map(c => {
+      const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).concat(melanger(tous.filter(x => sorte(x) !== sorte(c)))).slice(0, 3);
       return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${regionDe(c)}.` };
     });
     const s = melanger(textes);

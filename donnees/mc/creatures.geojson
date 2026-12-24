@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mc-devote",
+    "nom": "Sainte Dévote",
+    "autres_noms": "La Colombe et la Barque",
+    "famille": "figure",
+    "icone": "candle-flame",
+    "lieu": "Église Sainte-Dévote",
+    "commune": "Monaco",
+    "code_insee": "",
+    "departement": "Ravin de Sainte-Dévote",
+    "code_dep": "SD",
+    "region": "Monaco",
+    "precision": "site",
+    "attestation": "IVe siècle",
+    "texte": "On avait martyrisé la jeune fille en Corse, et l'on voulait brûler son corps. Des amis l'ont mise dans une barque. La tempête les a pris. Une colombe est sortie de sa bouche et a volé devant, toute la nuit, jusqu'à un vallon plein de mimosas. Plus tard, un homme a volé les reliques. Il a ramé des heures. Au matin, il était toujours au port. On a brûlé sa barque. On en brûle une tous les ans, depuis, pour qu'on s'en souvienne.",
+    "survie": "Ne pas emporter de souvenir.",
+    "verite": "La barque flambe devant l'église chaque 26 janvier au soir. Le récit du vol des reliques date du XVIIe siècle. Dévote est aussi patronne de la Corse.",
+    "sources": "https://fr.wikipedia.org/wiki/Dévote_(sainte)",
+    "oeuvre": "Sainte Dévote",
+    "artiste": "Louis Bréa",
+    "annee": "XVIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saintdevota.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4205,
+     43.7378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mc-malizia",
+    "nom": "François la Malice",
+    "autres_noms": "Francesco Grimaldi, Malizia",
+    "famille": "figure",
+    "icone": "hooded-figure",
+    "lieu": "Rocher de Monaco",
+    "commune": "Monaco",
+    "code_insee": "",
+    "departement": "Monaco-Ville",
+    "code_dep": "MV",
+    "region": "Monaco",
+    "precision": "site",
+    "attestation": "8 janvier 1297",
+    "texte": "Il pleuvait, et un moine a demandé l'hospitalité. On ne laisse pas un moine dehors en janvier. Le garde a ouvert. Le moine était très reconnaissant. Il portait des bottes sous sa robe, et sous la robe, il y avait aussi une épée. Derrière lui, dans le noir, d'autres personnes étaient également très reconnaissantes. La famille est toujours là. Sur son blason, deux moines tiennent chacun une épée, et ils ont l'air de trouver cela naturel.",
+    "survie": "Regarder les chaussures des moines.",
+    "verite": "François Grimaldi prit la forteresse le 8 janvier 1297 pour son cousin Rainier, et la perdit quelques années plus tard. La devise de la maison est « Deo juvante », avec l'aide de Dieu.",
+    "sources": "https://fr.wikipedia.org/wiki/François_Grimaldi",
+    "oeuvre": "Les 700 ans des Grimaldi, médaille",
+    "artiste": "photo Gipoza",
+    "annee": "1997",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Monaco_100fr_1997_av.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4205,
+     43.7311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mc-hercule",
+    "nom": "Hercule à Monaco",
+    "autres_noms": "Héraclès Monoïkos",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Port Hercule",
+    "commune": "Monaco",
+    "code_insee": "",
+    "departement": "La Condamine",
+    "code_dep": "CO",
+    "region": "Monaco",
+    "precision": "site",
+    "attestation": "Antiquité",
+    "texte": "Il rentrait d'Espagne avec un troupeau de bœufs volés, et il a tracé la route en marchant. À l'endroit du port, il s'est arrêté. Les gens lui ont bâti un temple, et le temple n'admettait pas d'autre dieu : on l'appelait Monoïkos, celui qui habite seul. Il y a maintenant trente-huit mille habitants sur deux kilomètres carrés. Personne n'a prévenu Hercule. On n'ose pas.",
+    "survie": "Ne pas lui proposer un studio.",
+    "verite": "« Portus Herculis Monoeci » figure chez les auteurs latins. Le nom de Monaco peut venir de « monoïkos », ou d'un peuple ligure. Le port s'appelle toujours Hercule.",
+    "sources": "https://fr.wikipedia.org/wiki/Port_Hercule",
+    "oeuvre": "Héraclès dans la coupe du Soleil",
+    "artiste": "photo Pompilos",
+    "annee": "480 avant J.-C.",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heracles_on_the_sea_in_the_bowl_of_Helios.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4242,
+     43.7348
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mc-wells",
+    "nom": "L'homme qui fit sauter la banque",
+    "autres_noms": "Charles Wells",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Casino de Monte-Carlo",
+    "commune": "Monaco",
+    "code_insee": "",
+    "departement": "Monte-Carlo",
+    "code_dep": "MO",
+    "region": "Monaco",
+    "precision": "site",
+    "attestation": "1891",
+    "texte": "Il est entré avec quatre mille francs, il en est sorti avec un million, en onze heures par jour. Il a fait sauter la banque douze fois. À chaque fois, on posait un drap noir sur la table, comme pour un enterrement. On l'a fait suivre : il ne trichait pas. Il a dit qu'il avait un système infaillible. On a écrit une chanson sur lui. L'hiver suivant, il est revenu avec son système et l'argent des autres.",
+    "survie": "Partir avant l'hiver suivant.",
+    "verite": "Son vrai métier était l'escroquerie : il vendait des inventions qui n'existaient pas. Il est mort sans le sou en 1922. Le drap noir était une trouvaille du directeur, François Blanc.",
+    "sources": "https://en.wikipedia.org/wiki/Charles_Wells_(gambler)",
+    "oeuvre": "Le Casino de Bad Homburg",
+    "artiste": "W. Hilliger",
+    "annee": "1849",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Casino_Bad_Homburg_1849.jpg",
+    "equivalent": "le casino de Bad Homburg, que dirigeait aussi François Blanc",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4284,
+     43.7392
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mc-observatoire",
+    "nom": "La Grotte de l'Observatoire",
+    "autres_noms": "Les Premiers Voisins",
+    "famille": "pierre",
+    "icone": "stalagtite",
+    "lieu": "Jardin exotique",
+    "commune": "Monaco",
+    "code_insee": "",
+    "departement": "Jardin exotique",
+    "code_dep": "JA",
+    "region": "Monaco",
+    "precision": "site",
+    "attestation": "Préhistoire",
+    "texte": "Sous le jardin aux cactus, il y a un escalier de trois cents marches. On descend dans de l'air de plus en plus tiède. D'habitude, c'est le contraire. Des gens ont vécu là, il y a très longtemps, avec des rhinocéros comme voisins et la vue sur la mer. Ils ont laissé des os, des silex et du charbon. Ils ne payaient pas d'impôts. Ils sont partis un jour, sans rien fermer. Quelque chose, en bas, continue à respirer.",
+    "survie": "Garder du souffle pour remonter.",
+    "verite": "La grotte descend presque au niveau de la mer. Des traces d'habitat préhistorique y ont été trouvées, et sont au musée voisin.",
+    "sources": "https://fr.wikipedia.org/wiki/Jardin_exotique_de_Monaco",
+    "oeuvre": "Le Jardin exotique, au-dessus de la grotte",
+    "artiste": "photo Jean-Pierre Dalbéra from Paris",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_jardin_exotique_de_Monaco_%2833746315038%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4139,
+     43.7322
+    ]
+   }
+  }
+ ]
+}

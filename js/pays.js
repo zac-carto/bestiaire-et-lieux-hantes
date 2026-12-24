@@ -7,10 +7,22 @@ const Pays = (() => {
   const CONTINENTS = [['europe', 'Europe'], ['afrique', 'Afrique'], ['asie', 'Asie'], ['nord', 'Amérique du Nord'], ['sud', 'Amérique du Sud'], ['oceanie', 'Océanie']];
   // vue : cadre du pays. dessin : sa silhouette, pour les boutons.
   const LISTE = {
-    fr: { nom: 'France', continent: 'europe', fichier: 'js/donnees.js', langues: ['fr', 'en', 'es', 'de', 'br', 'zh'], creatures: 157, lieux: 60, vue: [[-5.4, 41.3], [9.7, 51.2]],
+    fr: { nom: 'France', continent: 'europe', fichier: 'js/donnees.js', langues: ['fr', 'en', 'es', 'de', 'br', 'zh'], creatures: 176, lieux: 68, vue: [[-5.4, 41.3], [9.7, 51.2]],
       dessin: 'M2.0 8.5L4.4 7.5L5.2 8.3L7.1 8.0L6.4 5.5L7.4 5.5L7.6 6.3L9.4 6.4L9.9 6.1L9.7 5.5L11.9 4.4L11.8 2.7L13.3 2.2L13.7 3.1L14.2 2.9L15.1 4.1L15.8 4.1L15.8 4.9L16.9 4.4L16.8 5.3L17.8 6.0L19.0 6.0L19.7 6.8L22.0 7.2L21.0 9.2L21.0 10.4L20.1 10.6L18.5 13.5L19.8 13.1L20.2 14.2L19.8 14.6L20.4 15.3L19.5 15.9L20.2 16.8L20.1 17.8L21.2 18.0L20.9 18.8L18.8 20.4L15.5 19.3L14.1 20.3L14.2 21.6L13.5 21.8L10.4 20.7L9.3 21.1L7.1 20.3L6.6 19.7L7.8 16.9L7.4 17.0L7.7 14.9L8.1 15.4L8.3 16.0L8.5 16.1L8.1 15.2L7.5 14.6L7.6 13.3L6.6 12.9L5.6 10.6L4.6 10.7L4.6 10.1L3.3 9.7L2.7 9.9L2.1 9.3L2.8 9.2L2.4 9.1L2.4 8.7L2.9 8.8z' },
     de: { nom: 'Allemagne', continent: 'europe', fichier: 'pays/de.js', langues: ['fr', 'en', 'de'], creatures: 108, lieux: 55, vue: [[5.7, 47.2], [15.2, 55.1]],
       dessin: 'M4.6 12.7L5.2 11.9L4.8 10.7L6.0 10.5L6.6 9.6L5.9 8.8L6.9 7.6L6.5 6.2L8.1 5.7L8.5 6.6L9.0 5.3L9.8 5.3L9.4 4.9L9.6 4.1L9.0 4.1L9.0 3.9L9.5 3.8L9.6 3.5L9.0 2.5L8.5 2.9L8.5 2.4L8.7 2.0L8.7 2.5L9.4 2.4L10.4 2.7L10.6 2.5L11.2 2.8L10.8 3.5L11.3 3.1L11.0 3.7L11.6 3.7L11.5 4.1L13.1 3.8L12.7 5.0L13.6 5.2L15.3 3.6L15.5 3.7L16.0 3.7L16.0 3.7L16.0 3.7L16.0 3.7L16.0 3.7L15.8 3.8L15.5 3.8L15.2 3.9L15.1 4.2L16.1 3.7L16.8 4.7L17.4 4.6L17.3 4.8L17.6 5.1L17.4 5.3L17.8 4.9L17.3 4.9L17.4 4.7L17.3 4.4L18.0 5.1L17.4 5.3L18.2 6.0L17.9 8.0L18.7 8.7L19.2 12.9L18.8 13.3L18.2 12.7L18.3 13.1L14.6 14.7L15.5 16.8L17.4 18.4L15.7 20.0L16.1 21.5L14.9 20.9L13.3 21.7L12.0 21.3L12.0 21.6L11.5 22.0L9.7 20.7L10.0 21.1L9.0 20.7L9.0 21.2L7.5 21.4L7.4 20.0L8.4 17.9L6.0 17.4L5.4 16.7L5.7 15.8L5.0 15.2L5.4 14.2z' },
+    be: { nom: 'Belgique', continent: 'europe', fichier: 'pays/be.js', langues: ['fr', 'en'], creatures: 16, lieux: 10, vue: [[2.522, 49.495], [6.375, 51.496]],
+      dessin: 'M2.0 7.2L6.3 4.8L6.7 6.0L7.6 5.5L9.3 6.2L10.8 4.9L11.2 5.7L11.0 4.9L11.8 5.0L11.6 4.3L12.3 4.0L12.9 4.5L13.6 3.8L13.6 4.5L14.4 4.7L15.2 4.1L16.0 5.8L17.4 5.6L17.8 6.2L19.2 6.7L18.1 9.3L21.3 11.1L20.9 11.9L21.8 12.2L22.0 13.6L20.9 14.3L20.7 15.1L19.9 14.8L18.6 17.0L19.5 19.0L19.2 19.6L17.2 20.1L16.2 18.6L14.1 17.8L13.9 14.8L13.0 16.2L11.9 16.7L10.4 16.3L10.7 14.0L9.7 13.3L8.1 13.7L7.6 12.2L5.9 11.8L5.2 9.8L3.4 10.2L2.3 9.2z' },
+    nl: { nom: 'Pays-Bas', continent: 'europe', fichier: 'pays/nl.js', langues: ['fr', 'en'], creatures: 17, lieux: 8, vue: [[3.349, 50.748], [7.199, 53.558]],
+      dessin: 'M3.5 16.2L5.3 15.8L6.5 17.0L7.3 17.0L6.0 15.9L6.9 15.9L6.8 15.2L5.4 14.3L6.4 14.1L6.1 13.0L8.3 10.4L9.4 5.7L10.0 6.2L10.9 5.8L13.2 3.2L15.0 2.4L18.8 2.1L20.5 3.6L19.8 8.1L18.4 8.2L18.1 8.9L18.3 9.5L19.5 9.6L19.8 10.2L19.7 11.2L18.1 12.5L18.7 13.2L16.6 14.2L15.6 13.7L15.8 14.1L14.8 14.3L16.0 16.9L15.3 18.7L15.7 19.1L14.4 19.9L15.4 20.9L15.0 22.0L13.7 22.0L13.4 21.4L14.3 19.1L12.8 18.1L11.5 18.3L10.7 16.7L10.1 17.4L9.5 17.2L9.5 16.6L8.9 17.2L8.2 16.8L7.6 17.6L6.0 16.9L5.2 17.4z' },
+    ch: { nom: 'Suisse', continent: 'europe', fichier: 'pays/ch.js', langues: ['fr', 'en'], creatures: 18, lieux: 8, vue: [[5.955, 45.821], [10.467, 47.801]],
+      dessin: 'M2.0 16.0L2.6 15.7L2.7 13.5L4.1 12.4L4.2 11.2L6.8 8.7L6.0 8.5L6.5 7.6L7.7 8.1L9.5 6.9L13.6 7.0L13.8 6.5L12.8 6.5L13.5 5.6L14.2 6.3L16.3 6.4L17.9 7.3L18.4 8.2L17.6 10.4L19.3 10.7L19.4 11.3L20.4 11.8L21.6 10.9L22.0 11.2L21.6 13.0L21.9 13.8L20.8 13.2L20.1 13.9L20.5 15.8L19.6 14.9L17.9 15.4L17.4 14.1L16.7 14.2L16.5 15.8L15.5 17.0L15.5 18.4L14.5 17.4L14.7 16.7L13.0 15.8L13.0 14.4L11.5 15.5L11.6 16.5L10.3 17.8L9.0 17.4L6.9 18.0L5.6 16.4L5.7 14.6L4.9 14.4L3.4 14.9L3.4 15.7L2.8 16.3L2.0 16.4z' },
+    li: { nom: 'Liechtenstein', continent: 'europe', fichier: 'pays/li.js', langues: ['fr', 'en'], creatures: 3, lieux: 4, vue: [[9.472, 47.048], [9.636, 47.271]],
+      dessin: 'M7.0 20.8L9.5 18.7L9.9 17.7L9.4 14.5L7.8 10.0L10.6 2.0L12.8 4.6L11.9 6.2L12.9 6.6L13.9 7.9L12.7 11.0L13.6 11.0L14.6 11.7L15.2 12.9L16.1 12.7L16.4 13.2L16.3 14.4L17.0 14.8L16.1 16.4L16.9 17.3L16.9 18.9L15.5 19.2L15.3 20.9L12.3 22.0L11.1 20.5L8.2 21.3L7.8 21.9z' },
+    ad: { nom: 'Andorre', continent: 'europe', fichier: 'pays/ad.js', langues: ['fr', 'en'], creatures: 5, lieux: 2, vue: [[1.408, 42.429], [1.787, 42.656]],
+      dessin: 'M2.0 16.0L5.2 14.3L4.3 12.2L3.6 11.9L2.3 12.5L2.9 10.9L4.0 10.2L3.0 8.8L3.8 7.6L4.6 7.7L5.7 6.9L5.2 5.7L5.8 4.2L7.9 4.6L9.5 3.9L10.8 4.4L12.2 6.0L14.1 5.7L15.5 6.5L16.6 6.1L19.3 6.8L18.8 8.7L21.7 9.1L22.0 9.7L19.5 11.0L19.2 13.0L18.6 13.8L18.8 14.7L18.0 15.6L15.5 15.5L15.2 17.3L13.8 17.7L12.0 17.4L11.2 18.6L10.1 18.0L9.6 19.9L7.5 20.1L4.4 19.5L3.8 19.0L3.8 16.8z' },
+    mc: { nom: 'Monaco', continent: 'europe', fichier: 'pays/mc.js', langues: ['fr', 'en'], creatures: 4, lieux: 1, vue: [[7.409, 43.725], [7.44, 43.752]],
+      dessin: 'M3.8 18.5L4.6 17.3L5.9 16.9L5.7 14.7L10.8 9.7L12.0 10.1L12.8 9.4L13.9 7.9L15.3 4.1L18.1 3.4L19.0 2.5L18.6 2.0L19.5 2.4L20.2 5.9L19.2 6.1L18.5 5.2L18.1 6.1L17.6 5.8L16.6 6.5L16.9 9.1L15.9 10.9L15.4 10.9L15.7 10.1L15.2 10.2L14.6 12.5L15.0 13.4L16.1 13.4L13.3 17.7L11.1 18.6L11.8 19.6L8.8 22.0z' },
   };
   // Les mers du monde : français, longitude, latitude, zoom à partir duquel on les nomme, puis anglais, espagnol, allemand, breton, chinois
   const MERS = [['Océan Atlantique', -32, 30, 0, 'Atlantic Ocean', 'Océano Atlántico', 'Atlantischer Ozean', 'Meurvor Atlantel', '大西洋'], ['Océan Atlantique', -5.6, 45.6, 3.6, 'Atlantic Ocean', 'Océano Atlántico', 'Atlantischer Ozean', 'Meurvor Atlantel', '大西洋'], ['Océan Atlantique', -15, -25, 0, 'Atlantic Ocean', 'Océano Atlántico', 'Atlantischer Ozean', 'Meurvor Atlantel', '大西洋'],
@@ -24,10 +36,19 @@ const Pays = (() => {
   const deAdresse = () => { const h = decodeURIComponent(location.hash.slice(1)), k = h.match(/^continent-(\w+)$/)?.[1]; if (DEDANS[k]) return k; const c = (h.match(/^pays-([a-z]{2})$/) || h.match(/^([a-z]{2})-/))?.[1]; return LISTE[c] ? c : h ? 'fr' : null; };
   // Le pays du visiteur, d'après le fuseau horaire de son appareil : rien n'est demandé, rien ne sort de chez lui.
   // Si ce pays n'a pas encore de légendes, on ouvre celui qui parle la langue du visiteur, sinon le plus proche.
-  const OUTRE_MER = /^(Indian\/(Reunion|Mayotte|Kerguelen)|America\/(Martinique|Guadeloupe|Cayenne|Miquelon|Marigot|St_Barthelemy)|Pacific\/(Noumea|Tahiti|Marquesas|Gambier|Wallis))$/;
+  // La France hors de l'Europe : cadre de chaque territoire, fuseaux horaires et code du pays dans Natural Earth.
+  const OUTRE_MER = {
+    971: { nom: 'Guadeloupe', vue: [[-61.82, 15.82], [-60.99, 16.52]], z: ['America/Guadeloupe'] }, 972: { nom: 'Martinique', vue: [[-61.24, 14.38], [-60.8, 14.89]], z: ['America/Martinique'] },
+    973: { nom: 'Guyane', vue: [[-54.6, 2.1], [-51.6, 5.8]], z: ['America/Cayenne'] }, 974: { nom: 'La Réunion', vue: [[55.21, -21.4], [55.85, -20.86]], z: ['Indian/Reunion'] },
+    975: { nom: 'Saint-Pierre-et-Miquelon', vue: [[-56.42, 46.74], [-56.1, 47.15]], z: ['America/Miquelon'], iso: 'pm' }, 976: { nom: 'Mayotte', vue: [[45.01, -13.01], [45.31, -12.63]], z: ['Indian/Mayotte'] },
+    977: { nom: 'Saint-Barthélemy', vue: [[-62.88, 17.87], [-62.78, 17.94]], z: ['America/St_Barthelemy'], iso: 'bl' }, 978: { nom: 'Saint-Martin', vue: [[-63.16, 18.02], [-63, 18.13]], z: ['America/Marigot'], iso: 'mf' },
+    984: { nom: 'Terres australes et antarctiques', vue: [[48.5, -50.2], [79, -37]], z: ['Indian/Kerguelen'], iso: 'tf' }, 986: { nom: 'Wallis-et-Futuna', vue: [[-178.3, -14.45], [-176, -13.1]], z: ['Pacific/Wallis'], iso: 'wf' },
+    987: { nom: 'Polynésie française', vue: [[-152.2, -18], [-148.9, -16.2]], z: ['Pacific/Tahiti', 'Pacific/Marquesas', 'Pacific/Gambier'], iso: 'pf' }, 988: { nom: 'Nouvelle-Calédonie', vue: [[163.5, -22.8], [168.2, -19.5]], z: ['Pacific/Noumea'], iso: 'nc' },
+  };
+  const fuseau = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch {} };
+  const territoire = () => Object.keys(OUTRE_MER).find(c => OUTRE_MER[c].z.includes(fuseau())); // le visiteur est outre-mer : la carte s'ouvre chez lui
   function chezLui() {
-    let z; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch {}
-    if (OUTRE_MER.test(z)) return 'fr';
+    const z = fuseau(); if (territoire()) return 'fr';
     const g = Object.entries(MONDE.fuseaux).find(([, l]) => l.includes(z))?.[0].split(','); if (!g) return 'fr';
     if (LISTE[g[0]]) return g[0];
     const parle = (navigator.language || '').slice(0, 2); if (LISTE[parle]) return parle;
@@ -51,7 +72,7 @@ const Pays = (() => {
   ];
   function ficheContinent(c) {
     const l = DEDANS[c].map(p => LISTE[p]), v = l.map(p => p.vue);
-    return { nom: CONTINENTS.find(x => x[0] === c)[1], continent: c, dessin: GLOBE, langues: l[0].langues.filter(x => l.every(p => p.langues.includes(x))), creatures: l.reduce((s, p) => s + p.creatures, 0), lieux: l.reduce((s, p) => s + p.lieux, 0),
+    return { nom: CONTINENTS.find(x => x[0] === c)[1], continent: c, dessin: GLOBE, langues: ['fr', 'en', ...(l.some(p => p !== LISTE.fr && p.langues.includes('de')) ? ['de'] : [])], creatures: l.reduce((s, p) => s + p.creatures, 0), lieux: l.reduce((s, p) => s + p.lieux, 0),
       vue: [[Math.min(...v.map(b => b[0][0])), Math.min(...v.map(b => b[0][1]))], [Math.max(...v.map(b => b[1][0])), Math.max(...v.map(b => b[1][1]))]] };
   }
   const FICHES = { ...LISTE, ...Object.fromEntries(Object.keys(DEDANS).map(c => [c, ficheContinent(c)])) };
@@ -59,7 +80,7 @@ const Pays = (() => {
     const l = DEDANS[c], tous = l.map(p => [p, DONNEES[p]]), joindre = f => ({ type: 'FeatureCollection', features: tous.flatMap(([p, d]) => f(p, d) || []) }), fond = n => joindre((p, d) => d.fonds[n]?.features);
     const mots = {}, ui = {};
     ['fr', 'en', 'de'].forEach((lg, i) => {
-      mots[lg] = Object.assign({}, ...tous.map(([, d]) => d.mots?.[lg])); ui[lg] = Object.assign({}, ...tous.map(([, d]) => d.ui?.[lg]));
+      mots[lg] = Object.assign({}, ...tous.map(([p, d]) => d.mots?.[lg] || p !== 'fr' && d.mots?.en)); ui[lg] = Object.assign({}, ...tous.map(([p, d]) => d.ui?.[lg] || p !== 'fr' && d.ui?.en));
       const nom = [['Bestiaire', 'et lieux hantés'], ['Bestiary', 'and haunted places'], ['Bestiarium', 'und Spukorte']][i], de = DE[c][i];
       ui[lg]['titre-seuil'] = `${nom[0]} <small>${nom[1]}<br>${de}</small>`; ui[lg]['titre-carte'] = `${nom[0]} <small>${nom[1]} <span>${de}</span></small>`;
       for (const m of MOTS) ui[lg][m[0]] = m[i + 1];
@@ -71,7 +92,7 @@ const Pays = (() => {
       fonds: {
         ...Object.fromEntries(['raccord', 'lacs', 'frontieres', 'cours_eau_ne', 'cours_eau_etiquettes'].map(n => [n, fond(n)])),
         pays: joindre((p, d) => d.fonds.pays.features.map(f => ({ ...f, properties: { iso: p } }))),
-        departements: joindre((p, d) => [{ type: 'Feature', properties: { code: p, nom: LISTE[p].nom, x: MONDE.pays[p][5], y: MONDE.pays[p][6] }, geometry: { type: 'MultiPolygon', coordinates: d.fonds.pays.features.flatMap(f => f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) } }]),
+        departements: joindre((p, d) => [{ type: 'Feature', properties: { code: p, nom: LISTE[p].nom, x: MONDE.pays[p][5], y: MONDE.pays[p][6] }, geometry: { type: 'MultiPolygon', coordinates: d.fonds.pays.features.filter(f => !f.properties.om).flatMap(f => f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) } }]),
         zones: joindre((p, d) => d.fonds.zones.features.map(f => ({ ...f, properties: { ...f.properties, zone: p + ':' + f.properties.zone } }))),
       },
     };
@@ -80,7 +101,8 @@ const Pays = (() => {
   for (const p of membresDe(courant)) document.write(`<script src="${LISTE[p].fichier}?${version}"><\/script>`); // au départ, seulement les données demandées
   const charger = c => DEDANS[c] ? Promise.all(DEDANS[c].map(charger)) : DONNEES[c] ? Promise.resolve() : new Promise((ok, ko) => { const s = document.createElement('script'); s.src = `${LISTE[c].fichier}?${version}`; s.onload = ok; s.onerror = ko; document.head.append(s); });
   return {
-    LISTE, CONTINENTS, charger, deAdresse,
+    LISTE, CONTINENTS, OUTRE_MER, charger, deAdresse,
+    depart: () => !location.hash && courant === 'fr' && OUTRE_MER[territoire()]?.vue, // cadre d'arrivée, s'il n'est pas celui du pays
     code: () => courant, fiche: () => FICHES[courant], donnees: () => DONNEES[courant] ??= assembler(courant),
     CONT: DEDANS, FICHES, paysDe, membres: () => membresDe(courant), continent: () => !!DEDANS[courant], a: iso => membresDe(courant).includes(iso),
     fixer(c) { courant = c; },

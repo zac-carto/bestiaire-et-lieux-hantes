@@ -1,0 +1,79 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Monaco</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Monaco</span></small>",
+   "Tous les départements": "Tous les quartiers",
+   "Choisissez un département": "Choisissez un quartier",
+   "Aucun département ne correspond.": "Aucun quartier ne correspond.",
+   "Département, créature, lieu": "Quartier, créature, lieu",
+   "Départements": "Quartiers",
+   "Département": "Quartier",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par quartier : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Quartiers » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Monaco</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Monaco</span></small>",
+   "Tous les départements": "All districts",
+   "Choisissez un département": "Choose a district",
+   "Aucun département ne correspond.": "No district matches.",
+   "Département, créature, lieu": "District, creature, place",
+   "Départements": "Districts",
+   "Département": "District",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per district: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Districts”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Monaco-Ville": "Monaco-Ville",
+   "Monte-Carlo": "Monte Carlo",
+   "La Condamine": "La Condamine",
+   "Fontvieille": "Fontvieille",
+   "Larvotto": "Larvotto",
+   "Les Moneghetti": "Les Moneghetti",
+   "La Rousse": "La Rousse",
+   "Jardin exotique": "Jardin Exotique",
+   "Ravin de Sainte-Dévote": "Ravin de Sainte-Dévote"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ],
+ "cris": {
+  "mc-hercule": [
+   "taureau1",
+   "geant1"
+  ],
+  "mc-devote": [
+   "fee_mer2",
+   "eau3"
+  ],
+  "mc-malizia": [
+   "chateau1",
+   "bourdon"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+nl-hollandais|What does the crew of the Flying Dutchman ask of you?|To carry their mail|Fresh water|The way|A coin for the toll|The addressees died three centuries ago.
+nl-wittewieven|What stuck in the door behind the cheeky boy?|An axe|An arrow|A fork|A bill|He had thrown a spit down the Witte Wieven's hole.
+nl-bokkenrijders|What do the Bokkenrijders fly on?|Goats|Barrels|Windmills|Bicycles|The judges got them to confess it in the end.
+nl-stavoren|Where did the Lady of Stavoren find her ring again?|In a fish|In the wheat|At the pawnshop|On her rival's finger|It was the start of her ruin.
+nl-westenschouwen|What will be left of Westenschouwen, according to the mermaid's husband?|The tower|The pub|Nothing|A net|He threw a handful of sand in the channel.
+nl-ellert|How did Marieke get rid of Ellert?|While shaving him|With mushrooms|By ringing the bell|By marrying him|Then she ran very fast.
+nl-spaarndam|Where does the story of the boy with his finger in the dyke come from?|An American book|A chronicle of 1421|A painting by Rembrandt|An old Frisian song|The Dutch put up a statue for the tourists.
+nl-elegast|What does the angel tell Charlemagne to do?|Go stealing|Confess|Sleep|Shave off his beard|It had to say so three times.
+nl-zwaanridder|What must you never ask the Swan Knight?|His name|His age|The swan's name|The price of the boat|She held out for years.
+nl-rixt|Where did Rixt hang her lantern?|Round her cow's neck|On a lighthouse|In her window|On a drowned man|From the sea it looked like a ship at anchor.
+nl-grutepier|How did Grutte Pier recognise a true Frisian?|By how he said butter and bread|By his height|By his clogs|By his horse|The others went over the side.
+nl-kat|What was the cat in the Kinderdijk cradle doing?|Jumping from side to side to balance it|Sleeping|Fishing|Calling for help|The baby was dry.
+nl-oudewater|Why did people come to be weighed at Oudewater?|The scales there were honest|They paid in gold|It was free|For the cheese|You left with a certificate of not being a witch.
+nl-loevestein|How did Grotius escape from Loevestein?|In a book chest|Dressed as a washerwoman|Through a tunnel|By balloon|His wife had made him rehearse.
+nl-hunebed|Who built the hunebeds, according to the pastor Picardt?|Giants|Romans|Dwarfs|His parish|They are tombs, five thousand years old.
+nl-lutine|How many strokes of the bell for a lost ship, at Lloyd's?|One|Two|Seven|No one dares|Two strokes, she is home.
+nl-saeftinghe|What sign announced the end of Saeftinghe?|A live fish in the well|A rain of salt|A talking dog|Three moons|The fresh water had turned salt.
+nl-yde|What did the two men who found the Yde girl shout?|That they had seen the Devil|“Treasure!”|“Mother!”|Nothing, they sang|She had long red hair.
+=|10|The dyke is holding|Ten fingers, and you did not put a single one in a hole.
+=|8|Your weight is normal|You leave with a certificate. Do not lose the receipt.
+=|5|There is a ring in your fish|It is yours. Eat up anyway, while there is some.
+=|2|You followed a light that was grazing|Someone is gathering your things on the beach. And the rest.
+=|0|You have been given the mail|You have no fingers left, but all eternity to deliver it.

@@ -1,0 +1,73 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>du Liechtenstein</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>du Liechtenstein</span></small>",
+   "Tous les départements": "Toutes les communes",
+   "Choisissez un département": "Choisissez une commune",
+   "Aucun département ne correspond.": "Aucune commune ne correspond.",
+   "Département, créature, lieu": "Commune, créature, lieu",
+   "Départements": "Communes",
+   "Département": "Commune",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par commune : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Communes » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Liechtenstein</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Liechtenstein</span></small>",
+   "Tous les départements": "All municipalities",
+   "Choisissez un département": "Choose a municipality",
+   "Aucun département ne correspond.": "No municipality matches.",
+   "Département, créature, lieu": "Municipality, creature, place",
+   "Départements": "Municipalities",
+   "Département": "Municipality",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per municipality: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Municipalities”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Balzers": "Balzers",
+   "Triesen": "Triesen",
+   "Triesenberg": "Triesenberg",
+   "Vaduz": "Vaduz",
+   "Schaan": "Schaan",
+   "Planken": "Planken",
+   "Eschen": "Eschen",
+   "Mauren": "Mauren",
+   "Gamprin": "Gamprin",
+   "Ruggell": "Ruggell",
+   "Schellenberg": "Schellenberg"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ],
+ "cris": {
+  "li-schimmel": [
+   "cheval3",
+   "cheval1"
+  ]
+ }
+}

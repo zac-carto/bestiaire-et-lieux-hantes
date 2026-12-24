@@ -1,0 +1,23 @@
+ch-pilate|Pourquoi ne faut-il rien jeter dans le lac du mont Pilate ?|Cela réveille Ponce Pilate et l'orage|C'est une réserve de truites|Les vaches y boivent|Le lac le renvoie|En 1585, un curé a essayé devant témoins. Rien.
+ch-winkelried|Qu'est-ce qui a tué le tueur de dragon Winkelried ?|Une goutte du sang de la bête|Un second dragon|La joie|Une avalanche|Il levait son épée pour remercier le ciel.
+ch-tell|À qui était destiné le second carreau de Guillaume Tell ?|Au bailli|À une poire|Au chapeau|À son beau-père|En cas de pomme manquée. Il a servi quand même.
+ch-boeoegg|Que doit faire le Böögg pour annoncer un bel été ?|Perdre la tête très vite|Fondre en silence|Tousser|Tomber vers le sud|Vingt minutes, et l'on ressort les pulls.
+ch-tschaeggaettae|Avec quoi les Tschäggättä frottent-ils la figure des passants ?|De la neige|Du fromage|Un gant de crin|Un règlement|Autrefois, c'était de la suie.
+ch-sennentuntschi|De quoi était faite la Sennentuntschi ?|De paille et de chiffons|De beurre|D'une vieille cloche|De neige|Elle a gardé un des bergers.
+ch-basilic|Pourquoi a-t-on condamné un coq à Bâle en 1474 ?|Il avait pondu un œuf|Il chantait la nuit|Il avait mordu l'évêque|Il refusait de voler|On craignait qu'il en sorte un basilic.
+ch-gall|Qu'est-ce que saint Gall a demandé à l'ours ?|Du bois pour le feu|De faire moins de bruit|Son miel|Une signature|Il a reçu un pain en échange.
+ch-royaume|Qu'a lancé la mère Royaume sur les Savoyards ?|Une marmite de soupe|Un tabouret|Une insulte|Un rôti|On la casse chaque année, en chocolat.
+ch-paracelse|Comment Paracelse a-t-il remis le Diable dans son trou ?|En disant qu'il ne l'en croyait pas capable|Avec un balai|En le chatouillant|En citant Aristote|Le Diable est très sensible à l'opinion.
+ch-frankenstein|Pourquoi Mary Shelley et ses amis écrivaient-ils des histoires de fantômes ?|Il pleuvait sans arrêt|Ils avaient perdu un pari|Ils étaient payés à la ligne|Il n'y avait plus de vin|Un volcan indonésien avait gâché l'été 1816.
+ch-toggeli|Que faire de ses souliers contre le Toggeli ?|Les poser à l'envers devant le lit|Les remplir d'eau|Dormir avec|Les brûler|Personne ne sait pourquoi. Cela marche.
+ch-vrenelisgaertli|Que portait Vreneli sur la tête quand la neige l'a prise ?|Un chaudron|Une couronne de fleurs|Un chat|Un parapluie|Il est devenu de plus en plus lourd.
+ch-teufelsbruecke|Qui a traversé le premier le pont du Diable des Schöllenen ?|Un bouc|Le maire|Un inspecteur|Napoléon|Le Diable attendait une âme. Il a été déçu.
+ch-martinsloch|Combien de temps le soleil éclaire-t-il le clocher d'Elm par le trou ?|Deux minutes|Une heure|Toute la matinée|Sept secondes|Deux fois par an, puis il disparaît un quart d'heure.
+ch-chillon|Qui a gravé son nom sur un pilier de Chillon ?|Lord Byron|Bonivard|Le Diable|Freddie Mercury|Sur le troisième. Bonivard était au cinquième.
+ch-blaueseeli|D'où vient la couleur du Blausee, selon la légende ?|Des yeux d'une jeune fille|D'un teinturier maladroit|D'un morceau de ciel tombé|D'une baleine|Avant, l'eau était verte.
+ch-reichenbach|Qu'a trouvé Watson au bord des chutes du Reichenbach ?|Deux rangées de pas qui ne reviennent pas|Un chapeau et une moustache|Le violon de Holmes|Moriarty, trempé|Et une lettre sous un étui à cigarettes.
+=|10|Vous avez salué le chapeau et gardé la pomme|Dix doigts. Le bailli n'a rien trouvé à redire.
+=|8|L'ours vous apporte du bois|Il vous manque un ou deux doigts pour le remercier.
+=|5|Le Toggeli s'est assis sur vous|Vos souliers étaient dans le bon sens. C'était l'erreur.
+=|2|Vous êtes dans la file du Gratzug|Il fait froid. Le dernier vous passe ses chaussures.
+=|0|La Sennentuntschi étend quelque chose sur le toit|Il n'y manque que les doigts.

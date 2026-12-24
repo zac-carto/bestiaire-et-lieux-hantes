@@ -1,0 +1,905 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-hollandais",
+    "nom": "Le Hollandais volant",
+    "autres_noms": "De Vliegende Hollander",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Au large de Terneuzen",
+    "commune": "Terneuzen",
+    "code_insee": "",
+    "departement": "Zélande",
+    "code_dep": "ZE",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "Le capitaine Van der Decken devait passer le cap, et le vent ne voulait pas. C'était un jour de Pâques. Il a juré qu'il passerait, dût-il naviguer jusqu'au Jugement dernier. Quelqu'un, là-haut, a pris note. Depuis, le navire a ses voiles pleines quand il n'y a pas de vent. Si vous le croisez, une chaloupe vient et l'on vous donne du courrier. Les lettres sont pour des gens d'Amsterdam. Elles ont trois cents ans.",
+    "survie": "Ne pas prendre le courrier. Le clouer au mât, à la rigueur.",
+    "verite": "Le modèle est peut-être Barend Fokke, qui atteignit Java en trois mois et quatre jours en 1678. On a dit qu'il était aidé. Wagner en a tiré un opéra ; Terneuzen se dit la patrie du capitaine.",
+    "sources": "https://fr.wikipedia.org/wiki/Hollandais_volant",
+    "oeuvre": "Le Hollandais volant",
+    "artiste": "Albert Pinkham Ryder",
+    "annee": "vers 1896",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Flying_Dutchman%2C_the.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.75,
+     51.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-wittewieven",
+    "nom": "Les Witte Wieven",
+    "autres_noms": "Les Dames blanches des tertres",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Lochemse Berg et tertres de l'est, repère à Lochem",
+    "commune": "Lochem",
+    "code_insee": "",
+    "departement": "Gueldre",
+    "code_dep": "GE",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "Quand la brume se lève sur la lande, regardez mieux : il y a une robe dedans, puis deux, puis trois. Elles habitent les vieux tertres, toujours par trois. Elles savent où sont les choses perdues, et elles prêtent leur broche aux fermiers polis. Un garçon a jeté une broche dans leur trou, pour rire, et il est parti au galop. Une hache s'est plantée dans la porte de l'étable, derrière la queue du cheval. Le lendemain, il a rapporté une tarte.",
+    "survie": "Rapporter la vaisselle.",
+    "verite": "« Wit » veut dire blanc, mais le mot a pu signifier « sage » : des femmes savantes, donc. Le pasteur Johan Picardt les a décrites et fait dessiner en 1660.",
+    "sources": "https://nl.wikipedia.org/wiki/Witte_wieven",
+    "oeuvre": "Les Witte Wieven, chez Picardt",
+    "artiste": "Pieter Holsteyn II",
+    "annee": "1660",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ets_1660_met_witte_wieven_in_grafheuvels_uit_Korte_Beschryvinge_van_eenige_Vergetene_en_Verborgene_Antiquiteten.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.43,
+     52.152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-bokkenrijders",
+    "nom": "Les Bokkenrijders",
+    "autres_noms": "Les Chevaucheurs de boucs",
+    "famille": "bete",
+    "icone": "goat",
+    "lieu": "Herzogenrath et pays d'Overmaas, repère à Kerkrade",
+    "commune": "Kerkrade",
+    "code_insee": "",
+    "departement": "Limbourg",
+    "code_dep": "LI",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "1740",
+    "texte": "La nuit, ils passent au-dessus des toits, à cheval sur des boucs. « Par-dessus maisons, par-dessus jardins, jusqu'à la cave de Cologne ! » Ils ont prêté serment au Diable, une main sur le crucifix. Le matin, la ferme est vide, et le curé aussi. On les a cherchés pendant cinquante ans. On a attrapé des cordonniers, des équarrisseurs, un chirurgien. On leur a demandé où ils mettaient les boucs. Sous la torture, ils ont trouvé une réponse.",
+    "survie": "Regarder en l'air avant de sortir le cochon.",
+    "verite": "De vraies bandes ont pillé la région par vagues, entre 1740 et 1798. Des centaines de gens furent condamnés, dont beaucoup d'innocents. Les boucs étaient une rumeur, reprise par les juges.",
+    "sources": "https://nl.wikipedia.org/wiki/Bokkenrijders",
+    "oeuvre": "Le Bokkenrijder de Wellen",
+    "artiste": "photo Eebie",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bokkenrijder_Wellen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.064,
+     50.866
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-stavoren",
+    "nom": "La Dame de Stavoren",
+    "autres_noms": "Het vrouwtje van Stavoren",
+    "famille": "figure",
+    "icone": "big-wave",
+    "lieu": "Port de Stavoren",
+    "commune": "Stavoren",
+    "code_insee": "",
+    "departement": "Frise",
+    "code_dep": "FR",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Elle était si riche qu'elle s'ennuyait. Elle a envoyé un capitaine chercher ce qu'il y avait de plus précieux au monde. Il est revenu avec du blé. Elle l'a fait jeter dans le port. Un vieil homme lui a dit qu'un jour elle mendierait. Elle a ôté sa bague, elle l'a lancée dans l'eau. « Pas avant d'avoir revu ceci. » Le soir, la cuisinière a ouvert un poisson. Elle est montée à l'étage, avec quelque chose dans la main, sans savoir comment le dire.",
+    "survie": "Manger la soupe. Laisser le poisson.",
+    "verite": "Stavoren était un port de la Hanse, et le sable l'a fermé. La légende explique le banc : le blé jeté y aurait germé, sans épis. La statue de la dame regarde la mer.",
+    "sources": "https://nl.wikipedia.org/wiki/Het_vrouwtje_van_Stavoren",
+    "oeuvre": "La Dame de Stavoren",
+    "artiste": "Pier Arjen de Groot",
+    "annee": "1969",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:20180719_Vrouwtje_van_Stavoren.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.356,
+     52.885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-westenschouwen",
+    "nom": "La Sirène de Westenschouwen",
+    "autres_noms": "De zeemeermin",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Plompe Toren, Koudekerke",
+    "commune": "Burgh-Haamstede",
+    "code_insee": "",
+    "departement": "Zélande",
+    "code_dep": "ZE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Les pêcheurs l'ont prise dans un filet, et ils ont trouvé cela drôle. Son mari a nagé derrière le bateau jusqu'au port. Il portait leur enfant. Il a demandé, il a supplié. Ils l'ont chassé à coups de gaffe. Elle est morte sur le quai. Alors il a jeté une poignée de sable dans le chenal, et il a dit une phrase. « Westenschouwen, tu le regretteras. De toi ne restera que la tour. » Le sable est venu. Puis la mer.",
+    "survie": "Rejeter ce qui parle.",
+    "verite": "La tour de Westenschouwen a été démolie en 1845. La Plompe Toren, dernier reste d'un autre village noyé, la remplace dans le récit. On y pousse la porte, et l'histoire démarre toute seule.",
+    "sources": "https://nl.wikipedia.org/wiki/De_zeemeermin_van_Westenschouwen",
+    "oeuvre": "Une sirène",
+    "artiste": "John William Waterhouse",
+    "annee": "1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_A_Mermaid.jpg",
+    "equivalent": "une sirène anglaise",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.755,
+     51.686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-ellert",
+    "nom": "Ellert et Brammert",
+    "autres_noms": "Les Géants de la lande",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Ellertsveld, Schoonoord",
+    "commune": "Schoonoord",
+    "code_insee": "",
+    "departement": "Drenthe",
+    "code_dep": "DR",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1660",
+    "texte": "Le père et le fils vivaient dans un trou, sous la bruyère. Ils avaient tendu des fils en travers des chemins, avec une clochette au bout, dans leur chambre. Quand elle sonnait, ils sortaient voir. Ils ont pris Marieke et l'ont gardée sept ans pour le ménage. Un jour, le père lui a demandé de le raser. Le fils était loin. Elle a rasé un peu trop bas, et elle a couru. Le fils a couru aussi. Sa hache est restée dans la porte.",
+    "survie": "Se raser soi-même.",
+    "verite": "Le pasteur Johan Picardt racontait déjà l'histoire en 1660. À Schoonoord, un musée de plein air porte leur nom, avec deux géants à l'entrée.",
+    "sources": "https://nl.wikipedia.org/wiki/Ellert_en_Brammert",
+    "oeuvre": "Les Géants et Freya",
+    "artiste": "Arthur Rackham",
+    "annee": "1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Giants_and_Freia.jpg",
+    "equivalent": "deux géants de L’Or du Rhin",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.756,
+     52.848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-kabouters",
+    "nom": "Kyrië, roi des Kabouters",
+    "autres_noms": "Le Petit Peuple de Hoogeloon",
+    "famille": "lutin",
+    "icone": "dwarf-king",
+    "lieu": "Kabouterberg, Hoogeloon",
+    "commune": "Hoogeloon",
+    "code_insee": "",
+    "departement": "Brabant-Septentrional",
+    "code_dep": "NB",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il régnait sur tous les kabouters du Brabant, depuis un tertre sur la lande. La nuit, ses gens finissaient la lessive et le pain des fermiers. Un chasseur a tiré, un soir, sur une ombre qui filait dans la bruyère. Peu après, un meunier a entendu une petite voix dans le noir : « Dis à ceux du moulin que Kyrië est mort. » Il l'a répété à table. Dans la cave, quelque chose s'est mis à pleurer. Depuis, chacun fait sa lessive.",
+    "survie": "Ne pas tirer sur ce qui est petit.",
+    "verite": "Le Kabouterberg est un tumulus, comme le Hansjoppenberg près d'Oss. L'annonce de la mort du roi, répétée sans comprendre, est un récit connu dans toute l'Europe.",
+    "sources": "https://nl.wikipedia.org/wiki/Kabouter",
+    "oeuvre": "Gnome au journal et à la pipe",
+    "artiste": "Heinrich Schlitt",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heinrich_Schlitt_Gnom_mit_Zeitung_und_Tabakspfeife.jpg",
+    "equivalent": "un gnome allemand",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.263,
+     51.403
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-spaarndam",
+    "nom": "Le Garçon au doigt dans la digue",
+    "autres_noms": "Hans Brinker",
+    "famille": "figure",
+    "icone": "drowning",
+    "lieu": "Écluse de Spaarndam",
+    "commune": "Spaarndam",
+    "code_insee": "",
+    "departement": "Hollande-Septentrionale",
+    "code_dep": "NH",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1865",
+    "texte": "Il rentrait chez lui, et il a entendu un petit bruit d'eau. Il y avait un trou dans la digue, pas plus gros qu'un doigt. Il a mis le doigt. C'était le soir, il n'y avait personne. Il a appelé. Il a eu froid, puis il n'a plus senti son bras. Au matin, un pasteur est passé. « Que fais-tu là ? » « J'empêche la mer d'entrer. » Tout le pays a été sauvé. Le pays n'en a jamais entendu parler.",
+    "survie": "Appeler les pompiers.",
+    "verite": "L'histoire vient d'un livre américain de Mary Mapes Dodge, et le garçon n'y a même pas de nom. Les touristes le réclamaient : les Néerlandais ont posé une statue en 1950.",
+    "sources": "https://nl.wikipedia.org/wiki/Hans_Brinker_of_de_zilveren_schaatsen",
+    "oeuvre": "Hans Brinker, illustration",
+    "artiste": "Thomas Nast",
+    "annee": "1867",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hans_Brinker_-_Page_243.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.683,
+     52.413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-elegast",
+    "nom": "Elegast",
+    "autres_noms": "Le Voleur du roi",
+    "famille": "figure",
+    "icone": "hooded-figure",
+    "lieu": "Bois autour de Nimègue",
+    "commune": "Nimègue",
+    "code_insee": "",
+    "departement": "Gueldre",
+    "code_dep": "GE",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "XIIIe siècle",
+    "texte": "Un ange a réveillé Charlemagne : « Lève-toi et va voler. » Il l'a dit trois fois. Le roi est donc sorti par la porte de derrière. Dans le bois, il a rencontré un chevalier noir, un professionnel, qui comprenait la langue des coqs et ouvrait les serrures en soufflant. Ils ont cambriolé ensemble. Le roi était très mauvais. Mais sous un lit, le voleur a entendu un comte préparer un meurtre, pour le lendemain. Celui du roi.",
+    "survie": "Obéir aux anges, même les mauvais conseils.",
+    "verite": "« Karel ende Elegast » est l'un des plus anciens chefs-d'œuvre en néerlandais. « Elegast » veut peut-être dire hôte des elfes. L'action se passe à Ingelheim ; le repère suit la cour de Nimègue.",
+    "sources": "https://nl.wikipedia.org/wiki/Karel_ende_Elegast",
+    "oeuvre": "Karel et Elegast",
+    "artiste": "Edward Dujardin",
+    "annee": "1851",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Karolingische_verhalen_2%2C_asset_m1iiKSbwNWTTaSXRMSeepDFb.tif",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.89,
+     51.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-zwaanridder",
+    "nom": "Le Chevalier au cygne",
+    "autres_noms": "Lohengrin",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Valkhof, Nimègue",
+    "commune": "Nimègue",
+    "code_insee": "",
+    "departement": "Gueldre",
+    "code_dep": "GE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "On voulait prendre à une dame tout ce qu'elle avait. Elle n'avait pas de défenseur. Une barque est venue sur le fleuve, tirée par un cygne au bout d'une chaîne d'argent, et dedans dormait un homme en armure. Il s'est réveillé, il a gagné le combat, il l'a épousée. Il a demandé une seule chose : ne jamais demander son nom. Elle a tenu des années. Puis une nuit, tout doucement, elle a demandé. Au matin, le cygne attendait.",
+    "survie": "Écrire « Monsieur » sur la boîte aux lettres.",
+    "verite": "Clèves, Anvers et Nimègue se disputent la scène. Une statue se trouve à Nimègue. Wagner en a fait « Lohengrin », et Louis II de Bavière un château entier.",
+    "sources": "https://nl.wikipedia.org/wiki/Zwaanridder",
+    "oeuvre": "Lohengrin",
+    "artiste": "Walter Crane",
+    "annee": "1895",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lohengrin_by_Walter_Crane_%281895%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.87,
+     51.848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-rixt",
+    "nom": "Rixt de l'Oerd",
+    "autres_noms": "La Sorcière d'Ameland",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Het Oerd, île d'Ameland",
+    "commune": "Ameland",
+    "code_insee": "",
+    "departement": "Frise",
+    "code_dep": "FR",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1889",
+    "texte": "Elle vivait au bout de l'île, dans une cabane faite d'épaves. Les soirs de tempête, elle accrochait une lanterne au cou de sa vache et elle l'envoyait marcher dans les dunes. De la mer, on voyait un bateau à l'ancre, bien tranquille. On venait. Au matin, elle ramassait. Elle coupait les doigts pour aller plus vite. Une fois, elle a retourné un noyé pour ses bagues. C'était son fils. Quand le vent est à l'est, on l'entend qui l'appelle.",
+    "survie": "Se méfier des lumières qui broutent.",
+    "verite": "Un instituteur, Braaksma, a publié l'histoire en 1889 en arrangeant un conte connu sur toutes les côtes, de la Bretagne à la mer du Nord. Il a inventé plusieurs détails.",
+    "sources": "https://nl.wikipedia.org/wiki/Rixt_van_Oerd",
+    "oeuvre": "Rixt de l’Oerd, statue à Nes",
+    "artiste": "photo RubenKoman",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:RixtvanhetOerd.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.93,
+     53.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-grutepier",
+    "nom": "Grutte Pier",
+    "autres_noms": "Pier Gerlofs Donia",
+    "famille": "geant",
+    "icone": "viking-helmet",
+    "lieu": "Kimswerd",
+    "commune": "Kimswerd",
+    "code_insee": "",
+    "departement": "Frise",
+    "code_dep": "FR",
+    "region": "Pays-Bas",
+    "precision": "commune",
+    "attestation": "1515",
+    "texte": "Des soldats ont brûlé sa ferme. Il était laboureur, et très grand. Il a pris un bateau, puis cent. Quand il arrêtait un navire, il posait une question : répétez après moi, « du beurre, du pain de seigle et du fromage vert ; qui ne sait pas le dire n'est pas un vrai Frison ». Ceux qui avaient l'accent restaient à bord. Les autres passaient par-dessus. Un homme cherchait sa maison pour se battre. Pier lui a montré le chemin avec la charrue.",
+    "survie": "Travailler son accent.",
+    "verite": "Il a vécu vers 1480-1520. L'épée de plus de deux mètres exposée à Leeuwarden lui est attribuée depuis longtemps. Il est mort dans son lit.",
+    "sources": "https://nl.wikipedia.org/wiki/Pier_Gerlofs_Donia",
+    "oeuvre": "Grutte Pier",
+    "artiste": "Johannes Hinderikus Egenberger",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dapperheidgrotepier.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.44,
+     53.142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-bullebak",
+    "nom": "Le Bullebak",
+    "autres_noms": "Le Croque-mitaine des canaux",
+    "famille": "spectre",
+    "icone": "fish-monster",
+    "lieu": "Bullebaksluis, Marnixstraat, Amsterdam",
+    "commune": "Amsterdam",
+    "code_insee": "",
+    "departement": "Hollande-Septentrionale",
+    "code_dep": "NH",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Il y a une voûte sous la rue, là où un canal passe dans l'autre. Il loge dedans. Il a un crochet. Il ne fait pas de bruit, il ne remue pas l'eau, il attend que quelqu'un se penche pour regarder s'il est là. Les mères d'Amsterdam disaient son nom une seule fois, d'une voix normale. On a refait le pont plusieurs fois. Les ouvriers n'ont rien trouvé dans la voûte. Un des ouvriers n'a pas été trouvé non plus.",
+    "survie": "Ne pas se pencher pour vérifier.",
+    "verite": "Le pont s'appelle toujours Bullebak. En néerlandais, le mot désigne aussi quelqu'un de bourru qui crie sur les gens.",
+    "sources": "https://nl.wikipedia.org/wiki/Bullebak",
+    "oeuvre": "Voici le croque-mitaine",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_-_Goya_-_Caprichos_-_No._03_-_Que_viene_el_Coco.jpg",
+    "equivalent": "le Coco, croque-mitaine espagnol",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8826,
+     52.3839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-ossaert",
+    "nom": "L'Ossaert",
+    "autres_noms": "Osschaert",
+    "famille": "spectre",
+    "icone": "horned-helm",
+    "lieu": "Flandre zélandaise, repère à Hulst",
+    "commune": "Hulst",
+    "code_insee": "",
+    "departement": "Zélande",
+    "code_dep": "ZE",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "On ne le voit pas. On marche sur la digue, la nuit, et d'un coup on porte quelqu'un. Il pèse de plus en plus. On ne peut ni courir ni s'asseoir. Il rit, tout près de l'oreille. Il ne lâche qu'au pied d'une croix ou au premier carrefour. On raconte qu'il a des yeux rouges et des griffes, mais ceux qui le racontent l'avaient dans le dos. Il s'en prend surtout à ceux qui n'ont pas la conscience tranquille. Il a beaucoup de travail.",
+    "survie": "Rentrer avec la conscience tranquille, ou en charrette.",
+    "verite": "C'est un esprit moqueur des eaux, cousin du Kludde brabançon. On le raconte des deux côtés de la frontière, entre la Zélande et le pays de Waes.",
+    "sources": "https://nl.wikipedia.org/wiki/Ossaert",
+    "oeuvre": "Toi qui n’en peux plus",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_-_Goya_-_Caprichos_-_No._42_-_Tu_que_no_puedes.jpg",
+    "equivalent": "des hommes chargés d’un poids, chez Goya",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.053,
+     51.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-basiliek",
+    "nom": "Le Basilic d'Utrecht",
+    "autres_noms": "Basilisk",
+    "famille": "dragon",
+    "icone": "rooster",
+    "lieu": "Cave de brasserie, Utrecht",
+    "commune": "Utrecht",
+    "code_insee": "",
+    "departement": "Utrecht",
+    "code_dep": "UT",
+    "region": "Pays-Bas",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Le brasseur est descendu à la cave et n'est pas remonté. Le garçon est allé voir. Il n'est pas remonté non plus. Les caves d'Utrecht communiquent, et toute la ville s'est mise à boire de l'eau. C'était un œuf de coq qui avait mal tourné. Un jeune homme est descendu à reculons, avec un miroir sur la poitrine. La bête s'est regardée. On a remonté le tonneau d'à côté, il était encore bon.",
+    "survie": "Descendre à reculons.",
+    "verite": "On craignait l'œuf de coq dans toute l'Europe. Une poule âgée peut chanter et pondre un petit œuf sans jaune ; les vapeurs de fermentation, elles, tuent vraiment dans une cave fermée.",
+    "sources": "https://nl.wikipedia.org/wiki/Basilisk_(fabeldier)",
+    "oeuvre": "Le Basilic et la Belette",
+    "artiste": "Marcus Gheeraerts",
+    "annee": "XVIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Marcus_Gheeraerts_I_-_Fable_of_the_basilisk_and_weasel.jpeg",
+    "equivalent": "un basilic de fable",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1214,
+     52.0907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-kat",
+    "nom": "Le Chat de Kinderdijk",
+    "autres_noms": "Beatrix et le berceau",
+    "famille": "bete",
+    "icone": "feline",
+    "lieu": "Kinderdijk",
+    "commune": "Molenlanden",
+    "code_insee": "",
+    "departement": "Hollande-Méridionale",
+    "code_dep": "ZH",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1421",
+    "texte": "La nuit de la Sainte-Élisabeth, la mer est entrée par la Meuse. Au matin, tout était plat et gris, et il y avait des choses qui flottaient. Un berceau descendait le courant. Dedans, un chat sautait d'un bord à l'autre. Quand le berceau penchait à gauche, il allait à droite. Il était trempé, et le berceau était sec. On l'a tiré sur la digue. Un bébé dormait. On a donné un nom au bébé. Personne n'a pensé à demander celui du chat.",
+    "survie": "Embaucher un chat.",
+    "verite": "L'inondation du 19 novembre 1421 a noyé de nombreux villages. « Kinderdijk » veut dire digue de l'enfant. On raconte aussi que des enfants ont aidé à la bâtir.",
+    "sources": "https://nl.wikipedia.org/wiki/Kinderdijk",
+    "oeuvre": "L’Inondation du Biesbosch en 1421",
+    "artiste": "Lawrence Alma-Tadema",
+    "annee": "1856",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:1856_The_Inundation_of_The_Biesbosch_in_1421_by_Lawrence_Alma-Tadema.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6347,
+     51.8886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-yde",
+    "nom": "La Fille d'Yde",
+    "autres_noms": "Meisje van Yde",
+    "famille": "spectre",
+    "icone": "willow-tree",
+    "lieu": "Stijfveen, Yde",
+    "commune": "Tynaarlo",
+    "code_insee": "",
+    "departement": "Drenthe",
+    "code_dep": "DR",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1897",
+    "texte": "Deux hommes coupaient de la tourbe là où ils n'avaient pas le droit. Ils ont trouvé une tête, avec de longs cheveux roux. Ils se sont enfuis en criant que le Diable leur était apparu. Elle avait seize ans, elle était petite, elle boitait un peu. Une bande de laine faisait trois tours autour de son cou. Un côté de la tête était rasé. Quelqu'un lui avait mis un vieux manteau. En 1994, on lui a rendu un visage. Elle a l'air d'attendre qu'on lui explique.",
+    "survie": "Baisser la voix. Elle dormait.",
+    "verite": "Elle a vécu entre 54 avant J.-C. et 128 après. Sacrifice ou punition, on l'ignore. Elle est au Drents Museum d'Assen. Les hommes avaient déplacé le corps, et leurs descendants l'ont avoué en 2006.",
+    "sources": "https://nl.wikipedia.org/wiki/Meisje_van_Yde",
+    "oeuvre": "Ophélie",
+    "artiste": "John Everett Millais",
+    "annee": "1852",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "equivalent": "Ophélie, autre jeune morte rendue par l’eau",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.585,
+     53.097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-oudewater",
+    "nom": "La Balance aux sorcières",
+    "autres_noms": "Heksenwaag",
+    "famille": "ville",
+    "icone": "duality-mask",
+    "lieu": "De Heksenwaag, Oudewater",
+    "commune": "Oudewater",
+    "code_insee": "",
+    "departement": "Utrecht",
+    "code_dep": "UT",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1482",
+    "texte": "Une sorcière ne pèse rien, sinon le balai ne la porterait pas. Ailleurs, la balance était truquée et tout le monde pesait deux livres. Ici, elle était juste. On montait dessus en chemise, le greffier lisait un poids normal, et l'on repartait avec un papier qui disait que l'on n'était pas une sorcière. On venait de loin pour ce papier. Il coûtait cher. Il était moins cher que l'autre solution.",
+    "survie": "Garder le reçu.",
+    "verite": "La balance de 1482 pèse encore les visiteurs, et leur donne le certificat. On n'a de preuve sûre que pour treize personnes, entre 1674 et 1743. Toutes ont été déclarées normales.",
+    "sources": "https://nl.wikipedia.org/wiki/Waag_(Oudewater)",
+    "oeuvre": "La Balance aux sorcières",
+    "artiste": "photo Michiel1972",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:RM32053_Oudewater_-_Leeuweringerstraat_2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8722,
+     52.0233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-solsegat",
+    "nom": "Le Solse Gat",
+    "autres_noms": "Le Monastère englouti",
+    "famille": "foret",
+    "icone": "evil-tree",
+    "lieu": "Speulderbos, Putten",
+    "commune": "Putten",
+    "code_insee": "",
+    "departement": "Gueldre",
+    "code_dep": "GE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il y avait un monastère, et les moines y vivaient très bien. Trop bien. Ils avaient du vin, des dames et un arrangement avec le Diable. Une nuit de Noël, ils ont dit la messe à l'envers. La terre s'est ouverte, sans bruit, comme une bouche. Au matin, il y avait un trou plein d'eau noire, et les arbres penchés autour. À minuit, on entend les cloches en dessous. Elles sonnent un peu faux.",
+    "survie": "Ne pas répondre à la messe.",
+    "verite": "C'est une ancienne fosse d'où les paysans tiraient de l'argile. En 1999, des élus de Putten ont demandé l'interdiction d'une nuit de Walpurgis qui s'y serait tenue.",
+    "sources": "https://nl.wikipedia.org/wiki/Solse_Gat",
+    "oeuvre": "Le Solse Gat",
+    "artiste": "photo Txllxt TxllxT",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ermelo_-_Drie_-_Sprielderbos_-_Solsche_Gat_-_22_November_2021_Autumn_Mystery_37.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6655,
+     52.2554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-uddelermeer",
+    "nom": "L'Uddelermeer",
+    "autres_noms": "Le Lac des géants",
+    "famille": "eau",
+    "icone": "sea-serpent",
+    "lieu": "Uddel, dans la Veluwe",
+    "commune": "Apeldoorn",
+    "code_insee": "",
+    "departement": "Gueldre",
+    "code_dep": "GE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Au temps des géants, Thor se battait contre le serpent du monde. Il a levé son marteau si fort que le marteau est monté jusqu'au ciel. En retombant, il a écrasé le serpent et percé la terre à deux endroits. L'eau est montée dans les trous. Sept jours plus tard, il a tonné, et le marteau est ressorti tout seul. Le serpent, non. Le lac est rond, et il n'est pas gelé là où il devrait l'être.",
+    "survie": "Garder ses distances les jours d'orage.",
+    "verite": "Le lac est un pingo, une colline de glace fondue à la fin de l'ère glaciaire. À côté, les remparts de la Hunenschans datent du Moyen Âge.",
+    "sources": "https://nl.wikipedia.org/wiki/Uddelermeer",
+    "oeuvre": "L’Uddelermeer",
+    "artiste": "photo Gouwenaar",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:20160816_Uddelermeer1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.756,
+     52.247
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-hunebed",
+    "nom": "Le Hunebed de Borger",
+    "autres_noms": "Le Lit des géants",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Hunebed D27, Borger",
+    "commune": "Borger",
+    "code_insee": "",
+    "departement": "Drenthe",
+    "code_dep": "DR",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1660",
+    "texte": "Des pierres de vingt tonnes, posées sur d'autres pierres, dans un pays où il n'y a pas une pierre. Qui voulez-vous que ce soit ? Des géants, a écrit le pasteur Picardt : cruels, barbares, et venus de Canaan à pied. Il les a fait dessiner en train de bâtir, avec un petit homme à côté, pour l'échelle. Le petit homme n'a pas l'air tranquille. En dessous, on a trouvé des pots cassés, des perles et des haches. Rien qui soit à leur taille.",
+    "survie": "Ne pas s'allonger dessus. Le lit est pris.",
+    "verite": "C'est le plus grand des cinquante-deux dolmens néerlandais : plus de vingt-deux mètres. Il a environ cinq mille ans. Les blocs sont venus de Scandinavie, portés par les glaciers.",
+    "sources": "https://nl.wikipedia.org/wiki/Hunebed",
+    "oeuvre": "Le Hunebed D27, à Borger",
+    "artiste": "photo Richard Broekhuijzen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hunebed_D27_2020.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.797,
+     52.922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-loevestein",
+    "nom": "Le Château de Loevestein",
+    "autres_noms": "Le Coffre de Grotius",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Poederoijen, au confluent du Waal et de la Meuse",
+    "commune": "Zaltbommel",
+    "code_insee": "",
+    "departement": "Gueldre",
+    "code_dep": "GE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1621",
+    "texte": "Grotius était en prison à vie, avec ses livres. Le coffre à livres entrait plein, il sortait plein, et les gardes l'ouvraient chaque fois. Puis ils ont cessé de l'ouvrir. Sa femme, Maria, l'avait remarqué. Elle a fait répéter son mari deux heures par jour, plié, sans tousser. Un matin, les gardes ont trouvé le coffre lourd. « Il y a un hérétique dedans ? » a dit l'un. « Il y a des livres d'hérétiques », a répondu Maria. Et c'était vrai aussi.",
+    "survie": "Vérifier le poids des livres.",
+    "verite": "Hugo Grotius s'est évadé le 22 mars 1621. Trois musées affirment posséder le vrai coffre. Juriste, il a fondé le droit international.",
+    "sources": "https://fr.wikipedia.org/wiki/Château_de_Loevestein",
+    "oeuvre": "Le Château de Loevestein",
+    "artiste": "photo Johan Bakker",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:10081_slot_loevestein_%282%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.021,
+     51.8164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-saeftinghe",
+    "nom": "Le Pays noyé de Saeftinghe",
+    "autres_noms": "Les Cloches de Saeftinghe",
+    "famille": "eau",
+    "icone": "drowning",
+    "lieu": "Emmadorp, Hulst",
+    "commune": "Hulst",
+    "code_insee": "",
+    "departement": "Zélande",
+    "code_dep": "ZE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1584",
+    "texte": "C'était une terre si grasse que les paysans ferraient leurs chevaux d'argent. Ils ont interdit leur village aux pauvres. Une sirène les a prévenus, on lui a ri au nez. Un matin, une servante a trouvé un poisson vivant dans le puits. Il était salé. La mer est montée dans la nuit, et elle a pris les maisons, les chevaux et le clocher. Par temps de brume, la cloche sonne. Il ne faut pas aller voir : la marée revient par derrière.",
+    "survie": "Prendre un guide. La cloche n'en est pas un.",
+    "verite": "L'inondation de 1570 a commencé ; en 1584, pendant la guerre, des soldats ont percé la dernière digue. Ce sont aujourd'hui 3 580 hectares de marais salés, dangereux sans guide.",
+    "sources": "https://nl.wikipedia.org/wiki/Verdronken_Land_van_Saeftinghe",
+    "oeuvre": "Le Pays noyé de Saeftinghe",
+    "artiste": "photo Saeftinghe kenner",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Geul_in_het_Verdronken_Land_van_Saeftinghe.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.17,
+     51.36
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-batavia",
+    "nom": "Le Batavia",
+    "autres_noms": "Le Navire du massacre",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Batavialand, Lelystad",
+    "commune": "Lelystad",
+    "code_insee": "",
+    "departement": "Flevoland",
+    "code_dep": "FL",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1629",
+    "texte": "Le navire s'est ouvert sur un récif, à l'autre bout du monde. Le capitaine est parti chercher du secours. Il restait près de trois cents personnes sur des îlots sans eau, et un ancien apothicaire, très poli, qui savait parler. Il a dit qu'il fallait économiser les vivres. Il a trouvé un moyen. Il n'a jamais tué lui-même, il l'a fait remarquer à son procès. Le bateau que vous voyez est neuf. On l'a refait à l'identique. Presque tout le monde le trouve beau.",
+    "survie": "Se méfier de celui qui propose de s'organiser.",
+    "verite": "Jeronimus Cornelisz et ses hommes ont tué environ cent vingt naufragés au large de l'Australie. La réplique a été bâtie à Lelystad de 1985 à 1995.",
+    "sources": "https://nl.wikipedia.org/wiki/Batavia_(schip,_1628)",
+    "oeuvre": "L’Épave du Batavia",
+    "artiste": "photo Gnangarra",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.5 AU",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Batavia_01_gnangarra.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.437,
+     52.519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-lutine",
+    "nom": "L'Or de la Lutine",
+    "autres_noms": "La Cloche des naufrages",
+    "famille": "eau",
+    "icone": "sea-creature",
+    "lieu": "Entre Vlieland et Terschelling",
+    "commune": "Vlieland",
+    "code_insee": "",
+    "departement": "Frise",
+    "code_dep": "FR",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1799",
+    "texte": "Elle portait de l'or anglais pour sauver les banques de Hambourg. Elle a touché le banc par une nuit de tempête, et il n'y a eu qu'un survivant. L'or est resté dessous. On a plongé, on a dragué, on a creusé avec une tour de fer. La mer rend une barre de temps en temps, pour entretenir l'intérêt. Elle a rendu la cloche aussi. À Londres, chez les assureurs, on l'a pendue au milieu de la salle. Un coup, le navire est perdu. Deux coups, il est rentré.",
+    "survie": "Souhaiter entendre deux coups.",
+    "verite": "La frégate, prise aux Français en 1793, a coulé le 9 octobre 1799. La cloche est toujours chez Lloyd's. La plus grande part de l'or n'a jamais été retrouvée.",
+    "sources": "https://nl.wikipedia.org/wiki/Lutine_(schip,_1779)",
+    "oeuvre": "La Lutine",
+    "artiste": "anonyme",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:HMS_Lutine_being_blown_ashore_onto_Terschelling_where_she_was_wrecked_on_the_night_of_9-10_October_1799.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0639,
+     53.3589
+    ]
+   }
+  }
+ ]
+}
