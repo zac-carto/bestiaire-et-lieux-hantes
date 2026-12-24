@@ -1,0 +1,25 @@
+ie-leprechaun|Combien de chaussures fait un leprechaun ?|Une seule|Une paire par jour|Douze|Aucune, il les vend|L'autre, ça le regarde.
+ie-banshee|Pour qui pleure la Banshee ?|Pour les vieilles familles|Pour tout le monde|Pour les Anglais|Pour elle-même|Les autres se débrouillent avec le téléphone.
+ie-monaghan|De quoi le Dullahan a-t-il peur ?|De l'or|De l'ail|Des chats|Des escaliers|Une épingle suffit. Il fait demi-tour, vexé.
+ie-loftus|Qu'a vu Anne Tottenham sous la table ?|Un sabot fendu|Un as de pique|Un chien noir|Sa mère|Regardez toujours sous la table.
+ie-blarney|Comment embrasse-t-on la pierre de Blarney ?|Couché sur le dos, la tête dans le vide|À genoux|Par courrier|À deux|Un monsieur vous tient les jambes. Soyez aimable.
+ie-puckfair|Qui règne sur Killorglin trois jours par an ?|Un bouc|Un écolier|Un fantôme|Le facteur|Il ne raconte rien aux autres.
+ie-oisin|Qu'est-ce qu'Oisín ne devait pas faire en rentrant ?|Poser le pied par terre|Dire bonjour|Manger une pomme|Se raser|Trois cents ans l'attendaient au sol.
+ie-devilsbit|Qu'a mordu le Diable en survolant l'Irlande ?|Une montagne|Un évêque|Un nuage|Une vache|Il s'est cassé une dent.
+ie-derrygimlagh|Que garde le merrow dans ses casiers à homards ?|Les âmes des noyés|Des homards|Du cognac|Ses chaussettes|Au chaud, dit-il. Il croit bien faire.
+ie-grace|Qu'a fait Grace O'Malley du mouchoir de la reine ?|Elle l'a jeté au feu|Elle l'a encadré|Elle l'a rendu repassé|Elle l'a vendu|Il avait servi. Chez elle, on ne garde pas ça.
+ie-medb|Avec quoi la reine Medb fut-elle tuée ?|Un morceau de fromage|Une lance d'or|Un regard|Une tarte|Très sec, lancé à la fronde.
+ie-dobhar|Que fait le Dobhar-chú juste avant de mourir ?|Il siffle|Il pleure|Il s'excuse|Il compte jusqu'à dix|Pour appeler l'autre. Il y en a toujours un autre.
+ie-balor|Combien d'hommes faut-il pour soulever la paupière de Balor ?|Quatre|Un seul|Cent|Aucun, il cligne|Avec une poignée. Tenez-vous derrière.
+ie-newgrange|Combien de temps Aengus a-t-il demandé à garder la maison de son père ?|Un jour et une nuit|Mille ans|Le week-end|Jusqu'à Noël|C'est ce dont le monde est fait. Il y est encore.
+ie-tara|Que faisait la pierre de Tara sous le pied du vrai roi ?|Elle criait|Elle riait|Elle chauffait|Elle roulait|Depuis, tout le monde essaie, l'air de rien.
+ie-oweynagat|Combien de pattes a le cheval de la Morrígan ?|Une|Trois|Huit|Il préfère ne pas en parler|Il avance quand même.
+ie-donn|Que fait Donn quand il y a des nuages sur sa colline ?|Il prépare la pluie|Il ferme les volets|Il s'en va|Il siffle son cheval|C'est la météo du comté.
+ie-peargorta|Que faut-il avoir en poche contre l'herbe de la faim ?|Une croûte de pain|Un trèfle|Une pièce trouée|Un caillou|Même toute petite. On ne sait jamais où on pose le pied.
+ie-dearg|Que mettait-on chaque soir sur la tombe de la Dearg Due ?|Des pierres|Des fleurs|Du lait|Un couvercle neuf|Un soir, chacun a cru que l'autre s'en occupait.
+=|10|Tous les doigts. Medb vous engage.|Elle a un taureau à récupérer. Mettez un casque, à cause du fromage.
+=|8|Très bien. Vous avez embrassé la pierre.|On vous tenait par les jambes, et vous parliez déjà.
+=|6|De quoi lacer une chaussure|Une seule. Le leprechaun s'occupe de l'autre.
+=|4|La Banshee cherche votre nom dans l'annuaire|Elle ne trouve pas. C'est plutôt bon signe.
+=|2|Il vous reste une pince|Le merrow vous a pris pour un homard. Il fait chaud, dans le casier.
+=|0|Le Dullahan vous tend la main|C'est tout ce qu'il a de libre. De l'autre, il tient sa tête.

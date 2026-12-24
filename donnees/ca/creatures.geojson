@@ -1296,6 +1296,3102 @@
      61.608
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-thetis",
+    "nom": "Le monstre du lac Thetis",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "lizardman",
+    "lieu": "Lac Thetis, Victoria",
+    "commune": "Victoria",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1972",
+    "texte": "En août 1972, deux garçons arrivent au poste de police en courant. Une chose argentée, avec des écailles et une nageoire coupante sur la tête, est sortie du lac et les a griffés. La police a pris ça au sérieux et a envoyé des agents. Un père a appelé : son lézard, un tégu d'un mètre, avait disparu. La police a dit que ça devait être ça. Le lézard n'avait pas de nageoire, mais personne n'avait envie d'y retourner.",
+    "survie": "Demander la marque du maillot.",
+    "verite": "L'un des garçons avoua plus tard avoir tout inventé. Un film à monstre était passé à la télévision le week-end d'avant.",
+    "sources": "https://en.wikipedia.org/wiki/Thetis_Lake_Monster",
+    "oeuvre": "Lac Thetis, Victoria",
+    "artiste": "photo Michal Klajban",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Thetis_Lake%2C_Canada_02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.4698,
+     48.4697
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-valencia",
+    "nom": "Le Valencia",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Pachena Point, Bamfield",
+    "commune": "Bamfield",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1906",
+    "texte": "Le vapeur s'est brisé sur les rochers en janvier 1906, tout près du bord. Des femmes chantaient un cantique dans les cordages. Cinq mois après, des pêcheurs ont trouvé une chaloupe dans une grotte, avec huit squelettes assis. Un rocher bouchait l'entrée : on n'a jamais su comment elle avait fait. En 1933, un autre canot du navire est arrivé dans une baie, vide, tout propre, la peinture intacte. Vingt-sept ans en mer.",
+    "survie": "Laisser passer le canot.",
+    "verite": "Plus de cent morts. Le drame fit construire un phare et le sentier de sauvetage, aujourd'hui célèbre sentier de la Côte-Ouest.",
+    "sources": "https://en.wikipedia.org/wiki/SS_Valencia",
+    "oeuvre": "Pachena Point, Bamfield",
+    "artiste": "anonyme",
+    "annee": "",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:SS_Valencia_Side.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -125.006,
+     48.706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-siwash",
+    "nom": "Siwash Rock",
+    "autres_noms": "Slhx̱í7lsh",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Siwash Rock, Vancouver",
+    "commune": "Vancouver",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un jeune père devait nager jusqu'à être parfaitement propre avant que son enfant naisse. Un grand canoë est arrivé, avec quatre hommes très importants. Ils ont dit : « Poussez-vous. » Il a dit non, et il a continué à nager. Les quatre étaient des envoyés du Grand Transformateur. Ils ont trouvé ça si beau qu'ils l'ont changé en rocher, debout, pour toujours. Un petit arbre lui pousse sur la tête. L'enfant, on ne sait pas.",
+    "survie": "Le contourner poliment.",
+    "verite": "Récit squamish, publié en 1911 par la poétesse Pauline Johnson. Le nom actuel du rocher est jugé insultant, et l'on parle de le changer.",
+    "sources": "https://en.wikipedia.org/wiki/Siwash_Rock",
+    "oeuvre": "Siwash Rock, Vancouver",
+    "artiste": "Wikimedia Commons",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Siwash_Rock_Vancouver.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1561,
+     49.3088
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-sinulhkay",
+    "nom": "Sínulhḵay",
+    "autres_noms": "Le serpent à deux têtes",
+    "famille": "dragon",
+    "icone": "double-dragon",
+    "lieu": "Stawamus Chief, Squamish",
+    "commune": "Squamish",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il a deux têtes, une à chaque bout, et il est toujours d'accord avec lui-même. Un matin, il a rampé par-dessus la montagne, et sa peau a brûlé la roche : la longue rayure noire est encore là. Xwechtáal, jeune marié depuis quatre jours, a dû le suivre pendant dix ans. Il l'a tué avec quatre lances, il a pris un os, et cet os réveille les morts. Il est rentré à la maison. Il avait dit qu'il n'en avait pas pour longtemps.",
+    "survie": "Ne pas demander quelle tête commande.",
+    "verite": "La rayure est une coulée de roche sombre dans le granit. La montagne est l'un des plus grands blocs de granit du monde.",
+    "sources": "https://en.wikipedia.org/wiki/Stawamus_Chief",
+    "oeuvre": "Stawamus Chief, Squamish",
+    "artiste": "photo Skookum1",
+    "annee": "1995",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stawamus_sharp.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1417,
+     49.6839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-kermode",
+    "nom": "L'Ours-esprit",
+    "autres_noms": "L'ours Kermode",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Île Princess Royal, repère à Klemtu",
+    "commune": "Klemtu",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Quand Corbeau a fait fondre les glaces, il a voulu un souvenir du temps où tout était blanc. Il est passé chez les ours noirs, et il en a changé un sur dix. Il leur a promis qu'ils vivraient tranquilles. Alors les gens de la côte n'en ont pas parlé, pendant des siècles, surtout pas aux marchands de fourrure. On disait : « Quel ours blanc ? » C'est le plus gentil mensonge du pays.",
+    "survie": "Ne pas dire où.",
+    "verite": "L'ours existe : c'est un ours noir au poil crème, à cause d'un gène rare. Il en reste quelques centaines au plus.",
+    "sources": "https://en.wikipedia.org/wiki/Spirit_bear",
+    "oeuvre": "Un ours-esprit",
+    "artiste": "photo Jackmont",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Spiritbear.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -128.5208,
+     52.588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-corbeau",
+    "nom": "Corbeau et les premiers hommes",
+    "autres_noms": "Nang Kilsdlaas",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Rose Spit, Haida Gwaii",
+    "commune": "Haida Gwaii",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Après le déluge, Corbeau marchait sur la plage et s'ennuyait. Il avait mangé, il avait joué des tours à tout le monde, et il ne restait plus personne. Dans le sable, il y avait une grosse palourde, pleine de petites créatures à deux pattes, sans plumes, très inquiètes. Il leur a dit, de sa plus belle voix, de venir jouer. L'une est sortie, puis les autres. C'étaient les premiers Haïdas. Il ne s'est plus jamais ennuyé.",
+    "survie": "Rester dans la palourde.",
+    "verite": "Bill Reid en a fait une grande sculpture de cèdre, au musée d'Anthropologie de Vancouver. Elle figurait sur les billets de vingt dollars.",
+    "sources": "https://en.wikipedia.org/wiki/Ravens_in_Native_American_mythology",
+    "oeuvre": "Le Corbeau et les premiers hommes",
+    "artiste": "Bill Reid",
+    "annee": "1980",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Raven_and_the_First_Men%2C_left_side.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -131.9934,
+     53.2649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-kiidkyaas",
+    "nom": "Kiidk'yaas",
+    "autres_noms": "L'Épicéa d'or",
+    "famille": "foret",
+    "icone": "evil-tree",
+    "lieu": "Rivière Yakoun, Port Clements",
+    "commune": "Port Clements",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1997",
+    "texte": "Un garçon a manqué de respect à la nature, et une tempête de neige a enterré son village. Son grand-père et lui se sont enfuis. « Ne te retourne pas », a dit le vieil homme. Le garçon s'est retourné, évidemment. Il est devenu un arbre, un épicéa tout en or au milieu des verts. Il a vécu trois cents ans. En 1997, un homme fâché contre l'industrie du bois l'a abattu, à la nage, de nuit, avec une tronçonneuse. L'homme a disparu en kayak.",
+    "survie": "Ne pas se retourner.",
+    "verite": "Un arbre réel, une mutation presque unique. Grant Hadwin disparut avant son procès. Des boutures ont été plantées.",
+    "sources": "https://en.wikipedia.org/wiki/Kiidk'yaas",
+    "oeuvre": "Rivière Yakoun, Port Clements",
+    "artiste": "Mike Beauregard",
+    "annee": "1984",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kiidk%27yaas_in_1984.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -132.2081,
+     53.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-baxbakwa",
+    "nom": "Baxbakwalanuxsiwae",
+    "autres_noms": "Le Cannibale du bout du monde",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Alert Bay",
+    "commune": "Alert Bay",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il habite tout au nord, là où le fleuve finit, et sa maison fume rouge. Son corps est couvert de bouches, et elles ont toutes faim. Il a trois oiseaux. L'un casse les crânes d'un coup de bec et trouve cela délicat. Des frères se sont échappés en jetant derrière eux un peigne, qui est devenu une forêt. Ils ont rapporté ses danses. Les jeunes gens les dansent l'hiver, masqués, pour apprendre à ne pas devenir comme lui.",
+    "survie": "Emporter un peigne.",
+    "verite": "Au cœur des cérémonies hamatsa des Kwakwakaʼwakw, interdites par la loi canadienne de 1885 à 1951. Les masques confisqués sont rentrés à Alert Bay.",
+    "sources": "https://umistapotlatch.ca/enseignants-education/cours_5_partie_2-lesson_5_part_2-eng.php",
+    "oeuvre": "Poteau de maison kwakwaka’wakw",
+    "artiste": "photo Jastrow",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kwakiutl_house_pole_InvMH975-123-1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -126.9278,
+     50.5839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-slumach",
+    "nom": "La mine perdue de Slumach",
+    "autres_noms": "La malédiction de Pitt Lake",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Lac Pitt",
+    "commune": "Lac Pitt",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1891",
+    "texte": "Slumach descendait en ville avec des pépites grosses comme des noix, il payait à boire, et il remontait. En 1891, on l'a pendu pour un meurtre. Il n'a pas voulu dire où était la mine. Il aurait seulement dit : « Quand je mourrai, la mine mourra. » Depuis, on y va, on écrit qu'on l'a trouvée, on dessine un rocher plat, et l'on ne revient pas. On a compté plus de vingt chercheurs. La carte est très claire, sauf l'endroit.",
+    "survie": "Payer son verre soi-même.",
+    "verite": "Slumach fut bien pendu à New Westminster en 1891. La géologie dit qu'il n'y a guère d'or par là.",
+    "sources": "https://en.wikipedia.org/wiki/Pitt_Lake",
+    "oeuvre": "Lac Pitt",
+    "artiste": "photo Jonathan Rodgers",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pitt_Lake_023.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.5346,
+     49.4463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-deadman",
+    "nom": "L'île aux Morts",
+    "autres_noms": "Deadman's Island",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Deadman Island, Vancouver",
+    "commune": "Vancouver",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Deux tribus se battaient. L'une avait pris les femmes et les enfants de l'autre. Deux cents guerriers ont dit : « Prenez-nous à la place. » On les a pris. Le lendemain matin, à l'endroit où ils étaient tombés, il y avait deux cents fleurs rouges, toutes droites. Les autres ont eu peur et sont partis. On y a mis ensuite les morts dans des boîtes en cèdre, dans les arbres. Aujourd'hui, c'est une base de la marine. Les plantons entendent des chaînes.",
+    "survie": "Ne pas cueillir les fleurs rouges.",
+    "verite": "Récit recueilli par Pauline Johnson. L'île servit de cimetière, puis d'hôpital pendant une épidémie de variole.",
+    "sources": "https://en.wikipedia.org/wiki/Deadman's_Island_(Vancouver)",
+    "oeuvre": "Deadman Island, Vancouver",
+    "artiste": "photo Usgnus",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Deadman%27s_Island_Vancouver.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.1228,
+     49.2953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-barkerville",
+    "nom": "Barkerville",
+    "autres_noms": "Le Théâtre royal",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Barkerville",
+    "commune": "Barkerville",
+    "code_insee": "",
+    "departement": "Colombie-Britannique",
+    "code_dep": "BC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1862",
+    "texte": "Billy Barker a creusé quinze mètres sans rien trouver. Encore un petit effort, et il était l'homme le plus riche du coin. Il a tout dépensé, il est mort pauvre, et la ville s'est vidée. On l'a repeinte pour les visiteurs. Le soir, quand les acteurs s'en vont, un homme en haut-de-forme reste sur la scène du théâtre. Une dame blonde regarde par la fenêtre du premier. On a demandé au personnel : ce n'est personne de l'équipe.",
+    "survie": "Applaudir et sortir.",
+    "verite": "La plus grande ville à l'ouest de Chicago et au nord de San Francisco, disait-on dans les années 1860. Elle brûla en 1868.",
+    "sources": "https://en.wikipedia.org/wiki/Barkerville",
+    "oeuvre": "Barkerville",
+    "artiste": "photo Mike",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Barkerville_at_150_-_22_%287987539796%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.5172,
+     53.0658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-napi",
+    "nom": "Napi et le rocher qui court",
+    "autres_noms": "Le grand erratique d'Okotoks",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Big Rock, Okotoks",
+    "commune": "Okotoks",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il faisait chaud. Napi s'est assis sur un rocher et lui a donné son manteau, pour le remercier. Puis il a plu, et il a repris le manteau. Le rocher n'a pas aimé. Il s'est mis à rouler derrière lui, de plus en plus vite. Les bisons ont voulu aider et se sont fait aplatir. Une petite chauve-souris a fini par le casser en deux. Il est toujours là, fendu, dans la plaine. Et la chauve-souris a gardé un nez tout écrasé.",
+    "survie": "Ne pas reprendre un cadeau.",
+    "verite": "Récit des Pieds-Noirs. Le bloc de 16 500 tonnes fut apporté par un glacier depuis les Rocheuses.",
+    "sources": "https://en.wikipedia.org/wiki/Okotoks_Erratic",
+    "oeuvre": "Big Rock, Okotoks",
+    "artiste": "photo Coaxial",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bigrock.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -114.0764,
+     50.7059
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-writing",
+    "nom": "Áísínai'pi",
+    "autres_noms": "La pierre écrite",
+    "famille": "pierre",
+    "icone": "hooded-figure",
+    "lieu": "Writing-on-Stone, Milk River",
+    "commune": "Milk River",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Des hommes de pierre, avec un grand chapeau, gardent la rivière. Les esprits habitent dans la falaise, et ce sont eux qui écrivent. On passe un soir, il y a un cavalier et trois chevaux. On repasse, il y en a quatre. Les Pieds-Noirs venaient lire les nouvelles : qui gagnerait, qui ne rentrerait pas. La police montée a campé en bas pendant trente ans. Elle a écrit son nom sur la pierre, elle aussi. Les esprits n'ont pas corrigé.",
+    "survie": "Lire. Ne rien ajouter.",
+    "verite": "Des milliers de gravures, inscrites au patrimoine mondial en 2019. Les « hommes au chapeau » sont des cheminées de grès.",
+    "sources": "https://en.wikipedia.org/wiki/Writing-on-Stone_Provincial_Park",
+    "oeuvre": "Writing-on-Stone, Milk River",
+    "artiste": "photo Matthias Süßen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Writing_on_stone990.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.617,
+     49.082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-minnewanka",
+    "nom": "L'homme-poisson du lac Minnewanka",
+    "autres_noms": "Le Lac des Esprits",
+    "famille": "eau",
+    "icone": "fish-monster",
+    "lieu": "Lac Minnewanka",
+    "commune": "Lac Minnewanka",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Les Stoneys ne s'y baignaient pas et n'y mettaient pas de barque. Il y a là un être moitié homme, moitié poisson, qui peut lever l'eau avec son dos. Les Blancs l'ont appelé lac du Diable et ils ont fait des promenades en bateau. Puis ils ont construit un barrage, et l'eau est montée de trente mètres sur le village de vacances. Les plongeurs visitent maintenant l'hôtel. On ne sait pas si quelqu'un tient la réception.",
+    "survie": "Rester sur le sentier.",
+    "verite": "Le nom nakoda veut dire « eau des esprits ». Le village de Minnewanka Landing fut noyé en 1941.",
+    "sources": "https://en.wikipedia.org/wiki/Lake_Minnewanka",
+    "oeuvre": "Lac Minnewanka",
+    "artiste": "photo DXR",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lake_Minnewanka_and_Mount_Inglismaldie%2C_south_view_20240821_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.3731,
+     51.2581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-stpaul",
+    "nom": "La piste d'atterrissage pour ovnis",
+    "autres_noms": "St. Paul",
+    "famille": "ville",
+    "icone": "flame-claws",
+    "lieu": "St. Paul",
+    "commune": "St. Paul",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1967",
+    "texte": "Pour les cent ans du Canada, les villes ont construit des piscines. St. Paul a construit une piste d'atterrissage pour soucoupes volantes : cent trente tonnes de béton, sur pilotis, avec une carte du pays pour qu'ils ne se perdent pas. Le ministre de la Défense est venu en hélicoptère l'inaugurer. Dedans, il y a des lettres pour l'année 2067. Personne ne s'est posé. La mairie dit qu'il y a de la place et que c'est gratuit.",
+    "survie": "Laisser la piste libre.",
+    "verite": "Inaugurée le 3 juin 1967, première du monde. Un standard y recueillait les témoignages d'ovnis.",
+    "sources": "https://en.wikipedia.org/wiki/St._Paul,_Alberta",
+    "oeuvre": "St. Paul",
+    "artiste": "photo Bryan C. Passifiume / Heterodyne",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aire_d%27atterrissage_des_Ovnis_%C3%A0_Saint-Paul.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.2972,
+     53.9928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-smashedin",
+    "nom": "Le précipice à bisons",
+    "autres_noms": "Head-Smashed-In",
+    "famille": "pierre",
+    "icone": "cow",
+    "lieu": "Head-Smashed-In, Fort Macleod",
+    "commune": "Fort Macleod",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Pendant cinq mille ans, on a poussé des troupeaux de bisons par-dessus la falaise. Un jeune homme a voulu voir ça d'en bas, juste dessous, comme derrière une cascade. La chasse a été très bonne ce jour-là. On l'a retrouvé le soir, sous le tas, bien aplati, et l'on a donné son nom à l'endroit, si l'on peut dire. Le musée est à l'intérieur de la falaise. L'ascenseur descend lentement.",
+    "survie": "Regarder d'en haut.",
+    "verite": "Dix mètres d'os empilés au pied de la falaise. Inscrit au patrimoine mondial en 1981.",
+    "sources": "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump",
+    "oeuvre": "Head-Smashed-In, Fort Macleod",
+    "artiste": "photo Ken Thomas",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Head-Smashed-In_Buffalo_Jump-27527-2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.625,
+     49.749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-trainfantome",
+    "nom": "Le train fantôme de Medicine Hat",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "flame-claws",
+    "lieu": "Medicine Hat",
+    "commune": "Medicine Hat",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1908",
+    "texte": "Une nuit de 1908, le mécanicien Twohey voit un train arriver droit sur le sien, tous feux allumés. Il ferme les yeux. Le train est passé à côté, sur une voie qui n'existe pas, et l'équipage a fait bonjour de la main. Il s'est fait porter malade. Son collègue Nicholson a pris le service, et il l'a vu aussi. Quelques semaines plus tard, au même endroit, un vrai train est arrivé en face. Celui-là n'a pas fait bonjour.",
+    "survie": "Se faire porter malade.",
+    "verite": "La collision du 9 juillet 1908 est réelle, avec sept morts. Le chauffeur survivant racontait l'histoire du train fantôme.",
+    "sources": "https://en.wikipedia.org/wiki/Medicine_Hat",
+    "oeuvre": "La gare de Medicine Hat",
+    "artiste": "anonyme",
+    "annee": "1906",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Medicine_Hat_Station_1906_0664-0001.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.679,
+     50.043
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-hoodoos",
+    "nom": "Les géants des Badlands",
+    "autres_noms": "Hoodoos de Drumheller",
+    "famille": "pierre",
+    "icone": "hooded-figure",
+    "lieu": "Hoodoos de Drumheller",
+    "commune": "Hoodoos de Drumheller",
+    "code_insee": "",
+    "departement": "Alberta",
+    "code_dep": "AB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le jour, ce sont de gros champignons de pierre. La nuit, ce sont des géants. Ils se réveillent, ils étirent leur unique jambe, et ils jettent des cailloux sur les gens qui traînent. Au matin, ils reprennent la pose. À côté, on déterre des os de dinosaures par tonnes. On les classe, on les numérote, on construit un musée. Les géants regardent faire. Ils n'ont pas été consultés.",
+    "survie": "Porter un casque après le coucher du soleil.",
+    "verite": "Croyance attribuée aux Pieds-Noirs et aux Cris. Une colonne met des millénaires à se former, et un touriste assis dessus la casse en une minute.",
+    "sources": "https://en.wikipedia.org/wiki/Hoodoo_(geology)",
+    "oeuvre": "Hoodoos de Drumheller",
+    "artiste": "photo Gelliantida",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Drumheller_Hoodoos.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.6185,
+     51.4016
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-quappelle",
+    "nom": "Qui appelle ?",
+    "autres_noms": "La vallée de la Qu'Appelle",
+    "famille": "eau",
+    "icone": "willow-tree",
+    "lieu": "Lac Katepwa, Fort Qu'Appelle",
+    "commune": "Fort Qu'Appelle",
+    "code_insee": "",
+    "departement": "Saskatchewan",
+    "code_dep": "SK",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un jeune Cri rentrait en canoë pour se marier. Il a entendu son nom, sur l'eau. « Qui appelle ? » L'écho a répondu : « Qui appelle ? » Il a ramé plus vite. Au village, il y avait des feux, et tout le monde pleurait. Elle était morte dans la soirée. Elle avait dit son nom deux fois. Il est reparti sur le lac pour lui répondre. Les Français passaient par là : ils ont écrit « Qu'Appelle » sur la carte.",
+    "survie": "Répondre tout de suite.",
+    "verite": "Le nom cri, kâh-têpwêt, veut dire « la rivière qui appelle ». Pauline Johnson en fit un poème célèbre.",
+    "sources": "https://en.wikipedia.org/wiki/Qu'Appelle_River",
+    "oeuvre": "Lac Katepwa, Fort Qu'Appelle",
+    "artiste": "photo Masalai",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Echo_Lake_Summer_08.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.7959,
+     50.7719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-moosejaw",
+    "nom": "Les tunnels de Moose Jaw",
+    "autres_noms": "Little Chicago",
+    "famille": "ville",
+    "icone": "cave-entrance",
+    "lieu": "Main Street, Moose Jaw",
+    "commune": "Moose Jaw",
+    "code_insee": "",
+    "departement": "Saskatchewan",
+    "code_dep": "SK",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "XXe siècle",
+    "texte": "Sous la rue principale, il y a une autre rue. Pendant la Prohibition, le whisky partait de là pour Chicago, en train. Al Capone y avait mal aux dents : un docteur est descendu soigner ses amygdales, sans anesthésie, à la demande du client. La police cherchait les tunnels. Le chef de la police aussi, dans l'autre sens. Dans les années quatre-vingt, un camion est tombé dedans. On a dit : « Quels tunnels ? »",
+    "survie": "Rouler léger.",
+    "verite": "Les galeries existent. La visite d'Al Capone, elle, n'a jamais été prouvée, mais elle se rejoue tous les jours.",
+    "sources": "https://en.wikipedia.org/wiki/Moose_Jaw",
+    "oeuvre": "Main Street, Moose Jaw",
+    "artiste": "photo Lisa",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mac_%2886395457%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.5519,
+     50.3933
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-oldwives",
+    "nom": "Le lac des Vieilles",
+    "autres_noms": "Notukeu",
+    "famille": "eau",
+    "icone": "hooded-figure",
+    "lieu": "Old Wives Lake",
+    "commune": "Old Wives Lake",
+    "code_insee": "",
+    "departement": "Saskatchewan",
+    "code_dep": "SK",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Vers 1840",
+    "texte": "Des Cris rentraient de la chasse, chargés, et les Pieds-Noirs les attendaient. Les grands-mères ont dit : « Partez, on s'occupe des feux. » Elles ont mis du bois toute la nuit, elles ont ri, chanté, tapé sur les tambours. Au matin, les guerriers ont attaqué le camp. Il n'y avait que des vieilles, très contentes d'elles. Le vent, sur l'île, rit encore. Les hommes n'aiment pas y camper : ils ont l'impression que c'est d'eux.",
+    "survie": "Écouter sa grand-mère.",
+    "verite": "Les colons ont renommé le lac Johnstone, puis le vrai nom est revenu en 1953.",
+    "sources": "https://en.wikipedia.org/wiki/Old_Wives_Lake",
+    "oeuvre": "Femmes cries, Le Pas",
+    "artiste": "Société historique de Saint-Boniface",
+    "annee": "1942",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Merasty_women_and_girls_-_Cree_-_The_Pas_Manitoba_1942.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.001,
+     50.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-mistaseni",
+    "nom": "Mistaseni",
+    "autres_noms": "Le rocher-bison",
+    "famille": "pierre",
+    "icone": "cow",
+    "lieu": "Lac Diefenbaker, Elbow",
+    "commune": "Elbow",
+    "code_insee": "",
+    "departement": "Saskatchewan",
+    "code_dep": "SK",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1966",
+    "texte": "Un bébé est tombé du traîneau, et des bisons l'ont élevé. Quand il a appris qu'il était un homme, il est parti vivre avec les hommes. Puis il les a vus chasser. Il a choisi : il s'est roulé dans la poussière, il s'est relevé bison, et il s'est couché en rocher pour qu'on ne lui demande plus rien. Quatre cents tonnes. En 1966, on voulait faire un lac. Il était dans le chemin. On l'a dynamité. Des plongeurs ont retrouvé ses morceaux en 2014.",
+    "survie": "Construire le lac à côté.",
+    "verite": "Un lieu de rassemblement des Cris et des Assiniboines. Un morceau forme le mémorial du chef Poundmaker.",
+    "sources": "https://en.wikipedia.org/wiki/Lake_Diefenbaker",
+    "oeuvre": "Lac Diefenbaker, Elbow",
+    "artiste": "photo Johnnyw3",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:SaskatchewanLandingAugust2018.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.8358,
+     51.0314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-langenburg",
+    "nom": "Les cinq bols de Langenburg",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Langenburg",
+    "commune": "Langenburg",
+    "code_insee": "",
+    "departement": "Saskatchewan",
+    "code_dep": "SK",
+    "region": "Canada",
+    "precision": "commune",
+    "attestation": "1974",
+    "texte": "Le 1er septembre 1974, Edwin Fuhr moissonnait son colza. Il voit cinq bols en acier, retournés, posés dans l'herbe. Il s'approche à cinq mètres. Ils tournent. Il est resté là, un quart d'heure, sans bouger, avec la moissonneuse qui marchait toute seule. Puis ils sont partis, d'abord un, puis les autres, bien en rang. Il restait cinq ronds dans l'herbe. Le gendarme a noté : « Il a vu quelque chose. » Il a fini son colza.",
+    "survie": "Rentrer la récolte d'abord.",
+    "verite": "Le rapport de la Gendarmerie royale est public. La Monnaie royale en a fait une pièce en 2024.",
+    "sources": "https://www.mint.ca/en/shop/coins/2024/pure-silver-glow-in-the-dark-coin-canadas-unexplained-phenomena-the-langenburg-event",
+    "oeuvre": "Le ciel de Nuremberg",
+    "artiste": "Hans Glaser",
+    "annee": "1561",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg",
+    "equivalent": "un autre ciel très occupé",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.7016,
+     50.8418
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-roogaroo",
+    "nom": "Le Roogaroo",
+    "autres_noms": "Le rougarou métis",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Batoche",
+    "commune": "Batoche",
+    "code_insee": "",
+    "departement": "Saskatchewan",
+    "code_dep": "SK",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Chez les Métis, le loup-garou s'appelle roogaroo, et il est très attentif au calendrier. Il attrape ceux qui dansent pendant le carême, ceux qui jouent aux cartes le dimanche, et ceux qui ne vont plus à la messe. Souvent, c'est un gros cheval noir qui attend devant la salle de bal. On le délivre en lui tirant une goutte de sang. Alors il se rhabille, il dit merci, et il demande qu'on n'en parle pas au curé.",
+    "survie": "Regarder la date avant de danser.",
+    "verite": "Venu de France avec les voyageurs, mêlé aux êtres des Cris. L'écrivaine Maria Campbell en a recueilli les histoires.",
+    "sources": "https://en.wikipedia.org/wiki/Rougarou",
+    "oeuvre": "Mardi gras en Louisiane",
+    "artiste": "photo Heironymous Rowe",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Courir_de_Mardi_Gras_Savoy_Rougaroo_and_Capitane_2011.jpg",
+    "equivalent": "son cousin de Louisiane, le Rougarou",
+    "zone": "SK,MB,AB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.1179,
+     52.756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-falconlake",
+    "nom": "La brûlure de Falcon Lake",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Falcon Lake",
+    "commune": "Falcon Lake",
+    "code_insee": "",
+    "departement": "Manitoba",
+    "code_dep": "MB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1967",
+    "texte": "Stefan Michalak cherchait du quartz. Les oies se sont affolées : deux soucoupes. L'une s'est posée. Il a dessiné pendant une demi-heure, puis il s'est approché et il a proposé de l'aide en anglais, en russe, en allemand, en italien, en français et en ukrainien. Il était mécanicien. Pas de réponse. Il a touché, son gant a fondu. Ça lui a soufflé dessus par une grille, et il est rentré avec un quadrillage de brûlures sur le ventre.",
+    "survie": "Ne pas proposer de réparation.",
+    "verite": "Mai 1967, le cas canadien le plus étudié. L'armée n'a pas conclu. Un timbre et une pièce qui brille dans le noir le célèbrent.",
+    "sources": "https://en.wikipedia.org/wiki/Falcon_Lake_Incident",
+    "oeuvre": "Soucoupe de « Science Wonder Stories »",
+    "artiste": "Frank R. Paul",
+    "annee": "1929",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Science_Wonder_Stories_Nov_1929_-_flying_saucer.jpg",
+    "equivalent": "une soucoupe d’avant les soucoupes",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.2579,
+     49.7007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-whitehorse",
+    "nom": "Le Cheval blanc de la Plaine",
+    "autres_noms": "",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Saint-François-Xavier",
+    "commune": "Saint-François-Xavier",
+    "code_insee": "",
+    "departement": "Manitoba",
+    "code_dep": "MB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Vers 1690",
+    "texte": "Un chef cri a offert un cheval blanc comme neige pour épouser la fille d'un chef assiniboine. Un Sioux la voulait aussi. Les jeunes mariés se sont enfuis, lui sur un cheval gris, elle sur le blanc. Le blanc se voyait de loin. On a retrouvé les deux, pas la monture. Pendant des années, elle a galopé dans la plaine, et personne n'osait l'approcher : on disait que la jeune femme était dedans. Il y a une statue au bord de la route.",
+    "survie": "Fuir sur une bête brune.",
+    "verite": "La plaine et la paroisse en ont gardé le nom, White Horse Plains. La statue date de 1966.",
+    "sources": "https://en.wikipedia.org/wiki/St._Fran%C3%A7ois_Xavier,_Manitoba",
+    "oeuvre": "Saint-François-Xavier",
+    "artiste": "photo Quintin Soloviev",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:White_Horse_Monument_%28St._Fran%C3%A7ois_Xavier%2C_Manitoba%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.5417,
+     49.9128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-flinflon",
+    "nom": "Flintabbatey Flonatin",
+    "autres_noms": "Flin Flon",
+    "famille": "figure",
+    "icone": "beard",
+    "lieu": "Flin Flon",
+    "commune": "Flin Flon",
+    "code_insee": "",
+    "departement": "Manitoba",
+    "code_dep": "MB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1915",
+    "texte": "Des prospecteurs ont trouvé un vieux roman dans la forêt, sans la fin. Le héros, épicier, traverse un lac sans fond en sous-marin et arrive dans un pays où tout est en or et où les femmes commandent. Alors il se sauve par un trou. Peu après, ils ont trouvé un trou, avec du cuivre et de l'or. Ils ont dit : « C'est par là qu'il est sorti. » Ils ont donné son nom à la ville. La statue fait sept mètres. La fin du livre, il l'avait emportée.",
+    "survie": "Garder toutes les pages.",
+    "verite": "« The Sunless City », de J. E. Preston Muddock, 1905. C'est sans doute la seule ville baptisée d'après un héros de science-fiction.",
+    "sources": "https://en.wikipedia.org/wiki/Flin_Flon",
+    "oeuvre": "Statue de Flinty",
+    "artiste": "photo Wtshymanski",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Flinty_Statue_2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.8778,
+     54.7667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-charlie",
+    "nom": "Charlie Redstar",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Carman",
+    "commune": "Carman",
+    "code_insee": "",
+    "departement": "Manitoba",
+    "code_dep": "MB",
+    "region": "Canada",
+    "precision": "commune",
+    "attestation": "1975",
+    "texte": "Au printemps 1975, une boule rouge est venue presque tous les soirs au-dessus de Carman. Elle dansait, elle suivait les voitures, elle passait par-dessus les maisons. Les gens apportaient des chaises et des sandwichs. On l'a appelée Charlie. Un soir, il a poursuivi le conducteur d'une camionnette jusque dans sa cour. On n'a jamais su pourquoi. L'année d'après, il venait moins. Il manque un peu. C'était un garçon ponctuel.",
+    "survie": "Apporter une chaise, et un sandwich pour lui.",
+    "verite": "Des centaines de témoins et des bobines de film. Un chasseur d'ovnis en tira un livre.",
+    "sources": "https://chrisrutkowski.substack.com/p/50-years-ago-canadas-summer-of-ufos",
+    "oeuvre": "Éclipse de Lune",
+    "artiste": "R. Jay GaBany",
+    "annee": "2014",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+    "equivalent": "une éclipse de Lune, rouge aussi",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.0017,
+     49.5083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-bannock",
+    "nom": "Les pierres de Manito Ahbee",
+    "autres_noms": "Bannock Point",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Bannock Point, Whiteshell",
+    "commune": "Whiteshell",
+    "code_insee": "",
+    "departement": "Manitoba",
+    "code_dep": "MB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Avant 1500",
+    "texte": "Sur la roche plate, il y a des tortues, des serpents et des bonshommes en cailloux. Ils sont couchés là depuis plus de mille ans. C'est ici que Dieu s'est assis, dit-on, et qu'il a fait descendre le premier homme, avec le mode d'emploi. Il faut venir doucement, laisser un ruban ou un peu de tabac, et ne pas redresser une pierre qui dépasse. Elle dépasse exprès. Le nom de la province, Manitoba, vient peut-être de là.",
+    "survie": "Ne rien ranger.",
+    "verite": "Un lieu sacré anichinabé, avec des visites guidées par les gardiens. Leur âge exact est inconnu.",
+    "sources": "https://en.wikipedia.org/wiki/Whiteshell_Provincial_Park",
+    "oeuvre": "Bannock Point, Whiteshell",
+    "artiste": "photo qwekiop147",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Petroforms_in_Whiteshell_Provincial_Park_Manitoba.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.4833,
+     50.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-memegwesi",
+    "nom": "Les Memegwesiwak",
+    "autres_noms": "Les petits hommes des rochers",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "Norway House",
+    "commune": "Norway House",
+    "code_insee": "",
+    "departement": "Manitoba",
+    "code_dep": "MB",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils sont poilus, ils n'ont pas de nez, et ça les complexe. Ils habitent dans la falaise, au bord de l'eau, et ils y entrent en canot de pierre, sans ralentir. Ils volent du poisson dans les filets. Si vous les surprenez, ils cachent leur figure dans leurs mains. Ne riez pas. Si on laisse du tabac, ils donnent des remèdes très bons contre à peu près tout. Contre les moqueries, ils n'ont rien trouvé.",
+    "survie": "Regarder ailleurs, par politesse.",
+    "verite": "Connus des Cris et des Ojibwés. On leur attribue des peintures rouges sur les rochers du Bouclier canadien.",
+    "sources": "https://en.wikipedia.org/wiki/Little_people_(mythology)",
+    "oeuvre": "Le Petit Peuple de l’eau",
+    "artiste": "Frederick Richardson",
+    "annee": "1917",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:How_Morning_Star_Lost_her_Fish_-_from_Stories_the_Iroquois_Tell_Their_Children_by_Mabel_Powers_1917.jpg",
+    "equivalent": "des esprits de l’eau iroquois",
+    "zone": "MB,ON"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.8333,
+     53.9667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-igopogo",
+    "nom": "Igopogo",
+    "autres_noms": "Beaverton Bessie",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Lac Simcoe, Beaverton",
+    "commune": "Beaverton",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1823",
+    "texte": "Il a une tête de chien, un corps de poteau et il aime prendre le soleil. En 1963, un pasteur et un croque-mort l'ont vu ensemble : l'un pouvait jurer, l'autre avait l'habitude. À Barrie, on l'appelle Kempenfelt Kelly. À Beaverton, Beaverton Bessie. Chaque ville lui donne son nom et l'invite à déjeuner. Il change de rive selon la saison. Il a trois identités et aucune carte de séjour.",
+    "survie": "Lui demander quel nom il préfère.",
+    "verite": "Son nom copie celui d'Ogopogo. Le premier témoin serait David Soules, en 1823. Une sculpture l'attend à Barrie.",
+    "sources": "https://en.wikipedia.org/wiki/Igopogo",
+    "oeuvre": "Serpent de mer",
+    "artiste": "d’après Hans Egede",
+    "annee": "1734",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hans_Egede_1734_sea_serpent.jpg",
+    "equivalent": "un serpent de mer du Groenland",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.155,
+     44.4296
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-nanabijou",
+    "nom": "Le Géant endormi",
+    "autres_noms": "Nanabijou",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Sleeping Giant, Thunder Bay",
+    "commune": "Thunder Bay",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Nanabijou avait montré à son peuple une mine d'argent, tout au bout de la presqu'île. Il avait dit : « N'en parlez pas aux Blancs, ou je deviens pierre. » Un guerrier voulait des bijoux plus beaux que les autres. On l'a fait boire. Le lendemain, il y avait un géant couché dans la baie, les bras croisés, long de onze kilomètres. La mine s'est noyée. Il respire encore un peu, à l'aube. Il ne se lèvera pas. Il est déçu.",
+    "survie": "Se taire.",
+    "verite": "La mine de Silver Islet donna beaucoup d'argent, puis fut inondée en 1884. Le géant fut élu première merveille du Canada par les auditeurs de la radio.",
+    "sources": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Ontario)",
+    "oeuvre": "Sleeping Giant, Thunder Bay",
+    "artiste": "photo D. Gordon E. Robertson",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sleeping_Giant%2C_Thunder_Bay.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.904,
+     48.337
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-yellowtop",
+    "nom": "Old Yellow Top",
+    "autres_noms": "Le Bigfoot blond de Cobalt",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Cobalt",
+    "commune": "Cobalt",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "commune",
+    "attestation": "1906",
+    "texte": "Partout ailleurs, le grand singe des bois est brun. À Cobalt, il est blond, mais seulement sur la tête. On l'a vu en 1906, en construisant la mine, puis en 1923, puis en 1946, avec un petit. Vingt-sept mineurs l'ont croisé en 1970, en allant prendre l'équipe de nuit : le car a failli finir dans le ravin. Les cheveux ne sont pas devenus blancs. Soit il se teint, soit il y en a plusieurs. Le chauffeur a démissionné.",
+    "survie": "Laisser passer les blonds.",
+    "verite": "Les récits viennent surtout du journal local, le North Bay Nugget. Il n'a plus été signalé depuis 1970.",
+    "sources": "https://hatch.kookscience.com/wiki/Old_Yellow_Top",
+    "oeuvre": "L’Homme sauvage",
+    "artiste": "Martin Schongauer",
+    "annee": "vers 1490",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sammlung_Ludwig_-_Artefakt_und_Naturwunder-Schongauer-Wilder_Mann80410.jpg",
+    "equivalent": "un homme sauvage d’Alsace",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.6857,
+     47.3962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-baldoon",
+    "nom": "Le mystère de Baldoon",
+    "autres_noms": "L'oie noire",
+    "famille": "figure",
+    "icone": "goat",
+    "lieu": "Baldoon, Wallaceburg",
+    "commune": "Wallaceburg",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1829",
+    "texte": "La maison McDonald était bombardée par des cailloux venus de la rivière, encore mouillés. On les marquait, on les rejetait à l'eau, ils revenaient. Puis il y a eu des petits feux, cinquante dans la journée. La jeune fille d'un docteur a regardé dans une pierre et a dit : « Il y a une oie noire dans votre troupeau. Tirez avec une balle d'argent. » On a visé l'aile. Chez la voisine, la vieille dame de la longue maison avait le bras cassé. Tout s'est arrêté.",
+    "survie": "Compter ses oies.",
+    "verite": "Raconté par le fils de la famille, Neil McDonald, en 1871. La maison brûla vers 1830.",
+    "sources": "https://en.wikipedia.org/wiki/Baldoon_Mystery",
+    "oeuvre": "Un poltergeist",
+    "artiste": "anonyme",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Poltergeist-Therese_Selles.jpg",
+    "equivalent": "un poltergeist français",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.3874,
+     42.5929
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-gaasyendietha",
+    "nom": "Gaasyendietha",
+    "autres_noms": "Le dragon-météore",
+    "famille": "dragon",
+    "icone": "dragon-breath",
+    "lieu": "Lac Ontario, repère à Prescott",
+    "commune": "Prescott",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un dragon qui vit au fond du lac et qui crache du feu, il faut être organisé. Quand il change d'eau, il traverse le ciel en laissant une longue traînée rouge, et les gens d'ailleurs disent : « Oh, une étoile filante. » Il vient d'un œuf ou d'une météorite, c'est un peu la même chose. Un jour, il a touché une femme avec son feu, et elle en est restée très forte. Il ne fait pas exprès d'être beau.",
+    "survie": "Faire un vœu, et reculer.",
+    "verite": "Récit des Sénécas, peuple iroquois. En 1535, déjà, Jacques Cartier notait des bêtes étranges dans le Saint-Laurent.",
+    "sources": "https://en.wikipedia.org/wiki/Gaasyendietha",
+    "oeuvre": "Pluie d’étoiles filantes",
+    "artiste": "Edmund Weiß",
+    "annee": "1833",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Leonid_Meteor_Storm_1833.jpg",
+    "equivalent": "une pluie de météores",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.5192,
+     44.7184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-niagara",
+    "nom": "La Dame de la Brume",
+    "autres_noms": "Lelawala",
+    "famille": "fee",
+    "icone": "willow-tree",
+    "lieu": "Chutes du Niagara",
+    "commune": "Chutes du Niagara",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Lelawala ne voulait pas du mari qu'on lui avait choisi. Elle a pris un canoë blanc, et elle a laissé le courant décider. Au bord de la chute, elle s'est tenue debout. Derrière le rideau d'eau habite Hé-no, le Tonnerre, avec ses fils. Il l'a attrapée dans ses bras. Elle s'est mariée avec le plus jeune, et elle est très heureuse. On la voit dans la brume, l'après-midi. Le bateau des touristes porte son nom. Il passe toutes les quinze minutes.",
+    "survie": "Ne pas essayer : Hé-no n'est pas toujours chez lui.",
+    "verite": "L'histoire d'une jeune fille sacrifiée est une invention du XIXe siècle. Les Sénécas racontent celle du Tonnerre.",
+    "sources": "https://en.wikipedia.org/wiki/Maid_of_the_Mist",
+    "oeuvre": "Chutes du Niagara",
+    "artiste": "photo Billy Hathorn",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:View_of_Niagara_Falls_from_the_Maid_of_the_Mist_IMG_1352.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.0679,
+     43.0865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-prisonottawa",
+    "nom": "La prison d'Ottawa",
+    "autres_noms": "Patrick Whelan",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "75 Nicholas Street, Ottawa",
+    "commune": "Ottawa",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1869",
+    "texte": "On peut y dormir. Les cellules font un mètre de large, le petit déjeuner est correct. Patrick Whelan y a été pendu le 11 février 1869, devant cinq mille personnes, pour le meurtre du député McGee. Il avait dit : « Je sais qui l'a fait, mais ce n'est pas moi. » On l'a enterré dans la cour sans prévenir la famille. Le matin, certains clients le trouvent assis au bout du lit, une bible à la main. Il attend un avocat.",
+    "survie": "Lui dire qu'on le croit.",
+    "verite": "Prison jusqu'en 1972, puis auberge de jeunesse. Beaucoup d'historiens jugent son procès très mal fait.",
+    "sources": "https://en.wikipedia.org/wiki/Ottawa_Jail_Hostel",
+    "oeuvre": "75 Nicholas Street, Ottawa",
+    "artiste": "photo Jc128842",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nicholas_Street_Gaol_gallows%2C_Ottawa%2C_Canada_-_20070820.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.689,
+     45.4248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-donnelly",
+    "nom": "Les Black Donnelly",
+    "autres_noms": "La tombe de Lucan",
+    "famille": "spectre",
+    "icone": "meat-cleaver",
+    "lieu": "Roman Line, Lucan",
+    "commune": "Lucan",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1880",
+    "texte": "La famille Donnelly ne s'entendait avec personne. On leur attribuait tout : les granges brûlées, les vaches malades, la pluie. La nuit du 4 février 1880, trente voisins, bien élevés, dont l'agent de police, sont venus chez eux avec des gourdins. Un enfant, caché sous le lit, a tout vu et a donné les noms. On les a tous acquittés. Les chevaux n'aiment pas passer devant la maison, surtout après minuit. Les voisins disent que ce sont les chevaux.",
+    "survie": "Dire bonjour à ses voisins.",
+    "verite": "Cinq morts, deux procès, aucune condamnation. La pierre tombale portait cinq fois le mot « Assassiné » : les curieux l'abîmaient, il a fallu la changer.",
+    "sources": "https://en.wikipedia.org/wiki/Black_Donnellys",
+    "oeuvre": "La tombe des Donnelly",
+    "artiste": "photo Jfvoll",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Black_Donnelly%27s_Gravestone_-_Lucan%2C_ON.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.4031,
+     43.1878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-gibraltar",
+    "nom": "Le gardien de Gibraltar Point",
+    "autres_noms": "J. P. Radelmüller",
+    "famille": "eau",
+    "icone": "grim-reaper",
+    "lieu": "Phare de Gibraltar Point, Toronto",
+    "commune": "Toronto",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1815",
+    "texte": "Le gardien brassait une très bonne bière. Le 2 janvier 1815, des soldats du fort sont venus en boire, puis ils en ont voulu encore. Il a dit que ça suffisait. On ne l'a plus revu en un seul morceau. Soixante-dix-huit ans plus tard, un autre gardien, qui trouvait l'histoire longue, a creusé à côté du phare et a trouvé une mâchoire. La nuit, il y a des traînées dans l'herbe, comme si l'on tirait un sac. Ou un tonneau.",
+    "survie": "Servir la dernière.",
+    "verite": "Le meurtre est attesté, et deux soldats furent jugés puis acquittés. C'est le plus vieux phare des Grands Lacs encore debout.",
+    "sources": "https://en.wikipedia.org/wiki/Gibraltar_Point_Lighthouse",
+    "oeuvre": "Phare de Gibraltar Point, Toronto",
+    "artiste": "photo JK Liu",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gibraltar_Point_Lighthouse_2025-05-15.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.3853,
+     43.6137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-thomson",
+    "nom": "Le canot de Tom Thomson",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "big-wave",
+    "lieu": "Canoe Lake, Algonquin",
+    "commune": "Algonquin",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1917",
+    "texte": "Le peintre connaissait le lac par cœur. Le 8 juillet 1917, il est parti pêcher par beau temps. On a retrouvé le canot à l'envers, puis lui, huit jours après, avec du fil de pêche autour de la cheville, enroulé dix-sept fois. On l'a enterré là, et le frère a envoyé quelqu'un le déterrer dans la nuit. Le cercueil était bien léger. Le matin, dans la brume, un homme en chemise jaune passe en canot, lève sa pagaie, et l'on dirait un de ses tableaux.",
+    "survie": "Saluer, et ne pas parler de ficelle.",
+    "verite": "L'un des plus grands peintres du pays. On ne sait toujours pas comment il est mort, ni très bien où il est enterré.",
+    "sources": "https://en.wikipedia.org/wiki/Tom_Thomson",
+    "oeuvre": "Tom Thomson",
+    "artiste": "anonyme",
+    "annee": "vers 1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:TomThomson23.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.72,
+     45.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-araignee",
+    "nom": "Asibikaashi",
+    "autres_noms": "La Femme-araignée",
+    "famille": "fee",
+    "icone": "snake-spiral",
+    "lieu": "Kenora",
+    "commune": "Kenora",
+    "code_insee": "",
+    "departement": "Ontario",
+    "code_dep": "ON",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "La Femme-araignée veille sur les enfants. Quand la famille s'est agrandie et dispersée, elle n'arrivait plus à passer partout. Alors les mères ont fait des petites toiles sur un cercle de saule, et on les pend au-dessus du berceau. Le mauvais rêve se prend dedans et sèche au soleil du matin. Le bon connaît le chemin et descend par la plume. Ensuite, on en a mis dans les voitures. Personne ne sait ce que rêvent les voitures.",
+    "survie": "Ne pas chasser l'araignée au-dessus du lit.",
+    "verite": "L'origine de l'attrape-rêves, chez les Ojibwés. Il fut décrit en 1929 par l'ethnologue Frances Densmore.",
+    "sources": "https://en.wikipedia.org/wiki/Dreamcatcher",
+    "oeuvre": "Un capteur de rêves",
+    "artiste": "photo Thomas Quine",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dreamcatcher_-_Royal_Ontario_Museum_%2840194857691%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.1618,
+     54.0246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-latulipe",
+    "nom": "Rose Latulipe",
+    "autres_noms": "Le Diable beau danseur",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Rivière-Ouelle",
+    "commune": "Rivière-Ouelle",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1837",
+    "texte": "Mardi gras, le violon, la neige. Un étranger entre, très beau, tout en noir, et il garde ses gants. Il invite Rose, une fois, dix fois, et elle oublie son fiancé et l'heure. Dehors, son cheval a fait fondre la neige sous ses sabots. Minuit sonne, c'est le carême, on ne danse plus. L'étranger dansait encore. Le curé est arrivé en courant avec son étole. Rose est entrée au couvent. Le cheval a laissé un trou jusqu'à la terre.",
+    "survie": "Demander à voir les mains.",
+    "verite": "Le récit le plus connu du Québec, publié en 1837 dans le premier roman du pays, de Philippe Aubert de Gaspé fils.",
+    "sources": "https://fr.wikipedia.org/wiki/Rose_Latulipe",
+    "oeuvre": "La Danse macabre",
+    "artiste": "Hans Holbein",
+    "annee": "1538",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Holbein_Danse_Macabre_5.jpg",
+    "equivalent": "une autre mauvaise danse",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.0181,
+     47.4324
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-septheures",
+    "nom": "Le Bonhomme Sept Heures",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Trois-Rivières",
+    "commune": "Trois-Rivières",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Il a un grand manteau, un sac, et une montre. Il se cache sous la galerie, et à sept heures pile, il prend les enfants qui ne sont pas couchés. Il est très ponctuel, on ne peut pas lui reprocher ça. Un seul enfant a essayé de discuter, en disant que sa montre avançait. Au Québec, les enfants se couchent maintenant à huit heures. Il a donc une heure à tuer. Il reste sous la galerie, il fait ses mots croisés.",
+    "survie": "Être en pyjama à moins cinq.",
+    "verite": "Son nom viendrait de l'anglais « bone setter », le rebouteux, dont les patients criaient très fort.",
+    "sources": "https://fr.wikipedia.org/wiki/Bonhomme_Sept_Heures",
+    "oeuvre": "L’Homme au sac",
+    "artiste": "Abraham Bach",
+    "annee": "XVIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Der_Mann_mit_dem_Sack.jpg",
+    "equivalent": "son cousin allemand",
+    "zone": "QC"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -72.5428,
+     46.3432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-loupgarou",
+    "nom": "Le loup-garou de Kamouraska",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Kamouraska",
+    "commune": "Kamouraska",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1767",
+    "texte": "En 1766, la Gazette de Québec a prévenu ses lecteurs : un loup-garou circule du côté de Kamouraska, sous l'apparence d'un mendiant qui parle très bien. Il promet tout et ne tient rien. En 1767, un second avis : il a été blessé, mais il est de retour, plus furieux. Il faut dire que pour devenir loup-garou, ici, il suffit de manquer la messe sept ans de suite. Le curé tenait les comptes, le journal donnait les nouvelles.",
+    "survie": "Se méfier des beaux parleurs.",
+    "verite": "Ces avis de la Gazette existent. On délivrait le loup-garou en faisant couler une goutte de son sang.",
+    "sources": "https://fr.wikipedia.org/wiki/Loup-garou",
+    "oeuvre": "Loup-garou",
+    "artiste": "anonyme",
+    "annee": "1722",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:GermanWoodcut1722.jpg",
+    "equivalent": "un loup-garou allemand",
+    "zone": "QC"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -69.7909,
+     47.4681
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-trotteur",
+    "nom": "Alexis le Trotteur",
+    "autres_noms": "Le Cheval du Nord",
+    "famille": "cheval",
+    "icone": "horseshoe",
+    "lieu": "La Malbaie",
+    "commune": "La Malbaie",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1860",
+    "texte": "Alexis se prenait pour un cheval. Il se fouettait un peu, il hennissait, et il partait. Son père allait prendre le bateau de La Malbaie pour Bagotville, cent quarante kilomètres. Alexis était au quai de départ. Il était au quai d'arrivée aussi, pour attraper la corde. Il battait les trotteurs, les automobiles, puis il dansait toute la nuit. En 1924, il a voulu courir contre un train. Il avait de l'avance, dit-on, mais il est tombé.",
+    "survie": "Lui offrir de l'avoine.",
+    "verite": "Alexis Lapointe, 1860-1924. Un anthropologue étudia ses os, exposés un temps au musée de Chicoutimi.",
+    "sources": "https://fr.wikipedia.org/wiki/Alexis_Lapointe",
+    "oeuvre": "Alexis le Trotteur",
+    "artiste": "anonyme",
+    "annee": "1923",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Alexis_Lapointe.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.1539,
+     47.6575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-montferrand",
+    "nom": "Jos Montferrand",
+    "autres_noms": "Big Joe Mufferaw",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Pont des Chaudières, Gatineau",
+    "commune": "Gatineau",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1829",
+    "texte": "Un soir, sur le pont des Chaudières, cent cinquante Shiners irlandais l'attendaient. Il a pris le premier par les pieds et s'en est servi comme d'une massue. Les autres se sont dépêchés de rentrer. Il était très poli. Dans les auberges, il laissait en guise de carte de visite la marque de son talon au plafond. On ne lui a jamais demandé de repeindre. Stompin' Tom en a fait une chanson, en anglais, et l'a naturalisé.",
+    "survie": "Marcher sur l'autre trottoir.",
+    "verite": "Joseph Montferrand, bûcheron de Montréal, 1802-1864. Wilfrid Laurier, futur premier ministre, écrivit sa vie.",
+    "sources": "https://fr.wikipedia.org/wiki/Joseph_Montferrand",
+    "oeuvre": "Jos Montferrand",
+    "artiste": "Indéterminé",
+    "annee": "1902",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jos_Monferrand_-_Illustration_de_p%C3%A9riodique_CROP.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.711,
+     45.4278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-kuekuatsheu",
+    "nom": "Kuekuatsheu",
+    "autres_noms": "Carcajou, qui refit le monde",
+    "famille": "figure",
+    "icone": "imp-laugh",
+    "lieu": "Mashteuiatsh",
+    "commune": "Mashteuiatsh",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Carcajou avait construit un grand bateau et mis tous les animaux dedans. Il a plu, évidemment. Quand il n'y a plus eu que de l'eau, il a demandé à la loutre de plonger chercher un peu de terre. Il a soufflé dessus, et voilà. Il est très fier et il le rappelle souvent. Le reste du temps, il vole les pièges, il mange les provisions, et il sent mauvais. Les trappeurs le détestent. Il leur répond : « Tu marches sur quoi, là ? »",
+    "survie": "Lui laisser un bout de viande et ne pas discuter.",
+    "verite": "Récit des Innus. Le carcajou, ou glouton, a presque disparu du Québec : le dernier fut tué vers 1978.",
+    "sources": "https://en.wikipedia.org/wiki/Wolverine",
+    "oeuvre": "Un carcajou",
+    "artiste": "photo Esquilo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:J%C3%A4rv1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -72.2288,
+     48.5759
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-tshakapesh",
+    "nom": "Tshakapesh",
+    "autres_noms": "L'homme dans la lune",
+    "famille": "figure",
+    "icone": "giant",
+    "lieu": "Sept-Îles",
+    "commune": "Sept-Îles",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un ours géant avait mangé ses parents. Sa sœur l'a trouvé tout petit, dans un chaudron, et il s'est levé en demandant son arc. Il a vengé la famille, puis il est monté dans un arbre et il a soufflé dessus pour le faire grandir. En haut, il y avait un sentier. C'était celui du soleil. Il a posé un collet pour voir, et il a attrapé le soleil. Il a fait noir partout. Une souris l'a libéré en rongeant. Lui, il habite maintenant sur la lune.",
+    "survie": "Ne pas poser de pièges trop haut.",
+    "verite": "Grand héros des Innus et des Atikamekw. Un institut culturel innu porte son nom à Sept-Îles.",
+    "sources": "https://www.meteomedia.com/fr/nouvelles/science/espace/leclipse-un-moment-de-rencontre-et-de-paix",
+    "oeuvre": "Éclipse annulaire",
+    "artiste": "photo Dpickd1",
+    "annee": "2023",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:2023_Annual_Eclipse.jpg",
+    "equivalent": "le collet autour du Soleil",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.3791,
+     50.211
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-griffintown",
+    "nom": "Mary Gallagher",
+    "autres_noms": "Le fantôme sans tête de Griffintown",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Rue William, Griffintown, Montréal",
+    "commune": "Montréal",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1879",
+    "texte": "Le 27 juin 1879, Mary a perdu la tête à cause d'une amie jalouse et d'une hache. La tête était dans un seau, à côté du poêle. Elle revient tous les sept ans, le 27 juin, la chercher à l'angle des rues William et Murray. Le quartier a changé : il y a des tours, des cafés, des promoteurs. Les vieux Irlandais apportent des chaises et l'attendent. Elle doit chercher un seau. Personne n'a plus de seau.",
+    "survie": "Rendez-vous le 27 juin 2033.",
+    "verite": "Un vrai meurtre. Susan Kennedy fut condamnée à la pendaison, puis graciée après seize ans de prison.",
+    "sources": "https://en.wikipedia.org/wiki/Griffintown",
+    "oeuvre": "Griffintown",
+    "artiste": "photo DubyDub2009",
+    "annee": "1896",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Montr%C3%A9al_1896._Griffintown_--_Sud-Est_de_rue_de_la_Montagne..jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.5668,
+     45.4876
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-gougou",
+    "nom": "La Gougou",
+    "autres_noms": "L'ogresse de la baie des Chaleurs",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Baie des Chaleurs, île Bonaventure",
+    "commune": "île Bonaventure",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1603",
+    "texte": "Elle a la forme d'une femme, et les mâts des navires lui arrivent à la ceinture. Elle met les gens dans sa poche, pour plus tard. La poche est si grande qu'on pourrait y ranger le bateau. Un marchand de Saint-Malo est passé tout près et a entendu des bruits horribles. Samuel de Champlain a écrit tout cela très sérieusement, en 1603, et il a conclu que c'était sans doute le Diable. Il a ajouté qu'il ne l'avait pas vue lui-même.",
+    "survie": "Faire un détour par le sud.",
+    "verite": "Dans « Des Sauvages », premier livre de Champlain. Son rival Marc Lescarbot se moqua beaucoup de lui.",
+    "sources": "https://fr.wikipedia.org/wiki/Gougou",
+    "oeuvre": "La Mère de Grendel",
+    "artiste": "J. R. Skelton",
+    "annee": "1908",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stories_of_Beowulf_water_witch_trying_to_stab_beowulf.jpg",
+    "equivalent": "une autre ogresse des eaux",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.2136,
+     48.5223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-troispistoles",
+    "nom": "Le Cheval noir bâtisseur",
+    "autres_noms": "Le diable de Trois-Pistoles",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Trois-Pistoles",
+    "commune": "Trois-Pistoles",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Le curé n'avait personne pour porter les pierres de l'église. La nuit, Notre-Dame lui a dit : « Il y aura un cheval devant la porte. N'enlève jamais la bride. » Il était superbe, noir, de mauvaise humeur, et il tirait pour dix. L'église montait. Puis un ouvrier a eu pitié et l'a débridé pour le faire boire. Le cheval est entré dans le rocher avec un bruit de tonnerre. Il manquait une pierre. Elle manque toujours.",
+    "survie": "Lui apporter le seau, avec la bride.",
+    "verite": "La même histoire se raconte à L'Islet, à Saint-Laurent et ailleurs. En Bretagne aussi, le Diable bâtissait les églises.",
+    "sources": "https://fr.wikipedia.org/wiki/Cheval_noir_b%C3%A2tisseur",
+    "oeuvre": "Un frison dans la neige",
+    "artiste": "photo Fchosson",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Frison_au_galop_dans_la_neige.JPG",
+    "equivalent": "un cheval noir, sans mauvaise intention",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -69.1699,
+     48.1221
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-frontenac",
+    "nom": "Le comte de Frontenac",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "castle",
+    "lieu": "Château Frontenac, Québec",
+    "commune": "Québec",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1698",
+    "texte": "Louis de Buade, comte de Frontenac, avait dit aux Anglais : « Je vous répondrai par la bouche de mes canons. » Il est mort en 1698. On a envoyé son cœur à sa femme, en France, dans une petite boîte. Elle l'a renvoyé : elle ne voulait pas d'un cœur mort qui ne lui avait pas appartenu vivant. Depuis, il se promène dans l'hôtel qui porte son nom, avec sa perruque, et il s'assoit au bord des fenêtres. Il cherche la boîte.",
+    "survie": "Regarder dans son minibar.",
+    "verite": "La réponse aux Anglais, en 1690, est historique. L'histoire du cœur renvoyé est une légende tenace.",
+    "sources": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Frontenac",
+    "oeuvre": "Le comte de Frontenac, portrait imaginaire",
+    "artiste": "photo Thomas1313",
+    "annee": "XXe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_de_Buade%2C_Count_of_Frontenac_%28cropped%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.205,
+     46.8119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-orleans",
+    "nom": "Les Sorciers de l'île d'Orléans",
+    "autres_noms": "Les feux follets",
+    "famille": "lutin",
+    "icone": "candle-flame",
+    "lieu": "Île d'Orléans",
+    "commune": "Île d'Orléans",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "De la rive, la nuit, on voyait des petites lumières danser au bord de l'île. On disait : « Les sorciers sont sortis. » C'étaient des insulaires qui allaient lever leurs pièges à anguilles, à la lanterne, à marée basse. Comme ils prédisaient aussi le temps et l'arrivée des bateaux, personne n'a voulu de l'explication. Pour échapper à un feu follet, on plante son couteau dans un piquet : il se coupe dessus, ou il passe la nuit à jouer avec.",
+    "survie": "Avoir un canif.",
+    "verite": "Le surnom de « sorciers » est resté aux habitants, qui en sont fiers. L'île s'appela d'abord île de Bacchus, à cause des vignes.",
+    "sources": "https://fr.wikipedia.org/wiki/%C3%8Ele_d'Orl%C3%A9ans",
+    "oeuvre": "Île d'Orléans",
+    "artiste": "photo giggel",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Qu%C3%A9bec_-_%C3%8Ele_d%E2%80%99Orl%C3%A9ans_-_panoramio.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.0749,
+     46.8875
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-braillard",
+    "nom": "Le Braillard de la Madeleine",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Sainte-Madeleine-de-la-Rivière-Madeleine",
+    "commune": "Sainte-Madeleine-de-la-Rivière-Madeleine",
+    "code_insee": "",
+    "departement": "Québec",
+    "code_dep": "QC",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "À l'embouchure de la rivière, quelqu'un pleure si fort qu'on l'entend du large. C'est un naufragé. Ou un bébé, seul rescapé d'un bateau. Ou un curé qui avait refusé un baptême et qui regrette. Les marins faisaient dire des messes. Le missionnaire est venu avec une hache et il est entré dans le bois, tout seul. Il en est ressorti, et l'on n'a plus rien entendu. Il avait coupé deux pins qui se frottaient l'un contre l'autre.",
+    "survie": "Huiler les arbres.",
+    "verite": "Raconté par l'abbé Ferland, puis par l'abbé Casgrain. Un phare de 1907 se dresse aujourd'hui sur le cap.",
+    "sources": "https://fr.wikipedia.org/wiki/Sainte-Madeleine-de-la-Rivi%C3%A8re-Madeleine",
+    "oeuvre": "Sainte-Madeleine-de-la-Rivière-Madeleine",
+    "artiste": "photo Jeangagnon",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Eglise_de_Sainte-Marie-Madeleine.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -65.3,
+     49.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-oldned",
+    "nom": "Old Ned",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Lac Utopia, Saint George",
+    "commune": "Saint George",
+    "code_insee": "",
+    "departement": "Nouveau-Brunswick",
+    "code_dep": "NB",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1867",
+    "texte": "Old Ned poursuivait les canots avec la bouche ouverte. On l'a cherché en 1868 avec un filet, un appât et un canon. Il a mangé l'appât. En hiver, il casse la glace pour respirer. Il passe peut-être par un tunnel jusqu'à la mer, où il a ses affaires. Il ne sort que tous les trois ou cinq ans. Il s'appelle Ned, il est vieux. Il a droit à un peu de calme.",
+    "survie": "Ramer sans crier.",
+    "verite": "Les Wolastoqiyik en parlaient bien avant les bûcherons. Le lac Utopia doit son nom à une concession royale : des terres dessinées sous l'eau.",
+    "sources": "https://en.wikipedia.org/wiki/Lake_Utopia_(New_Brunswick)",
+    "oeuvre": "Le lac Utopia",
+    "artiste": "New Brunswick Tourist Association",
+    "annee": "1905",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lake_Utopia_NB_Tents.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.7899,
+     45.1742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-headlessnun",
+    "nom": "La Nonne sans tête",
+    "autres_noms": "Sœur Marie Inconnue",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "French Fort Cove, Miramichi",
+    "commune": "Miramichi",
+    "code_insee": "",
+    "departement": "Nouveau-Brunswick",
+    "code_dep": "NB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Vers 1758",
+    "texte": "Sœur Marie gardait le trésor des Acadiens, au fond de l'anse. Un trappeur fou, ou deux marins, voulait savoir où il était. Elle a refusé, et ils ont emporté la tête. Le corps est rentré en France par bateau. Elle, elle est restée. Elle aborde les promeneurs sur le petit pont, très poliment, pour demander si on ne l'aurait pas vue. On ne voit pas bien comment elle demande. Tout le monde comprend quand même.",
+    "survie": "Dire non, avec regret.",
+    "verite": "Aucune trace d'une telle religieuse. La ville organise des promenades avec elle l'été, à la nuit tombée.",
+    "sources": "https://en.wikipedia.org/wiki/French_Fort_Cove",
+    "oeuvre": "La Vallée du repos",
+    "artiste": "John Everett Millais",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Millais_-_Das_Tal_der_Stille.jpg",
+    "equivalent": "deux autres nonnes",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -65.5411,
+     47.0211
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-magnetic",
+    "nom": "La Côte magnétique",
+    "autres_noms": "Magnetic Hill",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Magnetic Hill, Moncton",
+    "commune": "Moncton",
+    "code_insee": "",
+    "departement": "Nouveau-Brunswick",
+    "code_dep": "NB",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1933",
+    "texte": "Le laitier attelait son cheval en bas de la côte, et le cheval ne tirait pas, il freinait. En 1933, trois journalistes ont passé la matinée à essayer toutes les côtes de la région, en se mettant au point mort. À onze heures, leur voiture est remontée toute seule. On a parlé d'un aimant sous la terre. Il attire aussi les bouteilles en plastique, l'eau et les touristes. Il y a un parc aquatique. Personne ne l'a vu tomber vers le haut.",
+    "survie": "Payer à l'entrée, reculer jusqu'à la sortie.",
+    "verite": "Une illusion d'optique, la plus célèbre du pays. Dans les années 1950, l'endroit rivalisait avec les chutes du Niagara.",
+    "sources": "https://en.wikipedia.org/wiki/Gravity_hill",
+    "oeuvre": "La Côte magnétique",
+    "artiste": "photo Laurie Piskun",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Magnetic_Hill%2C_New_Brunswick.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.8905,
+     46.1369
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-chenoo",
+    "nom": "Le Chenoo",
+    "autres_noms": "Le géant au cœur de glace",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Bathurst",
+    "commune": "Bathurst",
+    "code_insee": "",
+    "departement": "Nouveau-Brunswick",
+    "code_dep": "NB",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "C'était un homme, et il a fait quelque chose de si méchant que son cœur a gelé. Il a grandi, il a mangé ses propres lèvres, et il arrive en hurlant du Nord. Une femme l'a vu à la porte de la cabane. Son mari était sorti. Elle a dit : « Père ! Où étais-tu ? Entre te chauffer. » Il est resté bouche bée. Il a coupé le bois tout l'hiver. Au printemps, il a bu du suif chaud, et il a craché un petit bonhomme de glace. C'était son cœur.",
+    "survie": "Proposer une tisane.",
+    "verite": "Récit des Mi'kmaq et de leurs voisins, publié en 1884 par Charles Leland. Un proche parent du Wendigo.",
+    "sources": "https://en.wikipedia.org/wiki/Chenoo",
+    "oeuvre": "Le Géant qui dormait",
+    "artiste": "John Bauer",
+    "annee": "1913",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:J%C3%A4tten_som_sov_i_femtusen_%C3%A5r_%28cropped%29.jpg",
+    "equivalent": "un géant de Suède",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -65.6538,
+     47.6209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-sable",
+    "nom": "La Dame de l'île de Sable",
+    "autres_noms": "Mme Copeland",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Île de Sable",
+    "commune": "Île de Sable",
+    "code_insee": "",
+    "departement": "Nouvelle-Écosse",
+    "code_dep": "NS",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1799",
+    "texte": "L'île est un croissant de sable, avec cinq cents chevaux et trois cent cinquante naufrages. Un capitaine s'y réfugie un soir et trouve une dame assise au coin du feu, trempée, qui lui montre sa main : il manque un doigt. Des pilleurs d'épaves l'ont coupé pour la bague. Le capitaine a retrouvé la bague chez un bijoutier d'Halifax et l'a rapportée. Elle est repartie, contente. Les chevaux, eux, ne disent rien de ce qu'ils ont vu.",
+    "survie": "Ne pas faire de baisemain.",
+    "verite": "Le Francis fit naufrage en 1799. L'écrivain Haliburton publia la légende. On ne visite l'île qu'avec une permission.",
+    "sources": "https://en.wikipedia.org/wiki/Sable_Island",
+    "oeuvre": "Île de Sable",
+    "artiste": "photo Paul Gierszewski",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stallion_and_harem_on_Sable_Island.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -59.918,
+     43.931
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-evangeline",
+    "nom": "Évangéline",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "willow-tree",
+    "lieu": "Grand-Pré",
+    "commune": "Grand-Pré",
+    "code_insee": "",
+    "departement": "Nouvelle-Écosse",
+    "code_dep": "NS",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1755",
+    "texte": "Le jour de ses fiançailles, les Anglais ont fermé les portes de l'église et ont mis tout le monde dans des bateaux. Gabriel dans l'un, Évangéline dans l'autre. Elle l'a cherché toute sa vie, par la Louisiane, la prairie, les forêts. Une fois, leurs barques se sont croisées la nuit : elle dormait. Elle l'a retrouvé vieux, à l'hôpital, où elle soignait les malades. Il a voulu dire son nom. À Grand-Pré, il y a sa statue. Selon le côté, elle a l'air jeune, ou elle a tout vu.",
+    "survie": "Ne jamais dormir en barque.",
+    "verite": "Un poème de Longfellow, de 1847. La déportation des Acadiens, elle, est vraie : plus de dix mille personnes à partir de 1755.",
+    "sources": "https://en.wikipedia.org/wiki/Evangeline",
+    "oeuvre": "Statue d’Évangéline",
+    "artiste": "photo self",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Evangeline_statue_St_Martinville_Louisiana_closeup_trim.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.3064,
+     45.1045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-kluskap",
+    "nom": "La Grotte de Kluskap",
+    "autres_noms": "Kellys Mountain",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Kellys Mountain, Englishtown",
+    "commune": "Englishtown",
+    "code_insee": "",
+    "departement": "Nouvelle-Écosse",
+    "code_dep": "NS",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le géant Kluskap habitait ici, face à la mer. En partant, il a sauté sur les îles et il en a cassé une en deux, parce que deux filles se moquaient de lui. Il a promis de revenir quand son peuple aurait besoin de lui. On laisse des petits cadeaux à l'entrée de la grotte. En 1989, une compagnie a voulu transformer la montagne en gravier. Il y a eu tant d'histoires que la compagnie est repartie. Il n'a même pas eu à se lever.",
+    "survie": "Frapper avant d'entrer.",
+    "verite": "Lieu sacré des Mi'kmaq, qui se battirent contre la carrière. Les deux filles sont les îles Bird.",
+    "sources": "https://en.wikipedia.org/wiki/Kellys_Mountain",
+    "oeuvre": "Kellys Mountain, Englishtown",
+    "artiste": "photo Ken Heaton",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Seal_Island_Bridge_in_Fall.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5153,
+     46.2567
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-westpoint",
+    "nom": "Willie, gardien de West Point",
+    "autres_noms": "Le phare de West Point",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Phare de West Point",
+    "commune": "Phare de West Point",
+    "code_insee": "",
+    "departement": "Île-du-Prince-Édouard",
+    "code_dep": "PE",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1875",
+    "texte": "Willie a allumé la lampe pendant cinquante ans. Il n'a jamais été malade. On a mis l'électricité, on l'a remercié, et le phare est devenu un hôtel. Il éteint encore les lumières derrière les clients, et les rallume s'il juge qu'il fait trop sombre. En face, dans le détroit, un serpent de mer long de vingt mètres passe l'été, et un trois-mâts brûle de temps en temps. Willie note tout.",
+    "survie": "Le laisser s'occuper de l'interrupteur.",
+    "verite": "William MacDonald fut gardien de 1875 à 1925. C'est le premier phare du pays transformé en auberge.",
+    "sources": "https://peilighthousesociety.ca/index.php/history/lighthouses/west-point",
+    "oeuvre": "Phare de West Point",
+    "artiste": "photo Tangerinehistry",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:West_Point_Lighthouse.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.3856,
+     46.6217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-hollandcove",
+    "nom": "La Dame de Holland Cove",
+    "autres_noms": "Racine",
+    "famille": "fee",
+    "icone": "drowning",
+    "lieu": "Holland Cove, Rocky Point",
+    "commune": "Rocky Point",
+    "code_insee": "",
+    "departement": "Île-du-Prince-Édouard",
+    "code_dep": "PE",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1765",
+    "texte": "L'hiver 1764, le géomètre Samuel Holland mesurait l'île. Il a tardé. Sa femme est partie à sa rencontre sur la glace, et la glace n'était pas prête. Depuis, les nuits de juillet, à marée haute, vers minuit, une grande dame sort de l'eau, ses cheveux dégoulinent jusque dans la maison. Elle regarde dans chaque pièce. Il ne faut pas la suivre : on se retrouve dehors, puis dans l'eau, puis avec elle. Holland, lui, est très connu pour sa précision.",
+    "survie": "Lui dire à quelle heure on rentre.",
+    "verite": "Holland cartographia l'île en 1764 et 1765. Sa vraie compagne, elle, lui survécut.",
+    "sources": "https://www.hauntedplaces.org/Canada/Prince-Edward-Island",
+    "oeuvre": "Tuvstarr au bord du lac",
+    "artiste": "John Bauer",
+    "annee": "1913",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_Bauer_-_Princess_Tuvstarr_gazing_down_into_the_dark_waters_of_the_forest_tarn._-_Google_Art_Project.jpg",
+    "equivalent": "une autre dame au bord de l’eau",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.16,
+     46.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-oldhag",
+    "nom": "La Vieille",
+    "autres_noms": "The Old Hag",
+    "famille": "spectre",
+    "icone": "witch-face",
+    "lieu": "Twillingate",
+    "commune": "Twillingate",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "On se réveille, on ne peut pas bouger, et la Vieille est assise sur la poitrine. Elle est lourde, elle ne dit rien, elle a tout son temps. À Terre-Neuve, on peut aussi l'envoyer chez quelqu'un, en récitant sa prière à l'envers. Alors les gens dormaient avec une planche à clous sur le ventre, pointes en l'air. Il ne fallait pas se retourner. Pour s'en débarrasser, il suffit que quelqu'un dise votre nom à l'envers. Il faut un ami réveillé.",
+    "survie": "S'appeler Anna, ou Bob.",
+    "verite": "C'est la paralysie du sommeil. Le folkloriste David Hufford en fit une étude célèbre à Terre-Neuve en 1982.",
+    "sources": "https://en.wikipedia.org/wiki/Sleep_paralysis_in_folklore",
+    "oeuvre": "La Sorcière",
+    "artiste": "Albrecht Dürer",
+    "annee": "vers 1500",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer%2C_Witch_Riding_on_a_Goat%2C_c._1500-1501%2C_NGA_6674.jpg",
+    "equivalent": "une autre vieille dame qui vole",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -54.7642,
+     49.6489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-smoker",
+    "nom": "Le Fumeur du Labrador",
+    "autres_noms": "Esau Gillingham",
+    "famille": "spectre",
+    "icone": "hound",
+    "lieu": "Côte du Labrador, repère à Cartwright",
+    "commune": "Cartwright",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Vers 1910",
+    "texte": "Esau vendait un alcool si fort qu'on l'appelait la fumée. La police a cassé ses bidons. Il s'est habillé de peau blanche, il a pris quatorze chiens blancs, et personne ne l'a plus attrapé dans la neige. Avant de mourir, il a demandé à ne pas aller en enfer, et à conduire ses chiens jusqu'au Jugement dernier. On a dit oui. Les nuits de tempête, il passe, sans bruit, et il ramène les gens perdus jusqu'à une cabane. Il ne vend plus rien.",
+    "survie": "Suivre les chiens blancs.",
+    "verite": "Une légende encore vivante sur la côte. Des trappeurs jurent lui devoir la vie.",
+    "sources": "https://amp.cbc.ca/news/canada/newfoundland-labrador/nl-haunting-of-ol-smoker-1.5763129",
+    "oeuvre": "Le Trappeur en traîneau",
+    "artiste": "Cornelius Krieghoff",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fur_Trader_in_Toboggan_oil_painting_by_Cornelius_Krieghoff.jpg",
+    "equivalent": "un autre voyageur d’hiver",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -57.0198,
+     53.7062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-traverspine",
+    "nom": "Le Gorille de Traverspine",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Traverspine, North West River",
+    "commune": "North West River",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1913",
+    "texte": "La petite Michelin jouait à la lisière. Une chose velue, avec une crinière blanche, est sortie du bois, a souri, et lui a fait signe de venir. La mère est arrivée avec le fusil. Ça marchait debout ou à quatre pattes, ça cassait les racines pour manger dessous, et ça laissait des pieds à deux orteils. Les chiens ont eu peur, les bûcherons ont dormi avec leurs haches. Deux hivers plus tard, ça a disparu. La petite disait que ça souriait gentiment.",
+    "survie": "Ne pas répondre au sourire.",
+    "verite": "Rapporté en 1942 par l'explorateur Elliott Merrick. On a pensé à un ours malade, ou au carcajou.",
+    "sources": "https://en.wikipedia.org/wiki/North_West_River",
+    "oeuvre": "Traverspine, North West River",
+    "artiste": "photo Osmich",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sunset_littlelake.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.1473,
+     53.5381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-unipede",
+    "nom": "L'Unipède du Vinland",
+    "autres_noms": "Einfœtingr",
+    "famille": "lutin",
+    "icone": "leg",
+    "lieu": "L'Anse aux Meadows",
+    "commune": "L'Anse aux Meadows",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Vers 1010",
+    "texte": "Les Vikings débarquent en Amérique. Tout va bien. Puis un petit bonhomme brillant arrive en sautillant : il n'a qu'une jambe. Il tire une flèche dans le ventre de Thorvald, le frère de Leif Erikson, et il repart, toujours en sautillant, à toute vitesse. Thorvald regarde la flèche et dit : « Le pays est gras, j'ai du lard au ventre. » Puis il meurt. Les autres ont poursuivi l'unipède. À trois, avec six jambes. Il a gagné.",
+    "survie": "Ne pas faire la course à cloche-pied.",
+    "verite": "La scène est dans la Saga d'Érik le Rouge. Des restes de maisons vikings furent trouvés ici en 1960.",
+    "sources": "https://en.wikipedia.org/wiki/Monopod_(creature)",
+    "oeuvre": "Un sciapode",
+    "artiste": "Maître du prince de Piémont",
+    "annee": "XVe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sciapode.jpg",
+    "equivalent": "un unijambiste d’Europe",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -55.5324,
+     51.6018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-bellisland",
+    "nom": "Les Fées de Bell Island",
+    "autres_noms": "Butler's Marsh",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Butler's Marsh, Bell Island",
+    "commune": "Bell Island",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "XXe siècle",
+    "texte": "On va aux bleuets, on connaît le champ depuis toujours, et d'un coup on ne trouve plus la barrière. Les fées vous ont. Elles sont petites, en bonnet rouge, et elles ne veulent pas forcément de mal. On rentre trois heures plus tard, sans rien se rappeler, ou trois jours plus tard, un peu différent. Pour les éviter, on emporte du pain dans sa poche, ou l'on met sa veste à l'envers. Dans l'île, on reconnaît les cueilleurs à leurs coutures.",
+    "survie": "Du pain. Même rassis.",
+    "verite": "Croyance venue d'Irlande et toujours racontée. La folkloriste Barbara Rieti a recueilli des centaines de témoignages.",
+    "sources": "https://en.wikipedia.org/wiki/Bell_Island_(Newfoundland_and_Labrador)",
+    "oeuvre": "Butler's Marsh, Bell Island",
+    "artiste": "photo The Tedster",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rock_formation_on_Bell_Island.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.9658,
+     47.6328
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-torngat",
+    "nom": "Torngarsuk",
+    "autres_noms": "Le maître des monts Torngat",
+    "famille": "geant",
+    "icone": "bear-head",
+    "lieu": "Monts Torngat, repère à Nain",
+    "commune": "Nain",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il est le chef des esprits. Les uns disent que c'est un ours immense, d'autres un homme avec un seul bras, d'autres qu'il est petit comme un doigt et qu'il se porte dans une poche. Il commande les baleines, les phoques et la météo. Les chamans allaient lui demander conseil dans la montagne. Il n'aime pas qu'on lâche un pet dans sa maison : ça peut le tuer. C'est le seul point faible qu'on lui connaisse, et personne n'a osé vérifier.",
+    "survie": "Se retenir.",
+    "verite": "Les monts Torngat, « le lieu des esprits », forment un parc national géré avec les Inuits. Le détail vient d'un missionnaire du XVIIIe siècle.",
+    "sources": "https://en.wikipedia.org/wiki/Torngarsuk",
+    "oeuvre": "Torngarsuk",
+    "artiste": "Louis Le Breton",
+    "annee": "1863",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Torngarsuk.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.6966,
+     56.5415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-mummers",
+    "nom": "Les Mummers",
+    "autres_noms": "Les Jannies",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Saint-Jean de Terre-Neuve",
+    "commune": "Saint-Jean de Terre-Neuve",
+    "code_insee": "",
+    "departement": "Terre-Neuve-et-Labrador",
+    "code_dep": "NL",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Entre Noël et les Rois, on frappe. « Any mummers 'lowed in ? » Entrent des gens avec une taie d'oreiller sur la tête, les bottes au mauvais pied, le soutien-gorge par-dessus le manteau. Ils parlent en aspirant l'air. Il faut deviner qui c'est. Si l'on trouve, ils enlèvent le masque, et l'on boit. Si l'on ne trouve pas, on boit aussi. Une fois, il y en avait six à l'entrée et sept dans la cuisine. On a compté deux fois.",
+    "survie": "Compter à l'arrivée.",
+    "verite": "Interdit par la loi de 1861 à 1990, à cause des bagarres. Saint-Jean a maintenant son festival.",
+    "sources": "https://en.wikipedia.org/wiki/Mummering",
+    "oeuvre": "La parade des Mummers",
+    "artiste": "Wikimedia Commons",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:St._John%27s_Mummers_Parade.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.7067,
+     47.5647
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-partridge",
+    "nom": "Le Dinosaure de Partridge Creek",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "croc-jaws",
+    "lieu": "Partridge Creek, repère à Mayo",
+    "commune": "Mayo",
+    "code_insee": "",
+    "departement": "Yukon",
+    "code_dep": "YT",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1903",
+    "texte": "Ils chassaient l'élan. Ils ont trouvé, dans la boue, le dessin d'un ventre de neuf mètres, et des griffes. Le soir, au campement, une pierre a roulé, et il est passé au-dessus du ravin : un cératosaure, couvert de poils gris, avec une corne sur le nez, et du sang au menton. Ils l'ont regardé dix minutes. Le Père Lavagneux l'a revu un soir de Noël : il galopait sur la rivière gelée, avec un caribou dans la gueule. Il avait l'air pressé de rentrer.",
+    "survie": "Lui souhaiter un joyeux Noël.",
+    "verite": "Un récit du Français Georges Dupuy, paru dans « Je sais tout » en 1908. Le Yukon n'a rien confirmé.",
+    "sources": "https://en.wikipedia.org/wiki/The_Monster_of_%22Partridge_Creek%22",
+    "oeuvre": "Le monstre de Partridge Creek",
+    "artiste": "George Newnes",
+    "annee": "1908",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Partridge_Creek_Monster.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -135.8961,
+     63.5927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-mcgee",
+    "nom": "Sam McGee",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Lac Laberge, Whitehorse",
+    "commune": "Whitehorse",
+    "code_insee": "",
+    "departement": "Yukon",
+    "code_dep": "YT",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1907",
+    "texte": "Sam venait du Tennessee et il avait froid. Tout le temps. En mourant, il a fait promettre à son ami de le brûler, pour ne pas finir dans une tombe gelée. L'ami l'a traîné sur le traîneau pendant des jours, il a trouvé un vieux bateau échoué, il a allumé la chaudière et il a mis Sam dedans. Un peu plus tard, il a ouvert la porte pour voir. Sam était assis au milieu des flammes. Il a dit : « Ferme, tu fais entrer le froid ! »",
+    "survie": "Fermer la porte.",
+    "verite": "Un poème de Robert Service, employé de banque à Whitehorse, paru en 1907. Un vrai Sam McGee vivait là, et acheta plus tard ses propres « cendres » en souvenir.",
+    "sources": "https://en.wikipedia.org/wiki/The_Cremation_of_Sam_McGee",
+    "oeuvre": "Robert W. Service, l’auteur du poème",
+    "artiste": "anonyme",
+    "annee": "vers 1905",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Robert_W._Service.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -135.0549,
+     60.7216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-skookum",
+    "nom": "La grenouille de Skookum Jim",
+    "autres_noms": "Keish",
+    "famille": "fee",
+    "icone": "fish-monster",
+    "lieu": "Bonanza Creek et Carcross",
+    "commune": "Bonanza Creek et Carcross",
+    "code_insee": "",
+    "departement": "Yukon",
+    "code_dep": "YT",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1896",
+    "texte": "Un jour, Keish a sorti une grenouille d'un trou où elle mourait de soif. Plus tard, il s'est blessé au pied, et une grenouille est venue lécher la plaie. Elle a guéri. Puis, en rêve, une dame couverte d'or, avec une canne en or, l'a remercié et lui a montré une direction. C'était la Femme-Grenouille. Le 16 août 1896, il s'est penché sur un ruisseau pour boire. Cent mille personnes sont arrivées derrière lui. C'était le Klondike.",
+    "survie": "Aider les grenouilles.",
+    "verite": "Keish, dit Skookum Jim, de la nation tagish, est bien l'un des découvreurs. Il légua sa fortune à son peuple.",
+    "sources": "https://en.wikipedia.org/wiki/Keish",
+    "oeuvre": "Skookum Jim",
+    "artiste": "An untrimmed version of the same photo has the o",
+    "annee": "1898",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Skookum_Jim_Mason.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -134.7087,
+     60.1668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-sourtoe",
+    "nom": "Le Cocktail à l'orteil",
+    "autres_noms": "The Sourtoe Cocktail",
+    "famille": "ville",
+    "icone": "leg",
+    "lieu": "Downtown Hotel, Dawson",
+    "commune": "Dawson",
+    "code_insee": "",
+    "departement": "Yukon",
+    "code_dep": "YT",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1973",
+    "texte": "On vous sert un whisky, avec un orteil dedans. Un vrai, humain, conservé dans le sel. La règle est simple : on boit vite ou lentement, mais les lèvres doivent toucher l'orteil. Le premier a été perdu par un contrebandier dans les années vingt, gelé. Un mineur l'a avalé en 1980 en tombant de sa chaise. Depuis, des gens lèguent les leurs. Il y a une amende de deux mille cinq cents dollars pour qui l'avale. On vous donne un certificat.",
+    "survie": "Commander une bière.",
+    "verite": "Tout est vrai. Plus de cent mille personnes l'ont fait. En 2017, quelqu'un a volé l'orteil, puis l'a renvoyé par la poste avec des excuses.",
+    "sources": "https://en.wikipedia.org/wiki/Downtown_Hotel",
+    "oeuvre": "Downtown Hotel, Dawson",
+    "artiste": "photo TravelingOtter",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sourtoe_Cocktail_Preparation_-_Downtown_Hotel%2C_Dawson_City%2C_Yukon_Territory_%2812448567845%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -139.4333,
+     64.0622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-trapper",
+    "nom": "Le Trappeur fou de Rat River",
+    "autres_noms": "Albert Johnson",
+    "famille": "figure",
+    "icone": "beard",
+    "lieu": "Rat River, Fort McPherson",
+    "commune": "Fort McPherson",
+    "code_insee": "",
+    "departement": "Territoires du Nord-Ouest",
+    "code_dep": "NT",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1932",
+    "texte": "On est venu lui parler de pièges déplacés. Il n'a pas répondu, puis il a tiré. On a dynamité sa cabane : il est sorti du trou en tirant. Pendant quarante-huit jours, par moins quarante, il a semé la police, les chiens et un avion. Il a franchi une montagne de nuit, dans le blizzard, sans feu. Il a marché dans les traces des caribous. De toute la poursuite, on ne l'a entendu qu'une fois : il a ri. On n'a jamais su qui il était.",
+    "survie": "Ne pas toucher aux pièges des autres.",
+    "verite": "Tué le 17 février 1932, première chasse à l'homme avec un avion au pays. Des analyses d'ADN cherchent encore son nom.",
+    "sources": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)",
+    "oeuvre": "Le Trappeur fou",
+    "artiste": "RCMP",
+    "annee": "1932",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mad_Trapper-Na-1258-119.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -134.8824,
+     67.437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-waheela",
+    "nom": "Le Waheela",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "direwolf",
+    "lieu": "Nahanni, repère à Fort Liard",
+    "commune": "Fort Liard",
+    "code_insee": "",
+    "departement": "Territoires du Nord-Ouest",
+    "code_dep": "NT",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "XXe siècle",
+    "texte": "C'est un loup blanc, plus haut qu'un homme assis, avec de grosses pattes et une tête trop large. Il chasse seul. Les autres loups ne l'invitent pas. Dans la vallée des Sans-Tête, quand il manque quelque chose à quelqu'un, on dit que c'est lui, et il ne dément pas. Un mécanicien l'a vu de près et lui a tiré dessus avec du petit plomb. Le Waheela a regardé le plomb, puis le mécanicien, et il est rentré dans le bois, sans se presser.",
+    "survie": "Ne pas courir : ça lui donne des idées.",
+    "verite": "Raconté dans les années 1970 par le naturaliste Ivan Sanderson. On a rêvé d'un loup préhistorique survivant.",
+    "sources": "https://en.wikipedia.org/wiki/Amarok_(legendary_creature)",
+    "oeuvre": "Le Loup terrible",
+    "artiste": "Charles R. Knight",
+    "annee": "vers 1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_American_Museum_journal_%28c1900-%281918%29%29_%2817537635834%29.jpg",
+    "equivalent": "un loup préhistorique",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.4423,
+     60.2402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-yamoria",
+    "nom": "Yamoria et les Castors géants",
+    "autres_noms": "Yamǫ́rıa",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Bear Rock, Tulita",
+    "commune": "Tulita",
+    "code_insee": "",
+    "departement": "Territoires du Nord-Ouest",
+    "code_dep": "NT",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Des castors grands comme des maisons renversaient les canots des Dénés. Yamoria en a eu assez. Il les a poursuivis tout autour du Grand Lac de l'Ours, il en a tué trois, et il a étendu les peaux à sécher sur la montagne. On les voit encore : trois ronds sombres sur Bear Rock. Il a fait rôtir la viande, et la graisse a coulé dans le sol. Elle brûle toujours au bord du fleuve. Puis on a trouvé du pétrole juste là.",
+    "survie": "Ne pas construire de barrage.",
+    "verite": "Le logo de la nation dénée montre les trois peaux. Des castors géants, gros comme des ours, ont vraiment vécu ici.",
+    "sources": "https://www.nwttimeline.ca/stories/yamoria-marries-a-beaver/",
+    "oeuvre": "Le Castor d’Amérique",
+    "artiste": "John James Audubon",
+    "annee": "1844",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_American_Beaver_-_John_J._Audubon.jpg",
+    "equivalent": "un castor de taille normale",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -125.65,
+     64.93
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-smokinghills",
+    "nom": "Les Collines qui fument",
+    "autres_noms": "Smoking Hills",
+    "famille": "pierre",
+    "icone": "flame-claws",
+    "lieu": "Cap Bathurst, Paulatuk",
+    "commune": "Paulatuk",
+    "code_insee": "",
+    "departement": "Territoires du Nord-Ouest",
+    "code_dep": "NT",
+    "region": "Canada",
+    "precision": "site",
+    "attestation": "1826",
+    "texte": "En 1826, l'expédition de Franklin voit de la fumée sur la côte et se dit : des campements, enfin. On s'approche. Il n'y a personne. C'est la falaise qui fume, toute seule, depuis des siècles, au bord de l'océan gelé. On a rapporté une pierre au bateau et elle a troué le bureau du capitaine. Les Inuvialuits venaient y prendre du charbon et ils ont appelé le village d'à côté Paulatuk : « l'endroit où il y a de la suie ».",
+    "survie": "Ne pas poser la pierre sur un meuble.",
+    "verite": "Les schistes, riches en soufre et en charbon, s'enflamment à l'air. L'histoire du bureau troué est attribuée à une expédition suivante.",
+    "sources": "https://en.wikipedia.org/wiki/Smoking_Hills",
+    "oeuvre": "Cap Bathurst, Paulatuk",
+    "artiste": "photo Ansgar Walk",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Smoking_Hills_AXW_0129.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -126.55,
+     69.517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-olslavey",
+    "nom": "Ol' Slavey",
+    "autres_noms": "Le monstre du Grand Lac des Esclaves",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Grand Lac des Esclaves, repère à Yellowknife",
+    "commune": "Yellowknife",
+    "code_insee": "",
+    "departement": "Territoires du Nord-Ouest",
+    "code_dep": "NT",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "XXe siècle",
+    "texte": "Le lac fait six cents mètres de fond, le plus profond d'Amérique du Nord. Il est gelé huit mois par an, et l'on roule dessus en camion. Ol' Slavey vit en dessous et entend tout passer. L'été, il sort une tête de crocodile, ou de chien, ou de brochet, on n'est pas d'accord. Un pêcheur a dit qu'il avait six pieds de haut hors de l'eau et l'air de demander si la route était bientôt fermée.",
+    "survie": "Respecter la limite de vitesse sur la glace.",
+    "verite": "Le lac atteint 614 mètres. Son nom vient du peuple slavey, un nom que beaucoup souhaitent changer.",
+    "sources": "https://en.wikipedia.org/wiki/Great_Slave_Lake",
+    "oeuvre": "Grand Lac des Esclaves, repère à Yellowknife",
+    "artiste": "photo Sharingknowledge",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Late_April_on_Yellowknife_Bay%2C_NWT%2C_Canada..JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -114.2,
+     62.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-amarok",
+    "nom": "L'Amarok",
+    "autres_noms": "Le loup géant",
+    "famille": "bete",
+    "icone": "direwolf",
+    "lieu": "Baker Lake",
+    "commune": "Baker Lake",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Les loups chassent en bande. L'Amarok, lui, est assez grand pour chasser seul, et il mange ceux qui font pareil. Un garçon tout petit, dont on se moquait, a appelé le seigneur de la force. L'Amarok est venu, l'a enroulé dans sa queue et l'a secoué. Il en est tombé plein de petits os : c'étaient eux qui l'empêchaient de grandir. Il est revenu chaque jour. À la fin, le garçon portait des ours. On ne se moquait plus beaucoup.",
+    "survie": "Ne jamais chasser seul la nuit.",
+    "verite": "Le conte vient du Groenland, noté par Hinrich Rink. En inuktitut, « amaruq » veut simplement dire loup.",
+    "sources": "https://en.wikipedia.org/wiki/Amarok_(legendary_creature)",
+    "oeuvre": "Fenrir",
+    "artiste": "d’après un dessin du XIXe siècle",
+    "annee": "1874",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fenrir_%28Manual_of_Mythology%29.jpg",
+    "equivalent": "un loup géant du Nord",
+    "zone": "NU"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.0214,
+     64.3189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-ijiraq",
+    "nom": "Les Ijirait",
+    "autres_noms": "Le peuple du caribou",
+    "famille": "fee",
+    "icone": "ram-profile",
+    "lieu": "Igloolik",
+    "commune": "Igloolik",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "C'est un caribou, ou un corbeau, ou votre cousin. L'Ijiraq prend la forme qu'il veut, mais il garde les yeux rouges et la bouche dans le mauvais sens. Il emmène les enfants dans la toundra et il les oublie. Quand on l'a rencontré, on oublie aussi : il faut le raconter tout de suite, avant que ça s'efface. C'est pour ça qu'il y a si peu de témoignages, et qu'ils commencent tous par « Attends, je l'avais ».",
+    "survie": "L'écrire tout de suite.",
+    "verite": "Selon certains Inuits, ce sont des chasseurs partis trop au sud, coincés entre deux mondes. L'inuksuk aide à retrouver son chemin.",
+    "sources": "https://en.wikipedia.org/wiki/Ijiraq",
+    "oeuvre": "Caribou",
+    "artiste": "Dean Biggins",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Caribou.jpg",
+    "equivalent": "un vrai caribou, sans doute",
+    "zone": "NU"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.7948,
+     69.3789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-angikuni",
+    "nom": "Le Village du lac Angikuni",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "hooded-figure",
+    "lieu": "Lac Angikuni",
+    "commune": "Lac Angikuni",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "1930",
+    "texte": "En novembre 1930, le trappeur Joe Labelle arrive au village, trente personnes, et il appelle. Pas de réponse. La soupe a gelé dans le chaudron. Une aiguille est restée plantée dans un petit manteau. Les fusils sont au mur. Même le cimetière est vide. On aurait vu des lumières bleues dans le ciel. La police montée a fait une enquête très sérieuse et a conclu que le village n'avait jamais existé. C'est ce qui s'appelle disparaître.",
+    "survie": "Prendre une photo en arrivant.",
+    "verite": "Un article de journal de 1930, dont la photo était fausse. La police le dément encore sur son site.",
+    "sources": "https://en.wikipedia.org/wiki/Angikuni_Lake",
+    "oeuvre": "Lac Angikuni",
+    "artiste": "photo N. Perrault",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Angikuni_Lake.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.98,
+     62.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-adlet",
+    "nom": "Les Adlet",
+    "autres_noms": "Les hommes-chiens",
+    "famille": "bete",
+    "icone": "hound",
+    "lieu": "Kinngait",
+    "commune": "Kinngait",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Une femme avait épousé un chien. Elle a eu dix enfants : cinq étaient des chiens, et cinq étaient Adlet, homme en haut, chien en bas, très rapides et toujours affamés. Le grand-père ne pouvait plus nourrir tout le monde. Elle a mis les cinq chiens dans une semelle de botte et les a envoyés de l'autre côté de la mer. Ils ont eu des enfants là-bas : ce sont les Européens. Voilà comment on raconte l'histoire du monde, vue d'ici.",
+    "survie": "Rester modeste, et rendre la botte.",
+    "verite": "Noté vers 1880 par Franz Boas chez les Inuits de la Terre de Baffin.",
+    "sources": "https://en.wikipedia.org/wiki/Adlet",
+    "oeuvre": "Homme à tête de chien",
+    "artiste": "Hartmann Schedel",
+    "annee": "1493",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Schedel%27sche_Weltchronik-Dog_head.jpg",
+    "equivalent": "un cynocéphale d’Europe",
+    "zone": "NU"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.5432,
+     64.2323
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-kiviuq",
+    "nom": "Kiviuq",
+    "autres_noms": "L'éternel voyageur",
+    "famille": "figure",
+    "icone": "big-wave",
+    "lieu": "Gjoa Haven",
+    "commune": "Gjoa Haven",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Une tempête a emporté son kayak, et il voyage depuis. Il a échappé à la Femme-araignée, qui mangeait ses propres paupières. Il a épousé une renarde, puis une oie. L'oie est partie vers le sud. Il l'a suivie à pied, un géant lui a taillé un poisson dans un tronc d'arbre, et il a traversé la mer dessus. Il a vécu une vie après l'autre. On dit qu'il est toujours vivant, quelque part au chaud, et que son visage devient de la pierre.",
+    "survie": "Lui demander des nouvelles.",
+    "verite": "Le plus grand récit des Inuits, connu de l'Alaska au Groenland. Il faut plusieurs soirées pour tout dire.",
+    "sources": "https://en.wikipedia.org/wiki/Kiviuq",
+    "oeuvre": "Chasseur en kayak",
+    "artiste": "photo Ville Miettinen",
+    "annee": "2006",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Greenland_kayak_seal_hunter_2006.jpg",
+    "equivalent": "un chasseur du Groenland",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.8684,
+     68.628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-taqriaqsuit",
+    "nom": "Les Taqriaqsuit",
+    "autres_noms": "Le peuple des ombres",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Iqaluit",
+    "commune": "Iqaluit",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils habitent ici, comme tout le monde, avec leurs maisons, leurs chiens et leurs lampes. Seulement, on ne les voit pas. On entend des pas dans la neige, et des rires, et une bouilloire. Si l'on regarde droit, il n'y a rien. Si l'on regarde de côté, quelqu'un vient de tourner. Ils sont gentils, mais ils ne vous diront pas bonjour les premiers. Quelquefois, un des nôtres s'installe chez eux. Alors on entend un rire de plus.",
+    "survie": "Dire bonjour à tout hasard.",
+    "verite": "Des êtres d'ombre des récits inuits. Ils ne deviennent visibles qu'une fois morts.",
+    "sources": "https://en.wikipedia.org/wiki/Tariaksuq",
+    "oeuvre": "Une ombre",
+    "artiste": "photo w:Timitzer",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Shadowman-3.jpg",
+    "equivalent": "une ombre",
+    "zone": "NU"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.5214,
+     63.7493
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ca-nanook",
+    "nom": "Nanook",
+    "autres_noms": "Le Maître des ours",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Resolute",
+    "commune": "Resolute",
+    "code_insee": "",
+    "departement": "Nunavut",
+    "code_dep": "NU",
+    "region": "Canada",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Autrefois, l'ours blanc enlevait son manteau en rentrant chez lui, et c'était un homme comme un autre. Il écoute encore tout ce qu'on dit de lui, alors on ne se vante pas. Quand un chasseur en prend un, il suspend la peau quelques jours et lui donne des outils, pour la suite. L'ours rapporte aux autres : « Chez eux, on est bien reçu. » Si l'on a été grossier, il le raconte aussi. Alors on ne voit plus d'ours pendant longtemps.",
+    "survie": "Parler de lui avec respect. Il a l'ouïe fine.",
+    "verite": "En inuktitut, « nanuq » est l'ours polaire. Un film célèbre de 1922, « Nanouk l'Esquimau », a répandu ce nom.",
+    "sources": "https://en.wikipedia.org/wiki/Nanook",
+    "oeuvre": "L’Homme propose, Dieu dispose",
+    "artiste": "Edwin Landseer",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Man_proposes_god_disposes_-_Edwin_Landseer_-_RH.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.8409,
+     74.697
+    ]
+   }
   }
  ]
 }

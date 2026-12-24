@@ -10,6 +10,23 @@ ca-oak|By legend, how many deaths before Oak Island gives up its treasure?|Seven
 ca-calmar|What did the fishermen make of the giant squid of Thimble Tickle?|Dog food|An umbrella|A soup for the Queen|A postage stamp|They had tied it to a tree first.
 ca-sedna|What must be done for Sedna to give back the game?|Comb her hair|Give her gloves|Sing her a lullaby|Beat her at cards|She has no fingers left to hold the comb.
 ca-manipogo|What is Manipogo's neighbour called?|Winnipogo|Ontarigogo|Pogopogo|Kevin|It may be the same one: the lakes are joined.
+ca-sourtoe|What must your lips touch in the Dawson cocktail?|The toe|The lemon|The barman|The bottom of the glass|Do not swallow it. There is a fine.
+ca-stpaul|What did St. Paul build for Canada's hundredth birthday?|A landing pad for flying saucers|A swimming pool|A wooden bear|A tunnel|There is room, and it is free.
+ca-septheures|What does the Seven O'Clock Man always carry?|A watch|An umbrella|Skates|A bowler hat|He is punctual, you must give him that.
+ca-troispistoles|What was never to be taken off the church-building horse?|His bridle|His blanket|His hay|His name|The church is still one stone short.
+ca-montferrand|What did Joe Montferrand leave on the ceilings of inns?|The mark of his heel|His hat|An autograph|A rope|Nobody ever asked him to repaint.
+ca-trotteur|What did Alexis le Trotteur think he was?|A horse|A train|The king|His brother|Against the train, he was in the lead.
+ca-unipede|How many legs had the Vinlander who killed Thorvald?|One|Three|A hundred|He came by boat|Hopping, he outran all the Vikings.
+ca-mcgee|What did Sam McGee say when the boiler was opened?|“Close it, you're letting in the cold”|“Help”|“Another log”|“Hello, Mother”|He was from Tennessee.
+ca-bellisland|How do you avoid the fairies of Bell Island?|Wear your jacket inside out|Run|Whistle|Pay|You can tell the berry pickers by their seams.
+ca-mummers|What must you do when the mummers come in?|Guess who they are|Hide|Dance on the table|Call the priest|If you guess, you drink. If not, you drink too.
+ca-magnetic|What does your car do at the bottom of Magnetic Hill?|It rolls up by itself|It vanishes|It honks|It changes colour|So does water. So do tourists.
+ca-chenoo|How did the woman greet the Chenoo?|She called him Father|With a frying pan|With a song|She shut the door|He chopped the wood all winter.
+ca-nanabijou|Why is Nanabijou lying in the bay?|His silver mine was given away|He ate too much|He is waiting for the boat|He lost a bet|He will not get up. He is disappointed.
+ca-flinflon|Where does the town of Flin Flon get its name?|From the hero of a novel found without its ending|From the sound of a bell|From a general|From a cake|He had taken the ending with him.
+ca-yellowtop|What is special about the Bigfoot of Cobalt?|He is blond|He is polite|He is very small|He wears a hard hat|Only on top. Seen four times in sixty-four years.
+ca-yamoria|What did Yamoria do with the giant beavers' skins?|Stretched them on a mountain|Made a tent|Sold them|Made mittens|You can still see the three rounds on Bear Rock.
+ca-westpoint|What does Willie still do at the West Point lighthouse?|Turns off the lights behind the guests|Serves breakfast|Fishes|Sleeps|Fifty years on the job, never ill.
 =|10|All your fingers, and a mitten|The Sasquatch makes room for you on the bench. He is still blurry.
 =|8|You paddle well|The flying canoe has you home before six. No swearing on the way out.
 =|6|It will do, in mittens|There is enough left to hold a paddle, and to count the McLeod brothers.

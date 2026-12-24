@@ -38,7 +38,11 @@
    "Terre-Neuve-et-Labrador": "Newfoundland and Labrador",
    "Yukon": "Yukon",
    "Territoires du Nord-Ouest": "Northwest Territories",
-   "Nunavut": "Nunavut"
+   "Nunavut": "Nunavut",
+   "1 à 5": "1 to 5",
+   "6 à 9": "6 to 9",
+   "10 à 13": "10 to 13",
+   "14 et plus": "14 and more"
   }
  },
  "mots": {
@@ -53,22 +57,22 @@
   [
    1,
    "#3d2a21",
-   "1"
+   "1 à 5"
   ],
   [
-   2,
+   6,
    "#6b3825",
-   "2"
+   "6 à 9"
   ],
   [
-   3,
+   10,
    "#a5482a",
-   "3 ou 4"
+   "10 à 13"
   ],
   [
-   5,
+   14,
    "#e2602c",
-   "5 et plus"
+   "14 et plus"
   ]
  ],
  "cris": {
@@ -195,6 +199,350 @@
   "ca-nahanni": [
    "hachoir",
    "foret3"
+  ],
+  "ca-thetis": [
+   "fauve1",
+   "fauve2"
+  ],
+  "ca-valencia": [
+   "noyade",
+   "spectre3"
+  ],
+  "ca-siwash": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ca-sinulhkay": [
+   "dragon1",
+   "dragon4"
+  ],
+  "ca-kermode": [
+   "fauve1",
+   "foret2"
+  ],
+  "ca-corbeau": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "ca-kiidkyaas": [
+   "foret2",
+   "foret3"
+  ],
+  "ca-baxbakwa": [
+   "ogre1",
+   "ogre2"
+  ],
+  "ca-slumach": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ca-deadman": [
+   "sacre3",
+   "spectre1"
+  ],
+  "ca-barkerville": [
+   "ville1",
+   "ville3"
+  ],
+  "ca-napi": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ca-writing": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ca-minnewanka": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "ca-stpaul": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-smashedin": [
+   "taureau1",
+   "taureau2"
+  ],
+  "ca-trainfantome": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-hoodoos": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ca-quappelle": [
+   "eau1",
+   "eau2"
+  ],
+  "ca-moosejaw": [
+   "ville1",
+   "ville3"
+  ],
+  "ca-oldwives": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ca-mistaseni": [
+   "taureau1",
+   "taureau2"
+  ],
+  "ca-langenburg": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-roogaroo": [
+   "loup2",
+   "loup3"
+  ],
+  "ca-falconlake": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-whitehorse": [
+   "cheval1",
+   "cheval4"
+  ],
+  "ca-flinflon": [
+   "spectre4",
+   "spectre2"
+  ],
+  "ca-charlie": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-bannock": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ca-memegwesi": [
+   "lutin2",
+   "pierre1"
+  ],
+  "ca-igopogo": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "ca-nanabijou": [
+   "geant1",
+   "geant3"
+  ],
+  "ca-yellowtop": [
+   "singe1",
+   "foret1"
+  ],
+  "ca-baldoon": [
+   "chevre1",
+   "chevre2"
+  ],
+  "ca-gaasyendietha": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "ca-niagara": [
+   "fee1",
+   "fee3"
+  ],
+  "ca-prisonottawa": [
+   "chateau1",
+   "chateau3"
+  ],
+  "ca-donnelly": [
+   "hachoir",
+   "spectre4"
+  ],
+  "ca-gibraltar": [
+   "ankou",
+   "spectre3"
+  ],
+  "ca-thomson": [
+   "eau3",
+   "noyade"
+  ],
+  "ca-araignee": [
+   "serpent1",
+   "serpent3"
+  ],
+  "ca-latulipe": [
+   "diable",
+   "spectre4"
+  ],
+  "ca-septheures": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ca-loupgarou": [
+   "loup2",
+   "loup3"
+  ],
+  "ca-trotteur": [
+   "cheval2",
+   "cheval3"
+  ],
+  "ca-montferrand": [
+   "geant1",
+   "geant3"
+  ],
+  "ca-kuekuatsheu": [
+   "lutin4",
+   "lutin3"
+  ],
+  "ca-tshakapesh": [
+   "geant1",
+   "geant3"
+  ],
+  "ca-griffintown": [
+   "spectre2",
+   "spectre4"
+  ],
+  "ca-gougou": [
+   "ogre1",
+   "ogre2"
+  ],
+  "ca-troispistoles": [
+   "cheval1",
+   "cheval4"
+  ],
+  "ca-frontenac": [
+   "chateau1",
+   "chateau3"
+  ],
+  "ca-orleans": [
+   "spectre3",
+   "fee2"
+  ],
+  "ca-braillard": [
+   "spectre2",
+   "spectre4"
+  ],
+  "ca-oldned": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "ca-headlessnun": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ca-magnetic": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ca-chenoo": [
+   "ogre1",
+   "ogre2"
+  ],
+  "ca-sable": [
+   "noyade",
+   "spectre3"
+  ],
+  "ca-evangeline": [
+   "spectre4",
+   "spectre2"
+  ],
+  "ca-kluskap": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ca-westpoint": [
+   "eau2",
+   "noyade"
+  ],
+  "ca-hollandcove": [
+   "noyade",
+   "spectre3"
+  ],
+  "ca-oldhag": [
+   "spectre4",
+   "chat2"
+  ],
+  "ca-smoker": [
+   "loup1",
+   "meute"
+  ],
+  "ca-traverspine": [
+   "singe1",
+   "foret1"
+  ],
+  "ca-unipede": [
+   "pierre3",
+   "lutin2"
+  ],
+  "ca-bellisland": [
+   "fee1",
+   "fee3"
+  ],
+  "ca-torngat": [
+   "fauve1",
+   "foret2"
+  ],
+  "ca-mummers": [
+   "lutin1",
+   "ville2"
+  ],
+  "ca-partridge": [
+   "dragon1",
+   "dragon4"
+  ],
+  "ca-mcgee": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-skookum": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "ca-sourtoe": [
+   "pierre3",
+   "lutin2"
+  ],
+  "ca-trapper": [
+   "spectre4",
+   "spectre2"
+  ],
+  "ca-waheela": [
+   "loup3",
+   "loup2"
+  ],
+  "ca-yamoria": [
+   "geant1",
+   "geant3"
+  ],
+  "ca-smokinghills": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "ca-olslavey": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "ca-amarok": [
+   "loup3",
+   "loup2"
+  ],
+  "ca-ijiraq": [
+   "fee1",
+   "fee3"
+  ],
+  "ca-angikuni": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ca-adlet": [
+   "loup1",
+   "meute"
+  ],
+  "ca-kiviuq": [
+   "eau3",
+   "noyade"
+  ],
+  "ca-taqriaqsuit": [
+   "spectre2",
+   "spectre4"
+  ],
+  "ca-nanook": [
+   "fauve1",
+   "foret2"
   ]
  }
 }

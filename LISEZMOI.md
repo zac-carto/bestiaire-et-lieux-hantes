@@ -5,7 +5,8 @@ Une seule carte, un seul lien, plusieurs pays :
 - **France** : 176 créatures et 68 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer s'ouvrent dans un bandeau dépliant, sous la France, dans le volet des pays.
 - **Allemagne** : 108 créatures et 55 lieux, en français, en anglais et en allemand. Chaque Land a au moins trois légendes.
 - **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (20 et 11, îles des Antilles comprises), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
-- **États-Unis** (64 créatures et 28 lieux, une fiche au moins par État, plus Porto Rico, les îles Vierges, Guam, les Mariannes et les Samoa), **Canada** (26 et 10), **Nauru** (4 et 2) : en français et en anglais.
+- **États-Unis** (171 créatures et 99 lieux : deux fiches ou plus par État, davantage dans les plus grands, plus Porto Rico, les îles Vierges, Guam, les Mariannes et les Samoa), **Canada** (88 et 34, dans toutes les provinces et tous les territoires), **Nauru** (4 et 2) : en français et en anglais.
+- **Royaume-Uni** (137 et 48 : tous les comtés d'Angleterre, l'Écosse, le pays de Galles, l'Irlande du Nord, et quatorze îles et territoires dans le bandeau dépliant), **Irlande** (34 et 15, les vingt-six comtés) : en français et en anglais.
 - **Continents** : toucher « Europe » réunit les fiches de tous ses pays ; l'onglet des départements y montre les pays. Rien à préparer : `js/pays.js` les assemble.
 
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé (OpenStreetMap), qui apparaît quand on zoome.

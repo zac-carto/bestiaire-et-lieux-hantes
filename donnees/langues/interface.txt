@@ -174,3 +174,20 @@ Porto Rico | Puerto Rico | Puerto Rico | Puerto Rico | Puerto Rico | 波多黎�
 Guam | Guam | Guam | Guam | Guam | 关岛
 Îles Mariannes du Nord | Northern Mariana Islands | Islas Marianas del Norte | Nördliche Marianen | Inizi Mariana an Norzh | 北马里亚纳群岛
 Samoa américaines | American Samoa | Samoa Americana | Amerikanisch-Samoa | Samoa Amerikan | 美属萨摩亚
+Royaume-Uni | United Kingdom | Reino Unido | Vereinigtes Königreich | Rouantelezh-Unanet | 英国
+Irlande | Ireland | Irlanda | Irland | Iwerzhon | 爱尔兰
+Îles et territoires d’outre-mer | Islands and overseas territories | Islas y territorios de ultramar | Inseln und Überseegebiete | Inizi ha tiriadoù tramor | 岛屿和海外领地
+Île de Man | Isle of Man | Isla de Man | Insel Man | Enez Vanav | 马恩岛
+Jersey | Jersey | Jersey | Jersey | Jerzenez | 泽西岛
+Guernesey | Guernsey | Guernsey | Guernsey | Gwernenez | 根西岛
+Gibraltar | Gibraltar | Gibraltar | Gibraltar | Jibraltar | 直布罗陀
+Bermudes | Bermuda | Bermudas | Bermuda | Bermudez | 百慕大
+Îles Caïmans | Cayman Islands | Islas Caimán | Kaimaninseln | Inizi Kaiman | 开曼群岛
+Îles Vierges britanniques | British Virgin Islands | Islas Vírgenes Británicas | Britische Jungferninseln | Gwerc’hinizi Breizh-Veur | 英属维尔京群岛
+Anguilla | Anguilla | Anguila | Anguilla | Anguilla | 安圭拉
+Montserrat | Montserrat | Montserrat | Montserrat | Montserrat | 蒙特塞拉特
+Îles Turks-et-Caïcos | Turks and Caicos Islands | Islas Turcas y Caicos | Turks- und Caicosinseln | Inizi Turks ha Caicos | 特克斯和凯科斯群岛
+Îles Malouines | Falkland Islands | Islas Malvinas | Falklandinseln | Inizi Maloù | 福克兰群岛（马尔维纳斯）
+Sainte-Hélène, Ascension et Tristan da Cunha | Saint Helena, Ascension and Tristan da Cunha | Santa Elena, Ascensión y Tristán de Acuña | St. Helena, Ascension und Tristan da Cunha | Saint Helena, Ascension ha Tristan da Cunha | 圣赫勒拿、阿森松和特里斯坦-达库尼亚
+Îles Pitcairn | Pitcairn Islands | Islas Pitcairn | Pitcairninseln | Inizi Pitcairn | 皮特凯恩群岛
+Géorgie du Sud | South Georgia | Georgia del Sur | Südgeorgien | Georgia ar Su | 南乔治亚岛

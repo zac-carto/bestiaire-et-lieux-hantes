@@ -81,7 +81,11 @@
    "Îles Vierges américaines": "U.S. Virgin Islands",
    "Guam": "Guam",
    "Îles Mariannes du Nord": "Northern Mariana Islands",
-   "Samoa américaines": "American Samoa"
+   "Samoa américaines": "American Samoa",
+   "1 à 3": "1 to 3",
+   "4 ou 5": "4 or 5",
+   "6 à 8": "6 to 8",
+   "9 et plus": "9 and more"
   }
  },
  "mots": {
@@ -95,18 +99,23 @@
   ],
   [
    1,
+   "#3d2a21",
+   "1 à 3"
+  ],
+  [
+   4,
    "#6b3825",
-   "1"
+   "4 ou 5"
   ],
   [
-   2,
+   6,
    "#a5482a",
-   "2"
+   "6 à 8"
   ],
   [
-   3,
+   9,
    "#e2602c",
-   "3 et plus"
+   "9 et plus"
   ]
  ],
  "cris": {
@@ -377,6 +386,718 @@
   "us-tortue": [
    "fee_mer1",
    "eau3"
+  ],
+  "us-iliamna": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "us-keelut": [
+   "loup1",
+   "meute"
+  ],
+  "us-tizheruk": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-portlock": [
+   "singe1",
+   "foret1"
+  ],
+  "us-corbeau": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "us-akhlut": [
+   "loup3",
+   "loup2"
+  ],
+  "us-baychimo": [
+   "eau3",
+   "noyade"
+  ],
+  "us-sophia": [
+   "noyade",
+   "spectre3"
+  ],
+  "us-lakeworth": [
+   "chevre1",
+   "chevre2"
+  ],
+  "us-hollering": [
+   "fee1",
+   "fee3"
+  ],
+  "us-altonbridge": [
+   "ville1",
+   "ville3"
+  ],
+  "us-bragg": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-driskill": [
+   "ville1",
+   "ville3"
+  ],
+  "us-enchanted": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-aurora": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-pecosbill": [
+   "fouet",
+   "cheval2"
+  ],
+  "us-queenmary": [
+   "eau3",
+   "noyade"
+  ],
+  "us-tessie": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-nightcrawler": [
+   "pierre3",
+   "lutin2"
+  ],
+  "us-whaley": [
+   "ville1",
+   "ville3"
+  ],
+  "us-bodie": [
+   "ville1",
+   "ville3"
+  ],
+  "us-shasta": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-navire": [
+   "noyade",
+   "spectre3"
+  ],
+  "us-elizabethlake": [
+   "dragon1",
+   "dragon4"
+  ],
+  "us-coronado": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-bannack": [
+   "ville1",
+   "ville3"
+  ],
+  "us-nirumbee": [
+   "lutin2",
+   "pierre1"
+  ],
+  "us-garnet": [
+   "ville1",
+   "ville3"
+  ],
+  "us-mariana": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "us-dulce": [
+   "ville1",
+   "ville3"
+  ],
+  "us-kimo": [
+   "spectre1",
+   "spectre2"
+  ],
+  "us-loretto": [
+   "serpent1",
+   "serpent3"
+  ],
+  "us-shiprock": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "us-stjames": [
+   "ville1",
+   "ville3"
+  ],
+  "us-redghost": [
+   "taureau1",
+   "taureau2"
+  ],
+  "us-phoenixlights": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "us-birdcage": [
+   "ville1",
+   "ville3"
+  ],
+  "us-jerome": [
+   "ville1",
+   "ville3"
+  ],
+  "us-sitecah": [
+   "geant1",
+   "geant3"
+  ],
+  "us-pyramidlake": [
+   "noyade",
+   "spectre3"
+  ],
+  "us-mizpah": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-goldfield": [
+   "ville1",
+   "ville3"
+  ],
+  "us-cheesman": [
+   "sacre3",
+   "spectre1"
+  ],
+  "us-blucifer": [
+   "cheval1",
+   "cheval4"
+  ],
+  "us-snippy": [
+   "cheval2",
+   "cheval3"
+  ],
+  "us-heceta": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-shanghai": [
+   "ville1",
+   "ville3"
+  ],
+  "us-pontdieux": [
+   "geant1",
+   "geant3"
+  ],
+  "us-pedro": [
+   "lutin2",
+   "pierre1"
+  ],
+  "us-yellowstone": [
+   "eau2",
+   "noyade"
+  ],
+  "us-rawlins": [
+   "chateau1",
+   "chateau3"
+  ],
+  "us-paulding": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-griffon": [
+   "eau3",
+   "noyade"
+  ],
+  "us-seulchoix": [
+   "spectre2",
+   "spectre4"
+  ],
+  "us-iceman": [
+   "singe1",
+   "foret1"
+  ],
+  "us-pepie": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-palmer": [
+   "ville1",
+   "ville3"
+  ],
+  "us-kensington": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-northshore": [
+   "dragon1",
+   "dragon4"
+  ],
+  "us-dreammine": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-bryce": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-idahopen": [
+   "chateau1",
+   "chateau3"
+  ],
+  "us-coyote": [
+   "ogre2",
+   "baveux2"
+  ],
+  "us-nampa": [
+   "lutin2",
+   "pierre1"
+  ],
+  "us-theorosa": [
+   "ville1",
+   "ville3"
+  ],
+  "us-sallie": [
+   "ville1",
+   "ville3"
+  ],
+  "us-bluelight": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-hummel": [
+   "foret2",
+   "foret3"
+  ],
+  "us-blackbird": [
+   "spectre2",
+   "spectre4"
+  ],
+  "us-pahuk": [
+   "lutin4",
+   "lutin3"
+  ],
+  "us-unktehila": [
+   "serpent2",
+   "dragon4"
+  ],
+  "us-spiritmound": [
+   "lutin3",
+   "lutin1"
+  ],
+  "us-windcave": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-alexjohnson": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-miniwashitu": [
+   "taureau1",
+   "taureau2"
+  ],
+  "us-devilslake": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-writingrock": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "us-tillamook": [
+   "eau3",
+   "noyade"
+  ],
+  "us-multnomah": [
+   "fee1",
+   "fee3"
+  ],
+  "us-apecanyon": [
+   "singe1",
+   "foret1"
+  ],
+  "us-octopusarbre": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "us-maury": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-skirvin": [
+   "lavoir",
+   "spectre1"
+  ],
+  "us-beaver": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-mccurdy": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-spooklight": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-lemp": [
+   "ville1",
+   "ville3"
+  ],
+  "us-marktwain": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-staug": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "us-coralcastle": [
+   "chateau1",
+   "chateau3"
+  ],
+  "us-jouvence": [
+   "eau2",
+   "noyade"
+  ],
+  "us-flight19": [
+   "eau3",
+   "noyade"
+  ],
+  "us-spookhill": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-boyscout": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-summerwind": [
+   "chateau2",
+   "chateau1"
+  ],
+  "us-rocklake": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-lanier": [
+   "spectre1",
+   "spectre3"
+  ],
+  "us-pirateshouse": [
+   "ville1",
+   "ville3"
+  ],
+  "us-mooneyed": [
+   "lutin2",
+   "pierre1"
+  ],
+  "us-nunnehi": [
+   "fee1",
+   "fee3"
+  ],
+  "us-guidestones": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-enfield": [
+   "pierre3",
+   "lutin2"
+  ],
+  "us-hullhouse": [
+   "diable",
+   "spectre4"
+  ],
+  "us-kaskaskia": [
+   "eau3",
+   "noyade"
+  ],
+  "us-bachelor": [
+   "sacre3",
+   "spectre1"
+  ],
+  "us-blackangel": [
+   "sacre1",
+   "sacre2"
+  ],
+  "us-squirrel": [
+   "chateau1",
+   "chateau3"
+  ],
+  "us-okoboji": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-ripvan": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-cropsey": [
+   "hachoir",
+   "spectre4"
+  ],
+  "us-cardiff": [
+   "geant1",
+   "geant3"
+  ],
+  "us-montauk": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "us-fox": [
+   "spectre2",
+   "spectre4"
+  ],
+  "us-flyinghead": [
+   "ogre2",
+   "baveux2"
+  ],
+  "us-bladenboro": [
+   "fauve2",
+   "fauve1"
+  ],
+  "us-tramping": [
+   "diable",
+   "spectre4"
+  ],
+  "us-maco": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-barbenoire": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-deering": [
+   "eau3",
+   "noyade"
+  ],
+  "us-judaculla": [
+   "geant1",
+   "geant3"
+  ],
+  "us-whiteriver": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "us-gurdon": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-crescent": [
+   "ville1",
+   "ville3"
+  ],
+  "us-howler": [
+   "loup3",
+   "loup1"
+  ],
+  "us-carrollton": [
+   "spectre1",
+   "spectre2"
+  ],
+  "us-cahawba": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-myrtles": [
+   "ville1",
+   "ville3"
+  ],
+  "us-honeyisland": [
+   "fauve1",
+   "fauve2"
+  ],
+  "us-lalaurie": [
+   "ville1",
+   "ville3"
+  ],
+  "us-manchac": [
+   "spectre4",
+   "chat2"
+  ],
+  "us-pascagoula": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-singingriver": [
+   "eau3",
+   "noyade"
+  ],
+  "us-mcraven": [
+   "ville1",
+   "ville3"
+  ],
+  "us-centralia": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "us-kecksburg": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "us-sevengates": [
+   "diable",
+   "spectre4"
+  ],
+  "us-bessie": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-mansfield": [
+   "chateau1",
+   "chateau3"
+  ],
+  "us-moonville": [
+   "ville1",
+   "ville3"
+  ],
+  "us-melonheads": [
+   "lutin1",
+   "lutin4"
+  ],
+  "us-athens": [
+   "chateau1",
+   "chateau3"
+  ],
+  "us-richmondvampire": [
+   "spectre2",
+   "spectre1"
+  ],
+  "us-pungo": [
+   "spectre4",
+   "chat2"
+  ],
+  "us-dismal": [
+   "spectre3",
+   "fee2"
+  ],
+  "us-beale": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-spearfinger": [
+   "spectre4",
+   "chat2"
+  ],
+  "us-wampus": [
+   "fauve2",
+   "fauve1"
+  ],
+  "us-reelfoot": [
+   "eau2",
+   "noyade"
+  ],
+  "us-orpheum": [
+   "spectre1",
+   "spectre2"
+  ],
+  "us-uktena": [
+   "serpent2",
+   "dragon4"
+  ],
+  "us-collins": [
+   "spectre2",
+   "spectre1"
+  ],
+  "us-mackey": [
+   "ville1",
+   "ville3"
+  ],
+  "us-crawfordsville": [
+   "ogre2",
+   "baveux2"
+  ],
+  "us-manitou": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-willard": [
+   "spectre1",
+   "spectre2"
+  ],
+  "us-pamola": [
+   "geant2",
+   "geant4"
+  ],
+  "us-seguin": [
+   "lavoir",
+   "spectre1"
+  ],
+  "us-grafton": [
+   "taureau1",
+   "taureau2"
+  ],
+  "us-greenbrier": [
+   "spectre2",
+   "spectre4"
+  ],
+  "us-johnhenry": [
+   "geant1",
+   "geant3"
+  ],
+  "us-chessie": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-bennington": [
+   "foret2",
+   "foret3"
+  ],
+  "us-chocorua": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-oceanborn": [
+   "spectre4",
+   "spectre2"
+  ],
+  "us-webster": [
+   "diable",
+   "spectre4"
+  ],
+  "us-pukwudgie": [
+   "lutin3",
+   "lutin1"
+  ],
+  "us-gloucester": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-whydah": [
+   "eau3",
+   "noyade"
+  ],
+  "us-clinton": [
+   "foret2",
+   "foret3"
+  ],
+  "us-martiens": [
+   "geant1",
+   "geant3"
+  ],
+  "us-maui": [
+   "geant1",
+   "geant3"
+  ],
+  "us-kamapuaa": [
+   "ogre1",
+   "ogre2"
+  ],
+  "us-moodus": [
+   "pierre2",
+   "pierre1"
+  ],
+  "us-blackdog": [
+   "loup1",
+   "meute"
+  ],
+  "us-merman": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "us-palatine": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "us-yunque": [
+   "foret2",
+   "foret3"
+  ],
+  "us-jumbee": [
+   "spectre1",
+   "spectre2"
   ]
  }
 }

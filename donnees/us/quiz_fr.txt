@@ -14,6 +14,27 @@ us-busco|Qu'est-ce que la Bête de Busco ?|Une tortue|Un taureau|Un tracteur|Un 
 us-tortue|Que faut-il faire pour voir la Tortue et le Requin de Vaitogi ?|Chanter|Jeter du pain|Nager à l'envers|Payer un billet|Et ne pas montrer du doigt.
 us-egouts|Qu'ont trouvé des garçons dans un égout de New York en 1935 ?|Un alligator|Un trésor|Une baleine|Leur oncle|Deux mètres quarante, et très surpris.
 us-cooper|Qu'a laissé D. B. Cooper sur son siège ?|Sa cravate|Son chapeau|Un pourboire et un poème|Son dentier|Il avait aussi payé ses consommations.
+us-lakeworth|Que lança l'homme-chèvre du lac Worth sur les curieux ?|Un pneu, avec la jante|Un poisson|Une chèvre|Des injures|Trente personnes ont reculé ensemble.
+us-pecosbill|Que prit Pecos Bill comme fouet ?|Un serpent à sonnette|Un lasso d'or|Une tornade|Sa ceinture|La tornade, c'était pour se promener.
+us-nightcrawler|À quoi ressemble le marcheur de Fresno ?|À un pantalon vide|À un parapluie|À une girafe|À un drap|Le petit derrière, c'est sans doute son short.
+us-bodie|Que ne faut-il pas emporter de Bodie ?|Un clou|Une photo|Un sandwich|Une bonne idée|Ni rien d'autre. Le musée reçoit des excuses par la poste.
+us-shasta|Avec quoi les Lémuriens du mont Shasta paient-ils l'épicerie ?|Des pépites d'or|Un chèque|Des coquillages|Un sourire|Ils ne prennent pas la monnaie.
+us-kimo|Que laisse-t-on à Bobby au théâtre KiMo ?|Des beignets|Un fauteuil|Une bougie|Un programme|Un metteur en scène les a enlevés. Une fois.
+us-blucifer|Qui accueille les voyageurs à l'aéroport de Denver ?|Un cheval bleu aux yeux rouges|Un ours en smoking|Un chef cuisinier|Un lutin|Il a tué son sculpteur. On l'a installé quand même.
+us-redghost|Qu'était le Fantôme rouge d'Arizona ?|Un chameau|Un cheval|Un taureau|Un rideau|L'armée en avait commandé. Il a gardé son cavalier.
+us-iceman|Où gardait-on l'Homme des glaces du Minnesota ?|Dans une remorque|Au Smithsonian|Dans un lac|Chez le dentiste|Vingt-cinq cents l'entrée. Il avait l'air fâché.
+us-spiritmound|Combien mesurent les démons de Spirit Mound ?|Quarante-cinq centimètres|Trois mètres|Comme vous|Ça dépend du vent|Lewis et Clark y sont allés à onze, avec le chien.
+us-windcave|Que fit la grotte qui respire au cow-boy ?|Elle lui prit son chapeau|Elle l'avala|Elle éternua|Elle lui dit bonjour|Elle le lui avait d'abord lancé en l'air.
+us-mccurdy|Où retrouva-t-on Elmer McCurdy en 1976 ?|Dans un train fantôme, en décor|Dans sa tombe|À la banque|En Suède|Soixante-cinq ans de carrière, tous après sa mort.
+us-octopusarbre|De quoi le poulpe des arbres a-t-il peur ?|Du Sasquatch|De la pluie|Des crabes|Du vide|Il le trouve délicieux.
+us-coralcastle|Qui a bâti Coral Castle ?|Un petit homme, seul, la nuit|Des géants|L'armée|Une fourmilière|Onze cents tonnes. Agnes n'est jamais venue voir.
+us-ripvan|Combien de temps Rip Van Winkle a-t-il dormi ?|Vingt ans|Une nuit|Cent ans|Le temps d'une sieste|Il avait bu avec des gens qui jouaient aux quilles.
+us-cardiff|De quoi était fait le géant de Cardiff ?|De gypse|De chair|De beurre|D'os de mammouth|On payait quand même pour le voir.
+us-johnhenry|Contre quoi John Henry a-t-il fait la course ?|Une machine à percer|Un train|Le Diable|Un cheval|Il a gagné. La machine ne s'en est pas vantée.
+us-chessie|Qu'a-t-on attrapé en 1994 en cherchant Chessie ?|Un lamantin de Floride|Un sous-marin|Un serpent|Une botte|On l'a renvoyé en avion.
+us-enfield|Combien de jambes a l'horreur d'Enfield ?|Trois|Deux|Six|Aucune, elle flotte|Elle gratte poliment avant.
+us-bessie|Dans quel lac nage Bessie ?|Le lac Érié|Le lac Tahoe|Le lac Champlain|Le Loch Ness|C'est Nessie, avec un B et moins de brouillard.
+us-maui|Comment Māui a-t-il ralenti le soleil ?|Au lasso|Avec un nuage|En le vexant|Avec un filet à crevettes|Sa mère n'arrivait pas à faire sécher le linge.
 =|10|Tous les doigts. Bigfoot se retourne.|Il vous a reconnu. Il vous fait un petit signe, à l'image trois cent cinquante-deux.
 =|8|Très bien, shérif|Bullock vous serre la main. La sienne est froide, mais il est poli.
 =|6|De quoi tenir une guitare|Au carrefour, un monsieur en noir propose de l'accorder. Comptez après.

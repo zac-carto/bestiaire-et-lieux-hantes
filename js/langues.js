@@ -45,7 +45,8 @@ const Langue = (() => {
   };
   // Première visite : la langue du navigateur, si on l'a ; sinon l'anglais
   const sienne = (navigator.languages || [navigator.language || 'fr']).map(x => x.slice(0, 2)).find(x => NOMS[x]) || 'en';
-  const depart = lire() || sienne; voulue = depart; if (depart !== 'fr') choisir(depart, false); else if (Pays.code() !== 'fr') setTimeout(appliquer);
+  const depart = lire() || sienne; voulue = depart; if (depart !== 'fr') choisir(depart, false);
+  if (Pays.code() !== 'fr') addEventListener('DOMContentLoaded', () => { Pays.donnees(); appliquer(); }); // une fois toutes les données lues : un continent en réunit plusieurs
   return { T, choisir, pourPays, fiche, siecle, code: () => code, appliquer };
 })();
 const T = Langue.T;

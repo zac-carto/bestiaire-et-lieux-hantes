@@ -10,6 +10,23 @@ ca-oak|Selon la légende, combien de morts faut-il pour qu'Oak Island rende son 
 ca-calmar|Qu'ont fait les pêcheurs du calmar géant de Thimble Tickle ?|De la pâtée pour chiens|Un parapluie|Une soupe pour la reine|Un timbre-poste|Ils l'avaient d'abord attaché à un arbre.
 ca-sedna|Que faut-il faire pour que Sedna rende le gibier ?|Lui peigner les cheveux|Lui offrir des gants|Lui chanter une berceuse|La battre aux cartes|Elle n'a plus de doigts pour tenir le peigne.
 ca-manipogo|Comment s'appelle le voisin de Manipogo ?|Winnipogo|Ontarigogo|Pogopogo|Kevin|C'est peut-être le même : les lacs communiquent.
+ca-sourtoe|Que doivent toucher les lèvres dans le cocktail de Dawson ?|L'orteil|Le citron|Le barman|Le fond du verre|Ne l'avalez pas. Il y a une amende.
+ca-stpaul|Qu'a construit St. Paul pour les cent ans du Canada ?|Une piste pour soucoupes volantes|Une piscine|Un ours en bois|Un tunnel|Il y a de la place, et c'est gratuit.
+ca-septheures|Que porte toujours le Bonhomme Sept Heures ?|Une montre|Un parapluie|Des patins|Un chapeau melon|Il est ponctuel, on ne peut pas lui reprocher ça.
+ca-troispistoles|Que ne fallait-il jamais enlever au cheval bâtisseur ?|Sa bride|Sa couverture|Son foin|Son nom|Il manque toujours une pierre à l'église.
+ca-montferrand|Que laissait Jos Montferrand au plafond des auberges ?|La marque de son talon|Son chapeau|Un autographe|Une corde|On ne lui a jamais demandé de repeindre.
+ca-trotteur|Pour qui se prenait Alexis le Trotteur ?|Pour un cheval|Pour un train|Pour le roi|Pour son frère|Contre le train, il avait de l'avance.
+ca-unipede|Combien de jambes a l'habitant du Vinland qui tua Thorvald ?|Une|Trois|Cent|Il est venu en barque|À cloche-pied, il a semé tous les Vikings.
+ca-mcgee|Que dit Sam McGee quand on ouvrit la chaudière ?|« Ferme, tu fais entrer le froid »|« Au secours »|« Encore une bûche »|« Bonjour, maman »|Il venait du Tennessee.
+ca-bellisland|Comment éviter les fées de Bell Island ?|En mettant sa veste à l'envers|En courant|En sifflant|En payant|On reconnaît les cueilleurs à leurs coutures.
+ca-mummers|Que faut-il faire quand les Mummers entrent chez vous ?|Deviner qui ils sont|Se cacher|Danser sur la table|Appeler le curé|Si l'on trouve, on boit. Sinon, on boit aussi.
+ca-magnetic|Que fait votre voiture au bas de la Côte magnétique ?|Elle remonte toute seule|Elle disparaît|Elle klaxonne|Elle change de couleur|L'eau aussi. Les touristes aussi.
+ca-chenoo|Comment la femme a-t-elle accueilli le Chenoo ?|En l'appelant Père|À coups de poêle|En chantant|En fermant la porte|Il a coupé le bois tout l'hiver.
+ca-nanabijou|Pourquoi Nanabijou est-il couché dans la baie ?|On a révélé sa mine d'argent|Il a trop mangé|Il attend le bateau|Il a perdu un pari|Il ne se lèvera pas. Il est déçu.
+ca-flinflon|D'où vient le nom de la ville de Flin Flon ?|Du héros d'un roman trouvé sans la fin|D'un bruit de cloche|D'un général|D'un gâteau|La fin du livre, il l'avait emportée.
+ca-yellowtop|Qu'a de particulier le Bigfoot de Cobalt ?|Il est blond|Il est poli|Il est très petit|Il porte un casque|Seulement sur la tête. Vu quatre fois en soixante-quatre ans.
+ca-yamoria|Que fit Yamoria des peaux des castors géants ?|Il les étendit sur une montagne|Il en fit une tente|Il les vendit|Il en fit des moufles|On voit encore les trois ronds sur Bear Rock.
+ca-westpoint|Que fait encore Willie au phare de West Point ?|Il éteint les lumières derrière les clients|Il sert le petit déjeuner|Il pêche|Il dort|Cinquante ans de service, jamais malade.
 =|10|Tous les doigts, et une mitaine|Le Sasquatch vous fait une petite place sur le banc. Il est encore flou.
 =|8|Vous pagayez bien|Le canot volant vous ramène avant six heures. Ne jurez pas en descendant.
 =|6|Ça passe, avec des moufles|Il reste de quoi tenir une rame, et de quoi compter les frères McLeod.

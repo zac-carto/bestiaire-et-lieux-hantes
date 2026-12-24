@@ -1,0 +1,278 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>d’Irlande</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>d’Irlande</span></small>",
+   "Tous les départements": "Tous les comtés",
+   "Choisissez un département": "Choisissez un comté",
+   "Aucun département ne correspond.": "Aucun comté ne correspond.",
+   "Département, créature, lieu": "Comté, créature, lieu",
+   "Départements": "Comtés",
+   "Département": "Comté",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par comté : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Comtés » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Ireland</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Ireland</span></small>",
+   "Tous les départements": "All counties",
+   "Choisissez un département": "Choose a county",
+   "Aucun département ne correspond.": "No county matches.",
+   "Département, créature, lieu": "County, creature, place",
+   "Départements": "Counties",
+   "Département": "County",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per county: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Counties”: pick one, and night falls on the others.",
+   "Carlow": "Carlow",
+   "Cavan": "Cavan",
+   "Clare": "Clare",
+   "Cork": "Cork",
+   "Donegal": "Donegal",
+   "Dublin": "Dublin",
+   "Galway": "Galway",
+   "Kerry": "Kerry",
+   "Kildare": "Kildare",
+   "Kilkenny": "Kilkenny",
+   "Laois": "Laois",
+   "Leitrim": "Leitrim",
+   "Limerick": "Limerick",
+   "Longford": "Longford",
+   "Louth": "Louth",
+   "Mayo": "Mayo",
+   "Meath": "Meath",
+   "Monaghan": "Monaghan",
+   "Offaly": "Offaly",
+   "Roscommon": "Roscommon",
+   "Sligo": "Sligo",
+   "Tipperary": "Tipperary",
+   "Waterford": "Waterford",
+   "Westmeath": "Westmeath",
+   "Wexford": "Wexford",
+   "Wicklow": "Wicklow",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "ie-dearg": [
+   "spectre2",
+   "spectre1"
+  ],
+  "ie-montpelier": [
+   "fauve2",
+   "fauve1"
+  ],
+  "ie-dolocher": [
+   "ogre2",
+   "baveux2"
+  ],
+  "ie-marsh": [
+   "spectre2",
+   "spectre4"
+  ],
+  "ie-puck": [
+   "lutin1",
+   "ville2"
+  ],
+  "ie-glendalough": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "ie-loftus": [
+   "diable",
+   "spectre4"
+  ],
+  "ie-duckett": [
+   "spectre4",
+   "chat2"
+  ],
+  "ie-kyteler": [
+   "spectre4",
+   "chat2"
+  ],
+  "ie-ossory": [
+   "loup2",
+   "loup3"
+  ],
+  "ie-cliodhna": [
+   "eau3",
+   "noyade"
+  ],
+  "ie-blarney": [
+   "chateau1",
+   "chateau3"
+  ],
+  "ie-beara": [
+   "spectre4",
+   "chat2"
+  ],
+  "ie-charles": [
+   "spectre1",
+   "spectre3"
+  ],
+  "ie-oisin": [
+   "cheval3",
+   "chasse1"
+  ],
+  "ie-puckfair": [
+   "chevre1",
+   "chevre2"
+  ],
+  "ie-dunquin": [
+   "sacre1",
+   "sacre2"
+  ],
+  "ie-gur": [
+   "cheval3",
+   "chasse1"
+  ],
+  "ie-donn": [
+   "cheval3",
+   "chasse1"
+  ],
+  "ie-devilsbit": [
+   "ogre2",
+   "baveux2"
+  ],
+  "ie-biddy": [
+   "spectre4",
+   "chat2"
+  ],
+  "ie-aibell": [
+   "fee1",
+   "fee3"
+  ],
+  "ie-scattery": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "ie-derrygimlagh": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "ie-finnbheara": [
+   "fee1",
+   "fee3"
+  ],
+  "ie-crom": [
+   "geant2",
+   "geant4"
+  ],
+  "ie-sionnan": [
+   "eau2",
+   "noyade"
+  ],
+  "ie-caoranach": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "ie-grace": [
+   "eau3",
+   "noyade"
+  ],
+  "ie-medb": [
+   "sacre1",
+   "sacre2"
+  ],
+  "ie-diarmuid": [
+   "ogre2",
+   "baveux2"
+  ],
+  "ie-dobhar": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "ie-balor": [
+   "geant2",
+   "geant4"
+  ],
+  "ie-purgatoire": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ie-monaghan": [
+   "cheval3",
+   "chasse1"
+  ],
+  "ie-cuchulainn": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "ie-leprechaun": [
+   "lutin1",
+   "lutin4"
+  ],
+  "ie-tlachtga": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "ie-newgrange": [
+   "serpent1",
+   "serpent3"
+  ],
+  "ie-tara": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ie-kilkea": [
+   "cheval3",
+   "chasse1"
+  ],
+  "ie-dunamase": [
+   "loup1",
+   "meute"
+  ],
+  "ie-leap": [
+   "chateau1",
+   "chateau3"
+  ],
+  "ie-lir": [
+   "fee1",
+   "fee3"
+  ],
+  "ie-uisneach": [
+   "fauve2",
+   "fauve1"
+  ],
+  "ie-midir": [
+   "fee1",
+   "fee3"
+  ],
+  "ie-oweynagat": [
+   "pierre2",
+   "pierre1"
+  ],
+  "ie-banshee": [
+   "spectre4",
+   "chat2"
+  ],
+  "ie-peargorta": [
+   "ogre2",
+   "baveux2"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

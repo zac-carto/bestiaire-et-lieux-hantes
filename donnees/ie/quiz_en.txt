@@ -1,0 +1,25 @@
+ie-leprechaun|How many shoes does a leprechaun make?|Just one|A pair a day|Twelve|None, he sells them|The other one is his business.
+ie-banshee|Who does the Banshee weep for?|The old families|Everybody|The English|Herself|The others manage with the telephone.
+ie-monaghan|What is the Dullahan afraid of?|Gold|Garlic|Cats|Stairs|One pin will do. He turns back, offended.
+ie-loftus|What did Anne Tottenham see under the table?|A cloven hoof|An ace of spades|A black dog|Her mother|Always look under the table.
+ie-blarney|How do you kiss the Blarney Stone?|Lying on your back, head over the drop|On your knees|By post|In pairs|A gentleman holds your legs. Be nice to him.
+ie-puckfair|Who reigns over Killorglin three days a year?|A goat|A schoolboy|A ghost|The postman|He tells the others nothing.
+ie-oisin|What was Oisín not to do on his return?|Set foot on the ground|Say hello|Eat an apple|Shave|Three hundred years were waiting down there.
+ie-devilsbit|What did the Devil bite while flying over Ireland?|A mountain|A bishop|A cloud|A cow|He broke a tooth.
+ie-derrygimlagh|What does the merrow keep in his lobster pots?|The souls of the drowned|Lobsters|Brandy|His socks|Nice and warm, he says. He means well.
+ie-grace|What did Grace O'Malley do with the Queen's handkerchief?|Threw it in the fire|Framed it|Returned it ironed|Sold it|It had been used. At home they do not keep those.
+ie-medb|What was Queen Medb killed with?|A piece of cheese|A golden spear|A look|A tart|Very dry, shot from a sling.
+ie-dobhar|What does the Dobhar-chú do just before it dies?|It whistles|It weeps|It apologises|It counts to ten|To call the other one. There is always another one.
+ie-balor|How many men does it take to lift Balor's eyelid?|Four|One|A hundred|None, he blinks|By a handle. Stand behind.
+ie-newgrange|How long did Aengus ask to keep his father's house?|A day and a night|A thousand years|The weekend|Until Christmas|That is what the world is made of. He is still there.
+ie-tara|What did the stone of Tara do under the true king's foot?|It cried out|It laughed|It grew warm|It rolled|Since then everyone tries, looking casual.
+ie-oweynagat|How many legs has the Morrígan's horse?|One|Three|Eight|He would rather not say|It gets along all the same.
+ie-donn|What is Donn doing when there are clouds on his hill?|Getting the rain ready|Closing the shutters|Leaving|Whistling for his horse|It is the county's weather forecast.
+ie-peargorta|What should you carry against the hungry grass?|A crust of bread|A shamrock|A coin with a hole|A pebble|Even a tiny one. You never know where you step.
+ie-dearg|What was laid every evening on the Dearg Due's grave?|Stones|Flowers|Milk|A new lid|One evening, everyone thought someone else had done it.
+=|10|All your fingers. Medb is hiring you.|She has a bull to fetch. Wear a helmet, because of the cheese.
+=|8|Very good. You have kissed the stone.|They had you by the legs, and you were already talking.
+=|6|Enough to lace a shoe|Only one. The leprechaun is seeing to the other.
+=|4|The Banshee is looking you up in the directory|She cannot find you. That is rather a good sign.
+=|2|You have a pincer left|The merrow took you for a lobster. It is warm in the pot.
+=|0|The Dullahan offers you his hand|It is the only one free. The other is holding his head.

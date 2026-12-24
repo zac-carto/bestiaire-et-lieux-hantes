@@ -1,5 +1,5 @@
 """Prépare les fonds d'un pays (contour, régions, voisins, fleuves, lacs), ou de l'outre-mer français.
-Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, ou fr pour l'outre-mer). Demande shapely.
+Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, gb, ie, ou fr pour l'outre-mer). Demande shapely.
 Sources : Natural Earth 1:10 000 000 (régions : adm1.json) ; Andorre, Liechtenstein, Monaco et Nauru, trop petits pour lui : OpenStreetMap (osm.json, ODbL) ;
 départements d'outre-mer : france-geojson. Pour un nouveau pays, ajouter un bloc à REGLAGES : cadre, régions (code, nom français, nom local), fleuves."""
 import json, math, os, pathlib, sys
@@ -149,12 +149,125 @@ VI|Îles Vierges américaines|U.S. Virgin Islands|vi
 GU|Guam|Guam|gu
 MP|Îles Mariannes du Nord|Northern Mariana Islands|mp
 AS|Samoa américaines|American Samoa|as""")),
+ 'gb': dict(iso='GBR', nom='Royaume-Uni', vue=(-8.7, 49.8, 1.8, 60.9), tol=.004, mini=.0001, lac=.004, trait=.35, regions=R("""BDF|Bedfordshire|Bedfordshire|BDF CBF LUT
+BRK|Berkshire|Berkshire|WBK WOK BRC WNM SLG RDG
+BKM|Buckinghamshire|Buckinghamshire|BKM MIK
+CAM|Cambridgeshire|Cambridgeshire|CAM PTE
+CHS|Cheshire|Cheshire|CHW CHE HAL WRT
+CON|Cornouailles|Cornwall|CON IOS
+CMA|Cumbria|Cumbria
+DBY|Derbyshire|Derbyshire|DBY DER
+DEV|Devon|Devon|DEV TOB PLY
+DOR|Dorset|Dorset|DOR BMH POL
+DUR|Durham|County Durham|DUR HPL STT DAL
+ESS|Essex|Essex|ESS SOS THR
+GLS|Gloucestershire|Gloucestershire|GLS SGC
+BST|Bristol|Bristol
+GTL|Grand Londres|Greater London|*
+GTM|Grand Manchester|Greater Manchester|WGN SKP SLF BOL TRF MAN OLD RCH TAM BUR
+HAM|Hampshire|Hampshire|HAM POR STH
+HEF|Herefordshire|Herefordshire
+HRT|Hertfordshire|Hertfordshire
+IOW|Île de Wight|Isle of Wight
+KEN|Kent|Kent|KEN MDW
+LAN|Lancashire|Lancashire|LAN BPL BBD
+LEI|Leicestershire|Leicestershire|LEC LCE
+LIN|Lincolnshire|Lincolnshire|LIN NLN NEL
+MSY|Merseyside|Merseyside|WRL KWL LIV SFT SHN
+WMD|Midlands de l'Ouest|West Midlands|SOL COV BIR SAW DUD WLL WLV
+NFK|Norfolk|Norfolk
+NTH|Northamptonshire|Northamptonshire
+NBL|Northumberland|Northumberland
+NTT|Nottinghamshire|Nottinghamshire|NTT NGM
+OXF|Oxfordshire|Oxfordshire
+RUT|Rutland|Rutland
+SHR|Shropshire|Shropshire|SHR TFW
+SOM|Somerset|Somerset|SOM NSM BAS
+STS|Staffordshire|Staffordshire|STS STE
+SFK|Suffolk|Suffolk
+SRY|Surrey|Surrey
+ESX|Sussex de l'Est|East Sussex|ESX BNH
+WSX|Sussex de l'Ouest|West Sussex
+TWR|Tyne et Wear|Tyne and Wear|NTY STY SND GAT NET
+WAR|Warwickshire|Warwickshire
+WIL|Wiltshire|Wiltshire|WIL SWD
+WOR|Worcestershire|Worcestershire
+NYK|Yorkshire du Nord|North Yorkshire|NYK YOR RCC MDB
+SYK|Yorkshire du Sud|South Yorkshire|DNC ROT SHF BNS
+WYK|Yorkshire de l'Ouest|West Yorkshire|CLD KIR LDS BRD WKF
+ERY|Yorkshire de l'Est|East Riding of Yorkshire|ERY KHL
+HLD|Highland|Highland
+GMP|Aberdeen et Moray|Aberdeen and Moray|ABD ABE MRY
+TAY|Tayside|Tayside|ANS DND PKN
+FIF|Fife|Fife
+CEN|Stirling et Falkirk|Stirling and Falkirk|CLK STG FAL
+LTN|Édimbourg et Lothian|Edinburgh and Lothian|WLN EDH MLN ELN
+BOR|Borders|Scottish Borders|SCB
+DGY|Dumfries et Galloway|Dumfries and Galloway
+SCD|Glasgow, Argyll et Ayrshire|Glasgow, Argyll and Ayrshire|AGB SAY NAY IVC RFW WDU NLK EDU GLG ERW EAY SLK
+WIS|Hébrides extérieures|Outer Hebrides|ELS
+ORK|Orcades|Orkney|ORK
+SHT|Shetland|Shetland|ZET
+GWN|Gwynedd et Anglesey|Gwynedd and Anglesey|GWN AGY
+CWD|Clwyd|Clwyd|FLN WRX CWY DEN
+POW|Powys|Powys
+DFD|Dyfed|Dyfed|CMN PEM CGN
+WGM|Swansea et Neath|Swansea and Neath|NTL SWA
+MGM|Vallées de Glamorgan|Glamorgan Valleys|BGE RCT MTY CAY
+SGM|Cardiff et Vale de Glamorgan|Cardiff and Vale of Glamorgan|CRF VGL
+GNT|Gwent|Gwent|MON NWP TOF BGW
+ANT|Antrim|Antrim|MYL BLY BLA LRN CKF NTA ANT LSB BFS
+ARM|Armagh|Armagh|ARM CGV
+DOW|Down|Down|NDN ARD DOW CSR BNB NYM
+FER|Fermanagh|Fermanagh
+LDY|Londonderry|Londonderry|DRY LMV CLR MFT
+TYR|Tyrone|Tyrone|STB OMH DGN CKT"""), ailleurs=R("""IOM|Île de Man|Isle of Man|im
+JEY|Jersey|Jersey|je
+GGY|Guernesey|Guernsey|gg
+GIB|Gibraltar|Gibraltar|gi
+BMU|Bermudes|Bermuda|bm
+CYM|Îles Caïmans|Cayman Islands|ky
+VGB|Îles Vierges britanniques|British Virgin Islands|vg
+AIA|Anguilla|Anguilla|ai
+MSR|Montserrat|Montserrat|ms
+TCA|Îles Turks-et-Caïcos|Turks and Caicos Islands|tc
+FLK|Îles Malouines|Falkland Islands|fk
+SHN|Sainte-Hélène, Ascension et Tristan da Cunha|Saint Helena, Ascension and Tristan da Cunha|sh
+PCN|Îles Pitcairn|Pitcairn Islands|pn
+SGS|Géorgie du Sud|South Georgia|gs""")),
+ 'ie': dict(iso='IRL', nom='Irlande', vue=(-10.6, 51.4, -5.9, 55.45), mini=.0001, regions=R("""CW|Carlow|Carlow
+CN|Cavan|Cavan
+CE|Clare|Clare
+CO|Cork|Cork
+DL|Donegal|Donegal
+D|Dublin|Dublin
+G|Galway|Galway
+KY|Kerry|Kerry
+KE|Kildare|Kildare
+KK|Kilkenny|Kilkenny
+LS|Laois|Laois
+LM|Leitrim|Leitrim
+LK|Limerick|Limerick
+LD|Longford|Longford
+LH|Louth|Louth
+MO|Mayo|Mayo
+MH|Meath|Meath
+MN|Monaghan|Monaghan
+OY|Offaly|Offaly
+RN|Roscommon|Roscommon
+SO|Sligo|Sligo
+TA|Tipperary|Tipperary
+WD|Waterford|Waterford
+WH|Westmeath|Westmeath
+WX|Wexford|Wexford
+WW|Wicklow|Wicklow""")),
  'nr': dict(iso='NRU', nom='Nauru', osm=1, vue=(166.9, -0.56, 166.965, -0.5), regions=R('\n'.join(f'{c}|{n}|{n}|{n}' for c, n in zip('AI AB AN AR BA BO BU DE EW IJ ME NI UA YA'.split(), 'Aiwo Anabar Anetan Anibare Baitsi Boe Buada Denigomodu Ewa Ijuw Meneng Nibok Uaboe Yaren'.split())))),
 }
 FLEUVES = [ # noms dans Natural Earth, français, anglais, rang (petit = large)
  (('Rhine', 'Rhin', 'Rhein', 'Nederrijn', 'Waal', 'Lek'), 'Rhin', 'Rhine', 4), (('Maas', 'Meuse'), 'Meuse', 'Meuse', 5), (('Schelde', 'Escaut', 'Scheldt'), 'Escaut', 'Scheldt', 5), (('IJssel', 'Ijssel'), 'IJssel', 'IJssel', 6), (('Leie', 'Lys'), 'Lys', 'Lys', 8), (('Sambre',), 'Sambre', 'Sambre', 8), (('Ourthe',), 'Ourthe', 'Ourthe', 8), (('Semois',), 'Semois', 'Semois', 9), (('Dender', 'Dendre'), 'Dendre', 'Dender', 9),
  (('Rhone', 'Rhône'), 'Rhône', 'Rhône', 5), (('Aare',), 'Aar', 'Aare', 6), (('Reuss',), 'Reuss', 'Reuss', 7), (('Inn',), 'Inn', 'Inn', 7), (('Ticino',), 'Tessin', 'Ticino', 7), (('Limmat',), 'Limmat', 'Limmat', 9), (('Doubs',), 'Doubs', 'Doubs', 8), (('Vecht',), 'Vecht', 'Vecht', 9),
  (('Mississippi',), 'Mississippi', 'Mississippi', 4), (('Missouri',), 'Missouri', 'Missouri', 5), (('Ohio',), 'Ohio', 'Ohio', 5), (('Colorado',), 'Colorado', 'Colorado', 5), (('Rio Grande',), 'Rio Grande', 'Rio Grande', 5), (('Columbia',), 'Columbia', 'Columbia', 5), (('Arkansas',), 'Arkansas', 'Arkansas', 6), (('Snake',), 'Snake', 'Snake', 6), (('Red',), 'Rivière Rouge', 'Red River', 6), (('Tennessee',), 'Tennessee', 'Tennessee', 7), (('Hudson',), 'Hudson', 'Hudson', 7), (('Platte',), 'Platte', 'Platte', 7),
+ (('Thames',), 'Tamise', 'Thames', 6), (('Severn',), 'Severn', 'Severn', 6), (('Trent',), 'Trent', 'Trent', 7), (('Great Ouse', 'Ouse'), 'Ouse', 'Ouse', 8), (('Tay',), 'Tay', 'Tay', 7), (('Clyde',), 'Clyde', 'Clyde', 8), (('Tweed',), 'Tweed', 'Tweed', 8), (('Wye',), 'Wye', 'Wye', 8), (('Mersey',), 'Mersey', 'Mersey', 8), (('Tyne',), 'Tyne', 'Tyne', 8), (('Spey',), 'Spey', 'Spey', 8), (('Shannon',), 'Shannon', 'Shannon', 6), (('Barrow',), 'Barrow', 'Barrow', 8), (('Blackwater',), 'Blackwater', 'Blackwater', 8), (('Lee',), 'Lee', 'Lee', 9), (('Bann',), 'Bann', 'Bann', 8), (('Boyne',), 'Boyne', 'Boyne', 8), (('Suir',), 'Suir', 'Suir', 8),
  (('Yukon',), 'Yukon', 'Yukon', 4), (('Mackenzie',), 'Mackenzie', 'Mackenzie', 4), (('St. Lawrence', 'Saint Lawrence'), 'Saint-Laurent', 'St. Lawrence', 4), (('Fraser',), 'Fraser', 'Fraser', 6), (('Saskatchewan', 'South Saskatchewan', 'North Saskatchewan'), 'Saskatchewan', 'Saskatchewan', 6), (('Nelson',), 'Nelson', 'Nelson', 6), (('Peace',), 'Rivière de la Paix', 'Peace', 6), (('Slave',), 'Rivière des Esclaves', 'Slave', 6), (('Churchill',), 'Churchill', 'Churchill', 6), (('Ottawa',), 'Outaouais', 'Ottawa', 6)]
 arr = lambda g, n: json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), n))
 lit = lambda n: [f for f in json.load(open(f'{S}/{n}.json'))['features'] if f['geometry']]
@@ -168,7 +281,11 @@ def sil(g): # silhouette pour les boutons, dans un carré de 24
     c = LineString([m(*q) for q in g.exterior.coords]); x0, y0, x1, y1 = c.bounds; k = 20 / max(x1 - x0, y1 - y0)
     c = LineString([(12 + (x - (x0 + x1) / 2) * k, 12 - (y - (y0 + y1) / 2) * k) for x, y in c.coords]).simplify(.35)
     return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in c.coords[:-1]) + 'z'
-adm = lambda iso: {f['properties']['iso_3166_2']: shape(f['geometry']).buffer(0) for f in lit('adm1') if f['properties']['iso_a2'] == iso.upper()}
+def adm(iso): # une région peut être en plusieurs morceaux, sous le même code
+    d = {}
+    for f in lit('adm1'):
+        if f['properties']['iso_a2'] == iso.upper(): d.setdefault(f['properties']['iso_3166_2'], []).append(shape(f['geometry']).buffer(0))
+    return {k: unary_union(v) if len(v) > 1 else v[0] for k, v in d.items()}
 def raccorder(pays, cadre, iso, jeu): # la bande de terres voisines qui touche le pays : aucune mer ne se glisse entre les deux
     v = [shape(f['geometry']).buffer(0).intersection(cadre) for f in lit('ne_10m_admin_0_countries') if f['properties']['ADM0_A3'] != iso]
     v = unary_union([g for g in v if not g.is_empty]).intersection(pays.buffer(jeu * 40))
@@ -201,7 +318,10 @@ if petit:
     if code == 'mc': # les quartiers d'OpenStreetMap se recouvrent parfois d'un trait, et débordent sur le port
         for i in range(len(G)): G[i] = polys(G[i].difference(unary_union(G[:i])).buffer(0)) if i else G[0]
 else:
-    a = adm(code); pre = {k.split('-')[1]: g for k, g in a.items()}; G = [polys(pre[c]) for c in P['regions']]
+    a = adm(code); pre = {k.split('-')[1]: g for k, g in a.items()}; 
+    G = [[*v[2:3], c][0].split() for c, v in P['regions'].items()]; pris = {k for g in G for k in g}; londres = [k for k, g in pre.items() if box(-.52, 51.28, .34, 51.7).contains(g) and k not in pris]
+    G = [polys(unary_union([pre[k] for k in (londres if g == ['*'] else g)]).buffer(1e-6)) for g in G] # une région peut réunir plusieurs codes (comtés d'Angleterre) ; « * » : les arrondissements de Londres
+    if code in ('gb', 'ie'): print('codes sans région', [k for k in pre if k not in pris and k not in londres])
     G = [MultiPolygon([shapely.transform(p, lambda q: q - [360, 0]) if code == 'us' and p.centroid.x > 0 else p for p in g.geoms]) for g in G] # les Aléoutiennes passent la ligne de changement de date
 G = [polys(shapely.make_valid(g)) for g in shapely.coverage_simplify([g for g in G], {'mc': 1e-5, 'nr': 5e-5}.get(code, 2e-4) if petit else P.get('tol', .002))]
 regions = []

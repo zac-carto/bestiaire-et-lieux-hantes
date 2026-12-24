@@ -1,0 +1,883 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>du Royaume-Uni</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>du Royaume-Uni</span></small>",
+   "Tous les départements": "Toutes les régions",
+   "Choisissez un département": "Choisissez une région",
+   "Aucun département ne correspond.": "Aucune région ne correspond.",
+   "Département, créature, lieu": "Région, créature, lieu",
+   "Départements": "Régions",
+   "Département": "Région",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par région : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Régions » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of the United Kingdom</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of the United Kingdom</span></small>",
+   "Tous les départements": "All counties",
+   "Choisissez un département": "Choose a county",
+   "Aucun département ne correspond.": "No county matches.",
+   "Département, créature, lieu": "County, creature, place",
+   "Départements": "Counties",
+   "Département": "County",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per county: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Counties”: pick one, and night falls on the others.",
+   "Bedfordshire": "Bedfordshire",
+   "Berkshire": "Berkshire",
+   "Buckinghamshire": "Buckinghamshire",
+   "Cambridgeshire": "Cambridgeshire",
+   "Cheshire": "Cheshire",
+   "Cornouailles": "Cornwall",
+   "Cumbria": "Cumbria",
+   "Derbyshire": "Derbyshire",
+   "Devon": "Devon",
+   "Dorset": "Dorset",
+   "Durham": "County Durham",
+   "Essex": "Essex",
+   "Gloucestershire": "Gloucestershire",
+   "Bristol": "Bristol",
+   "Grand Londres": "Greater London",
+   "Grand Manchester": "Greater Manchester",
+   "Hampshire": "Hampshire",
+   "Herefordshire": "Herefordshire",
+   "Hertfordshire": "Hertfordshire",
+   "Île de Wight": "Isle of Wight",
+   "Kent": "Kent",
+   "Lancashire": "Lancashire",
+   "Leicestershire": "Leicestershire",
+   "Lincolnshire": "Lincolnshire",
+   "Merseyside": "Merseyside",
+   "Midlands de l'Ouest": "West Midlands",
+   "Norfolk": "Norfolk",
+   "Northamptonshire": "Northamptonshire",
+   "Northumberland": "Northumberland",
+   "Nottinghamshire": "Nottinghamshire",
+   "Oxfordshire": "Oxfordshire",
+   "Rutland": "Rutland",
+   "Shropshire": "Shropshire",
+   "Somerset": "Somerset",
+   "Staffordshire": "Staffordshire",
+   "Suffolk": "Suffolk",
+   "Surrey": "Surrey",
+   "Sussex de l'Est": "East Sussex",
+   "Sussex de l'Ouest": "West Sussex",
+   "Tyne et Wear": "Tyne and Wear",
+   "Warwickshire": "Warwickshire",
+   "Wiltshire": "Wiltshire",
+   "Worcestershire": "Worcestershire",
+   "Yorkshire du Nord": "North Yorkshire",
+   "Yorkshire du Sud": "South Yorkshire",
+   "Yorkshire de l'Ouest": "West Yorkshire",
+   "Yorkshire de l'Est": "East Riding of Yorkshire",
+   "Highland": "Highland",
+   "Aberdeen et Moray": "Aberdeen and Moray",
+   "Tayside": "Tayside",
+   "Fife": "Fife",
+   "Stirling et Falkirk": "Stirling and Falkirk",
+   "Édimbourg et Lothian": "Edinburgh and Lothian",
+   "Borders": "Scottish Borders",
+   "Dumfries et Galloway": "Dumfries and Galloway",
+   "Glasgow, Argyll et Ayrshire": "Glasgow, Argyll and Ayrshire",
+   "Hébrides extérieures": "Outer Hebrides",
+   "Orcades": "Orkney",
+   "Shetland": "Shetland",
+   "Gwynedd et Anglesey": "Gwynedd and Anglesey",
+   "Clwyd": "Clwyd",
+   "Powys": "Powys",
+   "Dyfed": "Dyfed",
+   "Swansea et Neath": "Swansea and Neath",
+   "Vallées de Glamorgan": "Glamorgan Valleys",
+   "Cardiff et Vale de Glamorgan": "Cardiff and Vale of Glamorgan",
+   "Gwent": "Gwent",
+   "Antrim": "Antrim",
+   "Armagh": "Armagh",
+   "Down": "Down",
+   "Fermanagh": "Fermanagh",
+   "Londonderry": "Londonderry",
+   "Tyrone": "Tyrone",
+   "Île de Man": "Isle of Man",
+   "Jersey": "Jersey",
+   "Guernesey": "Guernsey",
+   "Gibraltar": "Gibraltar",
+   "Bermudes": "Bermuda",
+   "Îles Caïmans": "Cayman Islands",
+   "Îles Vierges britanniques": "British Virgin Islands",
+   "Anguilla": "Anguilla",
+   "Montserrat": "Montserrat",
+   "Îles Turks-et-Caïcos": "Turks and Caicos Islands",
+   "Îles Malouines": "Falkland Islands",
+   "Sainte-Hélène, Ascension et Tristan da Cunha": "Saint Helena, Ascension and Tristan da Cunha",
+   "Îles Pitcairn": "Pitcairn Islands",
+   "Géorgie du Sud": "South Georgia",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "gb-clophill": [
+   "sacre3",
+   "spectre1"
+  ],
+  "gb-herne": [
+   "chasse2",
+   "chasse1"
+  ],
+  "gb-hellfire": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-gogmagog": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-alderley": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-cheshirecat": [
+   "fauve2",
+   "fauve1"
+  ],
+  "gb-tintagel": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-bodmin": [
+   "fauve2",
+   "fauve1"
+  ],
+  "gb-zennor": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-cormoran": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-tregeagle": [
+   "noyade",
+   "spectre3"
+  ],
+  "gb-owlman": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "gb-knocker": [
+   "lutin2",
+   "pierre1"
+  ],
+  "gb-croglin": [
+   "spectre2",
+   "spectre1"
+  ],
+  "gb-muncaster": [
+   "lutin1",
+   "ville2"
+  ],
+  "gb-longmeg": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-souther": [
+   "cheval3",
+   "chasse1"
+  ],
+  "gb-eyam": [
+   "sacre3",
+   "spectre1"
+  ],
+  "gb-mermaidpool": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-hairyhands": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-footprints": [
+   "cheval2",
+   "cheval3"
+  ],
+  "gb-wistman": [
+   "foret2",
+   "foret3"
+  ],
+  "gb-cabell": [
+   "loup1",
+   "meute"
+  ],
+  "gb-jaypond": [
+   "spectre2",
+   "spectre1"
+  ],
+  "gb-cerne": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-bettiscombe": [
+   "ankou",
+   "spectre3"
+  ],
+  "gb-lambton": [
+   "serpent1",
+   "serpent3"
+  ],
+  "gb-sockburn": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-burtonagnes": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-wilmington": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-borley": [
+   "ville1",
+   "ville3"
+  ],
+  "gb-hopkins": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-canvey": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "gb-berkeley": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-goram": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-boggart": [
+   "lutin3",
+   "lutin1"
+  ],
+  "gb-netley": [
+   "sacre3",
+   "spectre1"
+  ],
+  "gb-rufus": [
+   "chasse2",
+   "chasse1"
+  ],
+  "gb-mordiford": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-vaughan": [
+   "loup1",
+   "meute"
+  ],
+  "gb-shonks": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-knighton": [
+   "ville1",
+   "ville3"
+  ],
+  "gb-bluebell": [
+   "spectre2",
+   "spectre4"
+  ],
+  "gb-pluckley": [
+   "ville1",
+   "ville3"
+  ],
+  "gb-lovibond": [
+   "eau3",
+   "noyade"
+  ],
+  "gb-pendle": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-greenteeth": [
+   "noyade",
+   "spectre3"
+  ],
+  "gb-blackannis": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-lincolnimp": [
+   "lutin4",
+   "lutin3"
+  ],
+  "gb-tiddymun": [
+   "lutin1",
+   "lutin4"
+  ],
+  "gb-tour": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-highgate": [
+   "sacre3",
+   "spectre1"
+  ],
+  "gb-springheeled": [
+   "diable",
+   "spectre4"
+  ],
+  "gb-berkeleysq": [
+   "ville1",
+   "ville3"
+  ],
+  "gb-gogetmagog": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-sweeney": [
+   "hachoir",
+   "spectre4"
+  ],
+  "gb-hampton": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-liverbird": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "gb-shuck": [
+   "loup1",
+   "meute"
+  ],
+  "gb-raynham": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-blickling": [
+   "cheval3",
+   "chasse1"
+  ],
+  "gb-bungay": [
+   "loup3",
+   "loup2"
+  ],
+  "gb-fotheringhay": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-laidly": [
+   "serpent1",
+   "serpent3"
+  ],
+  "gb-duergar": [
+   "lutin1",
+   "lutin4"
+  ],
+  "gb-chillingham": [
+   "spectre3",
+   "fee2"
+  ],
+  "gb-whitby": [
+   "loup3",
+   "loup2"
+  ],
+  "gb-barghest": [
+   "loup1",
+   "meute"
+  ],
+  "gb-shipton": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-treasurer": [
+   "spectre2",
+   "spectre1"
+  ],
+  "gb-hob": [
+   "lutin3",
+   "lutin1"
+  ],
+  "gb-robin": [
+   "chasse2",
+   "chasse1"
+  ],
+  "gb-newstead": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-rollright": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-wayland": [
+   "cheval2",
+   "cheval3"
+  ],
+  "gb-oakham": [
+   "cheval2",
+   "cheval3"
+  ],
+  "gb-edric": [
+   "cheval3",
+   "chasse1"
+  ],
+  "gb-glastonbury": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-wookey": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-bluebenn": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "gb-wantley": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-manmonkey": [
+   "singe1",
+   "fauve2"
+  ],
+  "gb-mollyleigh": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-woolpit": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-orford": [
+   "geant2",
+   "geant4"
+  ],
+  "gb-rendlesham": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "gb-silentpool": [
+   "noyade",
+   "spectre3"
+  ],
+  "gb-cauldlad": [
+   "spectre1",
+   "spectre2"
+  ],
+  "gb-duncow": [
+   "taureau1",
+   "taureau2"
+  ],
+  "gb-meonhill": [
+   "loup1",
+   "meute"
+  ],
+  "gb-aston": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-knucker": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "gb-devilsdyke": [
+   "diable",
+   "spectre4"
+  ],
+  "gb-chanctonbury": [
+   "foret2",
+   "foret3"
+  ],
+  "gb-cottingley": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-pontefract": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-stonehenge": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-moonrakers": [
+   "lutin1",
+   "ville2"
+  ],
+  "gb-littlecote": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "gb-malvern": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-nessie": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "gb-brahan": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-fairyflag": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-storr": [
+   "geant2",
+   "geant4"
+  ],
+  "gb-morag": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-eachuisge": [
+   "cheval1",
+   "cheval4"
+  ],
+  "gb-glencoe": [
+   "spectre2",
+   "spectre4"
+  ],
+  "gb-sandwood": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-greyman": [
+   "singe1",
+   "foret1"
+  ],
+  "gb-crathes": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-fyvie": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-bluemen": [
+   "eau3",
+   "noyade"
+  ],
+  "gb-flannan": [
+   "eau3",
+   "noyade"
+  ],
+  "gb-callanish": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-nuckelavee": [
+   "cheval1",
+   "cheval3"
+  ],
+  "gb-finfolk": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "gb-stoorworm": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "gb-dwarfie": [
+   "lutin1",
+   "lutin4"
+  ],
+  "gb-selkie": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-trow": [
+   "lutin3",
+   "lutin1"
+  ],
+  "gb-njuggle": [
+   "cheval1",
+   "cheval4"
+  ],
+  "gb-wulver": [
+   "loup2",
+   "loup3"
+  ],
+  "gb-glamis": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-martins": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-standrews": [
+   "sacre3",
+   "spectre1"
+  ],
+  "gb-kirk": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-mackenzie": [
+   "sacre3",
+   "spectre1"
+  ],
+  "gb-bobby": [
+   "loup1",
+   "meute"
+  ],
+  "gb-marykings": [
+   "ville1",
+   "ville3"
+  ],
+  "gb-berwickwitches": [
+   "spectre4",
+   "chat2"
+  ],
+  "gb-hermitage": [
+   "lutin3",
+   "lutin1"
+  ],
+  "gb-thomas": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-tamlin": [
+   "cheval3",
+   "chasse1"
+  ],
+  "gb-sawney": [
+   "ogre1",
+   "ogre2"
+  ],
+  "gb-tamoshanter": [
+   "cheval1",
+   "cheval4"
+  ],
+  "gb-corryvreckan": [
+   "eau3",
+   "noyade"
+  ],
+  "gb-gorbals": [
+   "spectre2",
+   "spectre1"
+  ],
+  "gb-staffa": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-galloway": [
+   "lutin3",
+   "lutin1"
+  ],
+  "gb-gelert": [
+   "loup1",
+   "meute"
+  ],
+  "gb-dinasemrys": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-rhita": [
+   "geant2",
+   "geant4"
+  ],
+  "gb-teggie": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "gb-blodeuwedd": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-afanc": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-gwyllgi": [
+   "loup1",
+   "meute"
+  ],
+  "gb-fanfach": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-devilsbridge": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-cantre": [
+   "eau3",
+   "noyade"
+  ],
+  "gb-twm": [
+   "lutin1",
+   "ville2"
+  ],
+  "gb-merlin": [
+   "foret2",
+   "foret3"
+  ],
+  "gb-cwnannwn": [
+   "loup3",
+   "loup1"
+  ],
+  "gb-pwca": [
+   "spectre3",
+   "fee2"
+  ],
+  "gb-marilwyd": [
+   "cheval1",
+   "cheval4"
+  ],
+  "gb-caerphilly": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-margam": [
+   "chateau2",
+   "chateau1"
+  ],
+  "gb-ceffyl": [
+   "cheval2",
+   "cheval3"
+  ],
+  "gb-skirrid": [
+   "ville1",
+   "ville3"
+  ],
+  "gb-causeway": [
+   "geant1",
+   "geant3"
+  ],
+  "gb-dunluce": [
+   "chateau1",
+   "chateau3"
+  ],
+  "gb-ballygally": [
+   "chateau2",
+   "chateau1"
+  ],
+  "gb-neagh": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-moyle": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-macha": [
+   "cheval1",
+   "cheval4"
+  ],
+  "gb-donard": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-boa": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-abhartach": [
+   "spectre2",
+   "spectre1"
+  ],
+  "gb-cuilsagh": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-moddey": [
+   "loup1",
+   "meute"
+  ],
+  "gb-buggane": [
+   "ogre1",
+   "ogre2"
+  ],
+  "gb-gef": [
+   "lutin4",
+   "lutin3"
+  ],
+  "gb-hougue": [
+   "dragon1",
+   "dragon4"
+  ],
+  "gb-bouley": [
+   "loup1",
+   "meute"
+  ],
+  "gb-creux": [
+   "fee1",
+   "fee3"
+  ],
+  "gb-gibraltar": [
+   "singe1",
+   "fauve2"
+  ],
+  "gb-bermudes": [
+   "eau3",
+   "noyade"
+  ],
+  "gb-duppy": [
+   "spectre1",
+   "spectre2"
+  ],
+  "gb-norman": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-fontaine": [
+   "pierre2",
+   "pierre1"
+  ],
+  "gb-chances": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "gb-warrah": [
+   "loup3",
+   "loup2"
+  ],
+  "gb-napoleon": [
+   "cheval3",
+   "chasse1"
+  ],
+  "gb-bounty": [
+   "spectre4",
+   "spectre2"
+  ],
+  "gb-tiers": [
+   "spectre1",
+   "spectre3"
+  ],
+  "gb-parrotcay": [
+   "spectre4",
+   "spectre2"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

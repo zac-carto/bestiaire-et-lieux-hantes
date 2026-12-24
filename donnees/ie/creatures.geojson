@@ -1,0 +1,1769 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-dearg",
+    "nom": "La Dearg Due",
+    "autres_noms": "La Buveuse rouge",
+    "famille": "spectre",
+    "icone": "croc-jaws",
+    "lieu": "Waterford",
+    "commune": "Waterford",
+    "code_insee": "",
+    "departement": "Waterford",
+    "code_dep": "WD",
+    "region": "Irlande",
+    "precision": "indicatif",
+    "attestation": "XXe siècle",
+    "texte": "Son père l'a vendue à un mari riche et cruel. Elle est morte. Il fallait poser des pierres sur sa tombe, tous les soirs, pour qu'elle reste tranquille. Un soir, tout le monde a cru que quelqu'un d'autre s'en était occupé. Elle est sortie, elle est passée chez son père, puis chez son mari. Elle chante, elle est très belle, et l'on se penche pour mieux entendre. Une fois par an, elle a soif. À Waterford, on garde toujours quelques cailloux dans ses poches.",
+    "survie": "Poser sa pierre soi-même.",
+    "verite": "En 1929, Montague Summers fit vérifier sur place : personne à Waterford ne connaissait de vampire. L'histoire est née dans les livres.",
+    "sources": "https://www.mysteriousbritain.co.uk/?p=1065",
+    "oeuvre": "Le Vampire",
+    "artiste": "René de Moraine",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Moraine_le_vampire.jpg",
+    "equivalent": "une vampire de France",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1119,
+     52.261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-montpelier",
+    "nom": "Le Hellfire Club de Montpelier",
+    "autres_noms": "Le chat noir",
+    "famille": "ville",
+    "icone": "feline",
+    "lieu": "Montpelier Hill, Dublin",
+    "commune": "Dublin",
+    "code_insee": "",
+    "departement": "Dublin",
+    "code_dep": "D",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1725",
+    "texte": "M. Conolly a bâti un pavillon de chasse avec les pierres d'une tombe ancienne. Le toit s'est envolé dans l'année. Ensuite, des messieurs y ont joué aux cartes, avec une chaise vide pour le Diable et du whisky chaud au beurre. Un soir, un inconnu s'est assis pour une partie. Une carte est tombée, quelqu'un s'est penché : il avait un sabot. Il est parti en feu par le plafond. Il y a aussi un chat noir, énorme, très poli.",
+    "survie": "Ne jamais ramasser les cartes.",
+    "verite": "Le club irlandais fut fondé vers 1735. En 2016, on a bien retrouvé la grande tombe préhistorique sous la butte.",
+    "sources": "https://en.wikipedia.org/wiki/Montpelier_Hill",
+    "oeuvre": "Montpelier Hill, Dublin",
+    "artiste": "photo Joe King",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hell_Fire_Club_Dublin_at_Dawn.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3303,
+     53.2519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-dolocher",
+    "nom": "Le Dolocher",
+    "autres_noms": "Le cochon noir de Dublin",
+    "famille": "bete",
+    "icone": "gluttony",
+    "lieu": "Cornmarket, Dublin",
+    "commune": "Dublin",
+    "code_insee": "",
+    "departement": "Dublin",
+    "code_dep": "D",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Olocher devait être pendu, et il est mort juste avant, ce qui a déçu. Puis une sentinelle a disparu : il ne restait que son fusil, avec ses vêtements dessus, debout. Les femmes de Dublin ont été attaquées par un cochon noir, dans les ruelles. On a tué tous les cochons de la ville en une nuit. Au matin, il n'y avait plus un seul corps de cochon. Un hiver après, un forgeron en cape de dame a tapé fort. Dessous, c'était la sentinelle.",
+    "survie": "Sortir avec un forgeron.",
+    "verite": "Paru dans le Dublin Penny Journal en 1832. La prison du Black Dog, elle, a bien existé.",
+    "sources": "https://en.wikipedia.org/wiki/The_Black_Dog,_Dublin",
+    "oeuvre": "Un sanglier",
+    "artiste": "Huet; Imp. Becquet; Imprimerie de É. Martinet; L",
+    "annee": "1868",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Recherches_pour_servir_%C3%A0_l%27histoire_naturelle_des_mammif%C3%A8res_%28Pl._80%29_%286947132294%29.jpg",
+    "equivalent": "un cochon plus honnête",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.2763,
+     53.3437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-marsh",
+    "nom": "Le Fantôme de Marsh's Library",
+    "autres_noms": "L'archevêque et la lettre",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Marsh's Library, Dublin",
+    "commune": "Dublin",
+    "code_insee": "",
+    "departement": "Dublin",
+    "code_dep": "D",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1707",
+    "texte": "L'archevêque Marsh aimait sa nièce Grace comme sa fille. Elle s'est enfuie une nuit avec un marin, et elle a glissé une lettre dans un livre. Lequel ? Il y en a dix mille. Il cherche toutes les nuits, dans la galerie du fond, et l'on trouve les livres par terre. Au matin, tout est rangé. Les lecteurs, eux, étaient enfermés dans des cages pour ne pas voler. Bram Stoker est venu y lire à dix-huit ans. Il a regardé des livres sur la Transylvanie.",
+    "survie": "Secouer les livres avant de les rendre.",
+    "verite": "La plus vieille bibliothèque publique d'Irlande, de 1707. Les cages sont toujours là.",
+    "sources": "https://en.wikipedia.org/wiki/Marsh's_Library",
+    "oeuvre": "Marsh's Library, Dublin",
+    "artiste": "photo Dieglop",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dublin_-_Marsh%27s_Library_-_20230428140225.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.2705,
+     53.3389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-puck",
+    "nom": "Puck de Malahide",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "jester-hat",
+    "lieu": "Château de Malahide",
+    "commune": "Château de Malahide",
+    "code_insee": "",
+    "departement": "Dublin",
+    "code_dep": "D",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Puck était le bouffon du château, haut comme trois pommes, et il est tombé amoureux de Lady Elenora. On l'a trouvé dans la neige, le 6 décembre, au pied du mur. Il a dit qu'il hanterait la maison jusqu'à ce que le maître épouse une fille du peuple. Il est très poli. On le voit surtout sur les photos : une petite tête ridée dans le lierre. En 1976, à la vente des meubles, il s'est montré à tout le monde. Il n'aimait pas les prix.",
+    "survie": "Demander des nouvelles du mariage.",
+    "verite": "Les Talbot tinrent Malahide de 1185 à 1976, presque sans arrêt. Le château a cinq fantômes officiels.",
+    "sources": "https://en.wikipedia.org/wiki/Malahide_Castle",
+    "oeuvre": "Château de Malahide",
+    "artiste": "photo William Murphy",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Malahide_Castle%2C_March_2011_%282%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.165,
+     53.4447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-glendalough",
+    "nom": "Saint Kevin et la Dame du lac",
+    "autres_noms": "Glendalough",
+    "famille": "sacre",
+    "icone": "sea-serpent",
+    "lieu": "Glendalough",
+    "commune": "Glendalough",
+    "code_insee": "",
+    "departement": "Wicklow",
+    "code_dep": "WW",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "VIe siècle",
+    "texte": "Kevin voulait être seul. Un merle a pondu dans sa main pendant qu'il priait : il est resté le bras tendu jusqu'à l'envol des petits. Un monstre vivait dans le lac du bas, il l'a envoyé dans le lac du haut. Une jeune fille, Kathleen, le trouvait beau, et l'a suivi jusque dans sa grotte. Il l'a poussée dans le lac. Les moines disent : avec des orties, seulement. On lui a pardonné, à lui. Le merle n'a pas donné son avis.",
+    "survie": "Rester ami avec le merle.",
+    "verite": "Le monastère, du VIe siècle, garde une tour ronde de trente mètres. Seamus Heaney fit un poème du merle.",
+    "sources": "https://en.wikipedia.org/wiki/Glendalough",
+    "oeuvre": "Glendalough",
+    "artiste": "photo Denzillacey",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:St._Kevin%27s_Kitchen%2C_Glendalough%2C_Co._Wicklow_%282023%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3275,
+     53.0103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-loftus",
+    "nom": "Loftus Hall",
+    "autres_noms": "Anne Tottenham et l'inconnu",
+    "famille": "ville",
+    "icone": "devil-mask",
+    "lieu": "Loftus Hall, Hook",
+    "commune": "Hook",
+    "code_insee": "",
+    "departement": "Wexford",
+    "code_dep": "WX",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1775",
+    "texte": "Un soir de tempête, un beau cavalier demande l'hospitalité. Il reste. Anne Tottenham le trouve charmant. Ils jouent aux cartes, elle laisse tomber sa bague, elle se penche, et elle voit un sabot fendu. Il est parti par le toit dans une boule de feu. Le trou ne se rebouche pas bien. Anne n'a plus parlé, assise à regarder la mer, le menton sur les genoux. On n'a jamais pu la redresser : le cercueil a été fait sur mesure. Il fallait toujours regarder sous la table, à cette époque.",
+    "survie": "Laisser la bague.",
+    "verite": "La même histoire se raconte au Hellfire Club de Dublin. La maison actuelle date des années 1870.",
+    "sources": "https://en.wikipedia.org/wiki/Loftus_Hall",
+    "oeuvre": "Loftus Hall, Hook",
+    "artiste": "photo Mike Searle",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Loftus_Hall%2C_Loftushall%2C_Co._Wexford_%281%29_-_geograph.org.uk_-_7610084.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9106,
+     52.1487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-duckett",
+    "nom": "La Banshee de Duckett's Grove",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "witch-face",
+    "lieu": "Duckett's Grove, Carlow",
+    "commune": "Carlow",
+    "code_insee": "",
+    "departement": "Carlow",
+    "code_dep": "CW",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "William Duckett voyait beaucoup la fille d'un fermier. Elle est tombée de cheval sur le domaine. La mère est venue devant la tour et a maudit la famille. Depuis, une banshee crie du haut des créneaux, deux jours et deux nuits de suite. On l'entend à trois kilomètres. Une dame l'a entendue en cueillant des fleurs, et elle n'a pas fini son bouquet. Le château a brûlé en 1933. Il est magnifique, avec trop de tours. La mère avait dit : « Que les corneilles y nichent. » Elles y nichent.",
+    "survie": "Mettre du coton dans les oreilles.",
+    "verite": "La dernière Duckett se brouilla avec sa fille et lui légua un shilling. L'incendie n'a jamais été expliqué.",
+    "sources": "https://en.wikipedia.org/wiki/Duckett's_Grove",
+    "oeuvre": "Duckett's Grove, Carlow",
+    "artiste": "photo Rob Hurson",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Duckett%27s_Grove.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8128,
+     52.8575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-kyteler",
+    "nom": "Dame Alice Kyteler",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Kyteler's Inn, Kilkenny",
+    "commune": "Kilkenny",
+    "code_insee": "",
+    "departement": "Kilkenny",
+    "code_dep": "KK",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1324",
+    "texte": "Alice avait eu quatre maris, tous riches, et tous malades assez vite. Les enfants des maris ont trouvé une boîte avec des ongles, des vers et des cheveux. L'évêque l'a accusée d'avoir un démon, Robin fils d'Art, tantôt chat, tantôt chien. Elle a fait enfermer l'évêque. Dix-sept jours. Ensuite, elle est partie pour l'Angleterre, avec ses bagages. On a brûlé sa servante, Petronilla. Son auberge est toujours ouverte. On y mange bien, dit-on, et l'on regarde son assiette.",
+    "survie": "Ne pas devenir le cinquième.",
+    "verite": "1324, premier grand procès de sorcellerie des îles. Alice ne fut jamais reprise.",
+    "sources": "https://en.wikipedia.org/wiki/Alice_Kyteler",
+    "oeuvre": "Dame Alice et sa servante",
+    "artiste": "photo Andreas F. Borchert",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kells_Priory_Sculpture_%E2%80%9CDame_Alice_Kytler_and_her_maid_Petronella%E2%80%9D_by_Kevin_T._Fennelly_II_2017_09_13.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2514,
+     52.6506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-ossory",
+    "nom": "Les Loups-garous d'Ossory",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Ossory, repère à Freshford",
+    "commune": "Freshford",
+    "code_insee": "",
+    "departement": "Kilkenny",
+    "code_dep": "KK",
+    "region": "Irlande",
+    "precision": "indicatif",
+    "attestation": "1185",
+    "texte": "Un prêtre campait dans la forêt. Un loup est venu au feu et a dit : « N'ayez pas peur. » Il a expliqué : saint Natalis avait maudit leur village, et tous les sept ans, un homme et une femme deviennent loups. Sa femme était mourante, sous un arbre, et elle voulait un prêtre. Il hésitait. Le loup a tiré la peau jusqu'au nombril, avec sa patte, et dessous, il y avait une vieille dame. Elle a communié. Le loup a passé la nuit au feu, à bavarder, comme un monsieur.",
+    "survie": "Écouter ce que dit le loup.",
+    "verite": "Écrit par Giraud de Barri vers 1187. L'affaire monta jusqu'au pape, assure-t-il.",
+    "sources": "https://en.wikipedia.org/wiki/Werewolves_of_Ossory",
+    "oeuvre": "Les Loups-garous d’Ossory",
+    "artiste": "Giraud de Barri",
+    "annee": "vers 1200",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Werewolves_of_Ossory.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.4,
+     52.7205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-cliodhna",
+    "nom": "Clíodhna",
+    "autres_noms": "La Vague de Clíodhna",
+    "famille": "fee",
+    "icone": "big-wave",
+    "lieu": "Glandore",
+    "commune": "Glandore",
+    "code_insee": "",
+    "departement": "Cork",
+    "code_dep": "CO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Reine des banshees, elle avait trois oiseaux qui endormaient les malades. Elle est tombée amoureuse de Ciabhán aux belles boucles, et ils se sont enfuis en bateau. À Glandore, il est parti chasser. Elle s'est endormie sur la plage au son d'une musique, et une vague est venue la chercher. Quand la mer cogne fort dans la grotte du port, on dit que c'est elle, et qu'un roi va mourir. C'est elle aussi qui aurait expliqué la pierre de Blarney.",
+    "survie": "Ne pas s'endormir à marée basse.",
+    "verite": "L'une des trois grandes vagues d'Irlande. Des familles de Cork, les MacCarthy et les O'Keeffe, la comptent parmi leurs ancêtres.",
+    "sources": "https://en.wikipedia.org/wiki/Cl%C3%ADodhna",
+    "oeuvre": "Eileen et la reine des fées",
+    "artiste": "John O’Hea",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Eileen_and_the_Fairy_Queen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1197,
+     51.5658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-blarney",
+    "nom": "La Pierre de Blarney",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "castle",
+    "lieu": "Château de Blarney",
+    "commune": "Château de Blarney",
+    "code_insee": "",
+    "departement": "Cork",
+    "code_dep": "CO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1446",
+    "texte": "MacCarthy avait un procès et ne trouvait pas ses mots. Une fée lui a dit d'embrasser la première pierre qu'il verrait. Il a été si convaincant que tout le monde veut faire pareil. Il faut se coucher sur le dos, en haut de la tour, la tête dans le vide, et embrasser la pierre par en dessous. Un monsieur vous tient les jambes. La reine Élisabeth Iʳᵉ, après une lettre de plus de dix pages où il ne disait rien, s'est écriée : « Encore du blarney ! » Le mot est resté.",
+    "survie": "Être gentil avec le monsieur.",
+    "verite": "Quatre cent mille personnes par an. Ce serait un morceau de la pierre du Destin, mais la géologie dit qu'elle est d'ici.",
+    "sources": "https://en.wikipedia.org/wiki/Blarney_Stone",
+    "oeuvre": "On embrasse la pierre",
+    "artiste": "National Library of Ireland",
+    "annee": "1897",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kissing_the_Blarney_Stone_1897.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5706,
+     51.9291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-beara",
+    "nom": "La Vieille de Beara",
+    "autres_noms": "An Chailleach Bhéarra",
+    "famille": "geant",
+    "icone": "witch-face",
+    "lieu": "Kilcatherine, Eyeries",
+    "commune": "Eyeries",
+    "code_insee": "",
+    "departement": "Cork",
+    "code_dep": "CO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "IXe siècle",
+    "texte": "Elle a été jeune sept fois, elle a eu sept maris, et elle les a tous enterrés de vieillesse. Elle a fait les montagnes en laissant tomber des pierres de son tablier. Un jour, saint Caitiarin est venu lui parler du Bon Dieu, et il s'est endormi. Elle lui a pris son missel. Il s'est réveillé, il a couru, et il l'a changée en pierre, face à la mer. Elle attend son mari Manannán. On lui laisse des pièces, des coquillages et des tickets de bus. Elle a le temps.",
+    "survie": "Ne pas s'endormir en visite.",
+    "verite": "Un grand poème du IXe siècle la fait parler de sa vieillesse. La pierre ressemble à un visage de profil.",
+    "sources": "https://en.wikipedia.org/wiki/Cailleach",
+    "oeuvre": "La Vieille",
+    "artiste": "John Duncan",
+    "annee": "1917",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Wonder_tales_from_Scottish_myth_and_legend_%281917%29_%2814566397697%29.jpg",
+    "equivalent": "la Vieille d’Écosse, sa sœur",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.9578,
+     51.6937
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-charles",
+    "nom": "La Dame blanche de Kinsale",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Charles Fort, Kinsale",
+    "commune": "Kinsale",
+    "code_insee": "",
+    "departement": "Cork",
+    "code_dep": "CO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Le soir de ses noces, la jeune mariée a vu une jolie fleur, en bas des rochers. Une sentinelle a dit : « J'y vais, si votre mari prend ma place. » Le mari a mis le manteau et il s'est endormi, il avait bu à la noce. Le commandant est passé, il a trouvé le soldat endormi, et il a tiré. C'était son gendre. Il n'a pas survécu à la nouvelle, sa fille non plus. Elle descend l'escalier en robe. Elle pousse parfois les officiers. Jamais les simples soldats.",
+    "survie": "Cueillir ses fleurs soi-même.",
+    "verite": "Un des plus grands forts en étoile d'Europe, terminé vers 1682. Plusieurs militaires en garnison ont signalé la dame.",
+    "sources": "https://en.wikipedia.org/wiki/Charles_Fort_(Ireland)",
+    "oeuvre": "Charles Fort, Kinsale",
+    "artiste": "photo Greg Murphy",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Charlesfort_%28201000489%29.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.499,
+     51.6965
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-oisin",
+    "nom": "Oisín au pays de la Jeunesse",
+    "autres_noms": "Tír na nÓg",
+    "famille": "figure",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Plage de Rossbeigh, Glenbeigh",
+    "commune": "Glenbeigh",
+    "code_insee": "",
+    "departement": "Kerry",
+    "code_dep": "KY",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1750",
+    "texte": "Niamh aux cheveux d'or est venue le chercher sur un cheval blanc qui galope sur la mer. Trois ans là-bas, sans vieillir, avec du miel. Il a voulu revoir ses amis. « Ne pose pas le pied par terre. » L'Irlande était pleine de petits hommes, et l'on ne connaissait plus son père, sauf dans les histoires. Trois cents ans avaient passé. Il s'est penché pour aider à pousser une pierre, la sangle a cassé, et il est tombé. Un vieillard, tout d'un coup. Le cheval est rentré seul.",
+    "survie": "Vérifier la sangle.",
+    "verite": "Poème de Micheál Coimín, vers 1750. On raconte la chute aussi dans la vallée de Glenasmole, près de Dublin.",
+    "sources": "https://en.wikipedia.org/wiki/Ois%C3%ADn",
+    "oeuvre": "Ossian au bord de la Lora",
+    "artiste": "François Gérard",
+    "annee": "1801",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_G%C3%A9rard_-_Ossian.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.9394,
+     52.0561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-puckfair",
+    "nom": "Le Roi Puck",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "goat",
+    "lieu": "Killorglin",
+    "commune": "Killorglin",
+    "code_insee": "",
+    "departement": "Kerry",
+    "code_dep": "KY",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1613",
+    "texte": "Chaque mois d'août, à Killorglin, on attrape un bouc sauvage dans la montagne, on le couronne, et il règne trois jours sur la ville, du haut d'un échafaudage. La reine est une écolière. Les pubs ferment à trois heures du matin, par arrêté spécial. Autrefois, un bouc est descendu au village, épuisé, pour prévenir que les soldats de Cromwell arrivaient. On lui a dit merci comme ça. Le quatrième jour, il remonte chez lui. Il ne raconte rien aux autres.",
+    "survie": "S'incliner. Il a des cornes.",
+    "verite": "La foire est autorisée depuis 1613 et sans doute bien plus vieille. Une statue de bronze salue les visiteurs.",
+    "sources": "https://en.wikipedia.org/wiki/Puck_Fair",
+    "oeuvre": "La statue du roi Puck",
+    "artiste": "photo Itub",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:King_puck.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.7869,
+     52.1064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-dunquin",
+    "nom": "Skellig Michael",
+    "autres_noms": "Les morts de la Skellig",
+    "famille": "sacre",
+    "icone": "stone-pile",
+    "lieu": "Skellig Michael",
+    "commune": "Skellig Michael",
+    "code_insee": "",
+    "departement": "Kerry",
+    "code_dep": "KY",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "VIe siècle",
+    "texte": "Un rocher pointu, à douze kilomètres en mer. Des moines y ont monté six cents marches, et ils ont bâti des huttes en pierre, comme des ruches, pour être sûrs de n'avoir personne. Les nuits de lune, les âmes des morts s'y rassemblent avant de partir. Le moine qui voulait mourir par obéissance n'avait qu'à pousser la dernière porte. Dans les années soixante-dix, un gardien de phare entendait rire. Des gens y ont tourné « Star Wars ». Les macareux gênaient, on les a déguisés.",
+    "survie": "Tenir la chaîne.",
+    "verite": "Habité du VIe au XIIe siècle, inscrit au patrimoine mondial. Les Porgs du film sont en effet des macareux retouchés.",
+    "sources": "https://en.wikipedia.org/wiki/Skellig_Michael",
+    "oeuvre": "Skellig Michael",
+    "artiste": "photo Jerzy Strzelecki",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Skellig_Michael03%28js%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -10.5389,
+     51.7714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-gur",
+    "nom": "Gearóid Iarla",
+    "autres_noms": "Le comte sous le lac",
+    "famille": "figure",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Lough Gur",
+    "commune": "Lough Gur",
+    "code_insee": "",
+    "departement": "Limerick",
+    "code_dep": "LK",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1398",
+    "texte": "Le comte Gérald était magicien. Il a dit à sa femme : « Je vais changer de forme. Quoi que tu voies, ne montre aucune surprise. » Il s'est fait tout petit et il a sauté dans une bouteille, puis il est ressorti. Elle a poussé un cri. Il est devenu une oie, il a pris l'eau, et il vit sous le lac. Tous les sept ans, il fait le tour à cheval, avec des fers en argent. Quand ils seront usés jusqu'à l'épaisseur d'une griffe de chat, il reviendra. L'argent s'use lentement.",
+    "survie": "Garder un visage neutre.",
+    "verite": "Gérald, troisième comte de Desmond, poète en irlandais, disparut en 1398. Áine, la fée du lac, passait pour sa mère.",
+    "sources": "https://en.wikipedia.org/wiki/Lough_Gur",
+    "oeuvre": "Lough Gur",
+    "artiste": "photo Christian1965~commonswiki",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:LoughGur_2002.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5333,
+     52.5164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-donn",
+    "nom": "Donn Fírinne",
+    "autres_noms": "Donn de Knockfierna",
+    "famille": "geant",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Knockfierna, Ballingarry",
+    "commune": "Ballingarry",
+    "code_insee": "",
+    "departement": "Limerick",
+    "code_dep": "LK",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Donn est le premier mort d'Irlande, et il a dit à tous les autres : « Venez chez moi. » Sa maison est sous la colline. Quand il y a des nuages dessus, il les range pour faire la pluie : c'est la météo du comté. Il sort sur un cheval blanc avant les tempêtes. Un gars nommé Carroll a jeté une pierre dans son trou, pour rire. La pierre est revenue, plus vite, et il a gardé le nez de travers toute sa vie.",
+    "survie": "Regarder la colline, prendre un parapluie.",
+    "verite": "Knockfierna veut dire « colline de la vérité », parce qu'elle ne se trompait pas sur le temps. On y monte encore le jour de Lughnasa.",
+    "sources": "https://en.wikipedia.org/wiki/Donn",
+    "oeuvre": "Le rocher du Taureau",
+    "artiste": "photo Nigel Cox",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Oile%C3%A1n_Baoi_%28Dursey_Island%29%2C_The_Bull_-_geograph.org.uk_-_284005.jpg",
+    "equivalent": "l’autre maison de Donn, en mer",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.8633,
+     52.4738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-devilsbit",
+    "nom": "La Bouchée du Diable",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "gluttony",
+    "lieu": "Devil's Bit, Barnane",
+    "commune": "Barnane",
+    "code_insee": "",
+    "departement": "Tipperary",
+    "code_dep": "TA",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Le Diable survolait l'Irlande, il n'avait trouvé aucune âme, et il avait faim. Il a mordu dans la montagne. C'était dur : il s'est cassé une dent et il a tout recraché. Le morceau est tombé à trente-cinq kilomètres, au milieu de la plaine : c'est le rocher de Cashel, avec sa cathédrale dessus. Le trou dans la montagne est toujours là, et l'on y voit le ciel. Les savants ont comparé les pierres. Elles ne vont pas du tout ensemble. Il a peut-être mélangé avec le dessert.",
+    "survie": "Lui indiquer un restaurant.",
+    "verite": "Cashel est en calcaire, la montagne en grès. Un livre enluminé du VIIIe siècle, dans sa boîte d'argent, fut trouvé là en 1789.",
+    "sources": "https://en.wikipedia.org/wiki/Devil's_Bit",
+    "oeuvre": "Devil's Bit, Barnane",
+    "artiste": "photo Ballinvernsig",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Devil%27s_Bit_Carden%27s_Folly.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9048,
+     52.8018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-biddy",
+    "nom": "Biddy Early",
+    "autres_noms": "La femme à la bouteille bleue",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Feakle",
+    "commune": "Feakle",
+    "code_insee": "",
+    "departement": "Clare",
+    "code_dep": "CE",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1865",
+    "texte": "Biddy avait une bouteille bleue, cadeau de son fils mort ou des fées. Elle la secouait, elle regardait dedans, et elle voyait ce que vous aviez. Elle se faisait payer en whisky. Les curés étaient contre. L'un d'eux l'a frappée, puis son cheval s'est arrêté net sur le pont, et il a fallu revenir s'excuser. Elle a eu quatre maris, le dernier à quatre-vingts ans, il en avait trente. À sa mort, le prêtre a jeté la bouteille dans le lac. On a cherché. On cherche encore.",
+    "survie": "Venir avec une bouteille pleine.",
+    "verite": "Jugée à Ennis en 1865 pour sorcellerie, et relâchée. Lady Gregory et le poète Yeats recueillirent ses histoires.",
+    "sources": "https://en.wikipedia.org/wiki/Biddy_Early",
+    "oeuvre": "Vieille femme lisant",
+    "artiste": "Gérard Dou",
+    "annee": "vers 1631",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gerard_Dou_-_Portret_van_een_lezende_oude_vrouw.jpg",
+    "equivalent": "une autre vieille dame qui savait",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6483,
+     52.9254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-aibell",
+    "nom": "Aibell de Craig Liath",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Craig Liath, Killaloe",
+    "commune": "Killaloe",
+    "code_insee": "",
+    "departement": "Clare",
+    "code_dep": "CE",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1014",
+    "texte": "Aibell est la banshee des O'Brien et elle a une harpe : qui l'entend ne vit pas longtemps. La veille de la bataille de Clontarf, elle est venue dire au roi Brian Boru qu'il mourrait le lendemain, et lequel de ses fils lui succéderait. Il y est allé quand même, il avait quatre-vingts ans. Elle a vingt-cinq banshees sous ses ordres. Quand on a coupé le bois devant chez elle, elle a déménagé. Elle a aussi présidé un procès célèbre contre les hommes d'Irlande, trop lents à se marier.",
+    "survie": "Se boucher les oreilles, se marier.",
+    "verite": "Brian Boru mourut bien à Clontarf en 1014. Le procès est dans « La Cour de minuit », poème de Brian Merriman, 1780.",
+    "sources": "https://en.wikipedia.org/wiki/Aibell",
+    "oeuvre": "La harpe de Trinity College",
+    "artiste": "photo JackGavin",
+    "annee": "XVe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Trinity_College_harp%2C_Dublin%2C_Ireland%2C_2017_%28cropped2%29.jpg",
+    "equivalent": "une harpe d’Irlande",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4459,
+     52.8051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-scattery",
+    "nom": "La Cathach",
+    "autres_noms": "Le monstre de Scattery Island",
+    "famille": "dragon",
+    "icone": "sea-dragon",
+    "lieu": "Scattery Island",
+    "commune": "Scattery Island",
+    "code_insee": "",
+    "departement": "Clare",
+    "code_dep": "CE",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "VIe siècle",
+    "texte": "Elle avait une crinière de cheval, des ongles de fer, une queue de baleine, et du feu plein la gueule. La mer bouillait autour. Saint Senan voulait l'île. Elle a avalé son forgeron. Il l'a fait ressortir, vivant, puis il a dit à la bête : « Va dans le lac noir, et ne fais de mal à personne. » Elle y est allée. Ensuite, il a interdit l'île aux femmes. Une sainte a débarqué quand même, avec d'excellents arguments. La marée l'a prise au bout d'une heure.",
+    "survie": "Discuter avec le saint, pas avec la bête.",
+    "verite": "Le nom irlandais de l'île, Inis Cathaigh, vient du monstre. Il en reste une tour ronde et sept églises.",
+    "sources": "https://en.wikipedia.org/wiki/Inis_Cathaigh",
+    "oeuvre": "Scattery Island",
+    "artiste": "CHARLES JOHNSTON",
+    "annee": "1902",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:RUINS_ON_SCATTERY_ISLAND%2C_1902.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.5317,
+     52.6075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-derrygimlagh",
+    "nom": "La Merrow",
+    "autres_noms": "Le bonnet rouge",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Roundstone",
+    "commune": "Roundstone",
+    "code_insee": "",
+    "departement": "Galway",
+    "code_dep": "G",
+    "region": "Irlande",
+    "precision": "indicatif",
+    "attestation": "1828",
+    "texte": "La merrow a les cheveux verts, des doigts palmés et un petit bonnet rouge en plumes, sans lequel elle ne peut pas rentrer chez elle. Un pêcheur l'a caché dans la cheminée et l'a épousée. Le mari merrow, au fond, est affreux : tout vert, avec un nez rouge de cognac. L'un d'eux a invité Jack à dîner. Il gardait des casiers à homards alignés au mur : les âmes des noyés, au chaud. Jack l'a fait boire, et il a soulevé les casiers. Il revient souvent. Il soulève, il boit un coup.",
+    "survie": "Vérifier la cheminée.",
+    "verite": "« Les Cages à âmes » et la dame au bonnet parurent chez Crofton Croker en 1828. L'un des contes fut inventé par son associé pour rire.",
+    "sources": "https://en.wikipedia.org/wiki/Merrow",
+    "oeuvre": "La sirène de Clonfert",
+    "artiste": "photo Andreas F. Borchert",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Clonfert_Cathedral_Mermaid_2009_09_17.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.9188,
+     53.3963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-finnbheara",
+    "nom": "Finnbheara",
+    "autres_noms": "Le roi de Knockma",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Knockma, Tuam",
+    "commune": "Tuam",
+    "code_insee": "",
+    "departement": "Galway",
+    "code_dep": "G",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Le roi des fées du Connacht habite sous Knockma avec dix-sept fils et une très bonne cave. Si vous lui faites ferrer un cheval, il paie en or. S'il voit une jolie mariée, il l'emmène. Un lord a creusé la colline pour ravoir sa femme, Ethna. La nuit, le trou se rebouchait. Il a mis du sel. Le roi l'a rendue, mais elle dormait les yeux ouverts : il restait une épingle de fée dans sa ceinture. En 1846, les fées du Connacht ont perdu une bataille. C'est l'année où les pommes de terre sont mortes.",
+    "survie": "Du sel. Et vérifier la ceinture.",
+    "verite": "L'histoire d'Ethna est chez Lady Wilde, mère d'Oscar. La colline porte plusieurs cairns préhistoriques.",
+    "sources": "https://en.wikipedia.org/wiki/Finvarra",
+    "oeuvre": "Obéron et Titania",
+    "artiste": "Joseph Noel Paton",
+    "annee": "1847",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Joseph_Noel_Paton_-_The_Reconciliation_of_Titania_and_Oberon.jpg",
+    "equivalent": "un autre roi des fées",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.8513,
+     53.5148
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-crom",
+    "nom": "Crom Cruach",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "dolmen",
+    "lieu": "Magh Slécht, Ballymagauran",
+    "commune": "Ballymagauran",
+    "code_insee": "",
+    "departement": "Cavan",
+    "code_dep": "CN",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "Une idole en or, avec douze plus petites en pierre autour, comme des élèves. À la Toussaint, on lui apportait le premier-né de chaque maison pour avoir du lait et du blé. Un roi s'est tellement prosterné que les trois quarts de son peuple en sont morts, le front en sang. Saint Patrick est venu avec sa crosse. Il n'a même pas eu besoin de toucher : la statue s'est penchée, et les douze autres se sont enfoncées dans la terre jusqu'au cou. On a retrouvé la grande dans un fossé. Elle penche.",
+    "survie": "Garder le front haut.",
+    "verite": "La pierre de Killycluggin, sculptée de spirales, est au musée de Cavan. Elle a sans doute 2 000 ans.",
+    "sources": "https://en.wikipedia.org/wiki/Magh_Sl%C3%A9cht",
+    "oeuvre": "Patrick renverse Crom",
+    "artiste": "L. D. Symington",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:St_Patrick_and_crom.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.66,
+     54.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-sionnan",
+    "nom": "Sionnan et le Saumon",
+    "autres_noms": "Shannon Pot",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Shannon Pot",
+    "commune": "Shannon Pot",
+    "code_insee": "",
+    "departement": "Cavan",
+    "code_dep": "CN",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Au bord du puits de Connla poussaient neuf noisetiers. Les noisettes tombaient dans l'eau, le Saumon de la Connaissance les mangeait, et il savait tout. C'était interdit aux femmes. Sionnan, petite-fille du dieu de la mer, est venue voir pourquoi. Elle a mangé le saumon, dit-on. Pendant un moment, elle a tout su. Puis le puits s'est fâché, il a débordé, il l'a emportée, et il ne s'est plus arrêté jusqu'à l'océan. C'est le plus long fleuve d'Irlande. Il porte son nom. Le puits, lui, n'en a pas.",
+    "survie": "Demander pourquoi, de loin.",
+    "verite": "Le Shannon sort de ce petit bassin rond de seize mètres. Des colorants ont prouvé que l'eau vient de plus haut, sous terre.",
+    "sources": "https://en.wikipedia.org/wiki/Shannon_Pot",
+    "oeuvre": "Shannon Pot",
+    "artiste": "photo Gerard Lovett",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Shannon_Pot_%28474383119%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.919,
+     54.2347
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-caoranach",
+    "nom": "Caoranach",
+    "autres_noms": "Corra, la mère des démons",
+    "famille": "dragon",
+    "icone": "dragon-breath",
+    "lieu": "Croagh Patrick",
+    "commune": "Croagh Patrick",
+    "code_insee": "",
+    "departement": "Mayo",
+    "code_dep": "MO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "IXe siècle",
+    "texte": "Saint Patrick a jeûné quarante jours là-haut. Le Diable a envoyé des oiseaux noirs, si nombreux qu'on ne voyait plus la mer. Il a sonné sa cloche, il l'a lancée, elle s'est ébréchée. La dernière à partir, c'était leur mère, Caoranach, un serpent qui crachait du feu et empoisonnait tous les puits sur son passage pour qu'il ait soif. Il a prié, une source est sortie sous son pied. Elle s'est jetée dans un lac du Donegal. Le lac est devenu rouge. Depuis, il n'y a plus de serpents. Officiellement.",
+    "survie": "Emporter une gourde.",
+    "verite": "Vingt mille pèlerins montent le dernier dimanche de juillet, certains pieds nus. L'Irlande n'a pas eu de serpents depuis les glaciations.",
+    "sources": "https://en.wikipedia.org/wiki/Croagh_Patrick",
+    "oeuvre": "Croagh Patrick",
+    "artiste": "Bart Horeman",
+    "annee": "1989",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Croagh_Patrick%2C_the_saddle_on_the_western_flanks_-_geograph.org.uk_-_605872.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.6584,
+     53.7595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-grace",
+    "nom": "Grace O'Malley",
+    "autres_noms": "Gráinne Mhaol",
+    "famille": "figure",
+    "icone": "big-wave",
+    "lieu": "Clare Island",
+    "commune": "Clare Island",
+    "code_insee": "",
+    "departement": "Mayo",
+    "code_dep": "MO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1593",
+    "texte": "Petite, elle voulait partir en mer avec son père. Il a dit que ses cheveux s'accrocheraient aux cordes. Elle les a coupés. À quarante ans, elle avait vingt bateaux. Elle a accouché à bord, et le lendemain, des pirates ont attaqué. Elle est montée sur le pont dans une couverture et a tiré : « Prenez ça, de la part de mains sans baptême ! » En 1593, elle a rencontré la reine Élisabeth, sans s'incliner. On lui a prêté un mouchoir. Elle s'en est servie, et elle l'a jeté au feu.",
+    "survie": "Ne pas lui parler de ses cheveux.",
+    "verite": "Vers 1530-1603. La rencontre de Greenwich est historique, le mouchoir l'est moins. Elle repose peut-être dans l'abbaye de l'île.",
+    "sources": "https://en.wikipedia.org/wiki/Grace_O'Malley",
+    "oeuvre": "Statue de Grace O’Malley",
+    "artiste": "photo Suzanne Mischyshyn",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Grainne_Mhaol_Ni_Mhaille_Statue.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.9881,
+     53.8084
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-medb",
+    "nom": "La Tombe de la reine Medb",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "stone-pile",
+    "lieu": "Knocknarea, Sligo",
+    "commune": "Sligo",
+    "code_insee": "",
+    "departement": "Sligo",
+    "code_dep": "SO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Medb est enterrée debout, avec son armure et sa lance, face à l'Ulster, au cas où. Elle avait fait la guerre pour un taureau : son mari en avait un plus beau, et elle ne supportait pas l'égalité. Le taureau a gagné, il est mort, les deux armées aussi. Elle a été tuée au bain par son neveu, avec un morceau de fromage dur lancé à la fronde. Il faut monter un caillou et le poser sur le tas. N'en descendez jamais un : elle compte.",
+    "survie": "Monter une pierre, laisser le fromage en bas.",
+    "verite": "Un tas de quarante mille tonnes, vieux de 5 000 ans, jamais fouillé. La mort au fromage est dans un texte du XIIe siècle.",
+    "sources": "https://en.wikipedia.org/wiki/Knocknarea",
+    "oeuvre": "Knocknarea, Sligo",
+    "artiste": "photo Bob Embleton",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Maeve%27s_Grave_-_geograph.org.uk_-_254449.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5747,
+     54.2589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-diarmuid",
+    "nom": "Le Sanglier de Ben Bulben",
+    "autres_noms": "Diarmuid et Gráinne",
+    "famille": "bete",
+    "icone": "gluttony",
+    "lieu": "Ben Bulben",
+    "commune": "Ben Bulben",
+    "code_insee": "",
+    "departement": "Sligo",
+    "code_dep": "SO",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "Xe siècle",
+    "texte": "Gráinne devait épouser Finn, qui était vieux. Le soir des noces, elle a endormi tout le monde et a dit à Diarmuid : « Emmène-moi. » Ils ont couru seize ans. Finn a fait la paix, puis il l'a invité à la chasse. Un seul animal pouvait tuer Diarmuid, un sanglier sans oreilles ni queue, son demi-frère. C'était celui-là. Finn pouvait le guérir avec de l'eau dans ses mains. Il a laissé couler l'eau deux fois, en pensant à Gráinne. La troisième, il s'est dépêché. C'était trop tard.",
+    "survie": "Ne pas inviter son ex.",
+    "verite": "Dans toute l'Irlande, des dolmens s'appellent « lits de Diarmuid et Gráinne ». Le poète Yeats repose au pied de la montagne.",
+    "sources": "https://en.wikipedia.org/wiki/Diarmuid_Ua_Duibhne",
+    "oeuvre": "Un héros des Fianna",
+    "artiste": "Beatrice Elvery",
+    "annee": "1914",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heroes_of_the_dawn_%281914%29_%2814772697833%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4742,
+     54.3649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-dobhar",
+    "nom": "Le Dobhar-chú",
+    "autres_noms": "La Loutre-roi",
+    "famille": "bete",
+    "icone": "sea-creature",
+    "lieu": "Glenade Lough",
+    "commune": "Glenade Lough",
+    "code_insee": "",
+    "departement": "Leitrim",
+    "code_dep": "LM",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1722",
+    "texte": "Grace Connolly lavait son linge au lac. Son mari Terence l'a trouvée au bord de l'eau, et une bête grande comme un crocodile, moitié loutre, moitié chien, dormait dessus. Il l'a tuée. Avant de mourir, elle a sifflé, et une autre est sortie du lac, plus grosse. Terence et son frère ont galopé pendant trente kilomètres. À la fin, ils ont mis les chevaux en travers de la route. Elle est passée sous le ventre, et le poignard l'attendait. Une peau de Dobhar-chú protège du naufrage.",
+    "survie": "Laver son linge à la maison.",
+    "verite": "La tombe de Grace, morte le 24 septembre 1722, montre la bête percée d'une lance. Elle est au cimetière de Conwall.",
+    "sources": "https://en.wikipedia.org/wiki/Dobhar-ch%C3%BA",
+    "oeuvre": "Le Dobhar-chú",
+    "artiste": "Bango Art",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dobhar-chu_encounter.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.2675,
+     54.3633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-balor",
+    "nom": "Balor au mauvais œil",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Tory Island",
+    "commune": "Tory Island",
+    "code_insee": "",
+    "departement": "Donegal",
+    "code_dep": "DL",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "IXe siècle",
+    "texte": "Il a un œil, et quand il l'ouvre, tout le monde meurt. Il faut quatre hommes pour soulever la paupière, avec une poignée. On lui avait prédit que son petit-fils le tuerait, alors il a mis sa fille dans une tour, avec douze gouvernantes, et interdiction de prononcer le mot « homme ». Mais il avait volé une vache. Le propriétaire est venu la chercher, déguisé en dame. Vingt ans plus tard, un jeune homme avec une fronde a attendu que la paupière bouge. L'œil est sorti derrière. Il a regardé sa propre armée.",
+    "survie": "Rester du côté de la nuque.",
+    "verite": "Le jeune homme est le dieu Lugh, à la bataille de Moytura. Tory Island élit toujours un roi, par tradition.",
+    "sources": "https://en.wikipedia.org/wiki/Balor",
+    "oeuvre": "Polyphème",
+    "artiste": "Guido Reni",
+    "annee": "vers 1640",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Polyphemus_-_Google_Art_Project.jpg",
+    "equivalent": "un autre œil unique",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.2372,
+     55.2644
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-purgatoire",
+    "nom": "Le Purgatoire de saint Patrick",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Station Island, Lough Derg",
+    "commune": "Lough Derg",
+    "code_insee": "",
+    "departement": "Donegal",
+    "code_dep": "DL",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1184",
+    "texte": "Les Irlandais voulaient bien croire à l'enfer, mais ils voulaient voir. Dieu a montré à Patrick une grotte dans une île. On y passait vingt-quatre heures, enfermé à clé. Le chevalier Owein y a vu des roues de feu, des clous brûlants et un pont étroit. Des rois de Hongrie ont fait le voyage. En 1494, un moine hollandais a attendu toute la nuit et n'a rien vu du tout. Il s'est plaint au pape, et l'on a fermé. On y va toujours : trois jours, pieds nus, avec du thé noir et du pain sec.",
+    "survie": "Prendre des chaussettes pour le retour.",
+    "verite": "Sur les cartes du Moyen Âge, c'était parfois le seul lieu d'Irlande marqué. Le récit d'Owein a peut-être servi à Dante.",
+    "sources": "https://en.wikipedia.org/wiki/St_Patrick's_Purgatory",
+    "oeuvre": "L’île du Purgatoire",
+    "artiste": "Thomas Carve",
+    "annee": "1666",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Thomas_Carve_Lyra_sive_Anacephalaeosis_Hibernica_1666_Insulae_Purgatory.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8713,
+     54.609
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-monaghan",
+    "nom": "Le Dullahan",
+    "autres_noms": "Le cavalier sans tête",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Carrickmacross",
+    "commune": "Carrickmacross",
+    "code_insee": "",
+    "departement": "Monaghan",
+    "code_dep": "MN",
+    "region": "Irlande",
+    "precision": "indicatif",
+    "attestation": "1828",
+    "texte": "Il galope la nuit, la tête sous le bras. Elle a la couleur et l'odeur d'un vieux fromage, et un sourire d'une oreille à l'autre. Il la lève, elle brille, et elle voit jusqu'au bout du comté qui va mourir. Quand il s'arrête, il dit un nom, et c'est fini. Son fouet est une colonne vertébrale. Aucune porte ne lui résiste, tous les verrous s'ouvrent. Il a une seule peur : l'or. Une épingle suffit. On n'a jamais su pourquoi. Il fait demi-tour, très vexé.",
+    "survie": "Une pièce d'or, ou au moins le bouchon de la bouteille.",
+    "verite": "Décrit par Crofton Croker en 1828. Le vieux dieu Crom, qui voulait des têtes, est peut-être derrière.",
+    "sources": "https://en.wikipedia.org/wiki/Dullahan",
+    "oeuvre": "Le Dullahan",
+    "artiste": "Daniel Maclise",
+    "annee": "1834",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Croker%281834%29Fairy_Legends_p0239-dullahan.jpg",
+    "equivalent": "",
+    "zone": "MN,CN,LH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7194,
+     53.977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-cuchulainn",
+    "nom": "La Mort de Cú Chulainn",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Clochafarmore, Knockbridge",
+    "commune": "Knockbridge",
+    "code_insee": "",
+    "departement": "Louth",
+    "code_dep": "LH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "VIIIe siècle",
+    "texte": "À six ans, il a tué le chien du forgeron et il a dit : « Je serai ton chien, en attendant. » D'où son nom. En colère, il change de forme : un œil rentre, l'autre sort, et il faut trois cuves d'eau froide pour le calmer. La Morrígan l'aimait bien, il l'a repoussée. Blessé à mort, il s'est attaché à cette pierre pour mourir debout. Personne n'osait approcher. Au bout de trois jours, un corbeau s'est posé sur son épaule. Alors on a su.",
+    "survie": "Préparer les cuves.",
+    "verite": "La pierre, de trois mètres, est dans un champ. Une statue de la scène est à la poste centrale de Dublin, en mémoire de 1916.",
+    "sources": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn",
+    "oeuvre": "Cú Chulainn",
+    "artiste": "Stephen Reid",
+    "annee": "1912",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cuchulainn_Stephen_Reid.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4869,
+     53.9714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-leprechaun",
+    "nom": "Le Leprechaun de Carlingford",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Slieve Foye, Carlingford",
+    "commune": "Carlingford",
+    "code_insee": "",
+    "departement": "Louth",
+    "code_dep": "LH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1989",
+    "texte": "Le leprechaun est cordonnier et ne fait jamais qu'une chaussure. Si vous le tenez, il doit montrer son or, mais il vous fera tourner la tête, et vous n'aurez plus rien. En 1989, un patron de pub, P. J. O'Hare, a trouvé près d'un puits un petit costume vert, des os et quatre pièces d'or. Il a tout mis sous verre. Kevin Woods, qui n'y croyait pas, en a ensuite vu trois sur un mur. Il en reste deux cent trente-six. Ils sont protégés par une directive européenne.",
+    "survie": "Ne pas cligner des yeux.",
+    "verite": "Le classement de la montagne, en 2009, est présenté ainsi par M. Woods. Le mot vient sans doute de « luchorpán », petit corps.",
+    "sources": "https://en.wikipedia.org/wiki/Leprechaun",
+    "oeuvre": "Le Leprechaun",
+    "artiste": "anonyme",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Leprechaun_engraving_1900.jpg",
+    "equivalent": "",
+    "zone": "LH,MN,MH"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1865,
+     54.0411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-tlachtga",
+    "nom": "Tlachtga",
+    "autres_noms": "La colline où est né Halloween",
+    "famille": "fee",
+    "icone": "burning-tree",
+    "lieu": "Hill of Ward, Athboy",
+    "commune": "Athboy",
+    "code_insee": "",
+    "departement": "Meath",
+    "code_dep": "MH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Tlachtga était fille de druide et volait avec son père sur une roue de pierre. Elle a fait le tour du monde. Elle est rentrée blessée, elle a eu trois garçons ici, et elle est morte. C'est sur sa colline que les druides allumaient le premier feu de Samhain, la nuit du 31 octobre. Toutes les cheminées d'Irlande étaient éteintes, et l'on venait chercher une braise. Cette nuit-là, la porte entre les morts et nous reste ouverte. On a gardé les bonbons.",
+    "survie": "Rapporter la braise avant minuit.",
+    "verite": "Les anneaux de terre se voient d'avion, et des fouilles ont trouvé des traces de feux. Une fête y remonte chaque Halloween.",
+    "sources": "https://en.wikipedia.org/wiki/Hill_of_Ward",
+    "oeuvre": "Hill of Ward, Athboy",
+    "artiste": "photo Kieran Campbell",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hill_of_Ward_-_geograph.org.uk_-_1923643.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.886,
+     53.624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-newgrange",
+    "nom": "Newgrange",
+    "autres_noms": "Brú na Bóinne",
+    "famille": "sacre",
+    "icone": "snake-spiral",
+    "lieu": "Newgrange",
+    "commune": "Newgrange",
+    "code_insee": "",
+    "departement": "Meath",
+    "code_dep": "MH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "C'était la maison du Dagda, le grand dieu, et elle avait trois arbres toujours en fruits. Son fils Aengus est venu demander : « Prête-la-moi, un jour et une nuit. » Le père a dit oui. Le lendemain, Aengus est resté. Il a expliqué qu'un jour et une nuit, c'est ce dont le monde est fait. Le Dagda a cherché quoi répondre et il a déménagé. Au matin du solstice d'hiver, le soleil entre par une petite fenêtre au-dessus de la porte, jusqu'au fond, dix-sept minutes. Il a la clé, lui.",
+    "survie": "Bien lire un contrat de prêt.",
+    "verite": "Plus vieux que les pyramides, vers 3200 avant notre ère. Une loterie désigne ceux qui voient le lever du soleil.",
+    "sources": "https://en.wikipedia.org/wiki/Newgrange",
+    "oeuvre": "Newgrange",
+    "artiste": "photo spudmurphy",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Newgrange%2C_Meath.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4756,
+     53.6947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-tara",
+    "nom": "Le Lia Fáil",
+    "autres_noms": "La pierre qui crie",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Colline de Tara",
+    "commune": "Colline de Tara",
+    "code_insee": "",
+    "departement": "Meath",
+    "code_dep": "MH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "Quand le vrai roi posait le pied dessus, la pierre criait. On l'entendait dans tout le pays. Conn aux cent batailles est monté dessus par hasard : elle a crié plusieurs fois, et le druide a mis cinquante-trois jours à expliquer pourquoi. Un jour, elle n'a pas crié pour l'ami de Cú Chulainn. Vexé, il l'a coupée en deux. Depuis, elle se tait. Des touristes montent quand même dessus, l'un après l'autre, l'air de rien. Il y a toujours un petit silence.",
+    "survie": "Descendre avec dignité.",
+    "verite": "L'une des quatre merveilles des Tuatha Dé Danann. Cent quarante-deux rois auraient régné à Tara.",
+    "sources": "https://en.wikipedia.org/wiki/Lia_F%C3%A1il",
+    "oeuvre": "Colline de Tara",
+    "artiste": "photo August Schwerdfeger",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stone_of_Destiny_2018-07-24.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.6121,
+     53.5786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-kilkea",
+    "nom": "Le Comte magicien de Kilkea",
+    "autres_noms": "Gerald FitzGerald",
+    "famille": "figure",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Château de Kilkea",
+    "commune": "Château de Kilkea",
+    "code_insee": "",
+    "departement": "Kildare",
+    "code_dep": "KE",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1585",
+    "texte": "Le comte faisait de l'alchimie dans sa tour. Sa femme voulait voir un tour. Il a dit : « Si tu cries, tu me perds. » Il a fait monter une rivière dans la pièce. Rien. Un serpent s'est enroulé autour d'elle. Rien. Il s'est changé en oiseau, et un chat noir a sauté. Elle a crié. Tous les sept ans, il revient sur un cheval blanc, avec des fers en argent. Quand l'argent sera usé, il chassera les Anglais. Ils sont déjà partis. On n'a pas osé le lui dire.",
+    "survie": "Enfermer le chat.",
+    "verite": "Gerald, onzième comte de Kildare, 1525-1585, avait étudié en Italie. Le château est un hôtel.",
+    "sources": "https://en.wikipedia.org/wiki/Kilkea_Castle",
+    "oeuvre": "Château de Kilkea",
+    "artiste": "Francis Grose",
+    "annee": "1792",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kilkea_Castle_Co_Kildare_Ireland_1792.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8869,
+     52.9433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-dunamase",
+    "nom": "Bandog, le chien de Dunamase",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "hound",
+    "lieu": "Rock of Dunamase",
+    "commune": "Rock of Dunamase",
+    "code_insee": "",
+    "departement": "Laois",
+    "code_dep": "LS",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Dans la grotte, sous le château, un énorme chien garde un tonneau d'or. Il crache du feu. On l'appelle Bandog. Un gars du Tipperary avait rêvé trois nuits de suite du trésor, alors il est venu à pied avec une pelle. Bandog l'a regardé creuser. Quand le bord du tonneau est apparu, il s'est levé. Le gars est rentré au Tipperary, plus vite qu'à l'aller. Le château a été offert en dot à Strongbow le Normand. On ne lui avait pas parlé du chien.",
+    "survie": "Rêver d'autre chose.",
+    "verite": "Ptolémée situait déjà un fort par ici vers l'an 150. Le château fut démoli après Cromwell.",
+    "sources": "https://en.wikipedia.org/wiki/Dunamase",
+    "oeuvre": "Rock of Dunamase",
+    "artiste": "photo Kent Clemmons",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rock_of_Dunamase.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2103,
+     53.0317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-leap",
+    "nom": "L'Élémentaire de Leap Castle",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Leap Castle",
+    "commune": "Leap Castle",
+    "code_insee": "",
+    "departement": "Offaly",
+    "code_dep": "OY",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "1532",
+    "texte": "Dans la Chapelle sanglante, un frère a tué son frère prêtre, en pleine messe. À côté, il y a une trappe : au fond, on a sorti trois charretées d'os, et une montre de 1840. Mais le pire, c'est l'Élémentaire. Mildred Darby l'a décrit en 1909 : grand comme un mouton, avec un visage d'homme, des trous noirs à la place des yeux, et une odeur de vieux cadavre. Il a posé la main sur son épaule. Aujourd'hui, un musicien habite là avec sa famille. Ils disent que ça va.",
+    "survie": "Regarder où l'on marche.",
+    "verite": "Un des plus vieux châteaux d'Irlande encore habités. Le meurtre entre frères O'Carroll est placé en 1532.",
+    "sources": "https://en.wikipedia.org/wiki/Leap_Castle",
+    "oeuvre": "Leap Castle",
+    "artiste": "photo Mike Searle",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castles_of_Leinster-_Leap%2C_Offaly_%28geograph_1952750%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8085,
+     53.0281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-lir",
+    "nom": "Les Enfants de Lir",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Lough Derravaragh",
+    "commune": "Lough Derravaragh",
+    "code_insee": "",
+    "departement": "Westmeath",
+    "code_dep": "WH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Aoife, la nouvelle femme de Lir, a emmené les quatre enfants se baigner. Elle a levé sa baguette : quatre cygnes blancs. Neuf cents ans, dont trois cents ici. Elle a eu un petit regret et leur a laissé la voix. Leur grand-père l'a su : « Quelle forme crains-tu le plus ? » Elle a répondu, on ne ment pas à un druide : un démon de l'air. Elle y est encore. Quand une cloche d'église a sonné, enfin, les plumes sont tombées. Ils avaient neuf cents ans. On les a baptisés vite.",
+    "survie": "Dire merci à la cloche.",
+    "verite": "La plus aimée des légendes irlandaises, écrite vers 1500. Une sculpture d'Oisín Kelly les montre au Jardin du Souvenir, à Dublin.",
+    "sources": "https://en.wikipedia.org/wiki/Lough_Derravaragh",
+    "oeuvre": "Des cygnes",
+    "artiste": "photo Comhar",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Glengad_pictures_August_2010_014.jpg",
+    "equivalent": "quatre cygnes, peut-être eux",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.35,
+     53.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-uisneach",
+    "nom": "Uisneach",
+    "autres_noms": "La Pierre du Chat",
+    "famille": "pierre",
+    "icone": "feline",
+    "lieu": "Hill of Uisneach",
+    "commune": "Hill of Uisneach",
+    "code_insee": "",
+    "departement": "Westmeath",
+    "code_dep": "WH",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "C'est le nombril de l'Irlande. Un gros rocher de trente tonnes, en morceaux, qui ressemble à un chat sur une souris. Les cinq provinces s'y touchent, et la déesse Ériu est dessous : c'est elle qui a donné son nom au pays, à condition qu'on ne l'oublie pas. Un druide y a allumé un feu qui a brûlé sept ans. Les autres druides ont protesté, il leur a coupé la langue, et il s'est assis dessus. Du haut, par beau temps, on voit vingt comtés. Le chat les surveille tous.",
+    "survie": "Dire « Éire » avec soin.",
+    "verite": "On y rallume le grand feu de Beltaine chaque mois de mai. Le dieu Lugh se serait noyé dans la mare voisine.",
+    "sources": "https://en.wikipedia.org/wiki/Hill_of_Uisneach",
+    "oeuvre": "Hill of Uisneach",
+    "artiste": "photo Abi Skipp",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Site_of_Celtic_Festival_of_Bealtaine.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6902,
+     53.4832
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-midir",
+    "nom": "Midir et Étaín",
+    "autres_noms": "Le roi de Brí Léith",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Ardagh Hill",
+    "commune": "Ardagh Hill",
+    "code_insee": "",
+    "departement": "Longford",
+    "code_dep": "LD",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "IXe siècle",
+    "texte": "Midir aimait Étaín. Sa première femme l'a changée en flaque, la flaque en ver, le ver en mouche pourpre. Le vent l'a soufflée pendant sept ans. Elle est tombée dans une coupe de vin, une dame l'a avalée, et elle est née une deuxième fois, mille ans après. Elle a épousé un roi. Midir est venu jouer aux échecs avec lui, il a perdu exprès, puis il a gagné. « Que veux-tu ? » « Un baiser de ta femme. » Il l'a prise dans ses bras, et ils sont partis par la cheminée, en cygnes.",
+    "survie": "Regarder dans son verre avant de boire.",
+    "verite": "« La Courtise d'Étaín », récit du IXe siècle. Yeats s'en est souvenu. La grande route de bois du récit existe : Corlea, 148 avant notre ère.",
+    "sources": "https://en.wikipedia.org/wiki/Midir",
+    "oeuvre": "Ils s’élevèrent dans les airs",
+    "artiste": "Stephen Reid",
+    "annee": "1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:9_They_rose_up_in_the_air.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6939,
+     53.6674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-oweynagat",
+    "nom": "La Grotte aux Chats",
+    "autres_noms": "Oweynagat",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Rathcroghan, Tulsk",
+    "commune": "Tulsk",
+    "code_insee": "",
+    "departement": "Roscommon",
+    "code_dep": "RN",
+    "region": "Irlande",
+    "precision": "site",
+    "attestation": "VIIIe siècle",
+    "texte": "C'est un trou sous un talus, dans un champ de vaches, et c'est la porte de l'Enfer d'Irlande, écrivaient les moines. À Samhain, il en sortait des oiseaux rouges qui flétrissaient tout, des cochons qu'on ne pouvait pas compter, et trois chats de la taille d'un veau. La Morrígan en sort aussi, sur un char à un seul cheval. Le cheval a une patte. Le timon lui passe à travers le corps. On y entre à plat ventre, dans la boue. Le propriétaire prête des bottes.",
+    "survie": "Compter les chats en sortant.",
+    "verite": "Un vrai souterrain, avec le nom de Fraoch, fils de Medb, gravé en ogham sur le linteau.",
+    "sources": "https://en.wikipedia.org/wiki/Rathcroghan",
+    "oeuvre": "Rathcroghan, Tulsk",
+    "artiste": "photo Sawyer777",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Oweynagat_entrance_2.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.304,
+     53.802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-banshee",
+    "nom": "La Banshee",
+    "autres_noms": "Bean Sí",
+    "famille": "spectre",
+    "icone": "witch-face",
+    "lieu": "Boyle",
+    "commune": "Boyle",
+    "code_insee": "",
+    "departement": "Roscommon",
+    "code_dep": "RN",
+    "region": "Irlande",
+    "precision": "indicatif",
+    "attestation": "XIVe siècle",
+    "texte": "Elle ne fait de mal à personne. Elle prévient. Elle peigne ses longs cheveux gris, elle pleure sous la fenêtre, et quelqu'un de la famille va mourir. Elle ne se dérange que pour les vieilles familles, celles en O et en Mac. Les autres doivent se débrouiller avec le téléphone. Quand un O'Grady mourait à l'étranger, on le savait à la maison avant le facteur. Ne ramassez jamais un peigne par terre. Elle l'a peut-être juste posé.",
+    "survie": "Laisser le peigne. Compter la famille.",
+    "verite": "Le mot veut dire « femme du tertre », femme des fées. Le cri vient peut-être des pleureuses, ou de la chouette effraie.",
+    "sources": "https://en.wikipedia.org/wiki/Banshee",
+    "oeuvre": "La Banshee",
+    "artiste": "W.H. Brooke",
+    "annee": "1834",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Banshee.jpg",
+    "equivalent": "",
+    "zone": "WH,OY,LD,MH,LS,KE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.2665,
+     53.9907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ie-peargorta",
+    "nom": "L'Herbe de la faim",
+    "autres_noms": "Féar gortach et Fear Gorta",
+    "famille": "foret",
+    "icone": "gluttony",
+    "lieu": "Louisburgh, Doolough",
+    "commune": "Doolough",
+    "code_insee": "",
+    "departement": "Mayo",
+    "code_dep": "MO",
+    "region": "Irlande",
+    "precision": "indicatif",
+    "attestation": "1849",
+    "texte": "Il y a des endroits, dans l'herbe, où quelqu'un est tombé de faim pendant la Grande Famine. On ne les voit pas. On pose le pied dessus, et d'un coup on a si faim qu'on ne peut plus marcher. Il faut avoir une croûte dans sa poche. Un homme tout maigre passe aussi sur les routes en demandant un sou. C'est lui. Si on donne, on ne manque plus de rien. En mars 1849, des centaines de gens ont marché ici, dans la neige, pour qu'on les inspecte. On a dit de revenir demain.",
+    "survie": "Une croûte dans la poche. Et une pour lui.",
+    "verite": "La marche de Doolough est un fait historique, et l'on refait le chemin chaque année en mai.",
+    "sources": "https://en.wikipedia.org/wiki/Fear_gorta",
+    "oeuvre": "Skibbereen",
+    "artiste": "James Mahony",
+    "annee": "1847",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Skibbereen_by_James_Mahony%2C_1847.JPG",
+    "equivalent": "la Grande Famine",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.8085,
+     53.7635
+    ]
+   }
+  }
+ ]
+}

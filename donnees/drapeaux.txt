@@ -253,3 +253,93 @@ ca-NU | Flag of Nunavut.svg
 nl-BO | Flag of Bonaire.svg
 nl-SA | Flag of Saba.svg
 nl-SE | Flag of Sint Eustatius.svg
+gb-ANT | Antrim arms.svg
+gb-ARM | Coat of Arms County Armagh.png
+gb-BDF | Bedfordshire County Flag.svg
+gb-BKM | Flag of Buckinghamshire.svg
+gb-BOR | Flag of Berwickshire.svg
+gb-BRK | Flag of Berkshire.svg
+gb-BST | Arms of Bristol City Council.svg
+gb-CAM | Flag of Cambridgeshire County Council.svg
+gb-CEN | Flag of Stirling.svg
+gb-CHS | Flag of Cheshire.svg
+gb-CMA | Flag of Cumberland.svg
+gb-CON | Flag of Cornwall.svg
+gb-CWD | Flag of Flintshire.svg
+gb-DBY | Derbyshire flag.svg
+gb-DEV | Flag of Devon.svg
+gb-DFD | Flag of Pembrokeshire.svg
+gb-DGY | Flag of Kirkcudbrightshire.svg
+gb-DOR | Flag of Dorset.svg
+gb-DOW | County Down Coat of Arms.png
+gb-DUR | Flag of County Durham.svg
+gb-ERY | Flag of the East Riding of Yorkshire.svg
+gb-ESS | Flag of Essex.svg
+gb-ESX | Flag of East Sussex.svg
+gb-FER | Ferm arms.png
+gb-GMP | Flag of Aberdeenshire.svg
+gb-GNT | Flag of Monmouthshire.svg
+gb-GTL | Flag of the City of London.svg
+gb-GWN | Flag of Anglesey.svg
+gb-HAM | Flag of Hampshire.svg
+gb-HLD | Flag of Caithness.svg
+gb-IOW | Flag of the Isle of Wight.svg
+gb-KEN | Flag of Kent.svg
+gb-LAN | Flag of Lancashire.svg
+gb-LDY | Londonderrycoatarms.png
+gb-LEI | Flag of Leicestershire.svg
+gb-LIN | Flag of Lincolnshire.svg
+gb-LTN | Flag of East Lothian.svg
+gb-MGM | Proposed flag of Glamorgan.svg
+gb-MSY | Coat of arms of Liverpool City Council.svg
+gb-NBL | Flag of Northumberland.svg
+gb-NFK | Flag of Norfolk.svg
+gb-NTH | Flag of Northamptonshire.svg
+gb-ORK | Former (unofficial) flag of Orkney.svg
+gb-OXF | Flag of Oxfordshire.svg
+gb-POW | Flag of Brecknockshire.svg
+gb-RUT | Rutland County Flag.svg
+gb-SCD | Flag of Glasgow.svg
+gb-SFK | Flag of Suffolk County Council, UK.svg
+gb-SGM | Flag of Cardiff.svg
+gb-SHR | Flag of Shropshire.svg
+gb-SHT | Flag of Shetland.svg
+gb-SOM | Flag of Somerset.svg
+gb-SRY | Flag of Surrey.svg
+gb-STS | Proposed flag of Staffordshire.svg
+gb-SYK | Flag of Yorkshire.svg
+gb-TAY | Flag of Angus.svg
+gb-TWR | Flag of Tyne and Wear.svg
+gb-TYR | Tyrone arms.svg
+gb-WAR | Flag of Warwickshire.svg
+gb-WGM | Proposed flag of Glamorgan.svg
+gb-WIS | Western Isles Council Flag.svg
+gb-WOR | Flag of Worcestershire.svg
+gb-WSX | Flag of West Sussex.svg
+gb-WYK | Flag of the West Riding of Yorkshire.svg
+ie-CE | County Clare Coat of Arms.png
+ie-CN | Coat of arms of Cavan County Council.svg
+ie-CO | Cork (Ireland) coat of arms.svg
+ie-CW | Carlow County Crest.svg
+ie-D | Coat of arms of County Dublin.png
+ie-DL | Donegal CoA.png
+ie-G | Galway CoA.svg
+ie-KE | County Kildare Coat of Arms.png
+ie-KK | County Kilkenny arms.svg
+ie-KY | County Kerry Coat of Arms.png
+ie-LD | Longford Coat of Arms.png
+ie-LH | Louth Coat of Arms.png
+ie-LK | County Limerick Coat of Arms.png
+ie-LM | County Leitrim arms.svg
+ie-LS | Arms of County Laois.svg
+ie-MH | Meath coa.svg
+ie-MN | County Monaghan CoA.png
+ie-MO | COA of County Mayo.png
+ie-OY | Offaly crest.svg
+ie-RN | Roscommon COA.png
+ie-SO | Sligo COA.png
+ie-TA | Tipperary COA.svg
+ie-WD | County Waterford Coat of Arms.png
+ie-WH | WestMeath Coat of Arms.png
+ie-WW | Wicklow Coat of Arms.png
+ie-WX | County Wexford Coat of Arms.png

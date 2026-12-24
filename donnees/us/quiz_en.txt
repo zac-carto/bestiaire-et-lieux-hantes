@@ -14,6 +14,27 @@ us-busco|What is the Beast of Busco?|A turtle|A bull|A tractor|A giant rooster|T
 us-tortue|What must you do to see the Turtle and the Shark of Vaitogi?|Sing|Throw bread|Swim backwards|Buy a ticket|And do not point.
 us-egouts|What did some boys find in a New York sewer in 1935?|An alligator|A treasure|A whale|Their uncle|Eight feet long, and very surprised.
 us-cooper|What did D. B. Cooper leave on his seat?|His tie|His hat|A tip and a poem|His false teeth|He had also paid for his drinks.
+us-lakeworth|What did the Lake Worth goat-man throw at the onlookers?|A tyre, rim and all|A fish|A goat|Insults|Thirty people stepped back together.
+us-pecosbill|What did Pecos Bill use as a whip?|A rattlesnake|A golden lasso|A tornado|His belt|The tornado was for riding.
+us-nightcrawler|What does the Fresno Nightcrawler look like?|An empty pair of trousers|An umbrella|A giraffe|A sheet|The little one behind is probably his shorts.
+us-bodie|What must you not take from Bodie?|A nail|A photo|A sandwich|A good idea|Nor anything else. The museum gets apologies by post.
+us-shasta|How do the Lemurians of Mount Shasta pay the grocer?|In gold nuggets|By cheque|In seashells|With a smile|They do not wait for the change.
+us-kimo|What is left out for Bobby at the KiMo Theatre?|Doughnuts|A seat|A candle|A programme|One director took them down. Once.
+us-blucifer|Who greets travellers at Denver airport?|A blue horse with red eyes|A bear in a dinner jacket|A chef|An imp|It killed its sculptor. They put it up anyway.
+us-redghost|What was the Red Ghost of Arizona?|A camel|A horse|A bull|A curtain|The army had ordered some. He kept his rider.
+us-iceman|Where was the Minnesota Iceman kept?|In a trailer|At the Smithsonian|In a lake|At the dentist's|Twenty-five cents to get in. He looked cross.
+us-spiritmound|How tall are the devils of Spirit Mound?|Eighteen inches|Ten feet|Your size|It depends on the wind|Lewis and Clark went up eleven strong, with the dog.
+us-windcave|What did the breathing cave do to the cowboy?|It took his hat|It swallowed him|It sneezed|It said hello|It had blown it into the air first.
+us-mccurdy|Where was Elmer McCurdy found in 1976?|In a funhouse, as a prop|In his grave|At the bank|In Sweden|A sixty-five year career, all of it posthumous.
+us-octopusarbre|What is the tree octopus afraid of?|Sasquatch|Rain|Crabs|Heights|He finds it delicious.
+us-coralcastle|Who built Coral Castle?|One small man, alone, at night|Giants|The army|An ant colony|Eleven hundred tons. Agnes never came to see it.
+us-ripvan|How long did Rip Van Winkle sleep?|Twenty years|One night|A hundred years|Just a nap|He had been drinking with some bowlers.
+us-cardiff|What was the Cardiff Giant made of?|Gypsum|Flesh|Butter|Mammoth bone|People paid to see him all the same.
+us-johnhenry|What did John Henry race against?|A steam drill|A train|The Devil|A horse|He won. The drill kept quiet about it.
+us-chessie|What was caught in 1994 while people looked for Chessie?|A Florida manatee|A submarine|A snake|A boot|He was sent home by plane.
+us-enfield|How many legs has the Enfield Horror?|Three|Two|Six|None, it floats|It scratches politely first.
+us-bessie|Which lake does Bessie swim in?|Lake Erie|Lake Tahoe|Lake Champlain|Loch Ness|It is Nessie, with a B and less fog.
+us-maui|How did Māui slow the sun down?|With a lasso|With a cloud|By hurting its feelings|With a shrimp net|His mother could not get her washing dry.
 =|10|All your fingers. Bigfoot turns round.|He recognised you. He gives a little wave, at frame three hundred and fifty-two.
 =|8|Very good, sheriff|Bullock shakes your hand. His is cold, but he is polite.
 =|6|Enough to hold a guitar|At the crossroads a gentleman in black offers to tune it. Count afterwards.
