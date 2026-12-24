@@ -16,6 +16,9 @@ nl-hunebed|Qui a bâti les hunebeds, selon le pasteur Picardt ?|Des géants|Des 
 nl-lutine|Combien de coups de cloche pour un navire perdu, chez Lloyd's ?|Un|Deux|Sept|On n'ose pas|Deux coups, il est rentré.
 nl-saeftinghe|Quel signe a annoncé la fin de Saeftinghe ?|Un poisson vivant dans le puits|Une pluie de sel|Un chien qui parle|Trois lunes|L'eau douce était devenue salée.
 nl-yde|Qu'ont crié les deux hommes qui ont trouvé la fille d'Yde ?|Qu'ils avaient vu le Diable|« Un trésor ! »|« Maman ! »|Rien, ils ont chanté|Elle avait de longs cheveux roux.
+nl-perles|Selon la légende, que font les perles bleues de Saint-Eustache ?|Elles vous trouvent|Elles brillent dans le noir|Elles prédisent la pluie|Elles mordent|Si l'une d'elles vient à vous, vous reviendrez.
+nl-nanzi|Quel genre d'animal est Kompa Nanzi, à Curaçao ?|Une araignée|Un iguane|Un âne|Un perroquet|Avec un chapeau, et beaucoup de dettes.
+nl-cacique|Que voit-on bouger la nuit sur le rivage de Spring Bay, à Saba ?|Une petite lumière bleue|Un tonneau vide|Un crabe géant|Un aérodrome|Johnny Frau cherche son adversaire, pour finir.
 =|10|La digue tient|Dix doigts, et vous n'en avez mis aucun dans un trou.
 =|8|Votre poids est normal|Vous repartez avec un certificat. Ne perdez pas le reçu.
 =|5|Il y a une bague dans votre poisson|C'est la vôtre. Mangez quand même, tant qu'il y en a.

@@ -1,0 +1,22 @@
+us-mothman|What colour are Mothman's eyes?|Red|Green|He wears dark glasses|One of each|They throw back the light like reflectors.
+us-rougarou|How many things should you put outside the door against the Rougarou?|Thirteen|Three|Twelve|Just one, but big|He cannot count past twelve.
+us-robert|What must you do before photographing Robert the Doll?|Ask his permission|Offer him a sweet|Close your eyes|Comb his hair|A whole wall of apology letters confirms it.
+us-winchester|How long did the widow Winchester keep building her house?|Thirty-six years|Six months|Ten years|A hundred years and a day|There are stairs that go up to the ceiling.
+us-squonk|What do you find in the sack when you catch a squonk?|Tears and bubbles|A rabbit|A note of apology|A wart|It is fragile. It knows.
+us-jackalope|How do you catch a jackalope?|With whiskey|With a carrot|With a silver lasso|By singing out of tune|It then thinks it is tougher than it is.
+us-hodag|What does the hodag eat?|White bulldogs, on Sundays|Pine trees|Lumberjacks on Mondays|Porridge|Walk yours on weekdays.
+us-jersey|Which of Mother Leeds's children became the Jersey Devil?|The thirteenth|The first|The seventh|The twins|She was tired.
+us-mel|What was seen again in the forest after being thrown down Mel's Hole?|A dog|A fridge|A neighbour|A fishing line|It did not come when it was called.
+us-bunyan|How did Paul Bunyan dig the lakes of Minnesota?|By walking|With a spoon|By sneezing|With his sister|He liked a stroll after rain.
+us-menehune|When do the Menehune work?|At night, and never more than one|At noon|On Sundays|After coffee|If it is not done by dawn, they do not come back.
+us-bearlake|What was put on the end of the rope for the Bear Lake Monster?|A sheep|A missionary|A cake|A magnet|The rope came back alone.
+us-busco|What is the Beast of Busco?|A turtle|A bull|A tractor|A giant rooster|The farmer drained the lake for it.
+us-tortue|What must you do to see the Turtle and the Shark of Vaitogi?|Sing|Throw bread|Swim backwards|Buy a ticket|And do not point.
+us-egouts|What did some boys find in a New York sewer in 1935?|An alligator|A treasure|A whale|Their uncle|Eight feet long, and very surprised.
+us-cooper|What did D. B. Cooper leave on his seat?|His tie|His hat|A tip and a poem|His false teeth|He had also paid for his drinks.
+=|10|All your fingers. Bigfoot turns round.|He recognised you. He gives a little wave, at frame three hundred and fifty-two.
+=|8|Very good, sheriff|Bullock shakes your hand. His is cold, but he is polite.
+=|6|Enough to hold a guitar|At the crossroads a gentleman in black offers to tune it. Count afterwards.
+=|4|Mothman is worried about you|He came to tell you something. You did not understand either.
+=|2|You have a pincer left|The Hodag finds it elegant. He has put a bulldog aside.
+=|0|The Headless Horseman gives you a lift|He does not judge. He is missing something too, and knows where to find pumpkins.

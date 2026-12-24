@@ -1,0 +1,12 @@
+nr-areop|Quel animal a fait le ciel et la terre, à Nauru ?|Une araignée|Un crabe|Une frégate|Un poisson-lune|Elle était entrée dans un coquillage, pour voir.
+nr-areop|Qui a ouvert le coquillage du monde en poussant très fort ?|Un ver|Un géant|Un éléphant de mer|Le vent|Sa sueur a fait la mer salée.
+nr-eigigu|Qui Eigigu a-t-elle épousé ?|La Lune|Le Soleil|Le Tonnerre|Un pêcheur|Le Soleil brûlait, le Tonnerre faisait trop de bruit.
+nr-eigigu|De quoi sont faits les nuages, à Nauru ?|De la vapeur d'une cuisine|De plumes de frégate|De mousse de mer|De soupirs|Enibarara y cuit son sirop de cocotier.
+nr-detora|Où tombent les lignes de pêche perdues ?|Sur le toit de Detora|Dans la lagune|Au Japon|Dans le ventre d'une baleine|Il collectionne les hameçons.
+nr-fregate|Qui guide les morts sur la mer ?|Une frégate|Un phare|Une tortue|Un douanier|Il vaut mieux lui avoir donné du poisson.
+nr-buada|Dans quoi rapportait-on les alevins jusqu'à la lagune de Buada ?|Des noix de coco|Des chapeaux|Des bouteilles|Leurs joues|Un par un, depuis la mer.
+nr-pinacles|Qu'a-t-on vendu par bateaux entiers ?|L'île elle-même|Des perles|Des noix de coco|Des secrets|Du phosphate, pendant un siècle.
+=|10|Tous les doigts, sur une si petite île|Areop-Enap est contente. Elle en a huit, elle s'y connaît.
+=|7|Bonne pêche|Detora vous prête un hameçon. Rendez-le.
+=|4|La frégate hésite|Elle vole devant, puis elle regarde derrière. Vous n'avancez pas vite.
+=|0|Le ver vous comprend|Lui aussi a tout donné. Il vous fait une place dans la Voie lactée.

@@ -1,0 +1,3317 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-molly",
+    "nom": "Huggin' Molly",
+    "autres_noms": "Molly qui serre",
+    "famille": "spectre",
+    "icone": "clothesline",
+    "lieu": "Rues d'Abbeville",
+    "commune": "Abbeville",
+    "code_insee": "",
+    "departement": "Alabama",
+    "code_dep": "AL",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "Vers 1900",
+    "texte": "Elle fait plus de deux mètres, tout en noir, avec un chapeau large. Elle attend les enfants qui traînent après la nuit. Elle court derrière, elle les attrape, elle les serre très fort dans ses bras, et elle leur hurle dans l'oreille. Puis elle les lâche. C'est tout. Ils rentrent très vite. Les mères d'Abbeville ne disent pas qu'elles la connaissent, mais elles ne disent pas non plus le contraire.",
+    "survie": "Rendre le câlin. Personne n'a encore essayé.",
+    "verite": "La ville s'en est fait une fierté. Un restaurant porte son nom, et il sert des milk-shakes et des « doigts de Molly ». C'est du poulet.",
+    "sources": "https://www.alabama.travel/article/spooky-eats-in-sweet-home-alabama",
+    "oeuvre": "Catherine de Médicis",
+    "artiste": "atelier de François Clouet",
+    "annee": "1565",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Catherine_de_Medicis.jpg",
+    "equivalent": "une autre dame en noir",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.25,
+     31.571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-sloss",
+    "nom": "Les hauts fourneaux Sloss",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "flame-claws",
+    "lieu": "Sloss Furnaces, Birmingham",
+    "commune": "Birmingham",
+    "code_insee": "",
+    "departement": "Alabama",
+    "code_dep": "AL",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1882",
+    "texte": "On travaillait là par plus de quarante degrés, la nuit, au-dessus du métal liquide. Un contremaître, que l'on appelait Slag, poussait ses hommes comme des wagonnets. Un soir, il est tombé dedans. Personne n'a vu. Tout le monde a dit qu'il avait glissé. Depuis, une voix crie « Au travail ! » dans l'usine froide, et quelque chose de brûlant vous pousse dans le dos. Même mort, il est à l'heure.",
+    "survie": "Avoir l'air occupé.",
+    "verite": "L'usine a tourné de 1882 à 1971, et c'est un monument national. Slag est sans doute inventé, mais les accidents, non : un ouvrier, Theophilus Jowers, est mort ainsi en 1887, dans un autre fourneau de la ville.",
+    "sources": "https://en.wikipedia.org/wiki/Sloss_Furnaces",
+    "oeuvre": "Les Hauts Fourneaux Sloss",
+    "artiste": "photo DXR",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Blast_Furnace%2C_Sloss_Furnaces%2C_Birmingham_AL%2C_West_view_20160714_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.7913,
+     33.5207
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-kushtaka",
+    "nom": "Le Kushtaka",
+    "autres_noms": "L'homme-loutre",
+    "famille": "bete",
+    "icone": "fish-monster",
+    "lieu": "Baie de Thomas, repère à Petersburg",
+    "commune": "Petersburg",
+    "code_insee": "",
+    "departement": "Alaska",
+    "code_dep": "AK",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Votre barque a chaviré, il fait froid, et quelqu'un vous sourit sur la rive. C'est votre cousin. Il a l'air en forme, il vous tend la main. Regardez la main : il y a du poil dessus. Il siffle, un coup grave, un coup aigu, un coup grave. Si vous le suivez, vous aurez chaud toute votre vie, mais avec une queue. Il sauve les noyés, à sa manière.",
+    "survie": "Porter un peu de cuivre. Et connaître ses cousins.",
+    "verite": "Les Tlingits l'appellent « l'homme-loutre de terre ». Selon les récits, il égare les marins ou les sauve du gel. Le chien, dit-on, l'oblige à se montrer tel qu'il est.",
+    "sources": "https://en.wikipedia.org/wiki/Kushtaka",
+    "oeuvre": "Amulette loutre des Aléoutes",
+    "artiste": "anonyme",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:AleutKalan1.jpg",
+    "equivalent": "",
+    "zone": "AK"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -132.95,
+     56.81
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-mogollon",
+    "nom": "Le monstre du Mogollon",
+    "autres_noms": "Le Bigfoot d'Arizona",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Mogollon Rim, repère à Payson",
+    "commune": "Payson",
+    "code_insee": "",
+    "departement": "Arizona",
+    "code_dep": "AZ",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1903",
+    "texte": "D'abord, il y a l'odeur : œuf pourri et poisson mort. Ensuite, la forêt se tait. En 1903, M. Stevens en a surpris un, penché sur deux pumas. Il avait la barbe blanche jusqu'aux genoux, des griffes de cinq centimètres, et il buvait. M. Stevens n'a pas dérangé. Les scouts de la région le connaissent tous : c'est la dernière histoire de la veillée, juste avant d'aller faire pipi.",
+    "survie": "Y aller avant l'histoire.",
+    "verite": "Le récit de 1903 parut dans un journal d'Arizona et se passait près du Grand Canyon. Depuis, on le voit tout le long de la falaise, de Prescott à Clifton.",
+    "sources": "https://en.wikipedia.org/wiki/Mogollon_Monster",
+    "oeuvre": "Sculpture du monstre du Mogollon",
+    "artiste": "photo Jedijoe82",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mogollon_Monster_Carving.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.2,
+     34.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-hollandais",
+    "nom": "La mine du Hollandais perdu",
+    "autres_noms": "Lost Dutchman's Mine",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Monts Superstition",
+    "commune": "Apache Junction",
+    "code_insee": "",
+    "departement": "Arizona",
+    "code_dep": "AZ",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1891",
+    "texte": "Jacob Waltz descendait parfois en ville avec de l'or plein les poches, et il remontait sans rien dire. On le suivait. Il s'asseyait, il attendait, il regardait les gens dans les yeux. Sur son lit de mort, il a tout expliqué à sa voisine : l'ombre du rocher, le palo verde, le visage dans la pierre. Elle a cherché tout l'été. On cherche toujours. En 1931, on a retrouvé Adolph Ruth, sans sa tête, avec un petit papier : « Veni, vidi, vici. »",
+    "survie": "Emporter de l'eau. L'or ne se boit pas.",
+    "verite": "Le Hollandais était allemand. Les Apaches disaient la montagne gardée. Plusieurs chercheurs y sont vraiment morts, de soif surtout, et l'exploitation y est interdite depuis 1984.",
+    "sources": "https://en.wikipedia.org/wiki/Lost_Dutchman%27s_Gold_Mine",
+    "oeuvre": "Weaver’s Needle",
+    "artiste": "photo Chris C Jones",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Weaversneedle.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.4,
+     33.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-fouke",
+    "nom": "Le monstre de Fouke",
+    "autres_noms": "Boggy Creek",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Boggy Creek, Fouke",
+    "commune": "Fouke",
+    "code_insee": "",
+    "departement": "Arkansas",
+    "code_dep": "AR",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1971",
+    "texte": "Bobby Ford prenait l'air devant chez lui. Une grande main poilue est passée par la fenêtre du salon et a tâté le canapé. Il a tiré, il a couru, il est rentré sans ouvrir la porte. On l'a soigné pour des égratignures et pour un état de grande émotion. Le monstre a laissé des traces à trois doigts. Un vendeur de publicité en a fait un film, avec les voisins dans leur propre rôle. Le film a gagné des millions. Le canapé, rien.",
+    "survie": "Fermer la fenêtre. Offrir un coussin.",
+    "verite": "« The Legend of Boggy Creek » est sorti en 1972. L'épicerie du village tient aussi un petit musée du monstre.",
+    "sources": "https://en.wikipedia.org/wiki/Fouke_Monster",
+    "oeuvre": "Le Monster Mart de Fouke",
+    "artiste": "photo Reagscoop",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Monster_Mart%2C_Fouke%2C_Arkansas%2C_January_5%2C_2016.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.885,
+     33.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bigfoot",
+    "nom": "Bigfoot",
+    "autres_noms": "Patty",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Bluff Creek",
+    "commune": "Orleans",
+    "code_insee": "",
+    "departement": "Californie",
+    "code_dep": "CA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "20 octobre 1967",
+    "texte": "Elle marche au bord du ruisseau, sans se presser. Un cheval tombe, un homme court avec une caméra, l'image saute. À la trois cent cinquante-deuxième image, elle se retourne. Elle a l'air de quelqu'un qu'on dérange pendant ses courses. Puis elle s'en va. Cela dure moins d'une minute. On étudie cette minute depuis près de soixante ans, image par image, et elle continue de s'en aller.",
+    "survie": "Lui dire bonjour. Ne pas courir après avec une caméra.",
+    "verite": "Le film est de Roger Patterson et Bob Gimlin. Un homme a affirmé avoir porté le costume. Le nom de Bigfoot vient de grosses empreintes trouvées sur un chantier voisin en 1958.",
+    "sources": "https://en.wikipedia.org/wiki/Patterson–Gimlin_film",
+    "oeuvre": "Le Film Patterson-Gimlin",
+    "artiste": "Roger Patterson",
+    "annee": "1967",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Patterson%E2%80%93Gimlin_film_-_Frame_352.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.7019,
+     41.4403
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-winchester",
+    "nom": "La maison Winchester",
+    "autres_noms": "Winchester Mystery House",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "525 South Winchester Boulevard, San José",
+    "commune": "San José",
+    "code_insee": "",
+    "departement": "Californie",
+    "code_dep": "CA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1886",
+    "texte": "Un médium aurait dit à la veuve Winchester que tous les morts de la carabine la cherchaient. Il fallait bâtir une maison, et ne jamais s'arrêter. Elle a bâti pendant trente-six ans. Il y a cent soixante pièces, des escaliers qui montent au plafond, des portes qui donnent sur le vide, et des placards de deux centimètres. Elle dormait chaque nuit ailleurs. Les fantômes sont encore en train de chercher les toilettes.",
+    "survie": "Suivre le guide. Le guide lui-même suit une corde.",
+    "verite": "Ses lettres montrent surtout une femme qui aimait l'architecture. Le séisme de 1906 a coupé des étages et laissé des escaliers sans but. La légende a fait le reste, et vend des billets depuis 1923.",
+    "sources": "https://en.wikipedia.org/wiki/Winchester_Mystery_House",
+    "oeuvre": "La Porte qui donne sur le vide",
+    "artiste": "photo Sgerbic",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Doorway_to_nowhere_Winchester_Mystery_House.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9508,
+     37.3184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-alcatraz",
+    "nom": "Alcatraz",
+    "autres_noms": "Le Rocher",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Baie de San Francisco",
+    "commune": "San Francisco",
+    "code_insee": "",
+    "departement": "Californie",
+    "code_dep": "CA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1934",
+    "texte": "La nuit, dans les douches, quelqu'un joue du banjo. Al Capone avait eu le droit d'en faire, à la fin, quand il n'allait plus très bien. La cellule 14D est glacée, même en août. Trois hommes sont partis en 1962 sur un bateau d'imperméables, en laissant dans les lits des têtes de papier mâché, avec de vrais cheveux. Les gardiens leur ont dit bonne nuit. On les cherche encore, par principe.",
+    "survie": "Prendre le dernier bateau. Vérifier la tête du voisin.",
+    "verite": "La prison a fermé en 1963. Les Ohlones, selon une tradition souvent citée, évitaient l'île. Frank Morris et les frères Anglin n'ont jamais été retrouvés.",
+    "sources": "https://en.wikipedia.org/wiki/Alcatraz_Island",
+    "oeuvre": "Les Sous-sols d’Alcatraz",
+    "artiste": "photo TheeCakee",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Alcatraz_Basement.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.4228,
+     37.8267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-veilleurs",
+    "nom": "Les Veilleurs sombres",
+    "autres_noms": "Los Vigilantes Oscuros",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Monts Santa Lucia, repère à Big Sur",
+    "commune": "Big Sur",
+    "code_insee": "",
+    "departement": "Californie",
+    "code_dep": "CA",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Au coucher du soleil, levez les yeux : il y a quelqu'un sur la crête. Il est très grand, il est tout noir, avec un chapeau et un bâton. Il vous regarde. Il ne bouge pas. Vous vous retournez pour prévenir les autres, et il n'est plus là. Personne n'en a jamais vu de près. La mère de Steinbeck leur laissait des fruits, et reprenait des fleurs. On n'a jamais su qui commençait.",
+    "survie": "Ne pas faire signe. Laisser une pomme.",
+    "verite": "Les Espagnols leur ont donné ce nom. Steinbeck en parle dans une nouvelle de 1938, et le poète Robinson Jeffers aussi. Sa propre ombre sur la brume, au soleil bas, ferait un bon suspect.",
+    "sources": "https://en.wikipedia.org/wiki/Dark_Watchers",
+    "oeuvre": "Un spectre de Brocken",
+    "artiste": "photo Bob Blaylock",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Brocken_Spectre_at_California_Place.jpg",
+    "equivalent": "une ombre géante dans la brume",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.6,
+     36.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-stanley",
+    "nom": "La chambre 217",
+    "autres_noms": "Stanley Hotel",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Stanley Hotel, Estes Park",
+    "commune": "Estes Park",
+    "code_insee": "",
+    "departement": "Colorado",
+    "code_dep": "CO",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1974",
+    "texte": "En 1911, une femme de chambre, Mme Wilson, est entrée dans la 217 avec une bougie. Il y avait une fuite de gaz. Elle est passée à travers le plancher, elle s'est cassé les chevilles, et elle est revenue travailler. Elle travaille toujours. Elle plie vos affaires. En 1974, un client nommé Stephen King a dormi là, seul dans l'hôtel vide, juste avant la fermeture d'hiver. Il a fait un cauchemar. Au réveil, il avait un livre.",
+    "survie": "Laisser la chambre en ordre. Elle juge.",
+    "verite": "Le livre est « Shining ». Le film de Kubrick a été tourné ailleurs, et l'hôtel l'a un peu mal pris : il a planté un labyrinthe devant l'entrée en 2015.",
+    "sources": "https://en.wikipedia.org/wiki/The_Stanley_Hotel",
+    "oeuvre": "La Chambre 217",
+    "artiste": "photo Larry D. Moore",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Room_217_Stanley_Hotel_Estes_Park_Colorado_2024.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.5192,
+     40.3829
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bolter",
+    "nom": "Le Slide-rock bolter",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "sea-creature",
+    "lieu": "Pentes raides, repère à Rico",
+    "commune": "Rico",
+    "code_insee": "",
+    "departement": "Colorado",
+    "code_dep": "CO",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1910",
+    "texte": "C'est une baleine de montagne. Elle vit au sommet, accrochée par la queue, et elle regarde en bas. Elle attend un touriste, de préférence avec un guide et un panier. Elle bave un peu, pour graisser la pente. Puis elle lâche. Elle descend tout schuss, la bouche ouverte, elle avale tout, sapins compris, et l'élan la remonte en haut de la montagne d'en face. Elle se raccroche. Elle digère.",
+    "survie": "Marcher sur le plat. Laisser passer un groupe.",
+    "verite": "Le garde forestier William T. Cox l'a décrit en 1910, avec d'autres bêtes de bûcherons. Un de ses collègues l'aurait eue avec un mannequin de touriste bourré de poudre. Il a perdu la moitié de Rico.",
+    "sources": "https://en.wikipedia.org/wiki/Fearsome_critters",
+    "oeuvre": "Le Slide-rock bolter",
+    "artiste": "Coert du Bois",
+    "annee": "1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fearsome_Creatures_of_the_Lumberwoods%2C_with_a_Few_Desert_and_Mountain_Beasts_%28page_26_crop%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.03,
+     37.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-dudleytown",
+    "nom": "Dudleytown",
+    "autres_noms": "Le village maudit",
+    "famille": "foret",
+    "icone": "evil-tree",
+    "lieu": "Dark Entry Forest, Cornwall",
+    "commune": "Cornwall",
+    "code_insee": "",
+    "departement": "Connecticut",
+    "code_dep": "CT",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Dans ce bois, il n'y a pas d'oiseaux. Il reste des caves carrées, sans maison dessus. La famille Dudley avait apporté d'Angleterre une malédiction, avec les meubles. Les gens de Dudleytown sont devenus fous, ou sont partis, ou les deux. Le docteur Clarke est revenu un soir de New York : sa femme riait au grenier. Elle parlait des choses qui sortent des arbres.",
+    "survie": "Rester sur la route. Le bois est privé, et il y tient.",
+    "verite": "Les historiens n'ont rien trouvé de tout cela, sauf la mauvaise terre. Le lieu est fermé au public, à cause des curieux.",
+    "sources": "https://en.wikipedia.org/wiki/Dudleytown,_Connecticut",
+    "oeuvre": "Carte de la colline de Dudleytown",
+    "artiste": "United States Geographical Survey",
+    "annee": "XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dudleytown_Hill.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.3523,
+     41.8078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-annabelle",
+    "nom": "Annabelle",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "jester-hat",
+    "lieu": "Musée des Warren, Monroe",
+    "commune": "Monroe",
+    "code_insee": "",
+    "departement": "Connecticut",
+    "code_dep": "CT",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1970",
+    "texte": "Ce n'est pas la poupée du cinéma. C'est une grosse poupée de chiffon, avec des cheveux en laine rouge et un cœur sur le ventre. Elle est donc pire. Une élève infirmière l'avait posée sur le lit, et la retrouvait sur le canapé, les jambes croisées. Elle laissait des petits mots, au crayon : « Aidez-nous. » Les Warren l'ont emportée et l'ont mise dans une vitrine, avec un écriteau. On ne doit pas taper sur la vitre.",
+    "survie": "Lire l'écriteau.",
+    "verite": "Les Warren étaient des chasseurs de fantômes très contestés, et rien ne vient confirmer leur récit. Leur musée est fermé. L'histoire a inspiré la série « Conjuring ».",
+    "sources": "https://en.wikipedia.org/wiki/Annabelle_(doll)",
+    "oeuvre": "Poupée Raggedy Ann",
+    "artiste": "photo Prisencolinensinainciusol",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Raggedy_ann_doll_with_dress.jpg",
+    "equivalent": "une poupée du même modèle",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.207,
+     41.332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-delaware",
+    "nom": "Fort Delaware",
+    "autres_noms": "L'île au Pois",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Pea Patch Island",
+    "commune": "Delaware City",
+    "code_insee": "",
+    "departement": "Delaware",
+    "code_dep": "DE",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1863",
+    "texte": "L'île est née, dit-on, d'un bateau de pois échoué, et les pois ont poussé. On y a mis un fort, puis des prisonniers sudistes, douze mille à la fois, dans la boue. Deux mille cinq cents y sont restés. Les autres guides de forteresse portent un costume. Ici, il y a un officier dans la poterne, très bien habillé, et personne ne sait qui le paie.",
+    "survie": "Compter les guides.",
+    "verite": "Le fort a servi de prison pendant la guerre de Sécession. On y va par bateau, d'avril à septembre. Les morts sont enterrés en face, au New Jersey.",
+    "sources": "https://en.wikipedia.org/wiki/Fort_Delaware",
+    "oeuvre": "Fort Delaware",
+    "artiste": "photo Mpdoughboy153",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Circular_brick_stairwell_and_casemates_inside_fort_delaware.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.5719,
+     39.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-demoncat",
+    "nom": "Le Chat démon du Capitole",
+    "autres_noms": "D.C.",
+    "famille": "bete",
+    "icone": "feline",
+    "lieu": "Crypte du Capitole",
+    "commune": "Washington",
+    "code_insee": "",
+    "departement": "District de Columbia",
+    "code_dep": "DC",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "On avait mis des chats dans les caves du Capitole, à cause des rats. L'un d'eux est resté, même mort. C'est d'abord un petit chat noir, tout au bout du couloir. Il s'approche, et il grandit. À trois mètres, il a la taille d'un tigre. Il saute, et il n'y a plus rien. Il paraît avant les élections et avant les malheurs. Il n'a pas de parti. Dans le ciment, il a laissé des empreintes et ses initiales.",
+    "survie": "Ne pas dire « minou ».",
+    "verite": "Les empreintes se voient encore, près de l'ancienne salle de la Cour suprême. Les historiens accusent les gardes de nuit, leurs lanternes et leur bouteille.",
+    "sources": "https://en.wikipedia.org/wiki/Demon_Cat",
+    "oeuvre": "Chat noir sur un mur",
+    "artiste": "photo X737257",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Black_cat_looking_down_from_a_white_wall.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.0091,
+     38.8899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-lincoln",
+    "nom": "Le fantôme de Lincoln",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Chambre de Lincoln, Maison-Blanche",
+    "commune": "Washington",
+    "code_insee": "",
+    "departement": "District de Columbia",
+    "code_dep": "DC",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1865",
+    "texte": "On frappe à la porte, trois coups. La reine Wilhelmine des Pays-Bas a ouvert : il était dans le couloir, avec le chapeau. Elle s'est évanouie, en reine. Churchill sortait du bain, un cigare à la main, et rien d'autre. Lincoln était près de la cheminée. « Bonsoir, monsieur le Président. Vous semblez avoir l'avantage sur moi. » Lincoln a souri et s'est effacé. Il a du tact.",
+    "survie": "Garder un peignoir à portée de main.",
+    "verite": "Grace Coolidge fut la première à dire l'avoir vu, à une fenêtre. Quelques jours avant sa mort, il aurait raconté un rêve : un cercueil dans la maison, et des gens qui pleuraient.",
+    "sources": "https://en.wikipedia.org/wiki/Lincoln%27s_ghost",
+    "oeuvre": "Abraham Lincoln",
+    "artiste": "Alexander Gardner",
+    "annee": "1863",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.0365,
+     38.8977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-skunkape",
+    "nom": "Le Skunk ape",
+    "autres_noms": "Le singe-moufette",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Big Cypress, repère à Ochopee",
+    "commune": "Ochopee",
+    "code_insee": "",
+    "departement": "Floride",
+    "code_dep": "FL",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "XXe siècle",
+    "texte": "C'est le cousin de Bigfoot, mais il fait chaud, et il ne s'est pas lavé. On le sent une demi-heure avant de le voir. Il sent la moufette, l'œuf et la chaussette. En l'an 2000, une grand-mère a envoyé au shérif deux photos : il était dans son jardin, il prenait ses pommes. Elle n'a pas signé. Elle voulait juste savoir s'il mordait.",
+    "survie": "Se mettre contre le vent. Rentrer les pommes.",
+    "verite": "Dave Shealy tient à Ochopee un centre de recherche sur le sujet, avec une boutique. Le parc national du coin, prudent, parle plutôt d'ours noirs.",
+    "sources": "https://en.wikipedia.org/wiki/Skunk_ape",
+    "oeuvre": "Statue du Skunk ape",
+    "artiste": "photo MikesMegapixels",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Florida_Skunk_Ape_-_panoramio.jpg",
+    "equivalent": "",
+    "zone": "FL"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.3,
+     25.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-robert",
+    "nom": "Robert la poupée",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "jester-hat",
+    "lieu": "Fort East Martello, Key West",
+    "commune": "Key West",
+    "code_insee": "",
+    "departement": "Floride",
+    "code_dep": "FL",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1904",
+    "texte": "Robert porte un costume de marin et tient un petit chien. Il a appartenu à un garçon, Gene, et quand une assiette se cassait, Gene disait : « C'est Robert. » Gene a grandi, il s'est marié, et Robert avait toujours sa chaise. Maintenant, il est au musée. Il faut lui demander la permission avant de le photographier. Ceux qui oublient perdent leurs bagages, leur emploi, leur mari. Ils écrivent des lettres d'excuses. Il en a tout un mur.",
+    "survie": "Demander poliment. Attendre. Il penche un peu la tête.",
+    "verite": "La poupée vient de la maison Steiff, en Allemagne. Le musée reçoit des lettres presque chaque jour, et les affiche.",
+    "sources": "https://en.wikipedia.org/wiki/Robert_(doll)",
+    "oeuvre": "Robert la poupée",
+    "artiste": "photo Cayobo from Key West",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 1.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Robert_The_Doll_%285999680656%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.7549,
+     24.5524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-altamaha",
+    "nom": "Altamaha-ha",
+    "autres_noms": "Altie",
+    "famille": "dragon",
+    "icone": "croc-jaws",
+    "lieu": "Embouchure de l'Altamaha, Darien",
+    "commune": "Darien",
+    "code_insee": "",
+    "departement": "Géorgie",
+    "code_dep": "GA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Les anciennes rizières sont pleines d'eau brune, et quelque chose y nage de haut en bas, comme un dauphin, pas comme un serpent. Le museau est un museau de crocodile. Le dos est gris, le ventre jaunâtre. Il mesure sept mètres. En 2018, on en a trouvé un petit, mort, sur une plage. Tout le pays est venu. C'était un requin empaillé et du papier mâché.",
+    "survie": "Toucher. Si cela colle, c'est du papier.",
+    "verite": "L'artiste Zardulu a revendiqué la fausse carcasse. L'histoire viendrait des Muscogees. Une sculpture de la bête accueille les visiteurs à Darien.",
+    "sources": "https://en.wikipedia.org/wiki/Altamaha-ha",
+    "oeuvre": "Le Fleuve Altamaha",
+    "artiste": "photo Bubba73",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Altamaha_River_from_bridge.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.434,
+     31.37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-marcheurs",
+    "nom": "Les Marcheurs de la nuit",
+    "autres_noms": "Huakaʻi pō",
+    "famille": "spectre",
+    "icone": "viking-helmet",
+    "lieu": "Kaʻaʻawa, repère au Kualoa",
+    "commune": "Kaʻaʻawa",
+    "code_insee": "",
+    "departement": "Hawaï",
+    "code_dep": "HI",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un tambour, très loin. Puis une conque. Puis une file de torches descend la montagne, en bon ordre. Ce sont les guerriers d'autrefois, qui escortent leur chef. Ils marchent sur les anciens sentiers, et si l'on a bâti une maison dessus, ils passent dans la maison. Il ne faut pas les regarder. Il faut se coucher, le visage contre terre. Si un ancêtre à vous est dans la file, il dira : « Laissez, celui-là est à moi. »",
+    "survie": "S'allonger. Réviser sa généalogie.",
+    "verite": "On les attend certaines nuits de lune consacrées aux dieux. Des maisons gardent la porte de devant et celle de derrière bien alignées, pour ne pas les gêner.",
+    "sources": "https://en.wikipedia.org/wiki/Nightmarchers",
+    "oeuvre": "Le Chef Kaʻiana",
+    "artiste": "credited to London",
+    "annee": "1790",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tianna_by_John_Meares3.jpg",
+    "equivalent": "un chef hawaïen de l’époque",
+    "zone": "HI"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -157.85,
+     21.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-pele",
+    "nom": "Pélé",
+    "autres_noms": "Madame Pele",
+    "famille": "fee",
+    "icone": "witch-face",
+    "lieu": "Cratère Halemaʻumaʻu, Kīlauea",
+    "commune": "Volcano",
+    "code_insee": "",
+    "departement": "Hawaï",
+    "code_dep": "HI",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Une vieille femme en robe blanche fait du stop, avec un petit chien. Arrêtez-vous. Si vous passez sans la prendre, votre moteur mourra cent mètres plus loin, et la lave a de la mémoire. Elle est la déesse du volcan. Elle a bâti ces îles une par une, en se disputant avec sa sœur, la mer. Elle est jalouse, elle est belle, elle change d'âge. Ne ramassez pas de cailloux. Ce sont ses enfants.",
+    "survie": "S'arrêter. Proposer le siège avant.",
+    "verite": "Chaque année, le parc reçoit par la poste des pierres de lave, avec des lettres d'excuses. L'histoire de la malédiction est récente, mais les colis sont vrais.",
+    "sources": "https://en.wikipedia.org/wiki/Pele_(deity)",
+    "oeuvre": "Halemaʻumaʻu, lac de feu",
+    "artiste": "D. Howard Hitchcock",
+    "annee": "1888",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:David_Howard_Hitchcock%27s_oil_painting_%27Halemaumau%2C_Lake_of_Fire%27%2C_1888.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -155.287,
+     19.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-menehune",
+    "nom": "Les Menehune",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "Étang d'Alekoko, Lihue",
+    "commune": "Lihue",
+    "code_insee": "",
+    "departement": "Hawaï",
+    "code_dep": "HI",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Ils sont hauts comme trois mangues, et ils travaillent la nuit. Ils ont formé une file de quarante kilomètres, et les pierres sont passées de main en main, sans un mot, jusqu'à la rivière. Au chant du coq, l'étang était presque fini. Presque. Le prince avait regardé, malgré la défense. Il en est devenu un rocher. Eux sont partis, en laissant deux trous. Quand un travail n'est pas fini à l'aube, ils ne reviennent pas.",
+    "survie": "Laisser une banane. Fermer les rideaux.",
+    "verite": "Le mur de l'étang a environ six cents ans. Certains voient dans les Menehune le souvenir d'un premier peuple de l'archipel.",
+    "sources": "https://en.wikipedia.org/wiki/Menehune",
+    "oeuvre": "Le Vivier d’Alekoko",
+    "artiste": "photo Collin Grady",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Alekoko_fishpond.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -159.37,
+     21.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-sharlie",
+    "nom": "Sharlie",
+    "autres_noms": "Slimy Slim",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Lac Payette, McCall",
+    "commune": "McCall",
+    "code_insee": "",
+    "departement": "Idaho",
+    "code_dep": "ID",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1920",
+    "texte": "En 1920, des ouvriers ont voulu prendre un tronc. Le tronc est parti. Pendant longtemps, on l'a appelé Slimy Slim, « le Maigre Gluant ». Cela se savait peu, et il en souffrait. En 1954, le journal a fait un concours pour lui trouver un nom convenable. Une dame a gagné avec Sharlie. Il a une tête de dinosaure, des bosses, une peau comme un coquillage. Il est plus aimable, depuis.",
+    "survie": "L'appeler par son nouveau nom.",
+    "verite": "En août 1944, puis en 1946, des groupes entiers l'ont décrit. Le carnaval d'hiver de McCall le sculpte parfois en neige, grandeur nature.",
+    "sources": "https://en.wikipedia.org/wiki/Sharlie",
+    "oeuvre": "Le Lac Payette",
+    "artiste": "photo Rickmouser45",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Payette_Lake%2C_2018.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.09,
+     44.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-mary",
+    "nom": "Resurrection Mary",
+    "autres_noms": "Marie de la Résurrection",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Cimetière de la Résurrection, Archer Avenue",
+    "commune": "Justice",
+    "code_insee": "",
+    "departement": "Illinois",
+    "code_dep": "IL",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Années 1930",
+    "texte": "Elle est blonde, en robe blanche, et elle a froid aux mains. Vous avez dansé avec elle toute la soirée, au Willowbrook. Vous la ramenez en voiture. « Ici », dit-elle. Ici, c'est le cimetière. Elle descend, et elle traverse la grille sans l'ouvrir. Un chauffeur de taxi est entré un soir dans un bar, très en colère : la cliente était partie sans payer.",
+    "survie": "Encaisser la course au départ.",
+    "verite": "Le premier à raconter sa nuit est Jerry Palus, en 1939. En 1976, deux barreaux du portail étaient tordus, avec comme des traces de mains. Le cimetière dit que c'était un camion.",
+    "sources": "https://en.wikipedia.org/wiki/Resurrection_Mary",
+    "oeuvre": "Le Cimetière de la Résurrection",
+    "artiste": "photo MrHarman at en.wikipedia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Resurrection_Cemetery_Justice_IL_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.828,
+     41.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-piasa",
+    "nom": "L'Oiseau Piasa",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "wyvern",
+    "lieu": "Falaises du Mississippi, Alton",
+    "commune": "Alton",
+    "code_insee": "",
+    "departement": "Illinois",
+    "code_dep": "IL",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1673",
+    "texte": "Le père Marquette descendait le fleuve en canot. Il a levé la tête, et il a écrit que les Indiens les plus hardis n'osaient pas regarder longtemps. Sur la falaise, il y avait deux monstres gros comme des veaux : des cornes de chevreuil, un visage d'homme, une barbe de tigre, et une queue si longue qu'elle faisait tout le tour. Un écrivain lui a ajouté des ailes, en 1836, et un grand appétit. Il a mangé des villages entiers, par politesse pour l'écrivain.",
+    "survie": "Ne pas soutenir son regard. Marquette l'a dit.",
+    "verite": "L'original a disparu avec la roche, vendue comme pierre à chaux. On le repeint régulièrement sur la falaise. Au départ, c'était sans doute une panthère d'eau.",
+    "sources": "https://en.wikipedia.org/wiki/Piasa",
+    "oeuvre": "L’Oiseau Piasa, Alton",
+    "artiste": "photo Burfalcy",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Piasa-Bird-Alton-IL.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.199,
+     38.898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-busco",
+    "nom": "La Bête de Busco",
+    "autres_noms": "Oscar",
+    "famille": "bete",
+    "icone": "gecko",
+    "lieu": "Lac Fulk, Churubusco",
+    "commune": "Churubusco",
+    "code_insee": "",
+    "departement": "Indiana",
+    "code_dep": "IN",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1949",
+    "texte": "C'est une tortue. Elle est grosse comme une table de salle à manger, et elle pèse deux cents kilos. En mars 1949, le fermier Gale Harris a voulu l'attraper. Des milliers de gens sont venus voir, avec des sandwiches. Il a essayé le filet, les scaphandriers et une tortue femelle. Il a fini par vider le lac. Oscar a sorti la tête une fois, par curiosité. Puis le fermier est tombé malade, et l'eau est revenue.",
+    "survie": "Ne pas vider le lac pour si peu.",
+    "verite": "Churubusco s'appelle maintenant « Turtle Town » et fête sa tortue chaque mois de juin. Gale Harris a perdu une bonne partie de sa ferme dans l'affaire.",
+    "sources": "https://en.wikipedia.org/wiki/Beast_of_Busco",
+    "oeuvre": "Tortue serpentine",
+    "artiste": "photo Dakota L",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Common_Snapping_Turtle_Close_Up.jpg",
+    "equivalent": "une tortue serpentine",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.319,
+     41.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-villisca",
+    "nom": "La maison de Villisca",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "meat-cleaver",
+    "lieu": "508 East 2nd Street, Villisca",
+    "commune": "Villisca",
+    "code_insee": "",
+    "departement": "Iowa",
+    "code_dep": "IA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "10 juin 1912",
+    "texte": "Il y a eu un crime dans cette petite maison blanche, une nuit de juin, et l'on n'a jamais su qui. Il avait couvert les miroirs avec des vêtements. Il avait posé sur la table une assiette, et n'y avait pas touché. Il était resté longtemps. Aujourd'hui, on peut louer la maison pour la nuit. Il n'y a pas l'électricité. Les portes de placard s'ouvrent, au passage du train.",
+    "survie": "Dormir à l'hôtel. Il y en a de très bien.",
+    "verite": "Huit personnes ont été tuées à la hache. Un pasteur a été jugé deux fois, puis acquitté. La maison est devenue un musée, avec les lampes à huile d'origine.",
+    "sources": "https://en.wikipedia.org/wiki/Villisca_axe_murders",
+    "oeuvre": "La Maison de Villisca",
+    "artiste": "photo Jason McLaren",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Josiah_B._and_Sara_Moore_House_-_NRHP97001471_-_Villisca_-_Montgomery_County_-_Iowa_-10-23-2016.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.9739,
+     40.9308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-vanmeter",
+    "nom": "Le Visiteur de Van Meter",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "horned-reptile",
+    "lieu": "Vieille mine, Van Meter",
+    "commune": "Van Meter",
+    "code_insee": "",
+    "departement": "Iowa",
+    "code_dep": "IA",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1903",
+    "texte": "Il vole au-dessus des toits, avec des ailes de chauve-souris, et il a une corne sur le front. La corne éclaire. M. Griffith l'a vu, le docteur Olcott a tiré dessus, le banquier a pris l'empreinte de ses trois doigts dans du plâtre. Une nuit, ils sont remontés de la mine à deux. Toute la ville attendait avec des fusils. On a tiré beaucoup. Les bêtes ont poussé un soupir, disent les témoins, elles ont répandu une odeur, et elles sont redescendues.",
+    "survie": "Éteindre la lumière. Il a la sienne.",
+    "verite": "Le Des Moines Daily News a raconté l'affaire en octobre 1903. Van Meter tient désormais un petit festival du Visiteur.",
+    "sources": "https://en.wikipedia.org/wiki/Van_Meter_Visitor",
+    "oeuvre": "Dimorphodon",
+    "artiste": "Mark Witton",
+    "annee": "2015",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dimorphodon.png",
+    "equivalent": "un ptérosaure",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.954,
+     41.531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-stull",
+    "nom": "Le cimetière de Stull",
+    "autres_noms": "La porte de l'Enfer",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Stull",
+    "commune": "Lecompton",
+    "code_insee": "",
+    "departement": "Kansas",
+    "code_dep": "KS",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1974",
+    "texte": "Le Diable vient en personne deux fois par an, à l'équinoxe et à Halloween. Il a une ancienne fiancée enterrée là, et il est fidèle. Il y avait une église sans toit : la pluie n'y tombait pas. Il y a un escalier sous l'herbe, qui descend. Si vous descendez, vous croyez rester une minute, et vous remontez deux semaines plus tard. Le pape, dit-on, fait détourner son avion.",
+    "survie": "Mettre une montre. Mieux : ne pas y aller, c'est interdit.",
+    "verite": "Tout a commencé par un article du journal des étudiants, en novembre 1974. Les habitants n'avaient jamais rien entendu. L'église a été rasée en 2002, et le shérif garde l'entrée chaque Halloween.",
+    "sources": "https://en.wikipedia.org/wiki/Stull,_Kansas",
+    "oeuvre": "Le Cimetière de Stull",
+    "artiste": "photo Ayleen Gaspar",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stull_Cemetery_2014.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.456,
+     38.971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-popelick",
+    "nom": "Le monstre de Pope Lick",
+    "autres_noms": "L'Homme-bouc",
+    "famille": "bete",
+    "icone": "goat",
+    "lieu": "Viaduc de Pope Lick, Louisville",
+    "commune": "Louisville",
+    "code_insee": "",
+    "departement": "Kentucky",
+    "code_dep": "KY",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "XXe siècle",
+    "texte": "Il est moitié homme, moitié chèvre, et un peu mouton. Il vit sous le viaduc. Il imite des voix : votre mère, votre ami, un enfant qui pleure tout là-haut. Il voudrait que vous montiez. Ne montez pas. Le viaduc a l'air abandonné, il fait vingt-sept mètres, et le train passe plusieurs fois par jour. Il n'y a pas de place à côté des rails. Le bouc le sait.",
+    "survie": "Rester en bas. Votre mère n'est pas sur le pont.",
+    "verite": "Le danger est vrai : des curieux y ont trouvé la mort, plusieurs fois, et l'accès aux voies est interdit. Une légende en fait un évadé de cirque, après un déraillement.",
+    "sources": "https://en.wikipedia.org/wiki/Pope_Lick_Monster",
+    "oeuvre": "Un haut viaduc ferroviaire",
+    "artiste": "Cornell University Library",
+    "annee": "vers 1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Railroad_Trestle_%28High%29_%283738740959%29.jpg",
+    "equivalent": "un viaduc du même genre",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.4879,
+     38.192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-waverly",
+    "nom": "Le sanatorium de Waverly Hills",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Waverly Hills, Louisville",
+    "commune": "Louisville",
+    "code_insee": "",
+    "departement": "Kentucky",
+    "code_dep": "KY",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1910",
+    "texte": "On soignait la tuberculose par le grand air, et l'on roulait les lits sur la terrasse, même sous la neige. Beaucoup ne guérissaient pas. Pour ne pas démoraliser les autres, on les faisait descendre par un tunnel, la nuit, sur un petit wagon. Le tunnel fait cent cinquante mètres. Un petit garçon, Timmy, y joue encore. Apportez une balle, posez-la. Elle revient.",
+    "survie": "Renvoyer la balle.",
+    "verite": "Le grand bâtiment date de 1926 et a fermé comme sanatorium en 1961. On cite partout soixante mille morts ; les chiffres sérieux parlent de quelques milliers.",
+    "sources": "https://en.wikipedia.org/wiki/Waverly_Hills_Sanatorium",
+    "oeuvre": "Le Sanatorium de Waverly Hills",
+    "artiste": "photo Kris Arnold",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Waverlyhillssanatorium.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.842,
+     38.1301
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-hopkinsville",
+    "nom": "Les Gobelins de Hopkinsville",
+    "autres_noms": "Kelly Green Men",
+    "famille": "lutin",
+    "icone": "goblin-head",
+    "lieu": "Ferme Sutton, Kelly",
+    "commune": "Kelly",
+    "code_insee": "",
+    "departement": "Kentucky",
+    "code_dep": "KY",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "21 août 1955",
+    "texte": "Billy Ray est allé au puits et il est revenu en disant qu'une soucoupe avait atterri. On a ri. Une heure plus tard, quelqu'un regardait par la fenêtre : un mètre de haut, de grands yeux jaunes, des oreilles d'éléphant, les bras levés. Les Sutton ont tiré. La balle a sonné comme dans un seau. Le petit homme a fait une pirouette et il est revenu. Cela a duré toute la nuit. Au matin, ils avaient usé toutes les cartouches et une moustiquaire.",
+    "survie": "Baisser le fusil. Il avait les bras levés.",
+    "verite": "La police, l'armée et la presse sont venues. On soupçonne un couple de grands-ducs en colère. Le village en fait une fête chaque été.",
+    "sources": "https://en.wikipedia.org/wiki/Kelly–Hopkinsville_encounter",
+    "oeuvre": "Un gobelin de Hopkinsville",
+    "artiste": "Tim Bertelink",
+    "annee": "2016",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hopkinsville_goblin.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.48,
+     36.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-rougarou",
+    "nom": "Le Rougarou",
+    "autres_noms": "Le loup-garou des bayous",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Bayous, repère à Houma",
+    "commune": "Houma",
+    "code_insee": "",
+    "departement": "Louisiane",
+    "code_dep": "LA",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Il a la tête d'un loup et le corps d'un homme, et il parle français. Il vient voir les catholiques qui n'ont pas fait carême sept ans de suite. S'il vous mord, vous l'êtes pour cent un jours, et il ne faut le dire à personne. Heureusement, il ne sait pas compter plus loin que douze. Posez treize petits objets devant la porte. Il compte, il se trompe, il recommence, et le soleil se lève.",
+    "survie": "Treize haricots. Pas douze.",
+    "verite": "Le mot vient du « loup-garou » des Français, passé par l'Acadie. Houma lui consacre un grand festival en octobre.",
+    "sources": "https://en.wikipedia.org/wiki/Rougarou",
+    "oeuvre": "Le Rougarou",
+    "artiste": "photo XxxJohnDoExxxx",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rougarou.jpg",
+    "equivalent": "",
+    "zone": "LA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.719,
+     29.596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-laveau",
+    "nom": "Marie Laveau",
+    "autres_noms": "La reine du vaudou",
+    "famille": "figure",
+    "icone": "snake",
+    "lieu": "Cimetière Saint-Louis nº 1, La Nouvelle-Orléans",
+    "commune": "La Nouvelle-Orléans",
+    "code_insee": "",
+    "departement": "Louisiane",
+    "code_dep": "LA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1801-1881",
+    "texte": "Elle coiffait les dames de La Nouvelle-Orléans, et les dames parlent quand on les coiffe. Elle savait donc tout. Le dimanche, elle dansait place Congo avec un serpent nommé Zombi. Les juges changeaient d'avis après avoir trouvé trois piments sous leur chaise. Elle est morte dans son lit, très vieille. Le lendemain, on l'a vue en ville, toute jeune. C'était peut-être sa fille.",
+    "survie": "Ne pas tracer de croix sur la tombe. Elle préfère les fleurs.",
+    "verite": "Née libre, elle visitait aussi les condamnés et soignait la fièvre jaune. On ne visite plus le cimetière qu'avec un guide, à cause des croix à la craie.",
+    "sources": "https://en.wikipedia.org/wiki/Marie_Laveau",
+    "oeuvre": "Créole au madras",
+    "artiste": "attribué à George Catlin",
+    "annee": "vers 1837",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Creole_Woman_with_Madras_Tignon_%28Catlin%29.png",
+    "equivalent": "un tableau longtemps pris pour son portrait",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.0712,
+     29.9592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-buck",
+    "nom": "La jambe du colonel Buck",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "leg",
+    "lieu": "Cimetière Buck, Bucksport",
+    "commune": "Bucksport",
+    "code_insee": "",
+    "departement": "Maine",
+    "code_dep": "ME",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1852",
+    "texte": "Le colonel avait fait brûler une sorcière. La jambe a roulé hors du feu, et la femme a dit : « Je danserai sur ta tombe. » Il est mort dans son lit, et on lui a fait un beau monument de pierre. Une tache est venue dessus. C'est une jambe, avec le bas, bien nette. On a frotté, elle est revenue. On a changé la pierre, dit-on. Elle est revenue aussi, et elle danse.",
+    "survie": "Ne pas frotter. Applaudir.",
+    "verite": "On n'a jamais brûlé de sorcière dans le Maine, et Jonathan Buck est né en 1719, bien après les procès. C'est une veine de fer dans le granit.",
+    "sources": "https://en.wikipedia.org/wiki/Jonathan_Buck_(Bucksport)",
+    "oeuvre": "La Tombe du colonel Buck",
+    "artiste": "photo Bruce C. Cooper",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Grave_markers_of_Col._Jonathan_Buck_%281719-1795%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.796,
+     44.573
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-snallygaster",
+    "nom": "Le Snallygaster",
+    "autres_noms": "Schneller Geist",
+    "famille": "dragon",
+    "icone": "double-dragon",
+    "lieu": "South Mountain, repère à Middletown",
+    "commune": "Middletown",
+    "code_insee": "",
+    "departement": "Maryland",
+    "code_dep": "MD",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "XVIIIe siècle",
+    "texte": "Il a des ailes énormes, un bec en acier, des griffes, et un seul œil au milieu du front. Certains ajoutent des tentacules, pour faire bon poids. Il siffle comme une locomotive. Les fermiers allemands peignaient des étoiles à sept branches sur leurs granges, et il n'osait pas descendre. En 1909, le journal en a parlé tous les jours, et le président Roosevelt a songé à remettre son safari. En 1932, il s'est noyé dans une cuve d'alcool clandestin.",
+    "survie": "Peindre une étoile. Laisser la cuve ouverte.",
+    "verite": "Le nom viendrait de « schneller Geist », l'esprit rapide. Deux journalistes de Middletown avaient surtout besoin de lecteurs.",
+    "sources": "https://en.wikipedia.org/wiki/Snallygaster",
+    "oeuvre": "Un dragon",
+    "artiste": "photo LadyofHats",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:DnD_Dragon.png",
+    "equivalent": "un dragon ailé",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.545,
+     39.443
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-goatman",
+    "nom": "Goatman",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "goat",
+    "lieu": "Bois de Beltsville",
+    "commune": "Beltsville",
+    "code_insee": "",
+    "departement": "Maryland",
+    "code_dep": "MD",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1971",
+    "texte": "C'était un savant, au centre agricole, et il travaillait sur des chèvres. Il y a eu une éprouvette de trop. Maintenant, il court dans les bois avec une hache, et il tape sur le capot des voitures d'amoureux. En 1971, une famille a perdu son chien, Ginger, et on l'a dit dans le journal. Toute la jeunesse du comté est allée voir le pont. Beaucoup y sont allés deux par deux. On ne sait pas s'ils cherchaient vraiment le bouc.",
+    "survie": "Verrouiller les portières. Mettre une ceinture au chien.",
+    "verite": "Le Centre de recherche agricole de Beltsville existe, et il a dû démentir. Pour la police, le train expliquait très bien les chiens.",
+    "sources": "https://en.wikipedia.org/wiki/Goatman_(urban_legend)",
+    "oeuvre": "Le Léchi",
+    "artiste": "N. N. Brout",
+    "annee": "1906",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Leshy_%281906%29.jpg",
+    "equivalent": "le Léchi, esprit russe des bois",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.877,
+     39.031
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-salem",
+    "nom": "Les sorcières de Salem",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Salem",
+    "commune": "Salem",
+    "code_insee": "",
+    "departement": "Massachusetts",
+    "code_dep": "MA",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1692",
+    "texte": "Deux petites filles se tordaient par terre, et l'on a demandé qui leur faisait cela. Elles ont montré quelqu'un. On leur a demandé encore. À la fin, elles avaient montré plus de deux cents personnes, un pasteur et deux chiens. Dix-neuf sont montées à la potence. Giles Corey, quatre-vingts ans, n'a pas voulu répondre : on lui a mis des pierres sur la poitrine. Il a seulement dit : « Plus de poids. »",
+    "survie": "Ne pas montrer du doigt.",
+    "verite": "Aucune n'était sorcière, et l'on n'a brûlé personne : on pendait. La dernière condamnée a été innocentée en 2022, grâce à une classe de collège.",
+    "sources": "https://en.wikipedia.org/wiki/Salem_witch_trials",
+    "oeuvre": "L’Examen d’une sorcière",
+    "artiste": "T. H. Matteson",
+    "annee": "1853",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Examination_of_a_Witch_-_Tompkins_Matteson.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.8956,
+     42.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-dover",
+    "nom": "Le Démon de Dover",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "devil-mask",
+    "lieu": "Farm Street, Dover",
+    "commune": "Dover",
+    "code_insee": "",
+    "departement": "Massachusetts",
+    "code_dep": "MA",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "21 avril 1977",
+    "texte": "Il est accroupi sur un muret, et ses doigts sont trop longs. La tête est comme une pastèque, avec deux yeux orange, et rien d'autre : pas de nez, pas de bouche, pas d'explication. Bill Bartlett, dix-sept ans, l'a dessiné en rentrant, et il a écrit en bas : « Je jure sur une pile de bibles. » Deux autres l'ont vu, la même nuit et le lendemain. Et puis plus jamais. Il était sans doute de passage.",
+    "survie": "Le laisser finir son mur.",
+    "verite": "Bartlett est devenu peintre et n'a jamais changé son récit. Un poulain ou un jeune élan, ont dit les sceptiques. Il n'y avait pas d'élan dans le coin.",
+    "sources": "https://en.wikipedia.org/wiki/Dover_Demon",
+    "oeuvre": "Le Démon de Dover",
+    "artiste": "photo Di",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dover_Demon.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.28,
+     42.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-dogman",
+    "nom": "Le Dogman du Michigan",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "wolf-howl",
+    "lieu": "Forêt de Manistee, repère à Cadillac",
+    "commune": "Cadillac",
+    "code_insee": "",
+    "departement": "Michigan",
+    "code_dep": "MI",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1887",
+    "texte": "Il a une tête de chien, un torse d'homme, et des yeux bleus. Il vient tous les dix ans, l'année qui finit par sept. En 1887, deux bûcherons l'ont poursuivi dans une souche, pour rire. Il s'est mis debout. En 1987, un animateur de radio en a fait une chanson, pour le premier avril. Le téléphone a sonné tout de suite. Ce n'était pas pour rire : les gens l'avaient vu.",
+    "survie": "Regarder le calendrier.",
+    "verite": "L'animateur, Steve Cook, disait avoir tout inventé. Il a reçu plus de cent témoignages. La prochaine année en sept est 2027.",
+    "sources": "https://en.wikipedia.org/wiki/Michigan_Dogman",
+    "oeuvre": "Guerrier-loup, plaque de Torslunda",
+    "artiste": "anonyme",
+    "annee": "VIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bronspl%C3%A5t_pressbleck_%C3%96land_vendeltid.jpg",
+    "equivalent": "un guerrier-loup scandinave",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.7,
+     44.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-nainrouge",
+    "nom": "Le Nain Rouge",
+    "autres_noms": "Le démon du Détroit",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Détroit",
+    "commune": "Détroit",
+    "code_insee": "",
+    "departement": "Michigan",
+    "code_dep": "MI",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1701",
+    "texte": "Une voyante avait prévenu M. de Cadillac : si vous croisez un petit homme rouge, soyez aimable. Il l'a croisé au bord de la rivière, et il lui a donné un coup de canne. Il a tout perdu, le fort, l'argent et sa place. Le nain est revenu avant l'incendie de 1805, qui a tout brûlé. Il dansait. Au printemps, les gens de Détroit défilent pour le chasser. D'autres défilent derrière, pour lui demander pardon.",
+    "survie": "Lever son chapeau, garder sa canne.",
+    "verite": "On n'en trouve pas trace avant les années 1880, dans un livre de Marie Hamlin. La Marche du Nain Rouge a lieu chaque mois de mars depuis 2010.",
+    "sources": "https://en.wikipedia.org/wiki/Nain_Rouge",
+    "oeuvre": "Le Nain Rouge à la craie",
+    "artiste": "photo Fujiwara06",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Detroit_Dwarf.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.056,
+     42.335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bunyan",
+    "nom": "Paul Bunyan et Babe, le bœuf bleu",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "beard",
+    "lieu": "Lac Bemidji",
+    "commune": "Bemidji",
+    "code_insee": "",
+    "departement": "Minnesota",
+    "code_dep": "MN",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Vers 1880",
+    "texte": "Il a fallu cinq cigognes pour le livrer. Il se peignait la barbe avec un sapin. Un hiver, il a fait si froid que les mots gelaient, et l'on a entendu les conversations au printemps. Babe, son bœuf, était devenu bleu cette année-là. Quand ils marchaient ensemble après la pluie, chaque pas faisait un lac. Il y en a dix mille dans le Minnesota. Ils aimaient se promener.",
+    "survie": "Marcher derrière. Prévoir des bottes.",
+    "verite": "Les bûcherons le racontaient au coin du poêle, puis une compagnie de bois en a fait sa réclame, dès 1914. Les statues de Bemidji sont de 1937.",
+    "sources": "https://en.wikipedia.org/wiki/Paul_Bunyan",
+    "oeuvre": "Paul Bunyan et Babe, statues",
+    "artiste": "anonyme",
+    "annee": "XXe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Klamath-Paul-and-Babe.jpg",
+    "equivalent": "",
+    "zone": "MN,WI,MI"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.879,
+     47.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-yazoo",
+    "nom": "La sorcière de Yazoo",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Cimetière Glenwood, Yazoo City",
+    "commune": "Yazoo City",
+    "code_insee": "",
+    "departement": "Mississippi",
+    "code_dep": "MS",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "25 mai 1904",
+    "texte": "Elle attirait les pêcheurs près de la rivière. Le shérif l'a poursuivie dans les marais, et les sables l'ont prise jusqu'au cou. Elle a dit : « Dans vingt ans, je reviendrai, et je brûlerai la ville. » On l'a mise au cimetière, avec une grosse chaîne autour de la tombe. Vingt ans après, le 25 mai 1904, la ville a brûlé. On est allé voir la chaîne. Il manquait un maillon.",
+    "survie": "Vérifier la chaîne. Tous les vingt ans, au moins.",
+    "verite": "L'incendie est vrai : deux cents maisons et presque tous les commerces. L'écrivain Willie Morris a raconté la sorcière en 1971, et repose à treize pas de sa tombe.",
+    "sources": "https://en.wikipedia.org/wiki/Willie_Morris",
+    "oeuvre": "Le Cercle magique",
+    "artiste": "John William Waterhouse",
+    "annee": "1886",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Magic_Circle.JPG",
+    "equivalent": "la sorcière de Waterhouse",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.41,
+     32.86
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-carrefour",
+    "nom": "Le carrefour du Diable",
+    "autres_noms": "Robert Johnson",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Highways 61 et 49, Clarksdale",
+    "commune": "Clarksdale",
+    "code_insee": "",
+    "departement": "Mississippi",
+    "code_dep": "MS",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "Vers 1930",
+    "texte": "Robert jouait mal. Les anciens riaient. Il est parti un an. Un soir, à minuit, il s'est tenu au carrefour avec sa guitare. Un grand homme vêtu de noir l'a prise, l'a accordée, a joué un petit air, et la lui a rendue. Quand Robert est revenu, personne ne riait plus. Il a enregistré vingt-neuf chansons. Il tournait le dos aux autres, pour qu'on ne voie pas ses mains. Il est mort à vingt-sept ans.",
+    "survie": "Payer des cours. C'est plus long, et moins cher.",
+    "verite": "L'histoire se racontait d'abord d'un autre bluesman, Tommy Johnson. Robert avait surtout travaillé avec un bon maître, Ike Zimmerman, la nuit, dans un cimetière.",
+    "sources": "https://en.wikipedia.org/wiki/Robert_Johnson",
+    "oeuvre": "Le Carrefour de Clarksdale",
+    "artiste": "photo Joe Mazzola",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ClarksdaleMS_Crossroads.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.573,
+     34.195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-momo",
+    "nom": "Momo",
+    "autres_noms": "Missouri Monster",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Star Hill, Louisiana",
+    "commune": "Louisiana",
+    "code_insee": "",
+    "departement": "Missouri",
+    "code_dep": "MO",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "11 juillet 1972",
+    "texte": "Deux garçons jouaient derrière la maison, et ils ont crié. Leur sœur a regardé par la fenêtre : il était debout, tout noir, sans cou, avec une tête en citrouille et du poil sur la figure. Il tenait un chien sous le bras. Il sentait si mauvais que le chien de la famille a vomi pendant des heures. Vingt hommes ont fouillé la colline. Ils ont trouvé l'odeur.",
+    "survie": "Respirer par la bouche.",
+    "verite": "L'été 1972 est resté dans les mémoires de cette petite ville du Mississippi. Un moulage de trois orteils fut examiné, et jugé faux.",
+    "sources": "https://en.wikipedia.org/wiki/Momo_the_Monster",
+    "oeuvre": "Moulages d’empreintes de Bigfoot",
+    "artiste": "Alan King",
+    "annee": "1974",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Grover_Krantz_shows_plaster_casts_of_Bigfoot_footprints.jpg",
+    "equivalent": "des empreintes de Bigfoot",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.055,
+     39.445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-flathead",
+    "nom": "Flessie",
+    "autres_noms": "Le monstre du lac Flathead",
+    "famille": "dragon",
+    "icone": "snake",
+    "lieu": "Lac Flathead, Polson",
+    "commune": "Polson",
+    "code_insee": "",
+    "departement": "Montana",
+    "code_dep": "MT",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1889",
+    "texte": "Le capitaine Kerr a vu une baleine passer devant son vapeur, au milieu des montagnes. Un passager a tiré dessus. Elle n'est pas revenue se plaindre. Depuis, on la voit une ou deux fois par an, longue, brune, les yeux noirs. Un garçon de trois ans, tombé à l'eau, a dit que « le monstre l'avait soulevé ». Il ne savait pas nager, et il était sec jusqu'aux épaules.",
+    "survie": "Dire merci.",
+    "verite": "Des témoins ont noté plus de cent rencontres. En 1955, un pêcheur a sorti un esturgeon blanc de plus de quatre-vingts kilos, et l'on en parle encore au musée de Polson.",
+    "sources": "https://en.wikipedia.org/wiki/Flathead_Lake",
+    "oeuvre": "Le Lac Flathead",
+    "artiste": "photo Paul Frederickson",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:CloudsAndLakeInMontana.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -114.12,
+     47.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-walgren",
+    "nom": "Giganticus Brutervious",
+    "autres_noms": "Le monstre du lac Walgren",
+    "famille": "dragon",
+    "icone": "horned-reptile",
+    "lieu": "Lac Walgren, Hay Springs",
+    "commune": "Hay Springs",
+    "code_insee": "",
+    "departement": "Nebraska",
+    "code_dep": "NE",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1923",
+    "texte": "C'est un tout petit lac, au milieu de rien. Il mange pourtant une douzaine de veaux quand il a faim, et il fait trembler la terre, et une brume verte lui sort du nez. Il a une corne entre les yeux. J. A. Johnson l'a vu à vingt pas, en 1923, et il a dit qu'il pouvait en donner quarante témoins. On a voulu draguer le lac. Le propriétaire a demandé un loyer.",
+    "survie": "Arriver sans veau.",
+    "verite": "Le journaliste John G. Maher, farceur professionnel, est un bon suspect. Un guide de 1938 a rangé la bête parmi les grands mensonges du Nebraska, avec affection.",
+    "sources": "https://en.wikipedia.org/wiki/Walgren_Lake_Monster",
+    "oeuvre": "Necture tacheté",
+    "artiste": "anonyme",
+    "annee": "1914",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:NSRW_Common_Mud-Puppy.jpg",
+    "equivalent": "un necture, grosse salamandre",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.63,
+     42.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-area51",
+    "nom": "La Zone 51",
+    "autres_noms": "Area 51",
+    "famille": "ville",
+    "icone": "hooded-figure",
+    "lieu": "Groom Lake, repère à Rachel",
+    "commune": "Rachel",
+    "code_insee": "",
+    "departement": "Nevada",
+    "code_dep": "NV",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1955",
+    "texte": "Il y a une piste, des hangars, et une pancarte qui dit que l'on peut tirer sur vous. Officiellement, il n'y a rien. Officiellement, il n'y a eu rien pendant cinquante-huit ans. Un pick-up blanc vous regarde du haut de la colline. Bob Lazar dit y avoir réparé des soucoupes. En 2019, deux millions de gens ont promis de venir courir tous ensemble vers la clôture. Il en est venu cent cinquante. Ils ont dansé, et ils sont rentrés.",
+    "survie": "Lire la pancarte en entier.",
+    "verite": "La CIA a reconnu l'existence de la base en 2013. On y essayait des avions espions, comme l'U-2, qui volait plus haut que tout ce que l'on connaissait. Cela faisait de très bonnes soucoupes.",
+    "sources": "https://en.wikipedia.org/wiki/Area_51",
+    "oeuvre": "L’Entrée de la Zone 51",
+    "artiste": "photo David James Henry",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Area_51_Main_Gate.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.811,
+     37.235
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-hill",
+    "nom": "L'enlèvement de Betty et Barney Hill",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "cyclops",
+    "lieu": "Route 3, Lincoln",
+    "commune": "Lincoln",
+    "code_insee": "",
+    "departement": "New Hampshire",
+    "code_dep": "NH",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "19 septembre 1961",
+    "texte": "Ils rentraient du Canada, la nuit, avec leur chien. Une étoile les suivait. Barney est descendu avec ses jumelles, et il a vu des gens, derrière des hublots, qui le regardaient aussi. Ils ont redémarré. En arrivant, les montres étaient arrêtées, et il manquait deux heures. La robe de Betty était déchirée. Sous hypnose, elle a dessiné la carte du ciel que le chef lui avait montrée. Le chien n'a rien voulu dire.",
+    "survie": "Rouler. Ne pas sortir les jumelles.",
+    "verite": "C'est le premier enlèvement par des extraterrestres à faire le tour du monde. L'État a posé un panneau au bord de la route en 2011. La robe est à l'université du New Hampshire.",
+    "sources": "https://en.wikipedia.org/wiki/Barney_and_Betty_Hill_incident",
+    "oeuvre": "Les Visiteurs",
+    "artiste": "photo MjolnirPants",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Grey_Aliens_Drawing.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.6639,
+     43.9086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-jersey",
+    "nom": "Le Diable du New Jersey",
+    "autres_noms": "Leeds Devil",
+    "famille": "dragon",
+    "icone": "devil-mask",
+    "lieu": "Leeds Point, Pine Barrens",
+    "commune": "Leeds Point",
+    "code_insee": "",
+    "departement": "New Jersey",
+    "code_dep": "NJ",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1735",
+    "texte": "Mère Leeds avait douze enfants. Au treizième, elle a dit : « Que ce soit le Diable ! » Elle était fatiguée. Le bébé est né normal. Puis il lui a poussé des sabots, une tête de cheval, des ailes et une queue fourchue, et il est sorti par la cheminée. En janvier 1909, il a laissé des traces sur les toits de trente villes en une semaine. On a fermé les écoles. Joseph Bonaparte, le frère de Napoléon, l'avait déjà croisé à la chasse.",
+    "survie": "Surveiller son langage dans la salle d'accouchement.",
+    "verite": "Les Leeds étaient des faiseurs d'almanachs, brouillés avec les quakers et avec Benjamin Franklin. L'équipe de hockey de l'État porte le nom du diable.",
+    "sources": "https://en.wikipedia.org/wiki/Jersey_Devil",
+    "oeuvre": "Le Diable du New Jersey",
+    "artiste": "Philadelphia Newspaper",
+    "annee": "1909",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jersey_Devil_Philadelphia_Post_1909.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.43,
+     39.49
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-roswell",
+    "nom": "Roswell",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "cyclops",
+    "lieu": "Site du ranch Foster, Roswell",
+    "commune": "Roswell",
+    "code_insee": "",
+    "departement": "Nouveau-Mexique",
+    "code_dep": "NM",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "8 juillet 1947",
+    "texte": "Un éleveur a trouvé des morceaux brillants dans son champ. L'armée a annoncé qu'elle avait une soucoupe volante. Le lendemain, elle a dit que non, c'était un ballon. Un commandant a posé avec les morceaux, l'air malheureux. Pendant trente ans, on n'en a plus parlé. Puis quelqu'un a parlé de petits corps. Maintenant, les réverbères de la ville ont des yeux, et le hamburger est rond, avec des lumières.",
+    "survie": "Se décider dès le premier jour.",
+    "verite": "Le ballon était vrai, et secret : le projet Mogul écoutait les essais atomiques soviétiques. L'armée l'a dit en 1994. C'était un peu tard.",
+    "sources": "https://en.wikipedia.org/wiki/Roswell_incident",
+    "oeuvre": "Jesse Marcel et les débris",
+    "artiste": "Fort Worth Star-Telegram",
+    "annee": "1947",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Marcel-roswell-debris_0.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.31,
+     33.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-llorona",
+    "nom": "La Llorona",
+    "autres_noms": "La Pleureuse",
+    "famille": "fee",
+    "icone": "drowning",
+    "lieu": "Rivière de Santa Fe",
+    "commune": "Santa Fe",
+    "code_insee": "",
+    "departement": "Nouveau-Mexique",
+    "code_dep": "NM",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "XVIe siècle",
+    "texte": "« Ay, mis hijos ! » Elle est au bord de l'eau, en robe blanche mouillée, et elle cherche ses enfants. Elle les a noyés elle-même, un soir de colère, quand leur père est parti avec une autre. Au ciel, on lui a demandé où ils étaient. Elle est redescendue. Elle y voit mal, avec toutes ces larmes. Si vous êtes petit et que vous traînez près du fossé, elle pourrait se tromper.",
+    "survie": "Rentrer avant la nuit. Répondre qu'on est l'enfant d'une autre.",
+    "verite": "Elle pleure du Mexique au Nouveau-Mexique, et ailleurs encore. On en rapproche une déesse aztèque que l'on entendait crier la nuit, avant l'arrivée des Espagnols.",
+    "sources": "https://en.wikipedia.org/wiki/La_Llorona",
+    "oeuvre": "Statue de la Llorona",
+    "artiste": "photo EmyPheebs",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Estatua_de_la_Llorona.JPG",
+    "equivalent": "",
+    "zone": "NM,AZ,TX,CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.94,
+     35.686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-sleepy",
+    "nom": "Le Cavalier sans tête",
+    "autres_noms": "Sleepy Hollow",
+    "famille": "cheval",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Vieille église hollandaise, Sleepy Hollow",
+    "commune": "Sleepy Hollow",
+    "code_insee": "",
+    "departement": "New York",
+    "code_dep": "NY",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1820",
+    "texte": "C'était un soldat hessois, et un boulet lui a pris la tête. Chaque nuit, il sort du cimetière au galop pour aller la chercher sur le champ de bataille. Il pose une citrouille devant lui, sur la selle, en attendant. Ichabod Crane, le maître d'école, rentrait d'un bon souper. Il a couru jusqu'au pont. Le Cavalier ne passe pas le pont, mais il lance bien. On a retrouvé le chapeau, et de la citrouille.",
+    "survie": "Passer le pont. Baisser la tête, tant qu'on l'a.",
+    "verite": "Washington Irving a publié l'histoire en 1820. Il est enterré tout près. La ville voisine a pris le nom de Sleepy Hollow en 1996.",
+    "sources": "https://en.wikipedia.org/wiki/Headless_Horseman",
+    "oeuvre": "Le Cavalier sans tête poursuit Ichabod Crane",
+    "artiste": "John Quidor",
+    "annee": "1858",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_Quidor_-_The_Headless_Horseman_Pursuing_Ichabod_Crane_-_Google_Art_Project.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.861,
+     41.09
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-amityville",
+    "nom": "La maison d'Amityville",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "112 Ocean Avenue, Amityville",
+    "commune": "Amityville",
+    "code_insee": "",
+    "departement": "New York",
+    "code_dep": "NY",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1975",
+    "texte": "La maison était belle, et pas chère. Les Lutz sont arrivés avec trois enfants et un chien. George se réveillait chaque nuit à trois heures et quart. Il y avait des mouches en plein hiver, et du vert qui coulait des murs. Dans la chambre, un cochon aux yeux rouges regardait par la fenêtre. La petite l'appelait Jodie. Au bout de vingt-huit jours, ils sont partis en laissant les meubles.",
+    "survie": "Demander pourquoi c'est si peu cher.",
+    "verite": "Un crime bien réel y avait eu lieu en 1974. Le reste a été contesté : l'avocat du meurtrier a dit avoir imaginé l'histoire avec les Lutz, « autour de quelques bouteilles ». Les habitants suivants n'ont vu que des touristes.",
+    "sources": "https://en.wikipedia.org/wiki/The_Amityville_Horror",
+    "oeuvre": "La Maison d’Amityville",
+    "artiste": "photo Seulatr",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Amityville_house.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.4146,
+     40.6666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-egouts",
+    "nom": "Les alligators des égouts",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "croc-jaws",
+    "lieu": "East 123rd Street, New York",
+    "commune": "New York",
+    "code_insee": "",
+    "departement": "New York",
+    "code_dep": "NY",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "10 février 1935",
+    "texte": "On ramène de Floride un petit alligator, c'est mignon. Il grandit, il mord la tante, on le met dans les toilettes et l'on tire la chasse. En bas, il fait chaud, il y a des rats. Il devient grand, aveugle et blanc. Ils sont des centaines, sous Manhattan, et ils pensent à vous. En février 1935, des garçons qui jetaient de la neige dans une bouche d'égout en ont vraiment remonté un, de deux mètres quarante.",
+    "survie": "Regarder avant de s'asseoir.",
+    "verite": "Le New York Times raconte la capture de 1935. L'eau est trop froide l'hiver pour qu'ils y vivent. La ville a son « jour de l'alligator des égouts », le 9 février.",
+    "sources": "https://en.wikipedia.org/wiki/Sewer_alligator",
+    "oeuvre": "Alligator albinos",
+    "artiste": "photo Brocken Inaglory",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Albino_alligator_close_up.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.933,
+     40.798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-brown",
+    "nom": "Les lumières de Brown Mountain",
+    "autres_noms": "",
+    "famille": "foret",
+    "icone": "candle-flame",
+    "lieu": "Brown Mountain, Morganton",
+    "commune": "Morganton",
+    "code_insee": "",
+    "departement": "Caroline du Nord",
+    "code_dep": "NC",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1913",
+    "texte": "Elles montent au-dessus de la crête, rouges ou blanches, une par une, comme si quelqu'un allait se coucher là-haut. Elles tremblent, elles attendent, elles s'éteignent. Ce sont des femmes cherokees qui cherchent leurs hommes après une bataille. Ou bien c'est un vieux serviteur avec sa lanterne, qui cherche son maître. Tout le monde cherche quelqu'un, sur cette montagne.",
+    "survie": "Éteindre la vôtre, pour ne pas compliquer.",
+    "verite": "Le gouvernement a envoyé un géologue en 1913, puis un autre en 1922. Ils ont conclu aux phares de trains et de voitures. Les lumières ont continué quand la crue de 1916 a coupé le chemin de fer.",
+    "sources": "https://en.wikipedia.org/wiki/Brown_Mountain_lights",
+    "oeuvre": "Les Montagnes de Caroline du Nord",
+    "artiste": "photo Fluxblocker",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Table_Rock%2C_Wiseman%27s_View.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.76,
+     35.93
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-roanoke",
+    "nom": "La colonie perdue de Roanoke",
+    "autres_noms": "",
+    "famille": "foret",
+    "icone": "evil-tree",
+    "lieu": "Île Roanoke",
+    "commune": "Manteo",
+    "code_insee": "",
+    "departement": "Caroline du Nord",
+    "code_dep": "NC",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1590",
+    "texte": "John White était rentré en Angleterre chercher des provisions. Il y a eu une guerre, et il est revenu trois ans plus tard, le jour des trois ans de sa petite-fille. Il n'y avait plus personne. Les maisons étaient démontées, proprement. Sur un poteau, on avait gravé un mot : CROATOAN. Sur un arbre, trois lettres seulement : CRO. On avait été interrompu, ou bien l'on avait trouvé cela suffisant.",
+    "survie": "Laisser des messages plus longs.",
+    "verite": "Ils étaient plus de cent. Croatoan était une île voisine, et un peuple ami : le plus simple est qu'ils y soient allés. La petite-fille, Virginia Dare, était la première Anglaise née en Amérique.",
+    "sources": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+    "oeuvre": "Le Baptême de Virginia Dare",
+    "artiste": "W. L. Sheppard",
+    "annee": "1876",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Baptism_of_Virginia_Dare.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.7089,
+     35.9369
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-sanhaven",
+    "nom": "San Haven",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "San Haven, Dunseith",
+    "commune": "Dunseith",
+    "code_insee": "",
+    "departement": "Dakota du Nord",
+    "code_dep": "ND",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1912",
+    "texte": "C'est une petite ville entière dans les collines, avec des couloirs, des balcons, un château d'eau, et plus une seule vitre. On y soignait les poumons, puis on y a mis ceux que l'on ne voulait pas voir. Un jour de 1987, les derniers sont partis. Le vent passe d'un bout à l'autre. Il y a des gens aux fenêtres du troisième, disent ceux qui se sont arrêtés. Ils font signe. Le troisième n'a plus de plancher.",
+    "survie": "Rester dehors, vraiment. Saluer d'en bas.",
+    "verite": "L'ancien sanatorium a soigné la tuberculose, puis accueilli des personnes handicapées, dans des conditions qui ont mené à un procès. Les bâtiments sont dangereux, et une chute y a été mortelle.",
+    "sources": "https://en.wikipedia.org/wiki/San_Haven_State_Hospital",
+    "oeuvre": "San Haven",
+    "artiste": "photo In memoriam afiler",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:San_Haven%2C_North_Dakota_-_6176627459.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -100.0389,
+     48.8347
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-loveland",
+    "nom": "La Grenouille de Loveland",
+    "autres_noms": "Loveland Frogman",
+    "famille": "lutin",
+    "icone": "fish-monster",
+    "lieu": "Little Miami River, Loveland",
+    "commune": "Loveland",
+    "code_insee": "",
+    "departement": "Ohio",
+    "code_dep": "OH",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1955",
+    "texte": "Ils étaient trois au bord de la route, debout, à trois heures et demie du matin. Un mètre de haut, une bouche en travers, des rides à la place des cheveux. Ils bavardaient. L'un d'eux a levé une baguette, et il en est sorti des étincelles. En 1972, un policier en a vu un enjamber la glissière, en le regardant bien. Son collègue en a tiré un, quinze jours plus tard. C'était un iguane, et il n'avait plus de queue.",
+    "survie": "Demander si la réunion est privée.",
+    "verite": "La ville l'a adopté : elle a une mascotte officielle et même un triathlon. L'histoire a donné une comédie musicale en 2014.",
+    "sources": "https://en.wikipedia.org/wiki/Loveland_frog",
+    "oeuvre": "La Grenouille de Loveland",
+    "artiste": "Tim Bertelink",
+    "annee": "2016",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Loveland_frog.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.26,
+     39.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-deerwoman",
+    "nom": "La Femme-cerf",
+    "autres_noms": "Deer Woman",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Repère à Tahlequah",
+    "commune": "Tahlequah",
+    "code_insee": "",
+    "departement": "Oklahoma",
+    "code_dep": "OK",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elle est la plus belle du bal, et personne ne sait avec qui elle est venue. Elle vous sourit, elle danse bien. Les jeunes gens la suivent dehors. Les vieilles dames, elles, regardent sous la robe, tout en bas : il y a des sabots. Aux femmes et aux enfants, elle ne fait aucun mal, au contraire. C'est aux hommes qui en ont fait qu'elle s'intéresse. On les retrouve piétinés.",
+    "survie": "Regarder les pieds. Bien se conduire, surtout.",
+    "verite": "On la raconte chez les Cherokees, les Muscogees, les Séminoles, les Poncas et bien d'autres. Aujourd'hui, elle est aussi devenue une figure de justice pour les femmes autochtones disparues.",
+    "sources": "https://en.wikipedia.org/wiki/Deer_Woman",
+    "oeuvre": "Biche",
+    "artiste": "photo Paul Danese",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:20241115_white_tailed_deer_cedar_hill_cemetery_PD203703.jpg",
+    "equivalent": "",
+    "zone": "OK,KS,NE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.97,
+     35.915
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-llao",
+    "nom": "Llao et le Vieil Homme du lac",
+    "autres_noms": "Crater Lake",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Crater Lake",
+    "commune": "Crater Lake",
+    "code_insee": "",
+    "departement": "Oregon",
+    "code_dep": "OR",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il y avait une montagne. Llao, l'esprit d'en bas, est sorti par le sommet, et il s'est battu contre Skell, l'esprit d'en haut, à coups de rochers rouges. La montagne s'est effondrée sur Llao. L'eau est venue, si bleue qu'on dirait un trou dans le jour. Un tronc y flotte debout depuis plus de cent ans. Il se promène, même contre le vent. On l'a attaché, une fois, en 1988. Le temps s'est gâté tout de suite. On l'a détaché.",
+    "survie": "Laisser le tronc aller où il veut.",
+    "verite": "Le mont Mazama s'est effondré il y a près de 7 700 ans, et les Klamaths le racontent encore : c'est l'un des plus vieux souvenirs du monde. Le tronc s'appelle « Old Man of the Lake ».",
+    "sources": "https://en.wikipedia.org/wiki/Crater_Lake",
+    "oeuvre": "Crater Lake",
+    "artiste": "photo John Manard",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_%282023%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.1,
+     42.94
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-squonk",
+    "nom": "Le Squonk",
+    "autres_noms": "Lacrimacorpus dissolvens",
+    "famille": "bete",
+    "icone": "gluttonous-smile",
+    "lieu": "Forêts de pruches, repère à Coudersport",
+    "commune": "Coudersport",
+    "code_insee": "",
+    "departement": "Pennsylvanie",
+    "code_dep": "PA",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "1910",
+    "texte": "Il a trop de peau, elle ne lui va pas, et elle est couverte de verrues. Il le sait. Il se cache et il pleure. On le suit facilement, à la trace, surtout les nuits de gel. M. Wentling en a mis un dans un sac. Le sac bougeait, le sac sanglotait, et puis le sac est devenu très léger. Il a regardé dedans. Il n'y avait que des larmes, et des bulles.",
+    "survie": "Lui dire qu'il est bien comme il est.",
+    "verite": "C'est encore une bête de William T. Cox, en 1910. Johnstown lui fait une fête au mois d'août. Des chimistes ont donné son nom à des substances qui se défont dès qu'on les isole.",
+    "sources": "https://en.wikipedia.org/wiki/Squonk",
+    "oeuvre": "Le Squonk",
+    "artiste": "photo Fearsome Critters",
+    "annee": "1939",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Squonk.jpg",
+    "equivalent": "",
+    "zone": "PA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.02,
+     41.775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-gettysburg",
+    "nom": "L'Antre du Diable",
+    "autres_noms": "Devil's Den",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Champ de bataille de Gettysburg",
+    "commune": "Gettysburg",
+    "code_insee": "",
+    "departement": "Pennsylvanie",
+    "code_dep": "PA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1863",
+    "texte": "Votre appareil photo ne marchera pas. Il marchait au parking, il marchera au retour, mais entre les rochers, non. Un homme pieds nus, avec un grand chapeau, s'approche et vous dit : « Ce que vous cherchez est par là. » Il tend le bras vers le ruisseau. Vous regardez. Vous vous retournez. On dit que les morts sont fâchés avec les photographes : en 1863, l'un d'eux a traîné un corps sur quarante mètres, pour faire une meilleure image.",
+    "survie": "Ranger l'appareil. Regarder par là.",
+    "verite": "L'histoire du photographe est vraie : Alexander Gardner et son équipe ont déplacé le « tireur d'élite ». La bataille a fait plus de cinquante mille morts, blessés et disparus en trois jours.",
+    "sources": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg ; https://en.wikipedia.org/wiki/Devil%27s_Den",
+    "oeuvre": "L’Antre du Diable",
+    "artiste": "photo Northern-Virginia-Photographer",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Home_of_a_Rebel_Sharpshooter%2C_Gettysburg%2C_July%2C_2020.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.2424,
+     39.7914
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-eastern",
+    "nom": "Eastern State Penitentiary",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Philadelphie",
+    "commune": "Philadelphie",
+    "code_insee": "",
+    "departement": "Pennsylvanie",
+    "code_dep": "PA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1829",
+    "texte": "On les laissait seuls. Une cellule, une bible, une petite lucarne appelée « l'œil de Dieu ». Dans le couloir, une cagoule, pour ne voir personne. On pensait que le silence rendait bon. Le silence rendait fou. Al Capone y est passé en 1929, avec un tapis et une radio. Il criait la nuit : « Jimmy, laisse-moi tranquille ! » Jimmy était mort à la Saint-Valentin. Le perruquier de la prison, dit-on, est resté aussi.",
+    "survie": "Parler un peu, en marchant. Ils manquent de conversation.",
+    "verite": "Dickens l'a visitée en 1842 et en est sorti horrifié. Le plan en étoile a été copié par des centaines de prisons. C'est un musée depuis 1994.",
+    "sources": "https://en.wikipedia.org/wiki/Eastern_State_Penitentiary",
+    "oeuvre": "Eastern State Penitentiary",
+    "artiste": "photo HRae",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Eastern_State_Penitentiary%2C_Two_Story_Hall.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.1727,
+     39.9683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-mercy",
+    "nom": "Mercy Brown",
+    "autres_noms": "La dernière vampire de Nouvelle-Angleterre",
+    "famille": "figure",
+    "icone": "tombstone",
+    "lieu": "Chestnut Hill Cemetery, Exeter",
+    "commune": "Exeter",
+    "code_insee": "",
+    "departement": "Rhode Island",
+    "code_dep": "RI",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "17 mars 1892",
+    "texte": "La mère est morte, puis la sœur, puis Mercy, à dix-neuf ans. Le frère toussait. Les voisins ont dit que l'une des trois ne restait pas tranquille. On a ouvert. La mère et la sœur étaient en ordre. Mercy avait encore du sang dans le cœur. On a brûlé le cœur sur une pierre, on a mis la cendre dans un verre d'eau, et le frère a bu. Il est mort deux mois après. C'était la tuberculose.",
+    "survie": "Ouvrir les fenêtres. Pas les tombes.",
+    "verite": "Mercy était morte en plein hiver, et le froid l'avait gardée. Bram Stoker aurait eu une coupure de presse sur l'affaire dans ses papiers. Sa tombe est tenue par une bande de fer, contre les voleurs.",
+    "sources": "https://en.wikipedia.org/wiki/Mercy_Brown_vampire_incident",
+    "oeuvre": "La Tombe de Mercy Brown",
+    "artiste": "photo Cbarry123",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:MercyBrownGravestone.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.548,
+     41.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-lizard",
+    "nom": "L'Homme-lézard de Scape Ore Swamp",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "lizardman",
+    "lieu": "Scape Ore Swamp, Bishopville",
+    "commune": "Bishopville",
+    "code_insee": "",
+    "departement": "Caroline du Sud",
+    "code_dep": "SC",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1988",
+    "texte": "Christopher Davis, dix-sept ans, changeait une roue à deux heures du matin. Quelque chose courait vers lui, vert, deux mètres dix, trois doigts, les yeux rouges. Il est remonté, l'autre a sauté sur le toit. Il a freiné. Le lendemain, il manquait un rétroviseur. Une autre voiture a été mâchée jusqu'au phare. Une radio a promis un million de dollars. Le shérif a vendu des tee-shirts.",
+    "survie": "Prendre une assurance tous risques, chrome compris.",
+    "verite": "Une partie des voitures avait sans doute été mordue par des chiens. En 2017, avant l'éclipse, les services de l'État ont officiellement invité la population à surveiller les hommes-lézards.",
+    "sources": "https://en.wikipedia.org/wiki/Lizard_Man_of_Scape_Ore_Swamp",
+    "oeuvre": "Silhouette de l’Homme-lézard",
+    "artiste": "photo João Pedro Federal",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lizard_Man_of_Scape_ore_Swamp.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.3,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-grayman",
+    "nom": "L'Homme en gris",
+    "autres_noms": "The Gray Man",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Plage de Pawleys Island",
+    "commune": "Pawleys Island",
+    "code_insee": "",
+    "departement": "Caroline du Sud",
+    "code_dep": "SC",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1822",
+    "texte": "Il marche sur la plage, en gris, un peu flou, et il vous fait signe de partir. Il venait voir sa fiancée, au galop, et le marais les a pris, lui et le cheval. Depuis, il prévient les gens. Ceux qui l'ont vu ont fait leurs valises, et l'ouragan est venu. Au retour, toute la rue était par terre, sauf leur maison. Il y avait encore les serviettes sur la balustrade.",
+    "survie": "Obéir. Lui laisser une serviette.",
+    "verite": "On l'a signalé avant Hugo, en 1989, et avant Florence, en 2018. Les services météo n'ont jamais voulu l'embaucher.",
+    "sources": "https://en.wikipedia.org/wiki/The_Gray_Man_(ghost)",
+    "oeuvre": "La Plage de Pawleys Island",
+    "artiste": "photo Phoebe",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pawleys_Island_SC_clouds_02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.121,
+     33.43
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bullock",
+    "nom": "Le shérif Bullock",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "outback-hat",
+    "lieu": "Bullock Hotel, Deadwood",
+    "commune": "Deadwood",
+    "code_insee": "",
+    "departement": "Dakota du Sud",
+    "code_dep": "SD",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1919",
+    "texte": "Seth Bullock avait un regard à arrêter une bagarre, disait-on, ou à calmer un éléphant furieux. Il a tenu la ville de Deadwood, puis l'hôtel. Il est mort en 1919 et il continue l'inspection. Quand le personnel s'assoit, les assiettes tremblent. Quand un serveur siffle, une main se pose sur son épaule. Un petit garçon s'était perdu dans les couloirs : un grand monsieur à moustache l'a ramené à sa chambre. Il l'a reconnu, le matin, sur le portrait.",
+    "survie": "Se tenir droit. Porter un plateau.",
+    "verite": "Il fut le premier shérif de la ville et un ami de Theodore Roosevelt. La série « Deadwood » a fait de lui un héros. Il repose sur la montagne, au-dessus de sa ville.",
+    "sources": "https://en.wikipedia.org/wiki/Seth_Bullock",
+    "oeuvre": "Seth Bullock",
+    "artiste": "anonyme",
+    "annee": "1893",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:SethBullock.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.729,
+     44.377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bell",
+    "nom": "La Sorcière des Bell",
+    "autres_noms": "Old Kate",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Ferme Bell, Adams",
+    "commune": "Adams",
+    "code_insee": "",
+    "departement": "Tennessee",
+    "code_dep": "TN",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1817",
+    "texte": "Cela a commencé par des grattements. Puis une voix a parlé. Elle savait la Bible par cœur, elle répétait mot pour mot deux sermons prononcés à la même heure dans deux villages. Elle tirait les cheveux de Betsy, elle détestait le père, elle apportait du raisin à la mère. Un jour, on a trouvé une fiole près du lit de John Bell, et la voix a dit : « Je lui en ai donné une bonne dose. » À l'enterrement, elle a chanté des chansons à boire.",
+    "survie": "Aimer le raisin.",
+    "verite": "Le livre qui raconte tout date de 1894. Le général Jackson, futur président, aurait préféré affronter les Anglais. On visite la grotte de la sorcière.",
+    "sources": "https://en.wikipedia.org/wiki/Bell_Witch",
+    "oeuvre": "La Maison des Bell",
+    "artiste": "anonyme",
+    "annee": "1894",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bellhome.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.06,
+     36.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-marfa",
+    "nom": "Les lumières de Marfa",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "candle-flame",
+    "lieu": "Mitchell Flat, Marfa",
+    "commune": "Marfa",
+    "code_insee": "",
+    "departement": "Texas",
+    "code_dep": "TX",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1883",
+    "texte": "Au fond du désert, il y a des lumières grosses comme des ballons. Elles sont blanches, elles rougissent, elles se séparent en deux, puis elles se remettent ensemble. Un cow-boy les a vues en 1883, et il a cru à un campement apache. Il est allé voir au matin : pas une cendre. On a envoyé des avions, des étudiants et des équipes en jeep. Les lumières reculent, à la même vitesse que la jeep.",
+    "survie": "S'asseoir. La ville a mis des bancs.",
+    "verite": "Un belvédère est aménagé sur la route 90. Une étude y a surtout reconnu les phares de la route 67, tordus par l'air chaud. Il en reste quelques-unes qui ne répondent pas.",
+    "sources": "https://en.wikipedia.org/wiki/Marfa_lights",
+    "oeuvre": "Le Point de vue de Marfa",
+    "artiste": "photo Daniel Schwen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:USA_Marfa_Lights_Viewing_Platform_TX.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.88,
+     30.275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-alamo",
+    "nom": "Les fantômes de l'Alamo",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Alamo, San Antonio",
+    "commune": "San Antonio",
+    "code_insee": "",
+    "departement": "Texas",
+    "code_dep": "TX",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1836",
+    "texte": "Le siège était fini, et le général Santa Anna a dit de tout raser. Des hommes sont venus avec des torches. Ils sont repartis en courant. Six moines se tenaient devant la porte, avec des épées de feu, et ils disaient : « Ne touchez pas à ces murs. » On n'a pas insisté. Les gardes de nuit entendent encore des pas sur le toit. Un petit garçon blond regarde les touristes par la fenêtre du haut, où il n'y a pas de plancher.",
+    "survie": "Ne toucher à rien. Même à la boutique.",
+    "verite": "La bataille du 6 mars 1836 a tué tous les défenseurs, dont Davy Crockett. La mission était alors en ruine ; son célèbre fronton est de 1850.",
+    "sources": "https://en.wikipedia.org/wiki/Alamo_Mission",
+    "oeuvre": "L’Alamo",
+    "artiste": "anonyme",
+    "annee": "1854",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:1854_Alamo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.4861,
+     29.426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-skinwalker",
+    "nom": "Le ranch Skinwalker",
+    "autres_noms": "Sherman Ranch",
+    "famille": "ville",
+    "icone": "direwolf",
+    "lieu": "Ballard",
+    "commune": "Ballard",
+    "code_insee": "",
+    "departement": "Utah",
+    "code_dep": "UT",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1996",
+    "texte": "Les Sherman venaient d'emménager. Un loup énorme est sorti du pré, il s'est laissé caresser, puis il a pris un veau par la tête. Ils ont tiré dessus. Il les a regardés. Il est parti sans se presser, et ses traces se sont arrêtées au milieu du champ. Il y a eu aussi des lumières, des portes dans le ciel, et quatre taureaux rangés dans une caravane, sans explication. Ils ont vendu à un milliardaire. Il était enchanté.",
+    "survie": "Vendre à un milliardaire.",
+    "verite": "Robert Bigelow y a installé des chercheurs, qui n'ont rien pu prouver. Le nom vient des sorciers changeurs de peau des Navajos, qui n'aiment pas qu'on en parle à la légère. L'endroit est fermé.",
+    "sources": "https://en.wikipedia.org/wiki/Skinwalker_Ranch",
+    "oeuvre": "Près du ranch",
+    "artiste": "photo Paul from USA",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Skinwalker_Ranch_%2810393732103%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.8884,
+     40.2582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bearlake",
+    "nom": "Le monstre de Bear Lake",
+    "autres_noms": "Isabella",
+    "famille": "dragon",
+    "icone": "sea-dragon",
+    "lieu": "Bear Lake, Garden City",
+    "commune": "Garden City",
+    "code_insee": "",
+    "departement": "Utah",
+    "code_dep": "UT",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1868",
+    "texte": "Il est long de vingt-cinq mètres, il court plus vite qu'un cheval, et il a de petites pattes, dont il est très fier. En 1868, M. Rich l'a décrit dans le journal, avec de bons témoins, tous honorables. Brigham Young a envoyé une corde. On a mis un mouton au bout. On a retiré la corde, sans mouton. Vingt-six ans plus tard, M. Rich a dit que c'était une plaisanterie. Le monstre n'avait pas été prévenu.",
+    "survie": "Compter les moutons avant et après.",
+    "verite": "Le lac est d'un bleu irréel, à cheval sur l'Utah et l'Idaho. Des écoliers ont baptisé la bête Isabella en 1996. Elle a eu un bateau à son image.",
+    "sources": "https://en.wikipedia.org/wiki/Bear_Lake_Monster",
+    "oeuvre": "Bear Lake",
+    "artiste": "photo kla4067",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bear_Lake.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.33,
+     41.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-champ",
+    "nom": "Champ",
+    "autres_noms": "Champy",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Lac Champlain, repère à Burlington",
+    "commune": "Burlington",
+    "code_insee": "",
+    "departement": "Vermont",
+    "code_dep": "VT",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1819",
+    "texte": "Il a un long cou, et il aime les étés calmes. En 1977, Sandra Mansi pique-niquait. L'eau a bougé, la tête est sortie, elle a tourné, elle a eu l'air de chercher quelqu'un. Mme Mansi a pris une photo, une seule. Puis elle l'a cachée derrière un tableau pendant quatre ans, de peur qu'on se moque. P. T. Barnum en offrait cinquante mille dollars, mort ou vif. Il est protégé, maintenant. On n'a plus le droit de l'ennuyer.",
+    "survie": "Lui ficher la paix. C'est la loi.",
+    "verite": "Le Vermont, puis l'État de New York, ont voté des textes pour le protéger, au début des années 1980. Samuel de Champlain, en 1609, parlait d'un gros poisson armé de dents, sans doute un lépisosté.",
+    "sources": "https://en.wikipedia.org/wiki/Champ_(folklore)",
+    "oeuvre": "Photo attribuée à Champ",
+    "artiste": "Sandra Mansi",
+    "annee": "vers 1977",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mansi_Photograph.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.27,
+     44.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-emily",
+    "nom": "Le pont d'Emily",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Gold Brook Bridge, Stowe",
+    "commune": "Stowe",
+    "code_insee": "",
+    "departement": "Vermont",
+    "code_dep": "VT",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1844",
+    "texte": "Elle l'attendait sur le pont, avec sa valise, pour s'enfuir. Il n'est pas venu. Certains disent qu'elle est morte là, d'autres qu'elle s'est mariée et qu'elle a eu six enfants. Elle est restée quand même. Elle griffe les voitures qui passent, sur toute la longueur, et elle griffe un peu le dos des messieurs. Les chevaux ne veulent pas traverser. Les dames n'ont jamais rien.",
+    "survie": "Traverser à pied, avec un bouquet, à l'heure.",
+    "verite": "Le pont couvert date de 1844, et l'histoire des années 1960 ou 1970. On n'a trouvé aucune Emily dans les registres. La carrosserie locale ne se plaint pas.",
+    "sources": "https://en.wikipedia.org/wiki/Gold_Brook_Covered_Bridge",
+    "oeuvre": "Le Pont d’Emily",
+    "artiste": "photo Mfwills",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Emilysbridge.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -72.6804,
+     44.4403
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bunnyman",
+    "nom": "Bunny Man",
+    "autres_noms": "L'homme-lapin",
+    "famille": "spectre",
+    "icone": "meat-cleaver",
+    "lieu": "Colchester Overpass, Clifton",
+    "commune": "Clifton",
+    "code_insee": "",
+    "departement": "Virginie",
+    "code_dep": "VA",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1970",
+    "texte": "Un couple était garé dans le noir. Un homme en costume de lapin blanc est sorti des arbres, avec des oreilles. Il a crié : « Vous êtes chez moi, j'ai votre numéro ! » Et il a lancé une hachette par la vitre. Dix jours plus tard, il était assis sur le perron d'une maison neuve, et il tapait sur le poteau, calmement, à la hache. On ne l'a jamais attrapé. On n'a jamais compris les oreilles.",
+    "survie": "Se garer ailleurs. Ne pas parler de carottes.",
+    "verite": "C'est vrai : la police du comté de Fairfax a ouvert deux dossiers en octobre 1970. L'archiviste Brian Conley les a retrouvés. L'asile et le pont aux pendus, eux, ont été ajoutés après.",
+    "sources": "https://en.wikipedia.org/wiki/Bunny_Man",
+    "oeuvre": "Une hachette",
+    "artiste": "photo KeeferC",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bunnyman_Hatchet.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.3623,
+     38.7898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-cooper",
+    "nom": "D. B. Cooper",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Forêts d'Ariel",
+    "commune": "Ariel",
+    "code_insee": "",
+    "departement": "Washington",
+    "code_dep": "WA",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "24 novembre 1971",
+    "texte": "Il portait une cravate noire et il a commandé un bourbon. Il a donné un mot à l'hôtesse, qui l'a mis dans son sac, car on lui en donnait souvent. « Mademoiselle, vous devriez le lire. J'ai une bombe. » Il a eu deux cent mille dollars et quatre parachutes. Il a laissé descendre les passagers, il a payé ses consommations. Puis l'avion a redécollé, et quelque part au-dessus des sapins, sous la pluie, il a ouvert l'escalier arrière et il est sorti.",
+    "survie": "Regarder dans les arbres. Chercher une cravate.",
+    "verite": "Ce n'est pas lui : il avait laissé la cravate sur le siège. Un enfant a trouvé 5 800 dollars dans le sable en 1980. Le FBI a cherché pendant quarante-cinq ans, et a refermé le dossier en 2016.",
+    "sources": "https://en.wikipedia.org/wiki/D._B._Cooper",
+    "oeuvre": "Portrait-robot de D. B. Cooper",
+    "artiste": "Roy Rose",
+    "annee": "1973",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:CompositeB-FBI-1973.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.57,
+     45.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-mel",
+    "nom": "Le trou de Mel",
+    "autres_noms": "Mel's Hole",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Manastash Ridge, Ellensburg",
+    "commune": "Ellensburg",
+    "code_insee": "",
+    "departement": "Washington",
+    "code_dep": "WA",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "21 février 1997",
+    "texte": "Mel Waters a téléphoné à la radio, la nuit. Il avait un trou dans son terrain. Il y jetait ses vieux frigos depuis des années, et il ne les entendait pas arriver. Il a déroulé vingt-quatre kilomètres de fil de pêche. Il n'y avait pas de fond. Un voisin y avait jeté son chien, mort. On a revu le chien dans la forêt, avec son collier. Il n'est pas venu quand on l'a appelé. Puis l'armée a acheté le terrain, et Mel est parti en Australie.",
+    "survie": "Ne rien jeter à quoi l'on tient. Ni l'inverse.",
+    "verite": "Personne n'a retrouvé ni le trou, ni un Mel Waters dans les registres du comté. Un géologue de l'État a rappelé qu'un tel trou s'écroulerait. On le cherche encore, le dimanche.",
+    "sources": "https://en.wikipedia.org/wiki/Mel%27s_Hole",
+    "oeuvre": "Le Lac Rouge, Croatie",
+    "artiste": "photo Peter1936F",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:07_Imotski_Crveno_Jezero_%281%29.jpg",
+    "equivalent": "un vrai gouffre, en Croatie",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.7,
+     46.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-mothman",
+    "nom": "Mothman",
+    "autres_noms": "L'homme-phalène",
+    "famille": "bete",
+    "icone": "wyvern",
+    "lieu": "Ancienne zone TNT, Point Pleasant",
+    "commune": "Point Pleasant",
+    "code_insee": "",
+    "departement": "Virginie-Occidentale",
+    "code_dep": "WV",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "15 novembre 1966",
+    "texte": "Deux couples roulaient près de l'ancienne poudrière. Il était debout, gris, deux mètres dix, les ailes repliées dans le dos, et ses yeux renvoyaient la lumière comme des réflecteurs. Ils ont accéléré à cent soixante. Il suivait, sans battre des ailes. On l'a vu pendant treize mois. Le 15 décembre 1967, à l'heure de pointe, le pont d'Argent est tombé dans l'Ohio, avec quarante-six personnes. Après, on ne l'a plus revu. Il était venu dire quelque chose, et personne n'avait compris.",
+    "survie": "L'écouter. Prendre l'autre pont.",
+    "verite": "Une barre d'acier fendue explique le pont. Une grue du Canada ou un hibou expliquerait les yeux. Le festival de septembre réunit des milliers de gens autour de sa statue, très bien polie par endroits.",
+    "sources": "https://en.wikipedia.org/wiki/Mothman",
+    "oeuvre": "Mothman",
+    "artiste": "Tim Bertelink",
+    "annee": "2016",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mothman_Artist%27s_Impression.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.087,
+     38.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-flatwoods",
+    "nom": "Le monstre de Flatwoods",
+    "autres_noms": "Braxxie",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Colline Fisher, Flatwoods",
+    "commune": "Flatwoods",
+    "code_insee": "",
+    "departement": "Virginie-Occidentale",
+    "code_dep": "WV",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "12 septembre 1952",
+    "texte": "Une boule de feu est tombée derrière la colline. Mme May y est allée avec ses fils, des voisins, une lampe et le chien. Le chien est revenu le premier. Il était là, sous l'arbre : trois mètres de haut, le visage rouge, une capuche en forme d'as de pique, et une robe de métal vert. Il a sifflé, il a glissé vers eux. L'odeur les a rendus malades. Ils n'ont pas demandé de quelle couture il s'agissait.",
+    "survie": "Suivre le chien.",
+    "verite": "On pense à un météore, vu ce soir-là dans trois États, et à une chouette effraie sur une branche. La ville a installé de grandes chaises à son effigie, et l'on peut s'asseoir dessus.",
+    "sources": "https://en.wikipedia.org/wiki/Flatwoods_monster",
+    "oeuvre": "Le Fauteuil du monstre de Flatwoods",
+    "artiste": "photo Don Woods",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Flatwoods_Visitor_Chair.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.65,
+     38.723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bray",
+    "nom": "La Bête de Bray Road",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Bray Road, Elkhorn",
+    "commune": "Elkhorn",
+    "code_insee": "",
+    "departement": "Wisconsin",
+    "code_dep": "WI",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1991",
+    "texte": "Il est au bord de la route, à genoux, et il mange quelque chose avec les deux mains. Il tient la viande les paumes en l'air, comme nous. Il lève la tête quand vous passez. C'est un loup. Doris Gipson a senti un choc, elle s'est arrêtée, et elle a vu ce qui courait vers elle, avec la poitrine large. Il a griffé le coffre. La journaliste envoyée pour en rire a fini par y consacrer dix-huit livres.",
+    "survie": "Le laisser dîner.",
+    "verite": "Linda Godfrey tenait la rubrique locale en 1991. À la fourrière, le dossier portait la mention « Werewolf ». Des loups gris vivent bien dans le Wisconsin, mais à quatre pattes.",
+    "sources": "https://en.wikipedia.org/wiki/Beast_of_Bray_Road",
+    "oeuvre": "Loups gris",
+    "artiste": "photo Pavan Kunder",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Canis_lupus_pallipes_Mysore_Zoo_2.jpg",
+    "equivalent": "des loups",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.5,
+     42.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-hodag",
+    "nom": "Le Hodag",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "horned-helm",
+    "lieu": "Rhinelander",
+    "commune": "Rhinelander",
+    "code_insee": "",
+    "departement": "Wisconsin",
+    "code_dep": "WI",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1893",
+    "texte": "Il est né des cendres d'un bœuf que l'on avait trop injurié. Il a une tête de grenouille, la figure d'un éléphant qui rit, des cornes, et le dos d'un dinosaure. Il ne mange que des bouledogues blancs, et seulement le dimanche. Eugene Shepard en a capturé un et l'a montré à la foire, dans une tente mal éclairée, pour dix sous. Il grognait. On ne voyait pas les fils. Des savants ont annoncé leur visite, et M. Shepard a dû avouer.",
+    "survie": "Promener son bouledogue en semaine.",
+    "verite": "Il était en bois et en peau de bœuf, avec ses fils pour le faire bouger. La ville l'a gardé : il est devant la chambre de commerce, sur les voitures de police et au lycée.",
+    "sources": "https://en.wikipedia.org/wiki/Hodag",
+    "oeuvre": "La Capture du Hodag",
+    "artiste": "anonyme",
+    "annee": "1899",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_hodag_surrounded_by_a_group_of_armed_men.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.412,
+     45.637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-jackalope",
+    "nom": "Le Jackalope",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "horned-reptile",
+    "lieu": "Douglas",
+    "commune": "Douglas",
+    "code_insee": "",
+    "departement": "Wyoming",
+    "code_dep": "WY",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1932",
+    "texte": "C'est un lièvre avec des bois. Il court à cent quarante à l'heure. Le soir, quand les cow-boys chantent autour du feu, il répond, en voix de ténor, de l'autre côté de la colline. Pour l'attraper, il faut poser un fond de whisky. Il boit, il se croit plus fort, il arrête les balles avec les dents. Il ne s'accouple que pendant les orages. C'est pour cela qu'il est rare.",
+    "survie": "Un permis, une bouteille, et apprendre la deuxième voix.",
+    "verite": "Douglas délivre des permis de chasse, valables le 31 juin. Le taxidermiste Douglas Herrick a monté le premier vers 1932. Un virus donne parfois de vraies cornes aux lapins, et c'est beaucoup moins drôle.",
+    "sources": "https://en.wikipedia.org/wiki/Jackalope",
+    "oeuvre": "Jackalope naturalisé",
+    "artiste": "photo CGP Grey",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Unlucky_Jackalope_4891624513.jpg",
+    "equivalent": "",
+    "zone": "WY,SD,NE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.382,
+     42.759
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-tour",
+    "nom": "La Tour du Diable",
+    "autres_noms": "Mato Tipila, la Tanière de l'ours",
+    "famille": "pierre",
+    "icone": "giant",
+    "lieu": "Devils Tower",
+    "commune": "Devils Tower",
+    "code_insee": "",
+    "departement": "Wyoming",
+    "code_dep": "WY",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Sept petites filles jouaient, et des ours les ont poursuivies. Elles sont montées sur un rocher bas, et elles ont prié le rocher. Le rocher a grandi. Il a grandi si haut que les ours n'ont pu que griffer les bords, de toutes leurs forces. Les griffures y sont toujours. Les petites filles sont montées encore, jusqu'au ciel. Ce sont les Pléiades. L'hiver, elles passent juste au-dessus, et elles regardent s'il y a des ours.",
+    "survie": "Parler poliment aux rochers.",
+    "verite": "Les Kiowas, les Lakotas et d'autres nations racontent l'histoire, chacune à sa façon. En juin, on demande aux grimpeurs de s'abstenir. Spielberg y a posé une soucoupe en 1977.",
+    "sources": "https://en.wikipedia.org/wiki/Devils_Tower",
+    "oeuvre": "La Tour du Diable",
+    "artiste": "N. H. Darton",
+    "annee": "1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Devils_Tower_Darton_1900.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.7153,
+     44.5906
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-chupacabra",
+    "nom": "Le Chupacabra",
+    "autres_noms": "Le suceur de chèvres",
+    "famille": "bete",
+    "icone": "flame-claws",
+    "lieu": "Canóvanas, Porto Rico",
+    "commune": "Canóvanas",
+    "code_insee": "",
+    "departement": "Porto Rico",
+    "code_dep": "PR",
+    "region": "États-Unis",
+    "precision": "commune",
+    "attestation": "1995",
+    "texte": "Huit moutons, trois petits trous chacun, et plus une goutte de sang. Puis des chèvres, des poules, un lapin et un ours en peluche. Madelyne Tolentino l'a vu par sa fenêtre, au mois d'août : debout, des yeux noirs, des piquants tout le long du dos. Le maire de Canóvanas, en treillis, a mené la chasse avec une chèvre dans une cage. Il a été réélu.",
+    "survie": "Rentrer les chèvres. Et l'ours en peluche.",
+    "verite": "Un chercheur, Benjamin Radford, a remarqué que Mme Tolentino venait de voir le film « La Mutante ». Au Texas, on montre plutôt des coyotes galeux. Il est arrivé jusqu'en Russie.",
+    "sources": "https://en.wikipedia.org/wiki/Chupacabra",
+    "oeuvre": "Le Chupacabra",
+    "artiste": "photo LeCire",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Chupacabras.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -65.901,
+     18.379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-garita",
+    "nom": "La Garita del Diablo",
+    "autres_noms": "La guérite du Diable",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Castillo San Cristóbal, San Juan",
+    "commune": "San Juan",
+    "code_insee": "",
+    "departement": "Porto Rico",
+    "code_dep": "PR",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "C'est la guérite la plus éloignée, tout au bout, dans les embruns. La nuit, les sentinelles s'appelaient de l'une à l'autre : « Alerte ! — Alerte, j'y suis ! » Un soir, le soldat Sánchez n'a pas répondu. Au matin, on a trouvé son fusil, son uniforme et sa cartouchière, bien pliés. Le Diable, ont dit les autres. Il jouait de la guitare, et une certaine Dina était allée le voir avec des habits civils. On n'a pas revu Dina non plus.",
+    "survie": "Répondre à l'appel. Ou courir vite, à deux.",
+    "verite": "L'histoire se raconte dans les deux versions, et le Service des parcs nationaux préfère celle de Dina. La guérite se voit de loin, mais l'accès est interdit.",
+    "sources": "https://noticel.com/vida-y-bienestar/20190302/memoria-viva-la-leyenda-de-la-garita-del-diablo/ ; https://en.wikipedia.org/wiki/Castillo_San_Cristóbal_(San_Juan)",
+    "oeuvre": "Les Remparts de San Juan",
+    "artiste": "photo Mariordo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castillo_San_Cristobal_SJU_06_2019_6225.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.1085,
+     18.469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-bluebeard",
+    "nom": "Le château de Barbe-Noire",
+    "autres_noms": "Blackbeard's Castle",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Charlotte Amalie, Saint-Thomas",
+    "commune": "Charlotte Amalie",
+    "code_insee": "",
+    "departement": "Îles Vierges américaines",
+    "code_dep": "VI",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1679",
+    "texte": "Edward Teach montait au sommet de la tour, il allumait des mèches dans sa barbe, et il regardait passer les galions. Sur la colline d'en face, une autre tour porte le nom de Barbe-Bleue. Celui-là avait un coffre, et une jeune femme. Il est parti en mer, elle a ouvert le coffre, et il y avait sept lettres d'amour, de sept autres dames. Elle les a toutes invitées à prendre le thé.",
+    "survie": "Ne pas laisser la clé.",
+    "verite": "La tour a été bâtie par les Danois en 1679, pour surveiller la rade. Rien ne prouve que Barbe-Noire y soit monté, mais la vue est excellente. Les îles furent danoises jusqu'en 1917.",
+    "sources": "https://en.wikipedia.org/wiki/Blackbeard%27s_Castle",
+    "oeuvre": "La Tour de Barbe-Noire",
+    "artiste": "photo Niceley",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Blackbeard%27s_Castle_in_Charlotte_Amalie.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.929,
+     18.344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-taotaomona",
+    "nom": "Les Taotaomona",
+    "autres_noms": "Les Gens d'avant",
+    "famille": "spectre",
+    "icone": "giant",
+    "lieu": "Forêts de Guam, repère à Pagat",
+    "commune": "Yigo",
+    "code_insee": "",
+    "departement": "Guam",
+    "code_dep": "GU",
+    "region": "États-Unis",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Ils étaient là avant. Ils sont très grands, et certains n'ont pas de tête. Ils vivent dans les banians, avec leurs racines qui pendent. Avant d'entrer dans la forêt, il faut demander, à voix haute : « Grand-père, grand-mère, laissez-moi passer. » Si vous oubliez, vous aurez des bleus en forme de doigts, ou une fièvre que le docteur ne comprend pas. Il ne faut pas non plus faire pipi n'importe où. Ils y tiennent beaucoup.",
+    "survie": "Demander avant. S'excuser après.",
+    "verite": "Ce sont les ancêtres des Chamorros. La coutume est bien vivante : on demande encore la permission aujourd'hui, y compris sur les chantiers. On voit près de Pagat les pierres de leurs villages.",
+    "sources": "https://en.wikipedia.org/wiki/Taotao_Mona",
+    "oeuvre": "Banians",
+    "artiste": "photo Kiran Gopi",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.5 IN",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Big_Banyan_Tree_at_Bangalore.jpg",
+    "equivalent": "",
+    "zone": "GU"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.879,
+     13.489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-amants",
+    "nom": "Le saut des Deux Amants",
+    "autres_noms": "Puntan Dos Amåntes",
+    "famille": "pierre",
+    "icone": "big-wave",
+    "lieu": "Two Lovers Point, Tamuning",
+    "commune": "Tamuning",
+    "code_insee": "",
+    "departement": "Guam",
+    "code_dep": "GU",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "1819",
+    "texte": "Son père voulait la marier à un capitaine espagnol. Elle aimait un garçon chamorro qui n'avait rien. Ils se sont enfuis, et on les a suivis jusqu'au bord de la falaise, cent vingt mètres au-dessus de l'eau. Ils ont noué leurs cheveux ensemble, les siens et les siens, un nœud bien serré. Ils ont regardé les soldats, puis la mer. Aujourd'hui, les amoureux accrochent des cadenas à la barrière. La barrière est solide.",
+    "survie": "Accrocher le cadenas, et reculer.",
+    "verite": "Le navigateur français Louis de Freycinet a noté la légende en 1819, dans une version assez différente. Le lieu est devenu un parc, avec un belvédère.",
+    "sources": "https://en.wikipedia.org/wiki/Two_Lovers_Point",
+    "oeuvre": "La Pointe des Deux Amants",
+    "artiste": "photo Dorothy from USA",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Two_lovers_point_%2880103943%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.8025,
+     13.535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-taga",
+    "nom": "La maison de Taga",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "San Jose, Tinian",
+    "commune": "San Jose",
+    "code_insee": "",
+    "departement": "Îles Mariannes du Nord",
+    "code_dep": "MP",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Époque des latte",
+    "texte": "Taga était si fort que son fils, à trois ans, a arraché un cocotier pour attraper un crabe. Le père a eu peur : cet enfant prendrait sa place. L'enfant a couru jusqu'au bout de l'île, il a sauté, et il a atterri à Rota. Taga, lui, s'est bâti une maison sur douze colonnes de pierre, hautes comme deux hommes. Onze sont tombées. Une seule tient debout. On dit que l'esprit de sa fille est enfermé dedans, et qu'elle attend la dernière chute.",
+    "survie": "Ne pas s'appuyer.",
+    "verite": "Les « latte » sont les piliers des anciennes maisons chamorros. L'expédition d'Anson en a dessiné douze en 1742. C'étaient les plus hautes jamais dressées.",
+    "sources": "https://en.wikipedia.org/wiki/House_of_Taga",
+    "oeuvre": "La Maison de Taga",
+    "artiste": "photo CT Snow from Hsinchu",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tinian_latte_stone_at_Taga_House_with_man.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.6197,
+     14.9656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "us-tortue",
+    "nom": "La Tortue et le Requin",
+    "autres_noms": "Laumei ma Malie",
+    "famille": "fee",
+    "icone": "sea-creature",
+    "lieu": "Vaitogi, Tutuila",
+    "commune": "Vaitogi",
+    "code_insee": "",
+    "departement": "Samoa américaines",
+    "code_dep": "AS",
+    "region": "États-Unis",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "C'était la famine. Une vieille femme aveugle a entendu que l'on partageait sans elle. Elle a pris sa petite-fille par la main, elles ont marché jusqu'au bord de la falaise, et elles ont sauté. La mer a été plus gentille que la famille : la vieille est devenue tortue, la petite est devenue requin. Allez à Vaitogi, et chantez pour elles, au bord des rochers. Elles viennent. Il ne faut pas les montrer du doigt.",
+    "survie": "Chanter juste. Garder ses mains dans ses poches.",
+    "verite": "Les gens du village chantent toujours l'air, et des visiteurs jurent avoir vu les deux dos. L'anse est classée au patrimoine américain depuis 2014.",
+    "sources": "https://en.wikipedia.org/wiki/Vaitogi,_American_Samoa",
+    "oeuvre": "La Côte de Tutuila",
+    "artiste": "photo Eric Guinther",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fatu_Rock.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -170.733,
+     -14.36
+    ]
+   }
+  }
+ ]
+}

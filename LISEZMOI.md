@@ -2,9 +2,10 @@
 
 Une seule carte, un seul lien, plusieurs pays :
 
-- **France** : 176 créatures et 68 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer ont un accès direct dans le volet des pays.
+- **France** : 176 créatures et 68 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer s'ouvrent dans un bandeau dépliant, sous la France, dans le volet des pays.
 - **Allemagne** : 108 créatures et 55 lieux, en français, en anglais et en allemand. Chaque Land a au moins trois légendes.
-- **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (17 et 8), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
+- **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (20 et 11, îles des Antilles comprises), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
+- **États-Unis** (64 créatures et 28 lieux, une fiche au moins par État, plus Porto Rico, les îles Vierges, Guam, les Mariannes et les Samoa), **Canada** (26 et 10), **Nauru** (4 et 2) : en français et en anglais.
 - **Continents** : toucher « Europe » réunit les fiches de tous ses pays ; l'onglet des départements y montre les pays. Rien à préparer : `js/pays.js` les assemble.
 
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé (OpenStreetMap), qui apparaît quand on zoome.
@@ -17,7 +18,7 @@ Une seule carte, un seul lien, plusieurs pays :
 | `js/pays.js`, `js/monde.js` | La liste des pays et le volet « Continent et pays ». Au départ, la page ne charge que les données d'un pays |
 | `js/monde-fond.js` | Le fond mondial (généré par `construire_monde.py`) |
 | `drapeaux.webp`, `js/drapeaux.js` | Les drapeaux et blasons, dans une seule image (`construire_drapeaux.py`) ; origine de chacun dans `donnees/drapeaux.txt` |
-| `pays/xx.js`, `donnees/xx/` | Un pays (de, be, ch, nl, ad, mc, li). Exemple, l'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
+| `pays/xx.js`, `donnees/xx/` | Un pays (de, be, ch, nl, ad, mc, li, ca, us, nr). Exemple, l'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
 | `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
 | `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
 | `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
@@ -65,6 +66,7 @@ Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page mo
 1. Une ligne dans `LISTE`, en tête de `js/pays.js` : nom, continent, langues, cadre, silhouette.
 2. Un dossier `donnees/xx/` sur le modèle de `donnees/de/` : `creatures.csv` (identifiants `xx-nom`), `anglais.txt`, `quiz_fr.txt`, `quiz_en.txt`, une autre langue si l'on veut (`allemand.txt` et `quiz_de.txt`, langue à ajouter dans `LISTE`), `pays.json` (mots propres au pays, couleurs, sons) et les fonds, préparés par `preparer_fonds.py`.
 3. Les images dans `portraits/`, puis `python construire_atlas.py xx` et `python construire_pays.py xx`, qui signale ce qui manque.
+   Les territoires hors métropole se déclarent dans `OUTRE_MER` (`js/pays.js`) : le bandeau dépliant se fait tout seul.
 4. `python construire_monde.py` si le pays a besoin d'un contour plus fin sur le fond mondial.
 
 Adresses : `#tarasque` ouvre une fiche de France, `#pays-de` l'Allemagne, `#de-loreley` une fiche d'Allemagne, `#continent-europe` toute l'Europe. Sans adresse, la carte s'ouvre sur le pays du visiteur, déduit du fuseau horaire de son appareil (rien n'est envoyé) ; si ce pays n'a pas de légendes, sur le plus proche qui en a.

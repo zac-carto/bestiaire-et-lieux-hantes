@@ -186,3 +186,70 @@ nl-UT | Utrecht (province)-Flag.svg
 nl-ZE | Flag of Zeeland.svg
 nl-ZH | Flag of Zuid-Holland.svg
 fr-971 | Coat of arms of Guadeloupe.svg
+us-AL | Flag of Alabama.svg
+us-AK | Flag of Alaska.svg
+us-AZ | Flag of Arizona.svg
+us-AR | Flag of Arkansas.svg
+us-CA | Flag of California.svg
+us-NC | Flag of North Carolina.svg
+us-SC | Flag of South Carolina.svg
+us-CO | Flag of Colorado.svg
+us-CT | Flag of Connecticut.svg
+us-ND | Flag of North Dakota.svg
+us-SD | Flag of South Dakota.svg
+us-DE | Flag of Delaware.svg
+us-DC | Flag of Washington, D.C..svg
+us-FL | Flag of Florida.svg
+us-GA | Flag of Georgia (U.S. state).svg
+us-HI | Flag of Hawaii.svg
+us-ID | Flag of Idaho.svg
+us-IL | Flag of Illinois.svg
+us-IN | Flag of Indiana.svg
+us-IA | Flag of Iowa.svg
+us-KS | Flag of Kansas.svg
+us-KY | Flag of Kentucky.svg
+us-LA | Flag of Louisiana.svg
+us-ME | Flag of Maine.svg
+us-MD | Flag of Maryland.svg
+us-MA | Flag of Massachusetts.svg
+us-MI | Flag of Michigan.svg
+us-MN | Flag of Minnesota.svg
+us-MS | Flag of Mississippi.svg
+us-MO | Flag of Missouri.svg
+us-MT | Flag of Montana.svg
+us-NE | Flag of Nebraska.svg
+us-NV | Flag of Nevada.svg
+us-NH | Flag of New Hampshire.svg
+us-NJ | Flag of New Jersey.svg
+us-NM | Flag of New Mexico.svg
+us-NY | Flag of New York.svg
+us-OH | Flag of Ohio.svg
+us-OK | Flag of Oklahoma.svg
+us-OR | Flag of Oregon.svg
+us-PA | Flag of Pennsylvania.svg
+us-RI | Flag of Rhode Island.svg
+us-TN | Flag of Tennessee.svg
+us-TX | Flag of Texas.svg
+us-UT | Flag of Utah.svg
+us-VT | Flag of Vermont.svg
+us-VA | Flag of Virginia.svg
+us-WV | Flag of West Virginia.svg
+us-WA | Flag of Washington.svg
+us-WI | Flag of Wisconsin.svg
+us-WY | Flag of Wyoming.svg
+ca-BC | Flag of British Columbia.svg
+ca-AB | Flag of Alberta.svg
+ca-SK | Flag of Saskatchewan.svg
+ca-MB | Flag of Manitoba.svg
+ca-ON | Flag of Ontario.svg
+ca-QC | Flag of Quebec.svg
+ca-NB | Flag of New Brunswick.svg
+ca-NS | Flag of Nova Scotia.svg
+ca-PE | Flag of Prince Edward Island.svg
+ca-NL | Flag of Newfoundland and Labrador.svg
+ca-YT | Flag of Yukon.svg
+ca-NT | Flag of the Northwest Territories.svg
+ca-NU | Flag of Nunavut.svg
+nl-BO | Flag of Bonaire.svg
+nl-SA | Flag of Saba.svg
+nl-SE | Flag of Sint Eustatius.svg

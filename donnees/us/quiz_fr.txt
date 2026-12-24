@@ -1,0 +1,22 @@
+us-mothman|De quelle couleur sont les yeux du Mothman ?|Rouges|Verts|Il porte des lunettes noires|Un de chaque|Ils renvoient la lumière comme des réflecteurs.
+us-rougarou|Combien d'objets faut-il poser devant la porte contre le Rougarou ?|Treize|Trois|Douze|Un seul, mais gros|Il ne sait pas compter plus loin que douze.
+us-robert|Que faut-il faire avant de photographier Robert la poupée ?|Lui demander la permission|Lui offrir un bonbon|Fermer les yeux|Le recoiffer|Un mur entier de lettres d'excuses le confirme.
+us-winchester|Combien de temps la veuve Winchester a-t-elle fait bâtir sa maison ?|Trente-six ans|Six mois|Dix ans|Cent ans et un jour|Il y a des escaliers qui montent au plafond.
+us-squonk|Que trouve-t-on dans le sac quand on attrape un squonk ?|Des larmes et des bulles|Un lapin|Un mot d'excuse|Une verrue|Il est fragile. Il le sait.
+us-jackalope|Comment attrape-t-on un jackalope ?|Avec du whisky|Avec une carotte|Avec un lasso d'argent|En chantant faux|Il se croit alors plus fort qu'il n'est.
+us-hodag|Que mange le hodag ?|Des bouledogues blancs, le dimanche|Des sapins|Des bûcherons le lundi|Du porridge|Promenez le vôtre en semaine.
+us-jersey|Quel enfant de Mère Leeds est devenu le Diable du New Jersey ?|Le treizième|Le premier|Le septième|Les jumeaux|Elle était fatiguée.
+us-mel|Qu'a-t-on revu dans la forêt après l'avoir jeté dans le trou de Mel ?|Un chien|Un frigo|Un voisin|Un fil de pêche|Il n'est pas venu quand on l'a appelé.
+us-bunyan|Comment Paul Bunyan a-t-il creusé les lacs du Minnesota ?|En marchant|Avec une cuillère|En éternuant|Avec sa sœur|Il aimait se promener après la pluie.
+us-menehune|Quand travaillent les Menehune ?|La nuit, et jamais plus d'une|À midi|Le dimanche|Après le café|Si ce n'est pas fini à l'aube, ils ne reviennent pas.
+us-bearlake|Qu'a-t-on mis au bout de la corde pour le monstre de Bear Lake ?|Un mouton|Un missionnaire|Un gâteau|Un aimant|La corde est revenue seule.
+us-busco|Qu'est-ce que la Bête de Busco ?|Une tortue|Un taureau|Un tracteur|Un coq géant|Le fermier a vidé le lac pour elle.
+us-tortue|Que faut-il faire pour voir la Tortue et le Requin de Vaitogi ?|Chanter|Jeter du pain|Nager à l'envers|Payer un billet|Et ne pas montrer du doigt.
+us-egouts|Qu'ont trouvé des garçons dans un égout de New York en 1935 ?|Un alligator|Un trésor|Une baleine|Leur oncle|Deux mètres quarante, et très surpris.
+us-cooper|Qu'a laissé D. B. Cooper sur son siège ?|Sa cravate|Son chapeau|Un pourboire et un poème|Son dentier|Il avait aussi payé ses consommations.
+=|10|Tous les doigts. Bigfoot se retourne.|Il vous a reconnu. Il vous fait un petit signe, à l'image trois cent cinquante-deux.
+=|8|Très bien, shérif|Bullock vous serre la main. La sienne est froide, mais il est poli.
+=|6|De quoi tenir une guitare|Au carrefour, un monsieur en noir propose de l'accorder. Comptez après.
+=|4|Le Mothman est inquiet pour vous|Il est venu vous dire quelque chose. Vous n'avez pas compris non plus.
+=|2|Il vous reste une pince|Le Hodag trouve cela élégant. Il a mis un bouledogue de côté.
+=|0|Le Cavalier sans tête vous emmène|Il ne vous juge pas. Il lui manque aussi quelque chose, et il sait où trouver des citrouilles.

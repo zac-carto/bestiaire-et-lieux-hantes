@@ -4,8 +4,14 @@ const Monde = (() => {
   const CHEVRON = '<svg class="chevron" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>';
   const boites = [...document.querySelectorAll('.monde')];
   let continent = Pays.fiche().continent; // le continent déplié
+  let ailleurs = null; // le pays dont les territoires lointains sont dépliés
   const pluriel = (n, un, des) => T(n > 1 ? des : un, { n });
 
+  // Sous un pays, ses territoires lointains : un bandeau fermé, qu'on déplie
+  function bandeau(c, p) {
+    const l = Pays.territoires(c), o = ailleurs === c; if (!l.length) return '';
+    return `<div class="outre-mer"><button type="button" class="bandeau" data-ailleurs="${c}" aria-expanded="${o}"><b>${T(p.ailleurs)}</b><small>${l.length}</small>${CHEVRON}</button><div${o ? '' : ' hidden'}>${l.map(([k, t]) => `<button type="button" data-om="${k}">${Drapeau(c + '-' + k)}<b>${T(t.nom)}</b></button>`).join('')}</div></div>`;
+  }
   function ecrire() {
     for (const m of boites) {
       const ouvert = m.classList.contains('ouvert');
@@ -13,7 +19,7 @@ const Monde = (() => {
         <div class="volet" role="dialog" aria-label="${T('Continent et pays')}"${ouvert ? '' : ' hidden'}><h2>${T('Continent et pays')}</h2>${m.closest('#seuil') ? '' : `<button type="button" class="tout" data-monde><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-7 6-7 13 0 19M12 2.5c7 6 7 13 0 19"/></svg><b>${T('Le monde entier')}</b></button>`}${Pays.CONTINENTS.map(([cle, nom]) => {
         const pays = Object.entries(Pays.LISTE).filter(([, p]) => p.continent === cle), deplie = cle === continent && pays.length;
         return `<div class="continent${pays.length ? '' : ' vide'}">${pays.length ? `<div class="tete-continent"><button type="button" class="un-pays" data-pays="${cle}" aria-pressed="${cle === Pays.code()}">${dessin(cle)}<b>${T(nom)}</b><small>${pluriel(Pays.FICHES[cle].creatures, '{n} créature', '{n} créatures')}, ${pluriel(Pays.FICHES[cle].lieux, '{n} lieu', '{n} lieux')}</small></button><button type="button" data-continent="${cle}" aria-expanded="${!!deplie}" aria-label="${T(nom)}">${CHEVRON}</button></div>` : `<button type="button" disabled><b>${T(nom)}</b><span>${T('bientôt')}</span></button>`}
-          <div class="ses-pays"${deplie ? '' : ' hidden'}>${pays.sort((a, b) => T(a[1].nom).localeCompare(T(b[1].nom), Langue.code())).map(([c, p]) => `<button type="button" class="un-pays" data-pays="${c}" aria-pressed="${c === Pays.code()}">${dessin(c)}<b>${T(p.nom)}</b><small>${pluriel(p.creatures, '{n} créature', '{n} créatures')}, ${pluriel(p.lieux, '{n} lieu', '{n} lieux')}</small></button>${c === 'fr' ? `<div class="outre-mer"><span>${T('Outre-mer')}</span>${Object.entries(Pays.OUTRE_MER).map(([k, o]) => `<button type="button" data-om="${k}">${Drapeau('fr-' + k)}<b>${T(o.nom)}</b></button>`).join('')}</div>` : ''}`).join('')}</div></div>`;
+          <div class="ses-pays"${deplie ? '' : ' hidden'}>${pays.sort((a, b) => T(a[1].nom).localeCompare(T(b[1].nom), Langue.code())).map(([c, p]) => `<button type="button" class="un-pays" data-pays="${c}" aria-pressed="${c === Pays.code()}">${dessin(c)}<b>${T(p.nom)}</b><small>${pluriel(p.creatures, '{n} créature', '{n} créatures')}, ${pluriel(p.lieux, '{n} lieu', '{n} lieux')}</small></button>${bandeau(c, p)}`).join('')}</div></div>`;
       }).join('')}</div>`;
     }
   }
@@ -22,9 +28,10 @@ const Monde = (() => {
   boites.forEach(m => {
     m.onclick = async e => {
       const b = e.target.closest('button'); if (!b) return;
-      if (b.classList.contains('ici')) { const o = !m.classList.contains('ouvert'); fermer(); if (o) { Reglages.fermer(); document.querySelector('#bulle-plein').hidden = true; continent = Pays.fiche().continent; m.classList.add('ouvert'); } ecrire(); m.querySelector('.ici').focus({ preventScroll: true }); return Ambiance.bruit('clic'); }
+      if (b.classList.contains('ici')) { const o = !m.classList.contains('ouvert'); fermer(); if (o) { Reglages.fermer(); document.querySelector('#bulle-plein').hidden = true; continent = Pays.fiche().continent; ailleurs = null; m.classList.add('ouvert'); } ecrire(); m.querySelector('.ici').focus({ preventScroll: true }); return Ambiance.bruit('clic'); }
       if ('monde' in b.dataset) { fermer(); return leMonde(); }
       if (b.dataset.continent) { continent = continent === b.dataset.continent ? null : b.dataset.continent; ecrire(); m.querySelector(`[data-continent="${b.dataset.continent}"]`).focus({ preventScroll: true }); return Ambiance.bruit('page'); }
+      if (b.dataset.ailleurs) { ailleurs = ailleurs === b.dataset.ailleurs ? null : b.dataset.ailleurs; const h = m.querySelector('.volet').scrollTop; ecrire(); m.querySelector('.volet').scrollTop = h; m.querySelector(`[data-ailleurs="${b.dataset.ailleurs}"]`).focus({ preventScroll: true }); return Ambiance.bruit('page'); }
       if (b.dataset.om) { fermer(); return voirOutreMer(b.dataset.om); }
       if (b.dataset.pays) {
         const c = b.dataset.pays;

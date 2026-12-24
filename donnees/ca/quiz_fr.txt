@@ -1,0 +1,18 @@
+ca-ogopogo|Que donnait-on à Ogopogo avant de traverser le lac ?|Un petit animal|Une pièce d'or|Une chanson|Un gilet de sauvetage|Sans offrande, le lac se fâchait.
+ca-corriveau|Où les Anglais ont-ils exposé la Corriveau ?|Dans une cage de fer|Dans un tonneau|Au sommet d'un clocher|Dans une vitrine de Québec|La cage a été retrouvée en 1851.
+ca-chasse|Que ne faut-il surtout pas faire dans le canot volant ?|Jurer|Ramer du pied gauche|Chanter|Regarder la lune|Ni jurer, ni toucher aux croix des clochers.
+ca-frank|Comment les Pieds-Noirs appelaient-ils la montagne de Frank ?|La montagne qui bouge|La montagne qui dort|La vieille tortue|Le gros caillou|On y a creusé une mine quand même.
+ca-caribou|Que chantait Polly, le perroquet du Caribou Hotel ?|De l'opéra|Des berceuses|L'hymne canadien|Rien du tout, il boudait|Et il jurait entre les cantiques.
+ca-dungarvon|Qu'est-ce qui manquait au cuisinier de la Dungarvon ?|Sa ceinture pleine d'argent|Sa louche|Ses bottes|Son accent|Le chef du camp avait des idées.
+ca-cressie|À quoi ressemble Cressie ?|À une énorme anguille|À un castor géant|À une grenouille à moustache|À un piano|Quatre mètres cinquante, brune et luisante.
+ca-qalupalik|Que fait la Qalupalik pour attirer les enfants ?|Elle fredonne|Elle offre du chocolat|Elle siffle un chien|Elle pleure|Son capuchon est vide pour l'instant.
+ca-oak|Selon la légende, combien de morts faut-il pour qu'Oak Island rende son trésor ?|Sept|Trois|Treize|Cent|Il y en a déjà eu six.
+ca-calmar|Qu'ont fait les pêcheurs du calmar géant de Thimble Tickle ?|De la pâtée pour chiens|Un parapluie|Une soupe pour la reine|Un timbre-poste|Ils l'avaient d'abord attaché à un arbre.
+ca-sedna|Que faut-il faire pour que Sedna rende le gibier ?|Lui peigner les cheveux|Lui offrir des gants|Lui chanter une berceuse|La battre aux cartes|Elle n'a plus de doigts pour tenir le peigne.
+ca-manipogo|Comment s'appelle le voisin de Manipogo ?|Winnipogo|Ontarigogo|Pogopogo|Kevin|C'est peut-être le même : les lacs communiquent.
+=|10|Tous les doigts, et une mitaine|Le Sasquatch vous fait une petite place sur le banc. Il est encore flou.
+=|8|Vous pagayez bien|Le canot volant vous ramène avant six heures. Ne jurez pas en descendant.
+=|6|Ça passe, avec des moufles|Il reste de quoi tenir une rame, et de quoi compter les frères McLeod.
+=|4|Le Wendigo vous regarde manger|Il dit que vous avez l'air en forme. Il le dit très doucement.
+=|2|Sedna compatit|Elle non plus ne peut plus se peigner. Elle vous garde une place au fond.
+=|0|La Corriveau demande votre main|Vous lui expliquez. Elle dit que ce n'est pas grave, et que la cage est à deux places.

@@ -137,14 +137,16 @@ const collection = features => ({ type: 'FeatureCollection', features });
 const points = (l, f) => collection(l.map(o => { const [xy, properties] = f(o); return { type: 'Feature', properties, geometry: { type: 'Point', coordinates: xy } }; }));
 const mers = () => points(Pays.mers(Langue.code()), m => [[m.x, m.y], { nom: m.nom, z: m.z }]);
 // Les noms des pays du monde ; ceux qui ont des légendes sont mis en avant, avec leur compte
-const PARTIES = new Set(Object.values(Pays.OUTRE_MER).map(o => o.iso)); // des bouts de France, que la carte du monde compte à part
-const nomsPays = () => points([...Object.entries(MONDE.pays).filter(([iso]) => !PARTIES.has(iso)), ...Object.entries(Pays.OUTRE_MER)], ([iso, p]) => { if (p.vue) { const [[a, b], [d, e]] = p.vue; return [[(a + d) / 2, (b + e) / 2], { iso: 'fr', om: iso, nom: T(p.nom), z: 2.2, dispo: true, n: T('France'), drapeau: 'fr-' + iso }]; } const l = Pays.LISTE[iso]; return [[p[5], p[6]], { iso, drapeau: l ? iso : '', nom: Pays.nom(iso, Langue.code()), z: l ? 0 : Math.max(0, p[7] - 0.9), dispo: !!l, n: l ? `${l.creatures + l.lieux} ${T('légendes')}` : '' }]; });
+const PARTIES = new Set(Object.values(Pays.OUTRE_MER).map(o => o.iso)); // des territoires que la carte du monde compte à part
+const nomsPays = () => points([...Object.entries(MONDE.pays).filter(([iso]) => !PARTIES.has(iso)), ...Object.entries(Pays.OUTRE_MER)], ([iso, p]) => { if (p.vue) { const [[a, b], [d, e]] = p.vue; return [[(a + d) / 2, (b + e) / 2], { iso: p.pays, om: iso, nom: T(p.nom), z: 2.2, dispo: true, n: T(Pays.LISTE[p.pays].nom), drapeau: p.pays + '-' + iso }]; } const l = Pays.LISTE[iso]; return [[p[5], p[6]], { iso, drapeau: l ? iso : '', nom: Pays.nom(iso, Langue.code()), z: l ? 0 : Math.max(0, p[7] - 0.9), dispo: !!l, n: l ? `${l.creatures + l.lieux} ${T('légendes')}` : '' }]; });
 const VIDE = collection([]);
 const DEDANS = () => ['in', ['get', 'iso'], ['literal', Pays.membres()]];
 const autres = () => ['!', ['all', DEDANS(), ['==', ['get', 'm'], 1]]]; // tout, sauf le pays affiché, que son fichier dessine en détail
 const DISPO = ['in', ['get', 'iso'], ['literal', Object.keys(Pays.LISTE)]];
 // Le drapeau au-dessus du nom, quand il y a la place
 const BANNIERE = { 'icon-image': ['step', ['zoom'], '', 5.6, ['get', 'drapeau']], 'icon-anchor': 'bottom', 'icon-offset': [0, -36], 'icon-optional': true, 'icon-padding': 0 };
+const couleurMonde = (a, b, c, d) => ['interpolate', ['linear'], ['zoom'], 2.6 + recul, ['case', DISPO, a, b], 4.4 + recul, ['case', DISPO, c, d]];
+const couleurPays = () => ['interpolate', ['linear'], ['zoom'], 2.6 + recul, '#5a3021', 3.6 + recul, TERRE];
 const fabriquerStyle = () => ({
   version: 8,
   sources: {
@@ -164,11 +166,11 @@ const fabriquerStyle = () => ({
     ...(LEGER ? [[14, '#0e1e28'], [4, '#234b59']] : [[30, '#0b151d'], [18, '#0e1e28'], [9, '#17333f'], [4, '#234b59']]).flatMap(([l, c], i) =>
       ['monde', 'pays'].filter(s => i % 2 || s === 'pays').map(s => ({ id: `cote-${s}-${i}`, type: 'line', source: s, maxzoom: Z_DETAIL, ...(s === 'monde' ? { filter: autres() } : {}),
         layout: { 'line-join': 'round' }, paint: { 'line-color': c, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, l / 5, 4.5, l] } }))),
-    { id: 'monde', type: 'fill', source: 'monde', maxzoom: Z_DETAIL, filter: autres(), paint: { 'fill-color': ['interpolate', ['linear'], ['zoom'], 2.6, ['case', DISPO, '#5a3021', '#1c2425'], 4.4, '#0e1113'], 'fill-antialias': false } },
+    { id: 'monde', type: 'fill', source: 'monde', maxzoom: Z_DETAIL, filter: autres(), paint: { 'fill-color': couleurMonde('#5a3021', '#1c2425', '#0e1113', '#0e1113'), 'fill-antialias': false } },
     { id: 'monde-lacs', type: 'fill', source: 'monde-lacs', maxzoom: Z_DETAIL, paint: { 'fill-color': MER } },
-    { id: 'monde-trait', type: 'line', source: 'monde', maxzoom: Z_DETAIL, filter: autres(), paint: { 'line-color': ['interpolate', ['linear'], ['zoom'], 2.6, ['case', DISPO, '#e2602c', '#3b484b'], 4.4, ['case', DISPO, '#7a4a35', '#262d2f']], 'line-width': 0.8 } },
+    { id: 'monde-trait', type: 'line', source: 'monde', maxzoom: Z_DETAIL, filter: autres(), paint: { 'line-color': couleurMonde('#e2602c', '#3b484b', '#7a4a35', '#262d2f'), 'line-width': 0.8 } },
     { id: 'raccord', type: 'fill', source: 'raccord', maxzoom: Z_DETAIL, minzoom: 4, paint: { 'fill-color': '#0e1113', 'fill-antialias': false } },
-    { id: 'pays', type: 'fill', source: 'pays', maxzoom: Z_DETAIL, paint: { 'fill-color': ['interpolate', ['linear'], ['zoom'], 2.6, '#5a3021', 3.6, TERRE] } },
+    { id: 'pays', type: 'fill', source: 'pays', maxzoom: Z_DETAIL, paint: { 'fill-color': couleurPays() } },
     { id: 'lacs', type: 'fill', source: 'lacs', maxzoom: Z_DETAIL, minzoom: 3.4, paint: { 'fill-color': MER, 'fill-outline-color': RIVE } },
     osm('bois', 'landcover', { type: 'fill', filter: parmi('class', 'wood'), paint: { 'fill-color': '#17211c' } }),
     osm('marais', 'landcover', { type: 'fill', filter: parmi('class', 'wetland'), paint: { 'fill-color': '#152420' } }),
@@ -217,11 +219,16 @@ const fabriquerStyle = () => ({
 const nomOsm = () => ['coalesce', ['get', 'name:' + Langue.code()], ['get', 'name:latin'], ['get', 'name']];
 const nomFleuve = () => Langue.code() === 'fr' ? ['get', 'nom'] : ['coalesce', ['get', 'nom_en'], ['get', 'nom']];
 // Sous ce zoom, on ne voit plus un pays mais le monde : les médaillons s'effacent, les noms des pays prennent leur place
-let zMonde = 3.4;
+let zMonde = 3.4, recul = 0; // recul : les très grands pays se regardent de plus loin, tous les seuils de zoom reculent d'autant
 const COUCHES_PAYS = ['lueurs', 'filets', 'ancres', 'noms', 'creatures'];
 function reglerMonde() {
   const c = carte.cameraForBounds(Pays.fiche().vue, { padding: marges() });
-  zMonde = Math.max(2, Math.min(7, (c?.zoom ?? 4.4) - 0.75));
+  const z = c?.zoom ?? 4.4, r = Math.max(-2.6, Math.min(0, z - 4)); zMonde = Math.max(0.9, Math.min(7, z - 0.75));
+  if (r !== recul) {
+    recul = r; plans.clear(); if (carte.getLayer('creatures')) carte.setLayoutProperty('creatures', 'icon-size', tailleIcone());
+    for (const [id, m] of [['raccord', 4], ['lacs', 3.4], ['departements', 3.4], ['fleuves', 3.4]]) carte.setLayerZoomRange(id, m + r, Z_DETAIL);
+    carte.setPaintProperty('monde', 'fill-color', couleurMonde('#5a3021', '#1c2425', '#0e1113', '#0e1113')); carte.setPaintProperty('monde-trait', 'line-color', couleurMonde('#e2602c', '#3b484b', '#7a4a35', '#262d2f')); carte.setPaintProperty('pays', 'fill-color', couleurPays());
+  }
   for (const id of COUCHES_PAYS) if (carte.getLayer(id)) carte.setLayerZoomRange(id, zMonde, 24);
   for (const id of ['dep-noms', 'dep-nombres']) carte.setLayerZoomRange(id, zMonde, Math.max(9, zMonde + 5)); // les plus petits pays se regardent de tout près
   carte.setFilter('monde-noms', ['all', ['>=', ['zoom'], ['get', 'z']], ['any', ['has', 'om'], ['!', DEDANS()]]]);
@@ -234,7 +241,7 @@ function reglerMonde() {
 // Rayon selon le zoom. Quand un filtre laisse peu de monde, les médaillons grandissent.
 const PALIERS = [[3.6, 5.5], [4.2, 7], [4.8, 10.5], [5.6, 14.5], [6.6, 19], [8.6, 32]];
 const ampleur = () => affichees().length > 130 ? 1 : affichees().length > 60 ? 1.18 : 1.35;
-const paliers = () => PALIERS.map(([z, r]) => [z, Math.min(32, r * ampleur())]);
+const paliers = () => PALIERS.map(([z, r]) => [z + recul, Math.min(32, r * ampleur())]);
 const rayon = z => { const p = paliers(); if (z <= p[0][0]) return p[0][1]; for (let i = 1; i < p.length; i++) if (z < p[i][0]) return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (z - p[i - 1][0]) / (p[i][0] - p[i - 1][0]); return 32; };
 const versPixel = ([lon, lat], ech) => [(lon + 180) / 360 * ech, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * ech];
 const versLngLat = ([x, y], ech) => [x / ech * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y / ech))) * 180 / Math.PI];
@@ -647,8 +654,8 @@ function dire(texte) { const m = $('#mot'); m.textContent = texte; m.hidden = fa
 const leMonde = () => { if (selection) fermer(); if (fond === 'deps') changerFond('creatures'); deplier(false); carte.fitBounds([[-125, -42], [155, 70]], { padding: { ...marges(), left: 20, right: 20 }, animate: !calme, duration: 1600 }); };
 let enVoyage = false;
 const voirOutreMer = async c => { // un territoire d'outre-mer, depuis le volet
-  const v = Pays.OUTRE_MER[c].vue, b = () => carte.fitBounds(v, { padding: marges(), maxZoom: 12, animate: !calme, duration: 1800 });
-  if (Pays.code() !== 'fr') await changerPays('fr', v).catch(() => dire(T('Pas de connexion. Réessayez.')));
+  const { vue: v, pays } = Pays.OUTRE_MER[c], b = () => carte.fitBounds(v, { padding: marges(), maxZoom: 12, animate: !calme, duration: 1800 });
+  if (Pays.code() !== pays) await changerPays(pays, v).catch(() => dire(T('Pas de connexion. Réessayez.')));
   else { if (depChoisi || fond === 'deps') changerFond('creatures'); else if (selection) fermer(); deplier(false); b(); }
   Ambiance.bruit('page');
 };

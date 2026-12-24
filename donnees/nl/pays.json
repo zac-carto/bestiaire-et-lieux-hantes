@@ -3,7 +3,7 @@
   "fr": {
    "titre-seuil": "Bestiaire <small>et lieux hantés<br>des Pays-Bas</small>",
    "titre-carte": "Bestiaire <small>et lieux hantés <span>des Pays-Bas</span></small>",
-   "Tous les départements": "Toutes les provinces",
+   "Tous les départements": "Toutes les provinces et îles",
    "Choisissez un département": "Choisissez une province",
    "Aucun département ne correspond.": "Aucune province ne correspond.",
    "Département, créature, lieu": "Province, créature, lieu",
@@ -15,7 +15,7 @@
   "en": {
    "titre-seuil": "Bestiary <small>and haunted places<br>of the Netherlands</small>",
    "titre-carte": "Bestiary <small>and haunted places <span>of the Netherlands</span></small>",
-   "Tous les départements": "All provinces",
+   "Tous les départements": "All provinces and islands",
    "Choisissez un département": "Choose a province",
    "Aucun département ne correspond.": "No province matches.",
    "Département, créature, lieu": "Province, creature, place",
@@ -37,7 +37,13 @@
    "Hollande-Méridionale": "South Holland",
    "Zélande": "Zeeland",
    "Brabant-Septentrional": "North Brabant",
-   "Limbourg": "Limburg"
+   "Limbourg": "Limburg",
+   "Aruba": "Aruba",
+   "Curaçao": "Curaçao",
+   "Sint Maarten": "Sint Maarten",
+   "Bonaire": "Bonaire",
+   "Saba": "Saba",
+   "Saint-Eustache": "Sint Eustatius"
   }
  },
  "mots": {
@@ -110,6 +116,22 @@
   "nl-bullebak": [
    "noyade",
    "eau1"
+  ],
+  "nl-perles": [
+   "eau1",
+   "fee_mer2"
+  ],
+  "nl-washikemba": [
+   "spectre2",
+   "chateau1"
+  ],
+  "nl-cacique": [
+   "geant1",
+   "noyade"
+  ],
+  "nl-quadirikiri": [
+   "eau2",
+   "fee_mer1"
   ]
  }
 }

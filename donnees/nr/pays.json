@@ -1,0 +1,96 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Nauru</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Nauru</span></small>",
+   "Tous les départements": "Tous les districts",
+   "Choisissez un département": "Choisissez un district",
+   "Aucun département ne correspond.": "Aucun district ne correspond.",
+   "Département, créature, lieu": "District, créature, lieu",
+   "Départements": "Districts",
+   "Département": "District",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par district : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Districts » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Nauru</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Nauru</span></small>",
+   "Tous les départements": "All districts",
+   "Choisissez un département": "Choose a district",
+   "Aucun département ne correspond.": "No district matches.",
+   "Département, créature, lieu": "District, creature, place",
+   "Départements": "Districts",
+   "Département": "District",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per district: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Districts”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Aiwo": "Aiwo",
+   "Anabar": "Anabar",
+   "Anetan": "Anetan",
+   "Anibare": "Anibare",
+   "Baitsi": "Baitsi",
+   "Boe": "Boe",
+   "Buada": "Buada",
+   "Denigomodu": "Denigomodu",
+   "Ewa": "Ewa",
+   "Ijuw": "Ijuw",
+   "Meneng": "Meneng",
+   "Nibok": "Nibok",
+   "Uaboe": "Uaboe",
+   "Yaren": "Yaren"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ],
+ "cris": {
+  "nr-areop": [
+   "baveux2",
+   "pierre1"
+  ],
+  "nr-eigigu": [
+   "fee1",
+   "foret1"
+  ],
+  "nr-detora": [
+   "eau3",
+   "fee_mer1"
+  ],
+  "nr-fregate": [
+   "corbeau2",
+   "eau2"
+  ],
+  "nr-buada": [
+   "eau1",
+   "eau2"
+  ],
+  "nr-pinacles": [
+   "pierre2",
+   "pierre3"
+  ]
+ }
+}

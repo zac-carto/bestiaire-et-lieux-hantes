@@ -156,3 +156,21 @@ Wallis-et-Futuna | Wallis and Futuna | Wallis y Futuna | Wallis und Futuna | Wal
 Polynésie française | French Polynesia | Polinesia Francesa | Französisch-Polynesien | Polinezia C’hall | 法属波利尼西亚
 Nouvelle-Calédonie | New Caledonia | Nueva Caledonia | Neukaledonien | Kaledonia-Nevez | 新喀里多尼亚
 Installer la carte sur l’écran d’accueil | Install the map on the home screen | Instalar el mapa en la pantalla de inicio | Karte auf dem Startbildschirm installieren | Staliañ ar gartenn war ar skramm degemer | 将地图安装到主屏幕
+Canada | Canada | Canadá | Kanada | Kanada | 加拿大
+États-Unis | United States | Estados Unidos | Vereinigte Staaten | Stadoù-Unanet | 美国
+Nauru | Nauru | Nauru | Nauru | Naoero | 瑙鲁
+Antilles néerlandaises | Dutch Caribbean | Caribe neerlandés | Niederländische Karibik | Antilhez Izelvroat | 荷属加勒比
+Alaska, Hawaï et îles | Alaska, Hawaii and islands | Alaska, Hawái e islas | Alaska, Hawaii und Inseln | Alaska, Hawaii hag inizi | 阿拉斯加、夏威夷和岛屿
+Aruba | Aruba | Aruba | Aruba | Aruba | 阿鲁巴
+Curaçao | Curaçao | Curazao | Curaçao | Curaçao | 库拉索
+Bonaire | Bonaire | Bonaire | Bonaire | Bonaire | 博奈尔
+Sint Maarten | Sint Maarten | Sint Maarten | Sint Maarten | Sint Maarten | 荷属圣马丁
+Saba | Saba | Saba | Saba | Saba | 萨巴
+Saint-Eustache | Sint Eustatius | San Eustaquio | Sint Eustatius | Sint Eustatius | 圣尤斯特歇斯
+Alaska | Alaska | Alaska | Alaska | Alaska | 阿拉斯加
+Hawaï | Hawaii | Hawái | Hawaii | Hawaii | 夏威夷
+Porto Rico | Puerto Rico | Puerto Rico | Puerto Rico | Puerto Rico | 波多黎各
+Îles Vierges américaines | U.S. Virgin Islands | Islas Vírgenes de los Estados Unidos | Amerikanische Jungferninseln | Inizi Gwerc’h Amerika | 美属维尔京群岛
+Guam | Guam | Guam | Guam | Guam | 关岛
+Îles Mariannes du Nord | Northern Mariana Islands | Islas Marianas del Norte | Nördliche Marianen | Inizi Mariana an Norzh | 北马里亚纳群岛
+Samoa américaines | American Samoa | Samoa Americana | Amerikanisch-Samoa | Samoa Amerikan | 美属萨摩亚

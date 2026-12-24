@@ -1,0 +1,200 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>du Canada</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>du Canada</span></small>",
+   "Tous les départements": "Toutes les provinces",
+   "Choisissez un département": "Choisissez une province",
+   "Aucun département ne correspond.": "Aucune province ne correspond.",
+   "Département, créature, lieu": "Province, créature, lieu",
+   "Départements": "Provinces",
+   "Département": "Province",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par province : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Provinces » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Canada</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Canada</span></small>",
+   "Tous les départements": "All provinces",
+   "Choisissez un département": "Choose a province",
+   "Aucun département ne correspond.": "No province matches.",
+   "Département, créature, lieu": "Province, creature, place",
+   "Départements": "Provinces",
+   "Département": "Province",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per province: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Provinces”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Colombie-Britannique": "British Columbia",
+   "Alberta": "Alberta",
+   "Saskatchewan": "Saskatchewan",
+   "Manitoba": "Manitoba",
+   "Ontario": "Ontario",
+   "Québec": "Quebec",
+   "Nouveau-Brunswick": "New Brunswick",
+   "Nouvelle-Écosse": "Nova Scotia",
+   "Île-du-Prince-Édouard": "Prince Edward Island",
+   "Terre-Neuve-et-Labrador": "Newfoundland and Labrador",
+   "Yukon": "Yukon",
+   "Territoires du Nord-Ouest": "Northwest Territories",
+   "Nunavut": "Nunavut"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#3d2a21",
+   "1"
+  ],
+  [
+   2,
+   "#6b3825",
+   "2"
+  ],
+  [
+   3,
+   "#a5482a",
+   "3 ou 4"
+  ],
+  [
+   5,
+   "#e2602c",
+   "5 et plus"
+  ]
+ ],
+ "cris": {
+  "ca-ogopogo": [
+   "dragon_eau1",
+   "eau1"
+  ],
+  "ca-cadboro": [
+   "dragon_eau2",
+   "eau3"
+  ],
+  "ca-sasquatch": [
+   "singe1",
+   "foret1"
+  ],
+  "ca-dzunukwa": [
+   "ogre1",
+   "foret2"
+  ],
+  "ca-tonnerre": [
+   "corbeau2",
+   "chasse1"
+  ],
+  "ca-banff": [
+   "spectre2",
+   "orgue"
+  ],
+  "ca-frank": [
+   "pierre1",
+   "pierre2"
+  ],
+  "ca-turtle": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "ca-saintlouis": [
+   "spectre3",
+   "bourdon"
+  ],
+  "ca-manipogo": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "ca-wendigo": [
+   "loup3",
+   "ogre2"
+  ],
+  "ca-mishipeshu": [
+   "fauve1",
+   "eau3"
+  ],
+  "ca-hurlant": [
+   "spectre4",
+   "pierre3"
+  ],
+  "ca-chasse": [
+   "diable",
+   "chasse2"
+  ],
+  "ca-memphre": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "ca-corriveau": [
+   "chaines1",
+   "spectre1"
+  ],
+  "ca-ponik": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "ca-montmorency": [
+   "spectre2",
+   "eau3"
+  ],
+  "ca-dungarvon": [
+   "spectre4",
+   "bucheron"
+  ],
+  "ca-bateau": [
+   "dragon_feu",
+   "noyade"
+  ],
+  "ca-maryceleste": [
+   "noyade",
+   "bourdon"
+  ],
+  "ca-glooscap": [
+   "geant1",
+   "eau3"
+  ],
+  "ca-detroit": [
+   "dragon_feu",
+   "bourdon"
+  ],
+  "ca-cressie": [
+   "serpent2",
+   "eau1"
+  ],
+  "ca-demons": [
+   "diable",
+   "eau3"
+  ],
+  "ca-calmar": [
+   "baveux1",
+   "eau3"
+  ],
+  "ca-qalupalik": [
+   "fee_mer1",
+   "eau2"
+  ],
+  "ca-sedna": [
+   "fee_mer2",
+   "eau3"
+  ],
+  "ca-franklin": [
+   "noyade",
+   "chaines1"
+  ],
+  "ca-caribou": [
+   "corbeau1",
+   "spectre1"
+  ],
+  "ca-nahanni": [
+   "hachoir",
+   "foret3"
+  ]
+ }
+}

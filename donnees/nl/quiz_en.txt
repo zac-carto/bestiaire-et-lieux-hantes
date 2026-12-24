@@ -16,6 +16,9 @@ nl-hunebed|Who built the hunebeds, according to the pastor Picardt?|Giants|Roman
 nl-lutine|How many strokes of the bell for a lost ship, at Lloyd's?|One|Two|Seven|No one dares|Two strokes, she is home.
 nl-saeftinghe|What sign announced the end of Saeftinghe?|A live fish in the well|A rain of salt|A talking dog|Three moons|The fresh water had turned salt.
 nl-yde|What did the two men who found the Yde girl shout?|That they had seen the Devil|“Treasure!”|“Mother!”|Nothing, they sang|She had long red hair.
+nl-perles|By legend, what do the blue beads of Sint Eustatius do?|They find you|They glow in the dark|They predict rain|They bite|If one comes to you, you will return.
+nl-nanzi|What kind of animal is Kompa Nanzi, in Curaçao?|A spider|An iguana|A donkey|A parrot|With a hat, and a great many debts.
+nl-cacique|What moves at night along the shore of Spring Bay, in Saba?|A small blue light|An empty keg|A giant crab|An airport|Johnny Frau is looking for his opponent, to finish.
 =|10|The dyke is holding|Ten fingers, and you did not put a single one in a hole.
 =|8|Your weight is normal|You leave with a certificate. Do not lose the receipt.
 =|5|There is a ring in your fish|It is yours. Eat up anyway, while there is some.

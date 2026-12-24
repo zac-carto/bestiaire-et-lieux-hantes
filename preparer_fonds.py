@@ -1,6 +1,6 @@
 """Prépare les fonds d'un pays (contour, régions, voisins, fleuves, lacs), ou de l'outre-mer français.
-Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ou fr pour l'outre-mer). Demande shapely.
-Sources : Natural Earth 1:10 000 000 (régions : adm1.json) ; Andorre, Liechtenstein et Monaco, trop petits pour lui : OpenStreetMap (osm.json, ODbL) ;
+Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, ou fr pour l'outre-mer). Demande shapely.
+Sources : Natural Earth 1:10 000 000 (régions : adm1.json) ; Andorre, Liechtenstein, Monaco et Nauru, trop petits pour lui : OpenStreetMap (osm.json, ODbL) ;
 départements d'outre-mer : france-geojson. Pour un nouveau pays, ajouter un bloc à REGLAGES : cadre, régions (code, nom français, nom local), fleuves."""
 import json, math, os, pathlib, sys
 import shapely
@@ -58,7 +58,12 @@ NH|Hollande-Septentrionale|North Holland
 ZH|Hollande-Méridionale|South Holland
 ZE|Zélande|Zeeland
 NB|Brabant-Septentrional|North Brabant
-LI|Limbourg|Limburg""")),
+LI|Limbourg|Limburg"""), ailleurs=R("""AW|Aruba|Aruba|aw
+CW|Curaçao|Curaçao|cw
+SX|Sint Maarten|Sint Maarten|sx
+BO|Bonaire|Bonaire|NL-BQ1
+SA|Saba|Saba|NL-BQ2
+SE|Saint-Eustache|Sint Eustatius|NL-BQ3""")),
  'ad': dict(iso='AND', nom='Andorre', osm=1, vue=(1.4, 42.42, 1.8, 42.66), regions=R("""CA|Canillo|Canillo|Canillo
 EN|Encamp|Encamp|Encamp
 OR|Ordino|Ordino|Ordino
@@ -76,10 +81,81 @@ MG|Les Moneghetti|Les Moneghetti|Les Moneghetti
 RO|La Rousse|La Rousse|La Rousse
 JA|Jardin exotique|Jardin Exotique|Jardin Exotique
 SD|Ravin de Sainte-Dévote|Ravin de Sainte-Dévote|Ravin de Sainte-Dévote""")),
+ 'ca': dict(iso='CAN', nom='Canada', vue=(-141, 41.6, -52.5, 72), tol=.03, mini=.02, lac=.12, trait=1.5, regions=R("""BC|Colombie-Britannique|British Columbia
+AB|Alberta|Alberta
+SK|Saskatchewan|Saskatchewan
+MB|Manitoba|Manitoba
+ON|Ontario|Ontario
+QC|Québec|Quebec
+NB|Nouveau-Brunswick|New Brunswick
+NS|Nouvelle-Écosse|Nova Scotia
+PE|Île-du-Prince-Édouard|Prince Edward Island
+NL|Terre-Neuve-et-Labrador|Newfoundland and Labrador
+YT|Yukon|Yukon
+NT|Territoires du Nord-Ouest|Northwest Territories
+NU|Nunavut|Nunavut""")),
+ 'us': dict(iso='USA', nom='États-Unis', vue=(-124.9, 24.4, -66.8, 49.5), tol=.02, mini=.0008, lac=.05, trait=1.2, regions=R("""AL|Alabama|Alabama
+AK|Alaska|Alaska
+AZ|Arizona|Arizona
+AR|Arkansas|Arkansas
+CA|Californie|California
+NC|Caroline du Nord|North Carolina
+SC|Caroline du Sud|South Carolina
+CO|Colorado|Colorado
+CT|Connecticut|Connecticut
+ND|Dakota du Nord|North Dakota
+SD|Dakota du Sud|South Dakota
+DE|Delaware|Delaware
+DC|District de Columbia|District of Columbia
+FL|Floride|Florida
+GA|Géorgie|Georgia
+HI|Hawaï|Hawaii
+ID|Idaho|Idaho
+IL|Illinois|Illinois
+IN|Indiana|Indiana
+IA|Iowa|Iowa
+KS|Kansas|Kansas
+KY|Kentucky|Kentucky
+LA|Louisiane|Louisiana
+ME|Maine|Maine
+MD|Maryland|Maryland
+MA|Massachusetts|Massachusetts
+MI|Michigan|Michigan
+MN|Minnesota|Minnesota
+MS|Mississippi|Mississippi
+MO|Missouri|Missouri
+MT|Montana|Montana
+NE|Nebraska|Nebraska
+NV|Nevada|Nevada
+NH|New Hampshire|New Hampshire
+NJ|New Jersey|New Jersey
+NM|Nouveau-Mexique|New Mexico
+NY|New York|New York
+OH|Ohio|Ohio
+OK|Oklahoma|Oklahoma
+OR|Oregon|Oregon
+PA|Pennsylvanie|Pennsylvania
+RI|Rhode Island|Rhode Island
+TN|Tennessee|Tennessee
+TX|Texas|Texas
+UT|Utah|Utah
+VT|Vermont|Vermont
+VA|Virginie|Virginia
+WV|Virginie-Occidentale|West Virginia
+WA|Washington|Washington
+WI|Wisconsin|Wisconsin
+WY|Wyoming|Wyoming"""), ailleurs=R("""PR|Porto Rico|Puerto Rico|pr
+VI|Îles Vierges américaines|U.S. Virgin Islands|vi
+GU|Guam|Guam|gu
+MP|Îles Mariannes du Nord|Northern Mariana Islands|mp
+AS|Samoa américaines|American Samoa|as""")),
+ 'nr': dict(iso='NRU', nom='Nauru', osm=1, vue=(166.9, -0.56, 166.965, -0.5), regions=R('\n'.join(f'{c}|{n}|{n}|{n}' for c, n in zip('AI AB AN AR BA BO BU DE EW IJ ME NI UA YA'.split(), 'Aiwo Anabar Anetan Anibare Baitsi Boe Buada Denigomodu Ewa Ijuw Meneng Nibok Uaboe Yaren'.split())))),
 }
 FLEUVES = [ # noms dans Natural Earth, français, anglais, rang (petit = large)
  (('Rhine', 'Rhin', 'Rhein', 'Nederrijn', 'Waal', 'Lek'), 'Rhin', 'Rhine', 4), (('Maas', 'Meuse'), 'Meuse', 'Meuse', 5), (('Schelde', 'Escaut', 'Scheldt'), 'Escaut', 'Scheldt', 5), (('IJssel', 'Ijssel'), 'IJssel', 'IJssel', 6), (('Leie', 'Lys'), 'Lys', 'Lys', 8), (('Sambre',), 'Sambre', 'Sambre', 8), (('Ourthe',), 'Ourthe', 'Ourthe', 8), (('Semois',), 'Semois', 'Semois', 9), (('Dender', 'Dendre'), 'Dendre', 'Dender', 9),
- (('Rhone', 'Rhône'), 'Rhône', 'Rhône', 5), (('Aare',), 'Aar', 'Aare', 6), (('Reuss',), 'Reuss', 'Reuss', 7), (('Inn',), 'Inn', 'Inn', 7), (('Ticino',), 'Tessin', 'Ticino', 7), (('Limmat',), 'Limmat', 'Limmat', 9), (('Doubs',), 'Doubs', 'Doubs', 8), (('Vecht',), 'Vecht', 'Vecht', 9)]
+ (('Rhone', 'Rhône'), 'Rhône', 'Rhône', 5), (('Aare',), 'Aar', 'Aare', 6), (('Reuss',), 'Reuss', 'Reuss', 7), (('Inn',), 'Inn', 'Inn', 7), (('Ticino',), 'Tessin', 'Ticino', 7), (('Limmat',), 'Limmat', 'Limmat', 9), (('Doubs',), 'Doubs', 'Doubs', 8), (('Vecht',), 'Vecht', 'Vecht', 9),
+ (('Mississippi',), 'Mississippi', 'Mississippi', 4), (('Missouri',), 'Missouri', 'Missouri', 5), (('Ohio',), 'Ohio', 'Ohio', 5), (('Colorado',), 'Colorado', 'Colorado', 5), (('Rio Grande',), 'Rio Grande', 'Rio Grande', 5), (('Columbia',), 'Columbia', 'Columbia', 5), (('Arkansas',), 'Arkansas', 'Arkansas', 6), (('Snake',), 'Snake', 'Snake', 6), (('Red',), 'Rivière Rouge', 'Red River', 6), (('Tennessee',), 'Tennessee', 'Tennessee', 7), (('Hudson',), 'Hudson', 'Hudson', 7), (('Platte',), 'Platte', 'Platte', 7),
+ (('Yukon',), 'Yukon', 'Yukon', 4), (('Mackenzie',), 'Mackenzie', 'Mackenzie', 4), (('St. Lawrence', 'Saint Lawrence'), 'Saint-Laurent', 'St. Lawrence', 4), (('Fraser',), 'Fraser', 'Fraser', 6), (('Saskatchewan', 'South Saskatchewan', 'North Saskatchewan'), 'Saskatchewan', 'Saskatchewan', 6), (('Nelson',), 'Nelson', 'Nelson', 6), (('Peace',), 'Rivière de la Paix', 'Peace', 6), (('Slave',), 'Rivière des Esclaves', 'Slave', 6), (('Churchill',), 'Churchill', 'Churchill', 6), (('Ottawa',), 'Outaouais', 'Ottawa', 6)]
 arr = lambda g, n: json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), n))
 lit = lambda n: [f for f in json.load(open(f'{S}/{n}.json'))['features'] if f['geometry']]
 polys = lambda g: MultiPolygon([p for p in getattr(g, 'geoms', [g]) if p.geom_type == 'Polygon'])
@@ -96,7 +172,8 @@ adm = lambda iso: {f['properties']['iso_3166_2']: shape(f['geometry']).buffer(0)
 def raccorder(pays, cadre, iso, jeu): # la bande de terres voisines qui touche le pays : aucune mer ne se glisse entre les deux
     v = [shape(f['geometry']).buffer(0).intersection(cadre) for f in lit('ne_10m_admin_0_countries') if f['properties']['ADM0_A3'] != iso]
     v = unary_union([g for g in v if not g.is_empty]).intersection(pays.buffer(jeu * 40))
-    return polys(unary_union([v, pays]).buffer(jeu).buffer(-jeu).difference(pays.buffer(-jeu)).simplify(jeu / 5))
+    b, g = (2, unary_union([v, pays.intersection(v.buffer(jeu * 8))])) if 'tol' in REGLAGES.get(code, {}) else (16, unary_union([v, pays]))
+    return polys(g.buffer(jeu, b).buffer(-jeu, b).difference(pays.buffer(-jeu)).simplify(max(jeu / 5, P.get('tol', 0) / 2 if code != 'fr' else 0)))
 
 if code == 'fr': # Outre-mer : ajouté aux fonds de la métropole (dossier allege/)
     D = ici / 'donnees' / 'allege'; pm, pf, nc, wf, bl, mf, tf = (adm(c) for c in ('pm', 'pf', 'nc', 'wf', 'bl', 'mf', 'tf')); tf = {k: g for k, g in tf.items() if g.centroid.y < -30}
@@ -125,16 +202,22 @@ if petit:
         for i in range(len(G)): G[i] = polys(G[i].difference(unary_union(G[:i])).buffer(0)) if i else G[0]
 else:
     a = adm(code); pre = {k.split('-')[1]: g for k, g in a.items()}; G = [polys(pre[c]) for c in P['regions']]
-G = [polys(shapely.make_valid(g)) for g in shapely.coverage_simplify([g for g in G], {'mc': 1e-5}.get(code, 2e-4) if petit else .002)]
+    G = [MultiPolygon([shapely.transform(p, lambda q: q - [360, 0]) if code == 'us' and p.centroid.x > 0 else p for p in g.geoms]) for g in G] # les Aléoutiennes passent la ligne de changement de date
+G = [polys(shapely.make_valid(g)) for g in shapely.coverage_simplify([g for g in G], {'mc': 1e-5, 'nr': 5e-5}.get(code, 2e-4) if petit else P.get('tol', .002))]
 regions = []
 for (c, (fr, en, *_)), g in zip(P['regions'].items(), G):
-    g = MultiPolygon([p for p in g.geoms if p.area > (1e-9 if petit else 1e-5)]); p = centre(g)
+    g = MultiPolygon([p for p in g.geoms if p.area > (1e-9 if petit else P.get('mini', 1e-5)) or p.area == max(q.area for q in g.geoms)]); p = centre(g)
     regions.append((g, {'code': c, 'nom': fr, 'nom_en': en, 'x': round(p.x, 4), 'y': round(p.y, 4)}))
-e = jeu / 20; pays = polys(unary_union([g.buffer(e) for g, _ in regions]).buffer(-e))
-pays = MultiPolygon([Polygon(p.exterior, [i for i in p.interiors if Polygon(i).area > (1e-6 if petit else .002)]) for p in pays.geoms]); dec = 5 if petit else 4
-ecrire(D, 'departements', regions, dec); ecrire(D, 'pays', [(pays, {'nom': P['nom']})], dec); ecrire(D, 'raccord', [(raccorder(pays, cadre, P['iso'], jeu), {})], dec)
+# Les îles lointaines du pays : dessinées avec le reste, marquées « om » (elles ne comptent pas dans le cadre du pays)
+loin = []
+for c, (fr, en, src) in P.get('ailleurs', {}).items():
+    g = adm(src[:2] if '-' in src else src); g = g[src] if '-' in src else unary_union(list(g.values())); g = polys(shapely.make_valid(polys(g).simplify(.002))); p = centre(g)
+    loin.append((g, {'code': c, 'nom': fr, 'nom_en': en, 'x': round(p.x, 3), 'y': round(p.y, 3), 'om': 1})); print(c, [round(v, 2) for v in g.bounds])
+e = jeu / 20; gros = 'tol' in P; J = dict(join_style='mitre') if gros else {}; pays = polys(unary_union([g.buffer(e, **J) for g, _ in regions]).buffer(-e, **J))
+pays = MultiPolygon([Polygon(p.exterior, [i for i in p.interiors if Polygon(i).area > (1e-6 if petit else .002)]) for p in pays.geoms]); dec = 5 if petit else 3 if gros else 4
+ecrire(D, 'departements', regions + loin, dec); ecrire(D, 'pays', [(pays, {'nom': P['nom']})] + ([(polys(unary_union([p for g, _ in loin for p in g.geoms])), {'om': 1})] if loin else []), dec); ecrire(D, 'raccord', [(raccorder(pays, cadre, P['iso'], jeu), {})], dec)
 fr = [shape(f['geometry']).intersection(cadre).difference(pays.buffer(jeu * 3)) for f in lit('ne_10m_admin_0_boundary_lines_land')]
-ecrire(D, 'frontieres_ne', [(g.simplify(.004), {}) for g in fr if not g.is_empty and 'Line' in g.geom_type])
+ecrire(D, 'frontieres_ne', [(g.simplify(max(.004, P.get('tol', 0) / 2)), {}) for g in fr if not g.is_empty and 'Line' in g.geom_type])
 riv = [(f['properties'].get('name'), shape(f['geometry'])) for n in ('ne_10m_rivers_lake_centerlines', 'ne_10m_rivers_europe') for f in lit(n)]
 def lisse(c, k=3):
     for _ in range(k): c = [c[0]] + [q for a, b in zip(c, c[1:]) for q in ((.75 * a[0] + .25 * b[0], .75 * a[1] + .25 * b[1]), (.25 * a[0] + .75 * b[0], .25 * a[1] + .75 * b[1]))] + [c[-1]]
@@ -143,9 +226,9 @@ eau, noms = [], []
 for ns, f, en, rang in FLEUVES:
     g = [x.intersection(cadre) for n, x in riv if n in ns]; g = [x for x in g if x.intersects(vue)]
     if not g: continue
-    g = unary_union(g); g = linemerge(g) if g.geom_type == 'MultiLineString' else g; q = {'nom': f, 'nom_en': en, 'rang': rang}; eau.append((g.simplify(.002), q))
+    g = unary_union(g); g = linemerge(g) if g.geom_type == 'MultiLineString' else g; q = {'nom': f, 'nom_en': en, 'rang': rang}; eau.append((g.simplify(max(.002, P.get('tol', .002) / 2)), q))
     dans = g.intersection(pays.buffer(.05)); dans = linemerge(dans) if dans.geom_type == 'MultiLineString' else dans
-    noms += [(LineString(lisse(list(l.simplify(.025).coords))), q) for l in getattr(dans, 'geoms', [dans]) if l.geom_type == 'LineString' and l.length > .35]
-ecrire(D, 'cours_eau_ne', eau); ecrire(D, 'cours_eau_etiquettes', noms); print([q['nom'] for _, q in eau], sorted({n for n, x in riv if n and x.intersects(vue)}))
-ecrire(D, 'lacs', [(shape(f['geometry']).simplify(.002), {}) for n in ('ne_10m_lakes', 'ne_10m_lakes_europe') for f in lit(n) if shape(f['geometry']).intersects(vue) and shape(f['geometry']).area > .002])
+    noms += [(LineString(lisse(list(l.simplify(max(.025, P.get('tol', 0) * 3)).coords), 2 if gros else 3)), q) for l in getattr(dans, 'geoms', [dans]) if l.geom_type == 'LineString' and l.length > P.get('trait', .35)]
+ecrire(D, 'cours_eau_ne', eau, min(dec, 4)); ecrire(D, 'cours_eau_etiquettes', noms, min(dec, 4)); print([q['nom'] for _, q in eau], sorted({n for n, x in riv if n and x.intersects(vue)}))
+ecrire(D, 'lacs', [(shape(f['geometry']).simplify(P.get('tol', .002)), {}) for n in ('ne_10m_lakes', 'ne_10m_lakes_europe') for f in lit(n) if shape(f['geometry']).intersects(vue) and shape(f['geometry']).area > P.get('lac', .002)])
 print('dessin', sil(pays)); print('vue', [round(v, 3) for v in pays.bounds]) # à recopier dans LISTE, js/pays.js

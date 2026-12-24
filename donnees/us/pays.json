@@ -1,0 +1,382 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>des États-Unis</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>des États-Unis</span></small>",
+   "Tous les départements": "Tous les États",
+   "Choisissez un département": "Choisissez un État",
+   "Aucun département ne correspond.": "Aucun État ne correspond.",
+   "Département, créature, lieu": "État, créature, lieu",
+   "Départements": "États",
+   "Département": "État",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par État : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« États » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of the United States</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of the United States</span></small>",
+   "Tous les départements": "All states",
+   "Choisissez un département": "Choose a state",
+   "Aucun département ne correspond.": "No state matches.",
+   "Département, créature, lieu": "State, creature, place",
+   "Départements": "States",
+   "Département": "State",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per state: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“States”: pick one, and night falls on the others.",
+   "3 ou 4": "3 or 4",
+   "5 et plus": "5 and more",
+   "3 et plus": "3 and more",
+   "Alabama": "Alabama",
+   "Alaska": "Alaska",
+   "Arizona": "Arizona",
+   "Arkansas": "Arkansas",
+   "Californie": "California",
+   "Caroline du Nord": "North Carolina",
+   "Caroline du Sud": "South Carolina",
+   "Colorado": "Colorado",
+   "Connecticut": "Connecticut",
+   "Dakota du Nord": "North Dakota",
+   "Dakota du Sud": "South Dakota",
+   "Delaware": "Delaware",
+   "District de Columbia": "District of Columbia",
+   "Floride": "Florida",
+   "Géorgie": "Georgia",
+   "Hawaï": "Hawaii",
+   "Idaho": "Idaho",
+   "Illinois": "Illinois",
+   "Indiana": "Indiana",
+   "Iowa": "Iowa",
+   "Kansas": "Kansas",
+   "Kentucky": "Kentucky",
+   "Louisiane": "Louisiana",
+   "Maine": "Maine",
+   "Maryland": "Maryland",
+   "Massachusetts": "Massachusetts",
+   "Michigan": "Michigan",
+   "Minnesota": "Minnesota",
+   "Mississippi": "Mississippi",
+   "Missouri": "Missouri",
+   "Montana": "Montana",
+   "Nebraska": "Nebraska",
+   "Nevada": "Nevada",
+   "New Hampshire": "New Hampshire",
+   "New Jersey": "New Jersey",
+   "Nouveau-Mexique": "New Mexico",
+   "New York": "New York",
+   "Ohio": "Ohio",
+   "Oklahoma": "Oklahoma",
+   "Oregon": "Oregon",
+   "Pennsylvanie": "Pennsylvania",
+   "Rhode Island": "Rhode Island",
+   "Tennessee": "Tennessee",
+   "Texas": "Texas",
+   "Utah": "Utah",
+   "Vermont": "Vermont",
+   "Virginie": "Virginia",
+   "Virginie-Occidentale": "West Virginia",
+   "Washington": "Washington",
+   "Wisconsin": "Wisconsin",
+   "Wyoming": "Wyoming",
+   "Porto Rico": "Puerto Rico",
+   "Îles Vierges américaines": "U.S. Virgin Islands",
+   "Guam": "Guam",
+   "Îles Mariannes du Nord": "Northern Mariana Islands",
+   "Samoa américaines": "American Samoa"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ],
+ "cris": {
+  "us-molly": [
+   "spectre4",
+   "ville1"
+  ],
+  "us-sloss": [
+   "dragon_feu",
+   "chaines1"
+  ],
+  "us-kushtaka": [
+   "lutin_eau",
+   "eau2"
+  ],
+  "us-mogollon": [
+   "singe1",
+   "foret2"
+  ],
+  "us-fouke": [
+   "singe1",
+   "foret3"
+  ],
+  "us-bigfoot": [
+   "singe1",
+   "foret1"
+  ],
+  "us-winchester": [
+   "ville2",
+   "spectre1"
+  ],
+  "us-alcatraz": [
+   "chaines1",
+   "chateau2"
+  ],
+  "us-stanley": [
+   "ville3",
+   "spectre2"
+  ],
+  "us-bolter": [
+   "baveux1",
+   "pierre2"
+  ],
+  "us-demoncat": [
+   "chat2",
+   "fauve1"
+  ],
+  "us-skunkape": [
+   "singe1",
+   "baveux2"
+  ],
+  "us-altamaha": [
+   "dragon_eau1",
+   "serpent3"
+  ],
+  "us-marcheurs": [
+   "chasse1",
+   "bourdon"
+  ],
+  "us-pele": [
+   "dragon_feu",
+   "fee4"
+  ],
+  "us-menehune": [
+   "lutin2",
+   "pierre1"
+  ],
+  "us-sharlie": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "us-mary": [
+   "spectre2",
+   "sacre1"
+  ],
+  "us-piasa": [
+   "dragon3",
+   "corbeau2"
+  ],
+  "us-busco": [
+   "baveux1",
+   "eau2"
+  ],
+  "us-vanmeter": [
+   "dragon4",
+   "corbeau2"
+  ],
+  "us-stull": [
+   "diable",
+   "sacre2"
+  ],
+  "us-popelick": [
+   "chevre2",
+   "chevre1"
+  ],
+  "us-hopkinsville": [
+   "lutin3",
+   "lutin4"
+  ],
+  "us-rougarou": [
+   "loup2",
+   "loup1"
+  ],
+  "us-laveau": [
+   "serpent1",
+   "sacre3"
+  ],
+  "us-snallygaster": [
+   "dragon2",
+   "corbeau2"
+  ],
+  "us-goatman": [
+   "chevre2",
+   "hachoir"
+  ],
+  "us-salem": [
+   "corbeau1",
+   "ville2"
+  ],
+  "us-dover": [
+   "lutin1",
+   "foret1"
+  ],
+  "us-dogman": [
+   "loup1",
+   "meute"
+  ],
+  "us-nainrouge": [
+   "lutin4",
+   "lutin1"
+  ],
+  "us-bunyan": [
+   "bucheron",
+   "taureau1"
+  ],
+  "us-yazoo": [
+   "chaines1",
+   "spectre3"
+  ],
+  "us-carrefour": [
+   "diable",
+   "ville1"
+  ],
+  "us-momo": [
+   "singe1",
+   "baveux1"
+  ],
+  "us-flathead": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "us-walgren": [
+   "dragon1",
+   "taureau2"
+  ],
+  "us-jersey": [
+   "cheval3",
+   "dragon2"
+  ],
+  "us-llorona": [
+   "fee_mer2",
+   "eau1"
+  ],
+  "us-sleepy": [
+   "cheval1",
+   "cheval2"
+  ],
+  "us-egouts": [
+   "baveux2",
+   "eau2"
+  ],
+  "us-loveland": [
+   "lutin_eau",
+   "baveux1"
+  ],
+  "us-deerwoman": [
+   "fee3",
+   "foret2"
+  ],
+  "us-llao": [
+   "eau3",
+   "pierre2"
+  ],
+  "us-squonk": [
+   "baveux1",
+   "foret1"
+  ],
+  "us-eastern": [
+   "chaines1",
+   "chateau1"
+  ],
+  "us-lizard": [
+   "serpent4",
+   "dragon1"
+  ],
+  "us-grayman": [
+   "spectre3",
+   "eau3"
+  ],
+  "us-bell": [
+   "spectre4",
+   "spectre1"
+  ],
+  "us-alamo": [
+   "chateau3",
+   "dragon_feu"
+  ],
+  "us-skinwalker": [
+   "loup3",
+   "loup2"
+  ],
+  "us-bearlake": [
+   "dragon_eau2",
+   "eau2"
+  ],
+  "us-champ": [
+   "dragon_eau1",
+   "eau1"
+  ],
+  "us-emily": [
+   "spectre2",
+   "cheval4"
+  ],
+  "us-bunnyman": [
+   "hachoir",
+   "spectre1"
+  ],
+  "us-mothman": [
+   "dragon4",
+   "corbeau2"
+  ],
+  "us-flatwoods": [
+   "spectre3",
+   "serpent1"
+  ],
+  "us-bray": [
+   "loup2",
+   "ogre2"
+  ],
+  "us-hodag": [
+   "taureau1",
+   "fauve2"
+  ],
+  "us-jackalope": [
+   "fauve2",
+   "chasse2"
+  ],
+  "us-tour": [
+   "ogre1",
+   "pierre3"
+  ],
+  "us-chupacabra": [
+   "chevre1",
+   "baveux2"
+  ],
+  "us-garita": [
+   "diable",
+   "chateau1"
+  ],
+  "us-taotaomona": [
+   "geant3",
+   "foret2"
+  ],
+  "us-taga": [
+   "geant2",
+   "pierre1"
+  ],
+  "us-tortue": [
+   "fee_mer1",
+   "eau3"
+  ]
+ }
+}

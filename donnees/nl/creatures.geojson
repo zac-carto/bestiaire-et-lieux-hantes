@@ -900,6 +900,222 @@
      53.3589
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-quadirikiri",
+    "nom": "Le tunnel de l'Amour",
+    "autres_noms": "Grottes de Quadirikiri",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Parc d'Arikok, Aruba",
+    "commune": "Oranjestad",
+    "code_insee": "",
+    "departement": "Aruba",
+    "code_dep": "AW",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "La fille du chef aimait quelqu'un qu'il ne fallait pas. On l'a enfermée dans la grotte, et lui dans la grotte d'à côté. Ils ont gratté la roche, chacun de son côté, jusqu'à se trouver. Ils sont morts là, ensemble, dans le noir. Le plafond s'est percé tout seul, à deux endroits, pour les laisser monter. À midi, le soleil descend par les trous et se pose par terre, en deux ronds. Des chauves-souris surveillent.",
+    "survie": "Ne pas parler d'amour trop fort. Cela réveille les chauves-souris.",
+    "verite": "La grotte a bien deux chambres éclairées par le ciel. Des dessins amérindiens subsistent dans la grotte voisine de Fontein.",
+    "sources": "https://en.wikipedia.org/wiki/Quadiriki_Caves ; https://en.wikipedia.org/wiki/Arikok_National_Park",
+    "oeuvre": "La Grotte de Quadirikiri",
+    "artiste": "photo madmack66",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Guadirikiri_Cave.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -69.898,
+     12.476
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-nanzi",
+    "nom": "Kompa Nanzi",
+    "autres_noms": "Anansi",
+    "famille": "lutin",
+    "icone": "crab",
+    "lieu": "Repère à Willemstad, Curaçao",
+    "commune": "Willemstad",
+    "code_insee": "",
+    "departement": "Curaçao",
+    "code_dep": "CW",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "C'est une araignée, mais il porte un chapeau. Il est petit, il est paresseux, et il a toujours faim. Il doit de l'argent au Roi, au Tigre et à l'épicier. Il invite le Tigre à dîner et il s'arrange pour que le Tigre paie, puis serve de cheval pour rentrer. Sa femme, Shi Maria, lève les yeux au ciel. Ses douze enfants apprennent. À la fin, le Roi se fâche, et Nanzi est déjà au plafond.",
+    "survie": "Payer sa part et la sienne. C'est moins cher.",
+    "verite": "Il est venu du Ghana avec les gens réduits en esclavage. Ses histoires se racontaient le soir : le petit y roule toujours le puissant.",
+    "sources": "https://en.wikipedia.org/wiki/Anansi",
+    "oeuvre": "Sceptre à l’araignée, Ghana",
+    "artiste": "anonyme",
+    "annee": "XXe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Staff_of_Office_Figures_spider_web_and_spider_motif.jpg",
+    "equivalent": "Anansi, l’araignée d’Afrique de l’Ouest",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.9335,
+     12.108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-lohkay",
+    "nom": "One-Tété Lohkay",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Rond-point de Belair, Sint Maarten",
+    "commune": "Philipsburg",
+    "code_insee": "",
+    "departement": "Sint Maarten",
+    "code_dep": "SX",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "Temps de l'esclavage",
+    "texte": "Elle était esclave dans une plantation, et elle s'est enfuie. On l'a reprise. Le maître lui a fait couper un sein, pour l'exemple. Elle a guéri, et elle s'est enfuie de nouveau. Cette fois, elle a gardé les collines. La nuit, elle descendait prendre à manger, et d'autres remontaient avec elle. Les chiens ne l'ont jamais trouvée. En 2017, l'ouragan a plié sa statue, et la statue a disparu. Personne n'était étonné. On l'a retrouvée chez le sculpteur, qui la soignait.",
+    "survie": "Ne pas demander par où elle est passée.",
+    "verite": "La légende est la plus aimée de l'île. La statue de Michael Maghiro a été dévoilée le jour de l'Émancipation, en 2006.",
+    "sources": "https://www.thedailyherald.sx/islands/no-one-knows-where-one-tete-lohkay-is ; https://www.thedailyherald.sx/islands/update-one-tete-lohkay-found-at-her-sculptor-s-house",
+    "oeuvre": "La Baie de Philipsburg",
+    "artiste": "photo AndonicO",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saint_Maarten%2C_Dutch_Side.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.061,
+     18.022
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-perles",
+    "nom": "Les perles bleues de Statia",
+    "autres_noms": "Blue beads",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Baie d'Oranje, Saint-Eustache",
+    "commune": "Oranjestad",
+    "code_insee": "",
+    "departement": "Saint-Eustache",
+    "code_dep": "SE",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "1er juillet 1863",
+    "texte": "Vous ne trouvez pas la perle. C'est la perle qui vous trouve. Elle est en verre bleu, à cinq côtés, et la mer la roule depuis deux siècles. Elle servait de monnaie aux esclaves. Le jour de la liberté, dit-on, ils sont montés sur la falaise, et ils ont tout jeté à l'eau, d'un seul geste. Si l'une d'elles vient dans votre main, vous reviendrez sur l'île. Ce n'est pas une promesse, c'est une constatation.",
+    "survie": "Ne pas chercher. Regarder ailleurs, avec naturel.",
+    "verite": "Les perles venaient d'Amsterdam. Les archéologues pensent plutôt à la cargaison d'un navire perdu, car il y en a des milliers, trop loin du bord pour un lancer.",
+    "sources": "https://statia-tourism.com/enjoy-fully/culture/historical-blue-glass-beads/ ; https://mass.cultureelerfgoed.nl/se-506",
+    "oeuvre": "L’Andrew Doria devant Saint-Eustache",
+    "artiste": "United States Department of the Navy - Naval His",
+    "annee": "XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Andrew_Doria_NH_85510-KN.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.989,
+     17.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-cacique",
+    "nom": "Johnny Frau et le Grand Indien",
+    "autres_noms": "The Great Injun",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Spring Bay, Saba",
+    "commune": "Hell's Gate",
+    "code_insee": "",
+    "departement": "Saba",
+    "code_dep": "SA",
+    "region": "Pays-Bas",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Il n'y avait qu'une source, au bout de la plage, et deux géants pour y boire. Johnny Frau, le colon, y est allé seul avec son tonneau. Celui que les colons appelaient « le Grand Indien » l'attendait sur la crête, avec une massue. Ils se sont battus tout le long de la pente, puis dans la mer, et la mer a gardé le dernier mot. On a retrouvé Johnny dans une mare. L'autre, jamais. Certaines nuits, une petite lumière bleue suit le rivage. C'est Johnny Frau. Il cherche son adversaire, pour finir.",
+    "survie": "Aller à la source quand ils sont occupés.",
+    "verite": "Will Johnson, historien de Saba, a noté cette légende presque oubliée. La crête s'appelle Fair Play Ridge, et la mare, près de l'aérodrome, porte le nom de Johnny Frau.",
+    "sources": "https://thesabaislander.com/2014/09/08/the-last-cacique/",
+    "oeuvre": "L’Île de Saba",
+    "artiste": "photo Richie Diesterheft",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saba_with_cloud_cover.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.2205,
+     17.643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nl-washikemba",
+    "nom": "La maison de Washikemba",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Washikemba, Bonaire",
+    "commune": "Kralendijk",
+    "code_insee": "",
+    "departement": "Bonaire",
+    "code_dep": "BO",
+    "region": "Pays-Bas",
+    "precision": "indicatif",
+    "attestation": "XXe siècle",
+    "texte": "La grande maison est debout au milieu des cactus, et personne n'y habite. On y faisait de l'aloès, autrefois. Les derniers occupants sont partis d'un coup, en laissant les casseroles. Ils n'ont pas dit pourquoi. Ils ont dit : « Essayez, vous. » La nuit, des pas vont et viennent à l'étage. Les ânes sauvages de l'île broutent partout, sauf devant la porte.",
+    "survie": "Suivre l'avis des ânes.",
+    "verite": "L'histoire de fantômes est l'une des plus connues de Bonaire. La plantation d'aloès a existé ; les raisons du départ, elles, restent une rumeur.",
+    "sources": "https://sunwisebonaire.com/blog/exploring-the-myths-of-bonaire/",
+    "oeuvre": "La Campagne de Bonaire",
+    "artiste": "photo JERRYE AND ROY KLOTZ MD",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:GENERAL_VIEW_OF_THE_PARK_FROM_MALMOK_LIGHTHOUSE.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.209,
+     12.165
+    ]
+   }
   }
  ]
 }

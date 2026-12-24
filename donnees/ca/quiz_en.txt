@@ -1,0 +1,18 @@
+ca-ogopogo|What did you give Ogopogo before crossing the lake?|A small animal|A gold coin|A song|A life jacket|Without an offering, the lake turned nasty.
+ca-corriveau|Where did the English put La Corriveau on display?|In an iron cage|In a barrel|On top of a steeple|In a shop window in Quebec|The cage was found again in 1851.
+ca-chasse|What must you never do in the flying canoe?|Swear|Paddle left-footed|Sing|Look at the moon|No swearing, and no touching the crosses on the steeples.
+ca-frank|What did the Blackfoot call the mountain at Frank?|The mountain that moves|The mountain that sleeps|The old turtle|The big pebble|A mine was dug in it anyway.
+ca-caribou|What did Polly, the parrot of the Caribou Hotel, sing?|Opera|Lullabies|The Canadian anthem|Nothing, he sulked|And he swore between the hymns.
+ca-dungarvon|What was missing from the Dungarvon cook?|His belt full of money|His ladle|His boots|His accent|The camp boss had ideas.
+ca-cressie|What does Cressie look like?|A huge eel|A giant beaver|A frog with a moustache|A piano|Fifteen feet long, brown and shiny.
+ca-qalupalik|What does the Qalupalik do to attract children?|She hums|She offers chocolate|She whistles for a dog|She weeps|Her hood is empty for now.
+ca-oak|By legend, how many deaths before Oak Island gives up its treasure?|Seven|Three|Thirteen|A hundred|There have been six already.
+ca-calmar|What did the fishermen make of the giant squid of Thimble Tickle?|Dog food|An umbrella|A soup for the Queen|A postage stamp|They had tied it to a tree first.
+ca-sedna|What must be done for Sedna to give back the game?|Comb her hair|Give her gloves|Sing her a lullaby|Beat her at cards|She has no fingers left to hold the comb.
+ca-manipogo|What is Manipogo's neighbour called?|Winnipogo|Ontarigogo|Pogopogo|Kevin|It may be the same one: the lakes are joined.
+=|10|All your fingers, and a mitten|The Sasquatch makes room for you on the bench. He is still blurry.
+=|8|You paddle well|The flying canoe has you home before six. No swearing on the way out.
+=|6|It will do, in mittens|There is enough left to hold a paddle, and to count the McLeod brothers.
+=|4|The Wendigo is watching you eat|He says you look well. He says it very softly.
+=|2|Sedna sympathises|She cannot comb her hair either. She is keeping you a place at the bottom.
+=|0|La Corriveau asks for your hand|You explain. She says never mind, the cage seats two.
