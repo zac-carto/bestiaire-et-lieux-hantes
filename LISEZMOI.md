@@ -109,4 +109,4 @@ Zacharie Bonnin, géomaticien-cartographe, 2026.
 
 ## Images
 
-Chaque fiche cherche une image de sa propre légende : statue du lieu, tableau, gravure, photo de l'endroit. Aucune image ne sert deux fois. Quand on n'a trouvé que l'image d'une légende voisine, le crédit le dit (colonne `equivalent`). Pour quelques monstres jamais dessinés, une silhouette a été ajoutée sur une vraie photo du lac ou de la mer : le crédit le dit aussi.
+Les fiches de créatures montrent toujours une créature ou un personnage, jamais un paysage : celui de la légende quand une image libre existe, sinon un autre de la même famille (un géant pour un géant, un troll pour un troll), et la fiche le dit (colonne `equivalent`). Les fiches de lieux montrent le lieu. Aucune image ne sert deux fois.
