@@ -1,0 +1,21 @@
+xw-kraken|Quand le Kraken est-il dangereux ?|Quand il redescend|Quand il chante|Le dimanche|Quand il a froid|Le trou d'eau avale les bateaux. Lui n'y est pour rien.
+xw-jasconius|Que font les moines de saint Brendan sur le dos de Jasconius ?|Ils disent la messe de Pâques|Ils jouent aux boules|Ils plantent des choux|Ils dorment sept ans|Sept fois. Il est très patient.
+xw-leviathan|Avec quoi Dieu demande-t-il à Job s'il pêchera Léviathan ?|Un hameçon|Une épuisette|Un filet à papillons|De la patience|La réponse est non.
+xw-funayurei|Que faut-il donner aux Funayūrei qui réclament une louche ?|Une louche sans fond|Une fourchette|Un parapluie|Une soupe|Ils puisent quand même. C'est émouvant.
+xw-umibozu|À quoi ressemble la tête de l'Umibōzu ?|Au crâne rasé d'un moine|À une citrouille|À un phare|À un poulpe à lunettes|Avec deux yeux et pas de bouche. Il parle quand même.
+xw-baleine52|Qu'est-ce qui distingue la baleine de 52 hertz ?|Elle chante trop haut pour les autres|Elle chante faux exprès|Elle est verte|Elle ne chante que le lundi|Personne n'a encore répondu.
+xw-bloop|D'où venait sans doute le Bloop ?|D'un iceberg qui se fendait|D'un sous-marin russe|D'une baleine enrhumée|Du ventre d'un technicien|Très grand, très vieux, et de mauvaise humeur.
+xw-roc|Que cassent les marins de Sindbad sur la plage ?|Un œuf de Roc|Une porcelaine|Le mât|Un record|Les parents sont rentrés à ce moment-là.
+xw-ligne|Que reçoit-on après le baptême de la Ligne ?|Un certificat|Une médaille en chocolat|Un poisson rouge|Un permis bateau|À garder toute sa vie, au cas où.
+xw-adamastor|Qu'a embrassé Adamastor en croyant embrasser une nymphe ?|Un rocher|Vasco de Gama|Un phoque|Son reflet|Il en est devenu un lui-même.
+xw-crocker|Qu'était la Terre de Crocker ?|Un mirage|Une banquise peinte|Une station de ski|Un biscuit|Le banquier dont elle portait le nom fut déçu.
+xw-pointnemo|Qu'envoie-t-on finir au point Nemo ?|Les vieux satellites|Les vieux capitaines|Les bouteilles à la mer|Les réclamations|Personne pour se plaindre du bruit.
+xw-frisland|Sur quoi Frobisher a-t-il débarqué en croyant trouver Frisland ?|Le Groenland|Une baleine|L'Angleterre|Une erreur de date|L'Angleterre l'a réclamée quand même.
+xw-catrineta|Que veut le garçon de la Nau Catrineta en échange de la terre ?|L'âme du capitaine|Son bateau|Une de ses filles|Une paire de chaussures sèches|Le capitaine avait déjà mangé les chaussures.
+xw-wheke|Qu'a découvert Kupe en poursuivant une pieuvre ?|La Nouvelle-Zélande|Une recette|Le tricot|L'Amérique|Elle lui devait des appâts. Elle a payé.
+=|10|Tous les doigts. La Ligne est passée.|Neptune signe votre certificat. Gardez-le toute votre vie.
+=|8|Bon pied marin|Le Kraken vous laisse prendre tout le poisson. Rentrez vite.
+=|6|Vous flottez|Jasconius vous garde une place sur le dos. Pas de feu, s'il vous plaît.
+=|4|Vous prenez un peu l'eau|Quelqu'un vous demande une louche. Regardez bien le fond.
+=|2|Deux doigts sur la rambarde|C'est encore un peu tenir.
+=|0|Vous êtes au point Nemo|Personne ne vous entend compter.

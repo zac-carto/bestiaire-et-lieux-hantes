@@ -1,0 +1,174 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>d’Islande</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>d’Islande</span></small>",
+   "Tous les départements": "Toutes les régions",
+   "Choisissez un département": "Choisissez une région",
+   "Aucun département ne correspond.": "Aucune région ne correspond.",
+   "Département, créature, lieu": "Région, créature, lieu",
+   "Départements": "Régions",
+   "Département": "Région",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par région : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Régions » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Iceland</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Iceland</span></small>",
+   "Tous les départements": "All regions",
+   "Choisissez un département": "Choose a region",
+   "Aucun département ne correspond.": "No region matches.",
+   "Département, créature, lieu": "Region, creature, place",
+   "Départements": "Regions",
+   "Département": "Region",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per region: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Regions”: pick one, and night falls on the others.",
+   "Région de Reykjavik": "Capital Region",
+   "Suðurnes": "Southern Peninsula",
+   "Ouest": "West",
+   "Fjords de l’Ouest": "Westfjords",
+   "Nord-Ouest": "Northwest",
+   "Nord-Est": "Northeast",
+   "Est": "East",
+   "Sud": "South",
+   "1 à 3": "1 to 3",
+   "4 à 6": "4 to 6",
+   "7 et plus": "7 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "is-huldufolk": [
+   "lutin1",
+   "lutin4"
+  ],
+  "is-hofdi": [
+   "ville1",
+   "ville3"
+  ],
+  "is-jolakottur": [
+   "fauve2",
+   "fauve1"
+  ],
+  "is-gunnuhver": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "is-marbendill": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "is-bardur": [
+   "geant1",
+   "geant3"
+  ],
+  "is-snaefell": [
+   "pierre2",
+   "pierre1"
+  ],
+  "is-surtshellir": [
+   "pierre2",
+   "pierre1"
+  ],
+  "is-raudhofdi": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "is-nabrok": [
+   "pierre3",
+   "lutin2"
+  ],
+  "is-kerling": [
+   "geant2",
+   "geant4"
+  ],
+  "is-bildudalur": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "is-hvitserkur": [
+   "geant2",
+   "geant4"
+  ],
+  "is-solveig": [
+   "spectre1",
+   "spectre2"
+  ],
+  "is-glamur": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "is-galdraloftur": [
+   "spectre1",
+   "spectre3"
+  ],
+  "is-djakninn": [
+   "cheval3",
+   "chasse1"
+  ],
+  "is-gryla": [
+   "ogre1",
+   "ogre2"
+  ],
+  "is-thorgeirsboli": [
+   "taureau1",
+   "taureau2"
+  ],
+  "is-asbyrgi": [
+   "cheval2",
+   "cheval3"
+  ],
+  "is-lagarfljot": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "is-alfaborg": [
+   "lutin1",
+   "lutin4"
+  ],
+  "is-hekla": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "is-reynisdrangar": [
+   "geant2",
+   "geant4"
+  ],
+  "is-katla": [
+   "spectre4",
+   "chat2"
+  ],
+  "is-skogafoss": [
+   "eau2",
+   "noyade"
+  ],
+  "is-drekkingarhylur": [
+   "noyade",
+   "spectre3"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1 à 3"
+  ],
+  [
+   4,
+   "#a5482a",
+   "4 à 6"
+  ],
+  [
+   7,
+   "#e2602c",
+   "7 et plus"
+  ]
+ ]
+}

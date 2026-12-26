@@ -343,3 +343,62 @@ ie-WD | County Waterford Coat of Arms.png
 ie-WH | WestMeath Coat of Arms.png
 ie-WW | Wicklow Coat of Arms.png
 ie-WX | County Wexford Coat of Arms.png
+dk-HO | Flag of the Capital Region of Denmark.svg
+dk-MJ | Flag of Region Midtjylland.svg
+dk-NJ | Flag of Region Nordjylland.svg
+dk-SJ | Flag of Region Sjælland.svg
+dk-SY | Flag of Region Syddanmark.svg
+fi-EK | Etelä-Karjala.vaakuna.svg
+fi-EP | Etelä-Pohjanmaan maakunnan vaakuna.svg
+fi-ES | Etelä-Savo.vaakuna.svg
+fi-KA | Kainuu.vaakuna.svg
+fi-KH | Kanta-Häme.vaakuna.svg
+fi-KP | Keski-Pohjanmaa.vaakuna.svg
+fi-KS | Keski-Suomi Coat of Arms.svg
+fi-KY | Kymenlaakson maakunnan vaakuna.svg
+fi-LA | Lapin maakunnan vaakuna.svg
+fi-PH | Päijät-Häme.vaakuna.svg
+fi-PI | Pirkanmaa.vaakuna.svg
+fi-PK | Pohjois-Karjala.vaakuna.svg
+fi-PO | Pohjanmaan maakunnan vaakuna.svg
+fi-PP | Pohjois-Pohjanmaan vaakuna.svg
+fi-PS | Pohjois-Savo.vaakuna.svg
+fi-SA | Satakunta.vaakuna.svg
+fi-UU | Uusimaa.vaakuna.svg
+fi-VS | Varsinais-Suomen.vaakuna.svg
+no-AG | Agder våpen.svg
+no-AK | Akershus våpen.svg
+no-BU | Buskerud fylkesvåpen.svg
+no-FM | Finnmark våpen.svg
+no-IN | Innlandet våpen.svg
+no-MR | Møre og Romsdal våpen.svg
+no-NL | Nordland våpen.svg
+no-OF | Østfold våpen.svg
+no-OS | Oslo komm.svg
+no-RO | Rogaland våpen.svg
+no-TE | Telemark våpen 2024.svg
+no-TM | Troms våpen.svg
+no-TR | Trøndelag våpen.svg
+no-VF | Vestfold våpen.svg
+no-VL | Vestland våpen.svg
+se-AB | Stockholm län vapen b ram.svg
+se-AC | Västerbotten län vapen.svg
+se-BD | Norrbotten län vapen.svg
+se-C | Uppland vapen.svg
+se-D | Södermanland vapen.svg
+se-E | Östergötland vapen.svg
+se-F | Jönköping län vapen.svg
+se-G | Kronoberg vapen.svg
+se-H | Kalmar län vapen.svg
+se-I | Gotland vapen.svg
+se-K | Blekinge vapen.svg
+se-M | Skåne länsvapen – Riksarkivet Sverige.svg
+se-N | Halland vapen.svg
+se-O | Västra Götaland vapen.svg
+se-S | Värmland vapen.svg
+se-T | Örebro län vapen.svg
+se-U | Västmanland vapen.svg
+se-W | Dalarna vapen.svg
+se-X | Gävleborg län vapen.svg
+se-Y | Västernorrland län vapen.svg
+se-Z | Jämtland län vapen.svg

@@ -1,0 +1,21 @@
+fi-joulupukki|What does Joulupukki mean?|Yule goat|The large gentleman|Red snow|Thanks for the biscuits|He has shaved off the horns.
+fi-revontulet|What does the Fire Fox light the sky with?|His tail|A lighter|His eyes|His breath|He sweeps the snow. Nobody asked him to.
+fi-hiljainen|What happens to the Silent People twice a year?|They get changed|They get counted|They are made to sing|They are mown|A thousand outfits. And not one thank you.
+fi-louhi|What must you forge to marry Louhi's daughter?|The Sampo|A ring|A train|A colander|A mill that makes salt, flour and gold. And trouble.
+fi-otso|What do you tell the bear you have just killed?|That it was not us|That he asked for it|Good night|His weight|He slipped. All by himself.
+fi-kummakivi|What has Kummakivi been doing for eleven thousand years?|Not falling|Rolling|Growing|Whistling|Nobody likes to sleep next to it.
+fi-imatra|When are the Imatra rapids let out in summer?|At six in the evening|At full moon|When a giant asks|Never|Twenty minutes. Then bed.
+fi-vellamo|What does Vellamo keep at the bottom of the sea?|Cows|Oysters|Orphans|Wooden horses|They are always gazing at the water.
+fi-ikuturso|What does Väinämöinen grab Iku-Turso by?|The ears|The tail|Surprise|The nose|And he speaks to him softly.
+fi-theatre|Where do the National Theatre ghosts sit?|In the sixth row|On the chandelier|In the prompter's box|On the manager's lap|They have views on the second act.
+fi-lalli|What does Lalli lose when he takes off the bishop's mitre?|His hair|His memory|A tooth|His wife|And the scalp with it. The ring took the finger.
+fi-labyrinthe|What did fishermen use the labyrinths for?|To shake off bad luck|To dry fish|To keep children busy|To find north|It is still looking for the way out.
+fi-nakki|What does the Näkki suggest at the end of the fiddle lesson?|Comparing feet|Payment|A drink|Swapping fiddles|Say no.
+fi-kyopelinvuori|What should you give Finland's six-year-old witches?|An egg|A broom|A bone|Good advice|Chocolate, preferably.
+fi-olavinlinna|Who repelled the attack on Olavinlinna?|A ram|A cook|A deaf ghost|The rain|He only wanted to see what was going on.
+=|10|Every finger. Do not compare feet.|The Näkki is very impressed. Leave now.
+=|8|Very good. Nobody will tell you.|They are saying nothing. It is a great compliment.
+=|6|Your seat is in the sixth row|Next to the Grey Lady.
+=|4|You are keeping your balance|So is Kummakivi, and look at him.
+=|2|A few pieces are missing|Your mother is coming with a rake.
+=|0|The bishop's mitre suited you|Do not take it off.

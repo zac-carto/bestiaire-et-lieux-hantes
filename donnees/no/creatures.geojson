@@ -1,0 +1,1625 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-fredriksten",
+    "nom": "La Forteresse de Fredriksten",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Halden",
+    "commune": "Halden",
+    "code_insee": "",
+    "departement": "Østfold",
+    "code_dep": "OF",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1718",
+    "texte": "Le roi de Suède regardait par-dessus la tranchée, le menton dans la main. Il y a eu un bruit de caillou jeté dans la boue. Il n'a pas bougé. Personne n'a su d'où venait la balle, de la forteresse ou de derrière lui. Depuis, une Dame blanche marche sur les remparts. Elle a perdu son fiancé dans le siège, elle cherche sur les visages. Elle ne trouve que des touristes, et elle est polie.",
+    "survie": "Ne pas poser le menton sur la main.",
+    "verite": "Charles XII mourut là le 30 novembre 1718. Un monument marque l'endroit.",
+    "sources": "https://en.wikipedia.org/wiki/Fredriksten",
+    "oeuvre": "Halden, vu de la forteresse",
+    "artiste": "photo Øyvind Holmstad",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gateway_at_Fredriksten_fortress%2C_Halden%2C_Norway.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.396,
+     59.119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-nisse",
+    "nom": "Le Nisse de Drøbak",
+    "autres_noms": "Fjøsnisse, le lutin de la ferme",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Drøbak",
+    "commune": "Drøbak",
+    "code_insee": "",
+    "departement": "Akershus",
+    "code_dep": "AK",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il est grand comme un enfant, il a la barbe grise et quatre doigts. Il vit dans l'étable et il fait la moitié du travail. En échange, un bol de bouillie, la nuit de Noël, avec un morceau de beurre au milieu. Une servante a mis le beurre au fond, pour rire. Il a tué la meilleure vache. Puis il a trouvé le beurre. Il a marché toute la nuit pour en voler une pareille chez le voisin.",
+    "survie": "Le beurre dessus. Bien visible.",
+    "verite": "Drøbak a un bureau de poste du père Noël et un panneau routier « attention, nisses ».",
+    "sources": "https://fr.wikipedia.org/wiki/Nisse_(folklore)",
+    "oeuvre": "God Jul, carte de Noël norvégienne",
+    "artiste": "carte postale",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Julekort_med_nisse_og_nissekone_%2818699093230%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.63,
+     59.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-akershus",
+    "nom": "La Forteresse d'Akershus",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Forteresse d'Akershus, Oslo",
+    "commune": "Oslo",
+    "code_insee": "",
+    "departement": "Oslo",
+    "code_dep": "OS",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "On a enterré un chien vivant à la porte, pour garder les murs. Il s'appelle Malcanisen. Si vous le voyez venir, vous mourrez dans les trois mois : il est très régulier. Dans l'escalier, une femme en longue robe marche vers sa chambre, et quand elle se retourne, elle n'a pas de visage. Dans les cachots, des chaînes. Les sentinelles se plaignent surtout d'une main, qui les pousse un peu, dans le dos, comme pour dire avancez.",
+    "survie": "Avancer.",
+    "verite": "Le château date des années 1300. Il servit de prison jusqu'en 1950.",
+    "sources": "https://fr.wikipedia.org/wiki/Forteresse_d'Akershus",
+    "oeuvre": "La forteresse d’Akershus, la nuit",
+    "artiste": "photo Hans-Petter Fjeld",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Akershus_festning_by_night.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736,
+     59.907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-gamleaker",
+    "nom": "Le Dragon de Gamle Aker",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Église de Gamle Aker, Oslo",
+    "commune": "Oslo",
+    "code_insee": "",
+    "departement": "Oslo",
+    "code_dep": "OS",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Sous l'église, il y a une mine d'argent, plus vieille que la ville. Les galeries se sont remplies d'eau, et un dragon s'est couché sur ce qui restait. Il a ses habitudes. Certaines nuits, il déménage : il passe sous la rivière et va à l'autre bout de la ville, dans une seconde mine. On dit qu'il laisse la porte ouverte. Personne n'a essayé de savoir s'il rentrait tôt.",
+    "survie": "Ne pas attendre son retour.",
+    "verite": "La mine a existé, et l'église du XIIe siècle est le plus vieux bâtiment d'Oslo.",
+    "sources": "https://en.wikipedia.org/wiki/Old_Aker_Church",
+    "oeuvre": "L’église de Gamle Aker",
+    "artiste": "photo VisitOSLO",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Old_Aker_Church_%28Gamle_Aker_kirke%29_with_sculpture.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.747,
+     59.923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-jotnar",
+    "nom": "Les Géants du Jotunheimen",
+    "autres_noms": "Jötnar",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Jotunheimen",
+    "commune": "Jotunheimen",
+    "code_insee": "",
+    "departement": "Innlandet",
+    "code_dep": "IN",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "XIIIe siècle (Eddas)",
+    "texte": "Avant les dieux, il y avait les géants. Le premier transpirait en dormant, et un homme et une femme sont nés sous son bras. Ils étaient là d'abord, et ils ne l'ont pas oublié. Ils ont pris les hauteurs : le givre, la pierre, le vent. Ils savent tout ce qui a été et ce qui viendra, il suffit de leur demander gentiment. La nuit, on entend la montagne changer de jambe.",
+    "survie": "Demander gentiment.",
+    "verite": "Le nom du massif, « demeure des géants », fut choisi en 1862 par le poète Aasmund Vinje, d'après les Eddas.",
+    "sources": "https://fr.wikipedia.org/wiki/J%C3%B6tunn",
+    "oeuvre": "Le troll qui se demande quel âge il a",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Th._Kittelsen_Trollet_som_grunner_p%C3%A5_hvor_gammelt_det_er.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.31,
+     61.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-dovre",
+    "nom": "Le Roi de la montagne",
+    "autres_noms": "Dovregubben",
+    "famille": "geant",
+    "icone": "dwarf-king",
+    "lieu": "Dovrefjell",
+    "commune": "Dovrefjell",
+    "code_insee": "",
+    "departement": "Innlandet",
+    "code_dep": "IN",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il tient sa cour dans la montagne de Dovre, au milieu des trolls. Si vous voulez sa fille, ce sera facile. Il faut mettre une queue, avec un ruban. Il faut boire ce qui vient de la vache et dire que c'est très bon. Et il faut se laisser rayer un peu l'œil gauche, pour voir les choses comme eux. Alors la salle est belle, et la fiancée aussi. Peer Gynt a accepté tout, sauf l'œil.",
+    "survie": "Garder son œil.",
+    "verite": "Ibsen en fit une scène de Peer Gynt, et Grieg une musique que tout le monde connaît.",
+    "sources": "https://no.wikipedia.org/wiki/Dovregubben",
+    "oeuvre": "Per Gynt dans la salle du Roi de la montagne",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1913",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Per_gynt_i_dovregubbens_hall.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5,
+     62.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-mjosorm",
+    "nom": "Le Serpent du Mjøsa",
+    "autres_noms": "Mjøsormen",
+    "famille": "marin",
+    "icone": "sea-serpent",
+    "lieu": "Lac Mjøsa, Hamar",
+    "commune": "Hamar",
+    "code_insee": "",
+    "departement": "Innlandet",
+    "code_dep": "IN",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1522",
+    "texte": "Il s'est enroulé autour de l'île, devant l'évêché de Hamar, avec une crinière rouge et des yeux gros comme des fonds de tonneau. Un valet de l'évêque a pris un arc et lui en a mis une dans l'œil. L'eau est devenue verte. Le serpent est mort échoué sur les rochers. Il sentait si mauvais qu'on l'a brûlé, et il a fallu les gens de trois paroisses. Le squelette est parti en Allemagne. On ne l'a pas revu non plus.",
+    "survie": "Viser l'œil. Prévoir du bois.",
+    "verite": "La Chronique de Hamar, au XVIe siècle, raconte la chose avec la date.",
+    "sources": "https://no.wikipedia.org/wiki/Mj%C3%B8sormen",
+    "oeuvre": "Le lac Mjøsa",
+    "artiste": "photo Øyvind Holmstad, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:PermaLiv_Mj%C3%B8sa_20-10-20_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0,
+     60.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-peergynt",
+    "nom": "Per Gynt et la Bøyg",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "snake-spiral",
+    "lieu": "Vinstra, Gudbrandsdalen",
+    "commune": "Gudbrandsdalen",
+    "code_insee": "",
+    "departement": "Innlandet",
+    "code_dep": "IN",
+    "region": "Norvège",
+    "precision": "commune",
+    "attestation": "1845 (contes d'Asbjørnsen)",
+    "texte": "Per Gynt chassait à la nuit tombée. Il a mis le pied sur quelque chose de grand, de froid et de mou. Qui est là ? C'est la Bøyg, a dit la chose. Il a fait un pas de côté. C'était encore elle. Il est entré dans la cabane : elle était dedans, et tout autour aussi. Il a tiré trois coups dans la tête. Tire encore, a dit la Bøyg. Il savait qu'il ne fallait pas. Le quatrième revient toujours.",
+    "survie": "Compter jusqu'à trois.",
+    "verite": "Per Gynt a sans doute existé, au XVIIe siècle. Ibsen reprit la Bøyg : « fais le tour », lui dit-elle.",
+    "sources": "https://fr.wikipedia.org/wiki/Peer_Gynt",
+    "oeuvre": "Peer Gynt et la sorcière",
+    "artiste": "Arthur Rackham",
+    "annee": "1936",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:1936_edition_of_Peer_Gynt_009_Peer_and_the_Troll_Witch.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.77,
+     61.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-nokken",
+    "nom": "Nøkken",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Lac Soneren, Sigdal",
+    "commune": "Sigdal",
+    "code_insee": "",
+    "departement": "Buskerud",
+    "code_dep": "BU",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un étang noir, des nénuphars blancs. Au milieu, deux yeux. Il attend que le soleil passe derrière la montagne, puis il regarde. Le soir, il crie à la place de quelqu'un qui va se noyer. Il peut être un cheval, une barque à moitié pleine, un bijou dans l'herbe. Touchez le bijou : il vous tient. Dites son nom, et il coule. Nøkk, voleur d'aiguilles, la Vierge jeta de l'acier dans l'eau. Tu coules, je flotte.",
+    "survie": "L'appeler par son nom.",
+    "verite": "Theodor Kittelsen, qui vivait dans cette vallée, l'a peint en 1904. On connaît surtout son regard.",
+    "sources": "https://fr.wikipedia.org/wiki/Neck_(folklore)",
+    "oeuvre": "Nøkken",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1892",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_N%C3%B8kken%2C_1887-92_%28The_Water_Sprite%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.77,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-fridheim",
+    "nom": "Villa Fridheim",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Île de Bjørøya, Krødsherad",
+    "commune": "Krødsherad",
+    "code_insee": "",
+    "departement": "Buskerud",
+    "code_dep": "BU",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1892",
+    "texte": "Un riche marchand de bois a voulu une villa de dentelle sur une île, avec une tour et quinze chambres. Il avait une fille, à ce qu'on dit, et elle attendait un enfant. Il l'a enfermée dans la tour. Les gardiens l'entendent encore marcher là-haut, avec un pas de moins qu'il ne faudrait. Aujourd'hui, la maison est un musée des contes. On a mis des trolls dans les chambres. Ils ne montent pas à la tour.",
+    "survie": "Suivre les trolls.",
+    "verite": "Le marchand Svein Haugesgjerd a bien existé, et la villa date de 1892. La fille, on n'en a pas trouvé trace.",
+    "sources": "https://no.wikipedia.org/wiki/Villa_Fridheim",
+    "oeuvre": "Villa Fridheim",
+    "artiste": "photo John Erling Blad",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Villa_Fridheim%2C_Kr%C3%B8deren%2C_2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.72,
+     60.14
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-oseberg",
+    "nom": "Les Dames d'Oseberg",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "dragon-spiral",
+    "lieu": "Tertre d'Oseberg, Tønsberg",
+    "commune": "Tønsberg",
+    "code_insee": "",
+    "departement": "Vestfold",
+    "code_dep": "VF",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "834",
+    "texte": "On savait que la butte était malsaine. En 1904, on a creusé, et il y avait un navire, avec la proue en spirale. Dessus, deux femmes couchées, une vieille et une moins vieille. Quinze chevaux, un traîneau, des plumes, un seau avec un petit homme de cuivre aux jambes croisées. Laquelle était la reine ? Laquelle a accompagné l'autre ? Quelqu'un était entré avant nous, jadis, et avait dérangé les os. Il cherchait quelqu'un.",
+    "survie": "Refermer la butte.",
+    "verite": "Daté de 834. La plus âgée avait près de quatre-vingts ans. On a parfois reconnu la reine Åsa, sans preuve.",
+    "sources": "https://fr.wikipedia.org/wiki/Bateau_d'Oseberg",
+    "oeuvre": "La tête de bête du navire d’Oseberg",
+    "artiste": "sculpteur viking, photo Bochum1805",
+    "annee": "vers 834",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_dragon_head%2C_one_of_the_grave_goods_from_the_Oseberg_ship_burial%2C_Norway._Dyrehodestolpe_Viking_Ship_Museum%2C_Oslo_%28Vikingskipshuset_p%C3%A5_Bygd%C3%B8y%29_2011.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.446,
+     59.308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-selma",
+    "nom": "Selma, le serpent de Seljord",
+    "autres_noms": "Seljordsormen",
+    "famille": "marin",
+    "icone": "sea-serpent",
+    "lieu": "Lac Seljordsvatnet",
+    "commune": "Lac Seljordsvatnet",
+    "code_insee": "",
+    "departement": "Telemark",
+    "code_dep": "TE",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1750",
+    "texte": "Gunleik Verpe déménageait en barque, en 1750, quand le serpent a attaqué le chargement. Le pauvre Gunleik a perdu ses meubles. Depuis, on l'a vu une centaine de fois : des bosses, une tête de cheval, du noir qui brille. Une femme a trouvé un jeune sur la berge et l'a coupé en deux avec sa pelle. Il est mort à moitié. On a mis Selma sur les armoiries de la commune, et une tour pour l'attendre.",
+    "survie": "Attacher ses meubles.",
+    "verite": "Des équipes suédoises ont cherché au sonar dans les années 1990. Elles ont trouvé des signaux, pas de serpent.",
+    "sources": "https://en.wikipedia.org/wiki/Selma_(lake_monster)",
+    "oeuvre": "Le lac de Seljord",
+    "artiste": "photo trolvag, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Seljordsvatnet%2C_Seljord%2C_Telemark%2C_Norway_-_panoramio_%281%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.65,
+     59.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-heddal",
+    "nom": "Finn, le bâtisseur de Heddal",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Église en bois de Heddal",
+    "commune": "Église en bois de Heddal",
+    "code_insee": "",
+    "departement": "Telemark",
+    "code_dep": "TE",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "Raud voulait une église. Un étranger s'est présenté : je la bâtis en trois jours. Tu me donnes le soleil et la lune, ou ton sang, ou tu devines mon nom. Le deuxième jour, la flèche était en place. Raud est allé marcher, la tête basse. De la montagne, une femme chantait : demain Finn nous apportera la lune. Il est rentré, il a tapé sur un pilier et il a dit : c'est de travers, Finn. L'étranger est parti. Il ne supportait pas les cloches.",
+    "survie": "Se promener en réfléchissant.",
+    "verite": "C'est la plus grande des vingt-huit églises en bois debout de Norvège. On raconte la même chose à Lund et à Trondheim.",
+    "sources": "https://fr.wikipedia.org/wiki/Stavkirke_de_Heddal",
+    "oeuvre": "L’église en bois debout de Heddal",
+    "artiste": "photo Christian Barth",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0 NO",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stave_church_Heddal_-_exterior_view.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.176,
+     59.579
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-asgardsrei",
+    "nom": "L'Oskorei",
+    "autres_noms": "Åsgårdsreien",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Télémark, les nuits de Noël",
+    "commune": "les nuits de Noël",
+    "code_insee": "",
+    "departement": "Telemark",
+    "code_dep": "TE",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Entre Noël et l'Épiphanie, on rentre les bêtes et l'on trace une croix au goudron sur la porte. Ils arrivent du ciel, au galop, avec des anneaux de fer et des chevaux noirs. Devant, Guro Rysserova, qui a une queue de jument, et Sigurd, si vieux qu'il faut lui relever les paupières avec un crochet. Ils entrent où l'on se dispute. Ils boivent la bière et ils remplissent les tonneaux d'eau. Si l'on se couche par terre, ils passent au-dessus.",
+    "survie": "Se réconcilier avant minuit.",
+    "verite": "Peter Nicolai Arbo en fit un immense tableau en 1872, au musée national d'Oslo.",
+    "sources": "https://fr.wikipedia.org/wiki/Chasse_fantastique",
+    "oeuvre": "Åsgårdsreien",
+    "artiste": "Peter Nicolai Arbo",
+    "annee": "1872",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_caza_salvaje_de_Od%C3%ADn%2C_por_Peter_Nicolai_Arbo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0,
+     59.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-fossegrim",
+    "nom": "Fossegrim et Myllarguten",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "drowning",
+    "lieu": "Télémark",
+    "commune": "Télémark",
+    "code_insee": "",
+    "departement": "Telemark",
+    "code_dep": "TE",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Un garçon de moulin, trop pauvre pour un professeur. Un jeudi soir, il est allé à la cascade, la tête tournée, avec un gigot volé. Fossegrim a pris la viande, et il a pris la main. Il a tiré les doigts sur les cordes jusqu'à ce que le sang coule. Après, on faisait vingt lieues pour l'entendre. Il a joué un mariage où la mariée est partie avec un autre. Il a joué quand même. Les gens n'ont pas dansé.",
+    "survie": "Retourner la tête. Ne pas lésiner sur le gigot.",
+    "verite": "Torgeir Augundsson, dit Myllarguten, a vécu de 1801 à 1872. Le violoniste Ole Bull le fit jouer à Oslo.",
+    "sources": "https://en.wikipedia.org/wiki/Fossegrim",
+    "oeuvre": "Fossegrimen",
+    "artiste": "Sigurd Eldegard",
+    "annee": "1905",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sigurd_Eldegard._%22Fossegrimen.%22_%281905%29_TM.T01660a.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.4,
+     59.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-reiar",
+    "nom": "Le Saut de Reiår",
+    "autres_noms": "Reiårsfossen",
+    "famille": "eau",
+    "icone": "horse-head",
+    "lieu": "Reiårsfossen, Setesdal",
+    "commune": "Setesdal",
+    "code_insee": "",
+    "departement": "Agder",
+    "code_dep": "AG",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Reiår était condamné. On lui a proposé : saute la cascade à cheval, d'un bord à l'autre, et tu es libre, et tu as la fille. Il a sauté. Il est passé. Tout le monde a crié. Alors il a voulu le refaire, à l'envers, pour bien montrer. Le cheval a glissé. La fille a sauté derrière lui. La cascade fait deux cents mètres. On voit encore, sur la roche, la marque du premier sabot.",
+    "survie": "S'arrêter à une fois.",
+    "verite": "La chute se trouve près d'Ose, dans la vallée de Setesdal.",
+    "sources": "https://no.wikipedia.org/wiki/Rei%C3%A5rsfossen",
+    "oeuvre": "Reiårsfossen",
+    "artiste": "Knud Knudsen",
+    "annee": "vers 1885",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:1476_Parti_ved_Ose_i_S%C3%A6tersdalen_-_no-nb_digifoto_20160302_00136_bldsa_L_KK0234_%28cropped%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.76,
+     58.93
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-terjevigen",
+    "nom": "Terje Vigen",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "big-wave",
+    "lieu": "Grimstad",
+    "commune": "Grimstad",
+    "code_insee": "",
+    "departement": "Agder",
+    "code_dep": "AG",
+    "region": "Norvège",
+    "precision": "commune",
+    "attestation": "1861 (Henrik Ibsen)",
+    "texte": "Il y avait la guerre, et la petite avait faim. Terje a pris sa barque et il a ramé jusqu'au Danemark, trois jours et trois nuits. Il est revenu avec trois tonneaux d'orge. Un navire anglais l'a coulé devant chez lui. Cinq ans de prison. Quand il est rentré, il y avait une tombe. Il est devenu pilote. Un soir de tempête, il a sauvé un yacht. Il a reconnu le lord. Il a pris l'enfant dans ses bras, il a regardé l'eau, longtemps. Puis il l'a rendu.",
+    "survie": "Rendre l'enfant.",
+    "verite": "Le poème d'Ibsen s'inspire des hommes qui forçaient le blocus anglais, entre 1807 et 1814.",
+    "sources": "https://no.wikipedia.org/wiki/Terje_Vigen",
+    "oeuvre": "Terje Vigen",
+    "artiste": "Christian Krohg",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Terje_Vigen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.6,
+     58.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-utstein",
+    "nom": "La Dame blanche d'Utstein",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Abbaye d'Utstein, Klosterøy",
+    "commune": "Klosterøy",
+    "code_insee": "",
+    "departement": "Rogaland",
+    "code_dep": "RO",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Cecilia mourait. Son mari, Christopher Garmann, lui a promis de ne jamais se remarier. Elle avait vingt-neuf ans, il a promis très vite. Quelques années plus tard, il s'est remarié. Pendant la noce, il est devenu blanc. Il regardait la porte. Il est mort treize jours après, dans l'abbaye. On entend encore une robe qui traîne dans la galerie. Elle vérifie les bagues.",
+    "survie": "Tenir sa promesse.",
+    "verite": "C'est l'abbaye médiévale la mieux conservée de Norvège. Garmann y vécut au XVIIIe siècle.",
+    "sources": "https://en.wikipedia.org/wiki/Utstein_Abbey",
+    "oeuvre": "L’abbaye d’Utstein",
+    "artiste": "photo Christian Bickel",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Utstein_Kloster_3.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.59,
+     59.103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-preikestolen",
+    "nom": "La Chaire du prédicateur",
+    "autres_noms": "Preikestolen",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Preikestolen, Lysefjord",
+    "commune": "Lysefjord",
+    "code_insee": "",
+    "departement": "Rogaland",
+    "code_dep": "RO",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Une table de pierre, vingt-cinq mètres sur vingt-cinq, au-dessus de six cents mètres de vide. Une fente la sépare de la montagne, large comme deux pieds. Les gens passent par-dessus pour faire la photo. La vieille histoire dit ceci : la roche tombera le jour où sept frères auront épousé sept sœurs du Lysefjord. Elle fera une vague, et la vague lavera tout jusqu'à la mer. On se renseigne donc sur les mariages.",
+    "survie": "Demander aux invités s'ils ont des frères.",
+    "verite": "Des géologues mesurent la fente depuis 1930. Elle n'a presque pas bougé.",
+    "sources": "https://fr.wikipedia.org/wiki/Preikestolen",
+    "oeuvre": "Preikestolen",
+    "artiste": "photo W. Bulach",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:00_0345_Norway_-_Preikestolen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.19,
+     58.986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-synal",
+    "nom": "L'Aiguille de la Vierge Marie",
+    "autres_noms": "Jomfru Marias synål",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Église d'Avaldsnes, Karmøy",
+    "commune": "Karmøy",
+    "code_insee": "",
+    "departement": "Rogaland",
+    "code_dep": "RO",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Une pierre haute de sept mètres, debout à côté de l'église, et penchée vers elle. Il reste neuf centimètres. Le jour où l'aiguille touchera le mur, le monde finira. Plusieurs pasteurs sont montés à l'échelle, la nuit, avec un burin, pour lui en ôter un peu au sommet. On voit les marques. Personne ne leur a fait de reproche. C'était pour tout le monde.",
+    "survie": "Ne pas s'appuyer.",
+    "verite": "La pierre est plus vieille que l'église de 1250. Avaldsnes fut la première résidence des rois de Norvège.",
+    "sources": "https://en.wikipedia.org/wiki/Avaldsnes_Church",
+    "oeuvre": "L’Aiguille de la Vierge, Avaldsnes",
+    "artiste": "photo Krage52",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jomfru_maria_synaal.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.275,
+     59.355
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-huldra",
+    "nom": "La Huldra de Kjosfossen",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "evil-tree",
+    "lieu": "Cascade de Kjosfossen, Flåm",
+    "commune": "Flåm",
+    "code_insee": "",
+    "departement": "Vestland",
+    "code_dep": "VL",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le train s'arrête au milieu de la montagne, devant la cascade. On descend faire une photo. Alors il y a une musique, et une femme en robe rouge apparaît dans les ruines, à droite, puis à gauche, beaucoup trop vite. La huldra est belle de face. De dos, elle a une queue de vache. Si elle se marie à l'église, la queue tombe. Traitez-la bien quand même : elle redresse un fer à cheval à mains nues.",
+    "survie": "Remonter dans le train.",
+    "verite": "En été, des danseuses jouent la scène pour les voyageurs. La légende, elle, est bien plus vieille que le chemin de fer.",
+    "sources": "https://fr.wikipedia.org/wiki/Hulder",
+    "oeuvre": "Huldra",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1892",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Huldra_-_The_Wood_Nymph_-_NG.K%26H.B.06921_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.138,
+     60.745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-rypa",
+    "nom": "La Perdrix de Jostedal",
+    "autres_noms": "Jostedalsrypa",
+    "famille": "figure",
+    "icone": "grim-reaper",
+    "lieu": "Jostedal",
+    "commune": "Jostedal",
+    "code_insee": "",
+    "departement": "Vestland",
+    "code_dep": "VL",
+    "region": "Norvège",
+    "precision": "commune",
+    "attestation": "1349",
+    "texte": "Quand la peste est arrivée, quelques familles se sont enfermées tout au fond de la vallée. Pas de visites. Les lettres, sous une pierre, au bord du chemin. Les lettres ont cessé. Quand on est venu voir, il n'y avait plus personne, sauf une petite fille, dans le bois de bouleaux, sauvage comme un oiseau. On l'a attrapée comme on attrape une perdrix. On l'a appelée comme cela. Elle avait, dit-on, un peu de duvet sur la peau.",
+    "survie": "Laisser la lettre sous la pierre.",
+    "verite": "Des familles de la vallée se disent ses descendantes. Dans les contes, la peste est une vieille : avec un râteau, quelques-uns survivent, avec un balai, personne.",
+    "sources": "https://no.wikipedia.org/wiki/Jostedalsrypa",
+    "oeuvre": "Pesta arrive",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1895",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Pesta_Kommer%2C_1894-95_%28Pesta%27s_Coming%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.28,
+     61.655
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-pedersdotter",
+    "nom": "Anne Pedersdotter",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Nordnes, Bergen",
+    "commune": "Bergen",
+    "code_insee": "",
+    "departement": "Vestland",
+    "code_dep": "VL",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1590",
+    "texte": "Le mari d'Anne était un savant, et il voulait ôter les images des églises. On ne pouvait pas s'en prendre à lui. On s'en est pris à elle. Elle avait refusé de payer un tisserand, et un enfant était tombé malade. Elle aurait donné un gâteau. Sa servante a dit au tribunal : elle me montait comme un cheval jusqu'à la montagne. On l'a brûlée le 7 avril 1590. Elle a protesté jusqu'au bout, en latin, dit-on.",
+    "survie": "Payer le tisserand.",
+    "verite": "Une pierre, à Nordnes, porte les mots : 350 victimes de bûchers, 1550-1700.",
+    "sources": "https://en.wikipedia.org/wiki/Anne_Pedersdotter",
+    "oeuvre": "Bergen dans la brume",
+    "artiste": "photo Massimo Catarinella Bergen_in_Fog3.JPG : Fro",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:BergenInFog.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3247,
+     60.3945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-sunniva",
+    "nom": "Sainte Sunniva et la grotte de Selja",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "cave-entrance",
+    "lieu": "Île de Selja",
+    "commune": "Île de Selja",
+    "code_insee": "",
+    "departement": "Vestland",
+    "code_dep": "VL",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Xe siècle",
+    "texte": "Sunniva était princesse en Irlande. Un païen voulait l'épouser. Elle est montée dans un bateau sans voile, sans rames et sans gouvernail, avec ses gens, et elle a laissé Dieu conduire. Il a choisi la Norvège. Les bergers de l'île ont compté leurs moutons et appelé le jarl. Les saints se sont réfugiés dans la grotte, et ils ont prié pour que la montagne tombe. Elle est tombée. On a retrouvé Sunniva entière, comme endormie.",
+    "survie": "Laisser les moutons.",
+    "verite": "La grotte et les ruines de l'abbaye se visitent. Sunniva est la patronne de l'ouest de la Norvège.",
+    "sources": "https://en.wikipedia.org/wiki/Sunniva",
+    "oeuvre": "Sainte Sunniva",
+    "artiste": "retable médiéval",
+    "annee": "vers 1500",
+    "licence": "CC BY 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:StSunniva.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.297,
+     62.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-hornelen",
+    "nom": "Hornelen, la falaise des sorcières",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "witch-face",
+    "lieu": "Hornelen, Bremanger",
+    "commune": "Bremanger",
+    "code_insee": "",
+    "departement": "Vestland",
+    "code_dep": "VL",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "La plus haute falaise au bord de la mer, en Europe : huit cent soixante mètres, tout droit. Les sorcières y dansent la nuit de Noël et celle de la Saint-Jean. En dessous, il fait nuit à midi. Le roi Olaf Tryggvason l'a escaladée et il a pendu son bouclier au sommet, pour faire voir. Un de ses hommes l'a suivi et s'est retrouvé collé au milieu, sans monter ni descendre. Le roi est redescendu et l'a pris sous le bras.",
+    "survie": "Ne pas suivre le roi.",
+    "verite": "L'exploit est dans les sagas. Le bouclier serait tombé à la mer.",
+    "sources": "https://fr.wikipedia.org/wiki/Hornelen",
+    "oeuvre": "Le Hornelen",
+    "artiste": "photo Smtunli",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hornelen_Bremanger_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.18,
+     61.855
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-trolltindene",
+    "nom": "La Noce des trolls",
+    "autres_noms": "Trolltindene",
+    "famille": "geant",
+    "icone": "stone-pile",
+    "lieu": "Trolltindene, Romsdalen",
+    "commune": "Romsdalen",
+    "code_insee": "",
+    "departement": "Møre et Romsdal",
+    "code_dep": "MR",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Toute la noce montait, la mariée devant, avec ses bijoux, les invités derrière, un peu ivres. Ils avaient trop attendu pour partir. Le jour s'est levé sur la crête. Ils sont restés comme ils étaient, en file, sur dix-huit cents mètres de montagne. On reconnaît la mariée, on reconnaît le marié, on compte les témoins. De temps en temps, il en tombe un. En 1998, il en est tombé plusieurs.",
+    "survie": "Partir à l'heure.",
+    "verite": "La paroi, le Trollveggen, est la plus haute muraille verticale d'Europe. Des éboulements ont emporté des morceaux de la crête en 1998.",
+    "sources": "https://en.wikipedia.org/wiki/Trolltinden",
+    "oeuvre": "Trolltindene",
+    "artiste": "photo Ximonic",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Romsdalen_and_Trolltindene%2C_M%C3%B8re_og_Romsdal%2C_Norway_in_2013_June_BRURASKARET.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.73,
+     62.485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-runde",
+    "nom": "L'Or de l'Akerendam",
+    "autres_noms": "Le trésor de Runde",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Île de Runde",
+    "commune": "Île de Runde",
+    "code_insee": "",
+    "departement": "Møre et Romsdal",
+    "code_dep": "MR",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1725",
+    "texte": "Un navire hollandais tout neuf, en route pour l'Asie, premier voyage. Une nuit de mars 1725, tempête de neige, l'île de Runde. Deux cents hommes, pas un vivant. Au matin, il y avait des tonneaux de vin sur la plage. Les gens de l'île ont enterré les morts, puis ils ont goûté le vin, et ils ne se sont pas souvenus du reste. En 1972, trois plongeurs du dimanche ont vu quelque chose briller sous une pierre.",
+    "survie": "Regarder sous les pierres.",
+    "verite": "Près de soixante mille pièces d'or et d'argent remontèrent. Une épave de l'Armada espagnole dormirait à côté.",
+    "sources": "https://en.wikipedia.org/wiki/Akerendam",
+    "oeuvre": "Le trésor de Runde",
+    "artiste": "photo Chell Hill",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:2012-06-10_Rundeskatten.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6,
+     62.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-septsoeurs",
+    "nom": "Les Sept Sœurs et le Prétendant",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "mermaid",
+    "lieu": "Geirangerfjord",
+    "commune": "Geirangerfjord",
+    "code_insee": "",
+    "departement": "Møre et Romsdal",
+    "code_dep": "MR",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Sept cascades côte à côte, qui dansent et se poussent du coude. En face, sur l'autre bord, une seule, large, solitaire : le Prétendant. Il leur a fait la cour, l'une après l'autre. Elles ont dit non. Il a recommencé par la première. En bas de sa chute, l'eau dessine une bouteille. Il l'a prise un soir. Les sœurs l'ont vu, et elles ont ri. Aucune ne s'est jamais mariée.",
+    "survie": "Ne pas recommencer par la première.",
+    "verite": "Le fjord est au patrimoine mondial. L'été sec, il manque parfois une ou deux sœurs.",
+    "sources": "https://en.wikipedia.org/wiki/Seven_Sisters_Falls,_Norway",
+    "oeuvre": "Les Sept Sœurs, Geiranger",
+    "artiste": "photo Virtual-Pano",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:0626_The_seven_sisters_-_De_syv_s%C3%B8strene_-_Geiranger_Fjord_water_falls_V-P.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.095,
+     62.107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-munknidaros",
+    "nom": "Le Moine de Nidaros",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Cathédrale de Nidaros, Trondheim",
+    "commune": "Trondheim",
+    "code_insee": "",
+    "departement": "Trøndelag",
+    "code_dep": "TR",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1924",
+    "texte": "La femme de l'évêque était à l'office, un matin de 1924. En face, dans la galerie, il y avait un moine. Très pâle, les yeux brûlants, la gorge ouverte. Un évêque est monté à l'autel et il est passé au travers. Elle n'a rien dit avant la fin de la messe. D'autres l'ont vu depuis, aux vêpres. On cherche qui c'est. Il y a mille ans de moines, dessous, et on ne les a pas tous comptés.",
+    "survie": "Attendre la fin de la messe.",
+    "verite": "Marie Gleditsch raconta sa vision à la presse. La cathédrale est bâtie sur la tombe de saint Olav.",
+    "sources": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Nidaros",
+    "oeuvre": "La cathédrale de Nidaros",
+    "artiste": "photo AndreaHT",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nidarosdomen_6.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.397,
+     63.427
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-skalle",
+    "nom": "Skalle, le troll de saint Olav",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Trondheim",
+    "commune": "Trondheim",
+    "code_insee": "",
+    "departement": "Trøndelag",
+    "code_dep": "TR",
+    "region": "Norvège",
+    "precision": "commune",
+    "attestation": "Moyen Âge",
+    "texte": "Le roi Olav voulait une église si grande que sept prêtres puissent prêcher sans s'entendre. Un troll l'a bâtie. Le prix était le soleil et la lune, ou Olav lui-même. Il ne restait que la flèche. Olav a entendu, dans une montagne, une mère faire taire son enfant avec un nom. Le lendemain, il a levé la tête : Skalle, ta flèche penche à l'ouest. Le troll est tombé du toit. Il s'est cassé en morceaux, c'était du silex.",
+    "survie": "Garder son nom pour soi.",
+    "verite": "Olav, tué à Stiklestad en 1030, devint le saint patron de la Norvège et le grand chasseur de trolls des contes.",
+    "sources": "https://no.wikipedia.org/wiki/Olavs_saga",
+    "oeuvre": "Saint Olav et les trolls, église de Floda",
+    "artiste": "peinture médiévale",
+    "annee": "XVe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Norges_Helgener_-_Floda_kirke.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4,
+     63.435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-torghatten",
+    "nom": "Torghatten, le chapeau troué",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Torghatten, Brønnøy",
+    "commune": "Brønnøy",
+    "code_insee": "",
+    "departement": "Nordland",
+    "code_dep": "NL",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Sept sœurs se baignaient. Hestmannen, le géant à cheval, a voulu enlever la plus belle, Lekamøya, au galop, dans la nuit. Elle courait plus vite. De colère, il a tiré une flèche. Le roi des montagnes a jeté son chapeau devant, et la flèche est passée au travers. Le soleil s'est levé là-dessus. Tout le monde est resté : les sœurs, le cavalier, la fille, et le chapeau, avec un trou de cent soixante mètres. On passe dedans à pied.",
+    "survie": "Se découvrir en entrant.",
+    "verite": "La mer a creusé le tunnel pendant l'ère glaciaire. Les autres personnages sont des montagnes voisines.",
+    "sources": "https://fr.wikipedia.org/wiki/Torghatten",
+    "oeuvre": "Le trou de Torghatten",
+    "artiste": "photo Jensens",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Torghatten_hol.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.09,
+     65.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-moskstraumen",
+    "nom": "Le Maelström",
+    "autres_noms": "Moskstraumen",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Moskstraumen, Lofoten",
+    "commune": "Lofoten",
+    "code_insee": "",
+    "departement": "Nordland",
+    "code_dep": "NL",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1539 (Olaus Magnus)",
+    "texte": "Au fond, deux géantes esclaves tournent un moulin. On leur avait demandé du sel. Personne ne leur a dit d'arrêter, alors le navire a coulé, et elles tournent encore : l'eau descend par le trou de la meule. Des baleines y sont prises et crient. Un ours a essayé de traverser à la nage. Un pêcheur, chez Edgar Poe, y est entré avec des cheveux noirs. Il en est sorti le soir même. Ils étaient blancs.",
+    "survie": "Penser à dire stop.",
+    "verite": "Un des courants de marée les plus forts du monde, en pleine mer. Les pêcheurs passent à l'étale.",
+    "sources": "https://fr.wikipedia.org/wiki/Moskstraumen",
+    "oeuvre": "Une descente dans le Maelström",
+    "artiste": "Harry Clarke",
+    "annee": "1919",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Maelstrom-Clarke.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.83,
+     67.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-draug",
+    "nom": "Le Draug",
+    "autres_noms": "Draugen",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Lofoten",
+    "commune": "Lofoten",
+    "code_insee": "",
+    "departement": "Nordland",
+    "code_dep": "NL",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle",
+    "texte": "Il a été marin. On ne l'a pas enterré en terre bénite, ou pas enterré du tout. Il a un ciré, et au-dessus, à la place de la tête, un paquet de varech. Il rame dans une moitié de barque, et il va aussi vite que vous. S'il crie, l'un de vous ne rentrera pas. Un garçon qui lui avait échappé a couru par le cimetière et appelé les morts à l'aide. Au matin, il y avait des planches de cercueil et des algues partout.",
+    "survie": "Passer par le cimetière.",
+    "verite": "Jonas Lie et Theodor Kittelsen ont fixé son allure : le ciré, le varech, la demi-barque.",
+    "sources": "https://fr.wikipedia.org/wiki/Draugr",
+    "oeuvre": "Draugen",
+    "artiste": "Theodor Kittelsen",
+    "annee": "1895",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Draugen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4,
+     68.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-utrost",
+    "nom": "Utrøst",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Au large de Røst, Lofoten",
+    "commune": "Lofoten",
+    "code_insee": "",
+    "departement": "Nordland",
+    "code_dep": "NL",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "XIXe siècle (contes d'Asbjørnsen)",
+    "texte": "Un pauvre pêcheur perdu en mer a vu des champs d'orge, là où il n'y a que de l'eau. Trois cormorans se séchaient les ailes. Sur la plage, c'étaient trois frères. Leur père fumait la pipe, sous un chapeau pointu, au milieu de ses vaches. Il l'a gardé quelques jours et lui a donné un bon bateau. On ne trouve Utrøst que si l'on est perdu. Le pêcheur est revenu exprès. Il n'y avait que de l'eau.",
+    "survie": "Se perdre sincèrement.",
+    "verite": "Le conte est l'un des plus beaux du recueil d'Asbjørnsen et Moe. Røst existe, à côté, avec ses cormorans.",
+    "sources": "https://no.wikipedia.org/wiki/Utr%C3%B8st",
+    "oeuvre": "Les Cormorans d’Utrøst",
+    "artiste": "Hans Gude",
+    "annee": "1879",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hans_Gude_-_Illustration_for_The_Cormorants_of_Utr%C3%B6st_-_NG.K%26H.B.07954_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.6,
+     67.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-gufihtar",
+    "nom": "Les Gufihtar",
+    "autres_noms": "Les gens d'en dessous",
+    "famille": "lutin",
+    "icone": "elf-helmet",
+    "lieu": "Terres samies, repère dans le Lyngen",
+    "commune": "repère dans le Lyngen",
+    "code_insee": "",
+    "departement": "Troms",
+    "code_dep": "TM",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition samie",
+    "texte": "Ils vivent sous la terre, comme nous, mais mieux habillés. Leurs rennes sont tachetés et portent des cloches d'argent. Si vous plantez votre tente sur leur porte, vous entendrez pleurer un bébé toute la nuit. Déplacez la tente. S'ils vous invitent, la salle est superbe. Ne mangez rien. Si un de leurs rennes vous plaît, jetez du métal par-dessus : il est à vous, et toute sa descendance.",
+    "survie": "Déplacer la tente.",
+    "verite": "La même tradition existe chez tous les peuples du Nord. Les Samis les disent riches et plutôt justes.",
+    "sources": "https://en.wikipedia.org/wiki/Gufihtar",
+    "oeuvre": "Printemps",
+    "artiste": "John Savio",
+    "annee": "années 1930",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John-Savio-Spring.jpg",
+    "equivalent": "",
+    "zone": "FM,TM"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0,
+     69.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-guovssahas",
+    "nom": "L'Aurore qui écoute",
+    "autres_noms": "Guovssahas",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Tromsø, et tout le ciel du Nord",
+    "commune": "et tout le ciel du Nord",
+    "code_insee": "",
+    "departement": "Troms",
+    "code_dep": "TM",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition samie",
+    "texte": "En same, on l'appelle Guovssahas, la lumière qui s'entend. On ne siffle pas dessous. On n'agite rien de blanc. Un garçon a fait les deux, pour rire, en chantant qu'elle était mal graissée. Elle est descendue un peu. Son frère a couru se cacher sous le traîneau. Au matin, il restait le bonnet, et une odeur de brûlé. Les enfants raisonnables rentrent quand elle danse. Les touristes sortent.",
+    "survie": "Ne pas siffler.",
+    "verite": "Le récit se raconte de la Norvège à la Finlande. On a enregistré de faibles craquements pendant certaines aurores.",
+    "sources": "https://fr.wikipedia.org/wiki/Aurore_polaire",
+    "oeuvre": "Aurore boréale, Tromsø",
+    "artiste": "photo Andi Gentsch",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Troms%C3%B8_Norway.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.95,
+     69.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-senja",
+    "nom": "Le Troll de Senja",
+    "autres_noms": "Senjatrollet",
+    "famille": "geant",
+    "icone": "gluttonous-smile",
+    "lieu": "Skaland, Senja",
+    "commune": "Senja",
+    "code_insee": "",
+    "departement": "Troms",
+    "code_dep": "TM",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1993",
+    "texte": "Il avait dix-huit mètres de haut, cent vingt-cinq tonnes, et le livre des records l'a mesuré : plus grand troll du monde. On entrait par le ventre. Il y avait un restaurant. À côté, il avait une femme et un enfant, un peu plus petits. En mars 2019, la nuit, il a pris feu, et il a brûlé jusqu'au matin. Sa femme est restée. Elle regarde l'endroit.",
+    "survie": "Saluer la veuve.",
+    "verite": "L'incendie ne fut jamais tout à fait expliqué. Les trolls, dit-on, supportent mal la lumière.",
+    "sources": "https://en.wikipedia.org/wiki/Senja",
+    "oeuvre": "Le troll de Senja",
+    "artiste": "photo Chmee2",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Senjatrollet%282%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3,
+     69.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-vardo",
+    "nom": "Les Sorcières de Vardø",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "burning-tree",
+    "lieu": "Mémorial de Steilneset, Vardø",
+    "commune": "Vardø",
+    "code_insee": "",
+    "departement": "Finnmark",
+    "code_dep": "FM",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1621-1663",
+    "texte": "La veille de Noël 1617, dix bateaux ont coulé d'un coup, quarante hommes. Il fallait quelqu'un. On a dit que des femmes avaient fait trois nœuds dans une corde et soufflé dessus. On a jeté Mari Jørgensdatter dans la mer pour voir : elle a flotté. Une montagne, en face, était la porte de l'enfer, et le diable y dansait. Quatre-vingt-onze personnes, dans un pays où il n'y avait presque personne.",
+    "survie": "Lire les noms.",
+    "verite": "Quatre-vingt-onze fenêtres, avec une ampoule chacune, longent la mer. À côté, Louise Bourgeois a mis une chaise qui brûle.",
+    "sources": "https://en.wikipedia.org/wiki/Vard%C3%B8_witch_trials_(1662%E2%80%931663)",
+    "oeuvre": "Le mémorial de Steilneset, Vardø",
+    "artiste": "photo Bjarne Riesto",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Steilneset_Memorial.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.097,
+     70.372
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-beaivi",
+    "nom": "Beaivi",
+    "autres_noms": "La déesse du soleil",
+    "famille": "fee",
+    "icone": "candle-flame",
+    "lieu": "Karasjok",
+    "commune": "Karasjok",
+    "code_insee": "",
+    "departement": "Finnmark",
+    "code_dep": "FM",
+    "region": "Norvège",
+    "precision": "indicatif",
+    "attestation": "Tradition samie",
+    "texte": "L'hiver, elle s'en va, et les gens perdent un peu la tête. À la fin de janvier, elle revient, très basse, une minute. On met alors du beurre sur le montant de la porte, pour qu'elle le lèche, et reprenne des forces. On prie aussi pour ceux que la nuit a rendus fous. Elle revient avec sa fille, dans un enclos fait de bois de rennes. Là où elles passent, l'herbe recommence.",
+    "survie": "Beurrer la porte.",
+    "verite": "Son signe est au centre de beaucoup de tambours samis, un losange avec quatre rayons.",
+    "sources": "https://en.wikipedia.org/wiki/Beaivi",
+    "oeuvre": "Tambour sami portant le soleil",
+    "artiste": "anonyme",
+    "annee": "1691",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rune_drum_1691_AD_crop.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.51,
+     69.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-poulsen",
+    "nom": "Le Tambour d'Anders Poulsen",
+    "autres_noms": "Poala-Ánde",
+    "famille": "figure",
+    "icone": "hooded-figure",
+    "lieu": "Vadsø",
+    "commune": "Vadsø",
+    "code_insee": "",
+    "departement": "Finnmark",
+    "code_dep": "FM",
+    "region": "Norvège",
+    "precision": "commune",
+    "attestation": "1692",
+    "texte": "Il avait près de cent ans. On l'a arrêté parce qu'il avait un tambour. Au tribunal, il s'est fait très aimable : il a expliqué chaque dessin, il a prié, il a frappé, l'anneau a dansé sur la peau. Il a montré le soleil, l'ours, le bateau, les morts. Les juges ne savaient pas quoi en faire et ils ont écrit à Copenhague. Avant la réponse, un valet l'a tué à la hache pendant qu'il dormait. Le tambour est parti au musée.",
+    "survie": "Rendre le tambour.",
+    "verite": "Le musée danois l'a rendu aux Samis de Karasjok en 2022, trois cent trente ans après.",
+    "sources": "https://en.wikipedia.org/wiki/Anders_Poulsen",
+    "oeuvre": "Tambour sami",
+    "artiste": "photo Zouavman Le Zouave",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sami_shamanic_drum.JPG",
+    "equivalent": "un autre tambour sami",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.75,
+     70.075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-pyramiden",
+    "nom": "Pyramiden",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Pyramiden, Spitzberg",
+    "commune": "Spitzberg",
+    "code_insee": "",
+    "departement": "Svalbard",
+    "code_dep": "SV",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1998",
+    "texte": "Une ville soviétique au bout du monde, avec une piscine chauffée, une salle de bal et de l'herbe venue de Sibérie. Mille habitants. En 1998, ils sont partis en quelques mois. Les tasses sont restées sur les tables, les plantes sur les fenêtres, un ballon dans le gymnase. Lénine regarde le glacier. Les mouettes ont pris les étages, une par fenêtre. On vous demandera de rester avec le guide. À cause des ours.",
+    "survie": "Rester avec le guide.",
+    "verite": "Des guides y vivent une partie de l'année. Le froid conserve tout, pour des siècles peut-être.",
+    "sources": "https://fr.wikipedia.org/wiki/Pyramiden",
+    "oeuvre": "Lénine à Pyramiden",
+    "artiste": "photo Zairon",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pyramiden_die_n%C3%B6rdlichste_Leninb%C3%BCste_der_Welt.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.33,
+     78.655
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-longyearbyen",
+    "nom": "La Ville où il est interdit de mourir",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Cimetière de Longyearbyen",
+    "commune": "Cimetière de Longyearbyen",
+    "code_insee": "",
+    "departement": "Svalbard",
+    "code_dep": "SV",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1950",
+    "texte": "Le cimetière est petit, et il est complet. Le sol gelé ne garde pas les morts : il les conserve, puis il les remonte. En 1998, des savants sont venus ouvrir les tombes de sept mineurs, morts de la grippe en 1918. Ils cherchaient le virus. Il était un peu là. Depuis, si vous vous sentez mal, on vous met dans l'avion, poliment. Naître y est difficile aussi. On vous conseille de faire ça ailleurs.",
+    "survie": "Se sentir très bien.",
+    "verite": "Aucune loi ne l'interdit vraiment, mais on n'y enterre plus de cercueils depuis 1950. Les urnes sont admises.",
+    "sources": "https://fr.wikipedia.org/wiki/Longyearbyen",
+    "oeuvre": "Le cimetière de Longyearbyen",
+    "artiste": "photo Godot13",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cemetery_in_Longyearbyen_%28Spitsbergen%29_01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6,
+     78.217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-andree",
+    "nom": "Le Ballon d'Andrée",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "spectre",
+    "lieu": "Virgohamna, île des Danois",
+    "commune": "île des Danois",
+    "code_insee": "",
+    "departement": "Svalbard",
+    "code_dep": "SV",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1897",
+    "texte": "Trois Suédois sont partis pour le pôle en ballon, le 11 juillet 1897, sous les bravos. Le ballon a perdu ses cordes en deux minutes. Puis plus rien pendant trente-trois ans. On les a vus partout, en Sibérie, au Canada. En 1930, la glace a fondu sur une île déserte, et ils étaient là, avec leur journal et un appareil photo. On a développé le film. Il y avait le ballon couché, et eux trois, qui le regardaient.",
+    "survie": "Développer le film.",
+    "verite": "Quatre-vingt-treize photos furent sauvées. On discute encore de ce qui les tua : le froid, l'ours mal cuit, ou autre chose.",
+    "sources": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_polaire_d'Andr%C3%A9e",
+    "oeuvre": "L’Aigle, tombé sur la glace",
+    "artiste": "Nils Strindberg",
+    "annee": "1897",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%22Eagle%22.crashed2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.85,
+     79.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-bouvet",
+    "nom": "La Chaloupe de l'île Bouvet",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Île Bouvet",
+    "commune": "Île Bouvet",
+    "code_insee": "",
+    "departement": "Île Bouvet",
+    "code_dep": "BV",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1964",
+    "texte": "C'est l'île la plus isolée du monde. Aucun arbre, aucun abri, et la glace tombe dans la mer. En 1964, un hélicoptère s'est posé sur la seule plage. Au milieu, dans une mare, une chaloupe. Une paire de rames, un tonneau, un réservoir de cuivre ouvert et aplati. Pas de nom, pas de camp, personne. Deux ans plus tard, d'autres sont venus. La chaloupe n'était plus là.",
+    "survie": "Ne pas laisser sa chaloupe.",
+    "verite": "Elle venait peut-être d'un baleinier soviétique passé en 1958. Personne n'a pu le confirmer.",
+    "sources": "https://fr.wikipedia.org/wiki/%C3%8Ele_Bouvet",
+    "oeuvre": "L’île Bouvet",
+    "artiste": "expédition Norvegia",
+    "annee": "1927",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bouvet_Island_1927.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.38,
+     -54.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "no-janmayen",
+    "nom": "Les Sept de Jan Mayen",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Jan Mayen",
+    "commune": "Jan Mayen",
+    "code_insee": "",
+    "departement": "Jan Mayen",
+    "code_dep": "JM",
+    "region": "Norvège",
+    "precision": "site",
+    "attestation": "1634",
+    "texte": "Sept marins hollandais ont accepté de passer l'hiver sur l'île, pour garder les fours à baleine. On leur a laissé des vivres et un cahier. Ils ont tout noté : le vent, l'ours, les renards, la nuit. Le scorbut. L'écriture devient petite. Au printemps, il n'en restait qu'un pour écrire, puis il a cessé, le 30 avril. Le navire est arrivé le 4 juin. Ils étaient dans leurs lits, l'un avec du fromage à côté de lui, un autre avec un livre.",
+    "survie": "Emporter des citrons.",
+    "verite": "Le journal fut publié à Amsterdam. Le Beerenberg, au-dessus, est le volcan le plus au nord du monde.",
+    "sources": "https://en.wikipedia.org/wiki/Jan_Mayen",
+    "oeuvre": "Le Beerenberg, Jan Mayen",
+    "artiste": "photo Dreizung",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Beerenberg_Jan_Mayen.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.72,
+     70.98
+    ]
+   }
+  }
+ ]
+}

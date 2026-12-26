@@ -1,0 +1,977 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-huldufolk",
+    "nom": "Les Elfes de Hafnarfjörður",
+    "autres_noms": "Huldufólk, le peuple caché",
+    "famille": "lutin",
+    "icone": "elf-helmet",
+    "lieu": "Hamarinn, Hafnarfjörður",
+    "commune": "Hafnarfjörður",
+    "code_insee": "",
+    "departement": "Région de Reykjavik",
+    "code_dep": "RK",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Dieu est venu voir les enfants d'Ève. Elle n'avait pas fini de les laver, elle a caché les sales. Il l'a su : ce que tu caches devant moi sera caché devant les hommes. Ils habitent les rochers. Ils sont grands, bien habillés, et ils ont de meilleures maisons. Quand on trace une route, on demande. À Kópavogur, la foreuse s'est cassée deux fois sur le même rocher. La route fait un détour. Personne n'y croit. Personne ne veut être celui qui conduit la foreuse.",
+    "survie": "Contourner le rocher.",
+    "verite": "En 2014, une route a vraiment été modifiée près de Reykjavik, et un rocher déplacé avec soin.",
+    "sources": "https://fr.wikipedia.org/wiki/Hulduf%C3%B3lk",
+    "oeuvre": "Maisons d’elfes islandaises",
+    "artiste": "photo Christian Bickel",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0 DE",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Elf_houses.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.952,
+     64.069
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-hofdi",
+    "nom": "La Maison Höfði",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Reykjavik",
+    "commune": "Reykjavik",
+    "code_insee": "",
+    "departement": "Région de Reykjavik",
+    "code_dep": "RK",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1952",
+    "texte": "L'ambassadeur britannique entendait des pas, et les tableaux tombaient. Il a écrit à Londres. Londres a fini par vendre la maison, ce qui est rare, à cause des coups et des grincements. En 1986, Reagan et Gorbatchev s'y sont assis face à face pour parler des bombes. Le ministère islandais, interrogé sur la Dame blanche, a répondu qu'il ne confirmait pas et ne démentait pas. Elle n'a gêné personne. Elle voulait voir.",
+    "survie": "Ne rien confirmer.",
+    "verite": "On dit que c'est une jeune fille noyée, ou une condamnée. Le poète Einar Benediktsson habita aussi la maison.",
+    "sources": "https://en.wikipedia.org/wiki/H%C3%B6f%C3%B0i",
+    "oeuvre": "La maison Höfði",
+    "artiste": "photo Miquelvp",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:H%C3%B6f%C3%B0i_mvp.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.906,
+     64.1465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-jolakottur",
+    "nom": "Le Chat de Noël",
+    "autres_noms": "Jólakötturinn",
+    "famille": "bete",
+    "icone": "feline",
+    "lieu": "Lækjartorg, Reykjavik",
+    "commune": "Reykjavik",
+    "code_insee": "",
+    "departement": "Région de Reykjavik",
+    "code_dep": "RK",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1932 (Jóhannes úr Kötlum)",
+    "texte": "Il est plus haut que les maisons, il marche dans la neige la nuit de Noël, et il regarde par les fenêtres ce que les enfants ont reçu. S'ils ont un vêtement neuf, même des chaussettes, il passe. Sinon, il mange d'abord le dîner, puis l'enfant. C'était un bon moyen de finir de tricoter la laine avant l'hiver. Chaque Islandais offre donc des chaussettes, et chaque Islandais dit merci, sincèrement.",
+    "survie": "Porter les chaussettes. Les montrer.",
+    "verite": "Une version lumineuse de cinq mètres s'installe chaque hiver dans le centre.",
+    "sources": "https://fr.wikipedia.org/wiki/J%C3%B3lak%C3%B6tturinn",
+    "oeuvre": "Jólakötturinn, Reykjavik",
+    "artiste": "photo Christine Rondeau",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gato_de_Yule_em_Reykjav%C3%ADk.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.937,
+     64.1475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-gunnuhver",
+    "nom": "Gunna et la marmite",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "flame-claws",
+    "lieu": "Gunnuhver, Reykjanes",
+    "commune": "Reykjanes",
+    "code_insee": "",
+    "departement": "Suðurnes",
+    "code_dep": "SN",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Vers 1700",
+    "texte": "Gunna devait de l'argent au juriste Vilhjálmur, et il lui a pris sa seule marmite. Elle est morte de colère. Son cercueil était trop léger. Quelqu'un a entendu : pas besoin de creuser profond, je ne resterai pas longtemps. On a retrouvé le juriste noir et brisé. Un pasteur a donné à Gunna le bout d'une pelote de laine. La pelote a roulé, elle l'a suivie sans lâcher, et la pelote est tombée dans la boue bouillante. On l'entend au bord. Elle tient toujours le fil.",
+    "survie": "Rendre la marmite.",
+    "verite": "La plus grande mare de boue d'Islande, vingt mètres de large. Le sol change, on reste sur le ponton.",
+    "sources": "https://en.wikipedia.org/wiki/Gunnuhver",
+    "oeuvre": "Gunnuhver",
+    "artiste": "photo Diego Delso",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Gunnuhver%2C_Su%C3%B0urnes%2C_Islandia%2C_2014-08-13%2C_DD_072.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -22.684,
+     63.819
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-marbendill",
+    "nom": "Le Marbendill de Vogar",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "fish-monster",
+    "lieu": "Vogar",
+    "commune": "Vogar",
+    "code_insee": "",
+    "departement": "Suðurnes",
+    "code_dep": "SN",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Un fermier a pêché un homme de mer. Il l'a ramené, et son chien est venu lui faire fête : il a frappé le chien. L'homme de mer a ri. Il a trébuché sur une bosse et il a juré : l'autre a ri. Sa femme l'a embrassé, il a été content, et l'autre a ri encore. Ramène-moi, et je t'expliquerai. Tu frappes qui t'aime. Tu maudis ton trésor, il est sous la bosse. Et tu embrasses celle qui te trompe. Le lendemain, il y avait sept vaches grises sur la plage.",
+    "survie": "S'inquiéter quand il rit.",
+    "verite": "« Alors rit le marbendill » se dit encore en islandais, de quelqu'un qui en sait plus que vous.",
+    "sources": "https://en.wikipedia.org/wiki/Marbendlar",
+    "oeuvre": "La côte de Vogar",
+    "artiste": "photo FeldBum, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Coast_in_Vogar%2C_Iceland.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -22.385,
+     63.982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-bardur",
+    "nom": "Bárður, l'esprit du Snæfell",
+    "autres_noms": "Bárður Snæfellsás",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Arnarstapi",
+    "commune": "Arnarstapi",
+    "code_insee": "",
+    "departement": "Ouest",
+    "code_dep": "VL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XIVe siècle (saga)",
+    "texte": "Il était à moitié troll, à moitié homme, et il avait des filles. Elles jouaient avec leurs cousins. Un garçon a poussé Helga sur un morceau de glace, et la glace est partie au large. Bárður a jeté l'un des garçons dans une crevasse et l'autre d'une falaise. Puis il a tout donné, ses terres, sa maison, et il est entré dans le glacier. Il en sort quand on l'appelle dans la tempête. Helga, elle, n'était pas morte. Elle était au Groenland. Elle s'y plaisait.",
+    "survie": "L'appeler si on se perd.",
+    "verite": "Une grande statue de pierre le montre, à Arnarstapi. La crevasse de Rauðfeldur se visite.",
+    "sources": "https://en.wikipedia.org/wiki/B%C3%A1r%C3%B0ar_saga_Sn%C3%A6fells%C3%A1ss",
+    "oeuvre": "Bárður, Arnarstapi",
+    "artiste": "photo bowlingbal",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Statue_in_Arnarstapi_-_panoramio.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -23.63,
+     64.767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-snaefell",
+    "nom": "Le Snæfellsjökull, porte du centre de la Terre",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Snæfellsjökull",
+    "commune": "Snæfellsjökull",
+    "code_insee": "",
+    "departement": "Ouest",
+    "code_dep": "VL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1864 (Jules Verne)",
+    "texte": "Descends dans le cratère que l'ombre du Scartaris vient caresser avant le premier juillet, voyageur audacieux. C'était écrit en runes, sur un vieux papier. Le professeur Lidenbrock y est allé avec son neveu, qui n'avait pas envie, et un guide islandais, qui ne disait rien. Ils sont ressortis en Italie. En novembre 1993, cinq cents personnes sont montées attendre un vaisseau spatial annoncé pour 21 h 07. Il n'est pas venu. On a tiré un feu d'artifice.",
+    "survie": "Prendre le neveu.",
+    "verite": "Le glacier fond, et en 2012 le sommet s'est retrouvé sans neige pour la première fois connue.",
+    "sources": "https://fr.wikipedia.org/wiki/Sn%C3%A6fellsj%C3%B6kull",
+    "oeuvre": "Voyage au centre de la Terre",
+    "artiste": "Édouard Riou",
+    "annee": "1867",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Voyage_au_centre_de_la_Terre_1867_%28140965323%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -23.776,
+     64.806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-surtshellir",
+    "nom": "Surtshellir, la grotte du géant de feu",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Surtshellir, Hallmundarhraun",
+    "commune": "Hallmundarhraun",
+    "code_insee": "",
+    "departement": "Ouest",
+    "code_dep": "VL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Xe siècle",
+    "texte": "Surtr est le géant noir qui mettra le feu au monde, à la fin, avec son épée. En attendant, il habite ici, dans un tunnel de lave de presque deux kilomètres. On a trouvé au fond un mur, un bateau de pierres, et des os de bêtes, des milliers, brisés menu. Des hors-la-loi, a-t-on dit. Mais on y a déposé aussi des perles, et du rouge venu d'Orient. On ne nourrit pas des hors-la-loi avec des perles. On nourrissait quelqu'un d'autre.",
+    "survie": "Apporter quelque chose à manger.",
+    "verite": "Des archéologues y voient un lieu d'offrandes après l'éruption qui créa la grotte, vers l'an 900.",
+    "sources": "https://en.wikipedia.org/wiki/Surtshellir",
+    "oeuvre": "La grotte de Surtr",
+    "artiste": "Charles Hamilton Smith",
+    "annee": "XIXe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Charles_Hamilton_Smith_-_Cave_of_Surtshellir_or_Robber%27s_Cavern%2C_Iceland_-_B1978.43.1820%2870%29_-_Yale_Center_for_British_Art.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -20.725,
+     64.785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-raudhofdi",
+    "nom": "Rauðhöfði, la baleine à tête rouge",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Hvalfjörður et lac Hvalvatn",
+    "commune": "Hvalfjörður et lac Hvalvatn",
+    "code_insee": "",
+    "departement": "Ouest",
+    "code_dep": "VL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XIXe siècle (contes de Jón Árnason)",
+    "texte": "Un homme oublié sur un îlot a passé l'hiver chez les elfes. L'été d'après, une femme est venue à l'église avec un berceau, et lui a demandé s'il en était le père. Il a dit non. Tu seras la pire des baleines, a-t-elle dit. Il a pris sa course, et il a sauté dans la mer. Il avait un bonnet rouge. Il coulait les bateaux. Un vieux pasteur aveugle, dont les fils s'étaient noyés, l'a attiré avec un bâton jusqu'au fond du fjord, puis dans la rivière, puis en haut de la cascade.",
+    "survie": "Reconnaître l'enfant.",
+    "verite": "Le fjord s'appelle « fjord de la baleine ». On aurait trouvé des os près du lac, au-dessus de la cascade de Glymur.",
+    "sources": "https://en.wikipedia.org/wiki/Hvalvatn",
+    "oeuvre": "Rauðhöfði",
+    "artiste": "gravure de George Pearson",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rau%C3%B0h%C3%B6f%C3%B0i.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.15,
+     64.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-nabrok",
+    "nom": "Le Pantalon de peau",
+    "autres_noms": "Nábrók",
+    "famille": "figure",
+    "icone": "leg",
+    "lieu": "Musée de la sorcellerie, Hólmavík",
+    "commune": "Hólmavík",
+    "code_insee": "",
+    "departement": "Fjords de l’Ouest",
+    "code_dep": "VF",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Il faut un ami, et son accord, par écrit. Quand il meurt, on attend l'enterrement, on le déterre, et l'on retire la peau, d'une seule pièce, à partir de la taille. On l'enfile. Elle colle tout de suite. Dans la poche, façon de parler, on met une pièce volée à une veuve pauvre et un signe magique. L'argent n'y manquera plus. Il faut s'en débarrasser avant de mourir : quelqu'un d'autre doit mettre la jambe droite avant que vous ôtiez la gauche.",
+    "survie": "Lire avant de signer.",
+    "verite": "Le musée en montre une copie. Vingt et une personnes furent brûlées pour magie en Islande, presque toutes des hommes.",
+    "sources": "https://fr.wikipedia.org/wiki/N%C3%A1br%C3%B3k",
+    "oeuvre": "Le pantalon de peau, musée de Hólmavík",
+    "artiste": "photo Bernard McManus",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Necropants_in_Iceland_exhibit.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.68,
+     65.706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-kerling",
+    "nom": "Les Trolls qui creusaient",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "stone-pile",
+    "lieu": "Drangsnes, Fjords de l'Ouest",
+    "commune": "Fjords de l'Ouest",
+    "code_insee": "",
+    "departement": "Fjords de l’Ouest",
+    "code_dep": "VF",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Trois trolls voulaient un pays à eux, sans les gens et leurs cloches. Ils ont décidé de couper les Fjords de l'Ouest du reste de l'Islande, à la pelle, en une nuit. Deux d'un côté, une vieille de l'autre. Les deux avançaient bien. Le jour s'est levé, ils ont couru, trop tard. La vieille a donné un coup de pelle de colère, et un morceau est tombé dans l'eau avec son bœuf dessus. C'est l'île de Grímsey. Elle est à côté, en pierre, à Drangsnes, et elle la regarde.",
+    "survie": "Creuser à trois du même côté.",
+    "verite": "Il ne manquait que sept kilomètres. Du haut de l'île, on voit encore le rocher du bœuf.",
+    "sources": "https://en.wikipedia.org/wiki/Drangsnes",
+    "oeuvre": "La vieille troll, Drangsnes",
+    "artiste": "photo bromr",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kerling-Drangsnes.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.45,
+     65.688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-bildudalur",
+    "nom": "Les Monstres de l'Arnarfjörður",
+    "autres_noms": "Skrímsli",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Bíldudalur",
+    "commune": "Bíldudalur",
+    "code_insee": "",
+    "departement": "Fjords de l’Ouest",
+    "code_dep": "VF",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Aucun fjord d'Islande n'en a autant. On les a classés en quatre sortes. Le mouton de plage marche de travers et sent mauvais. Le cheval de mer. L'homme de mer. Et le coquillard, grand comme un bœuf, couvert de coquilles qui sonnent quand il marche sur les galets. C'est à cela qu'on l'entend venir. Un fermier lui a tiré dessus avec des boutons d'argent, le plomb rebondissait. Plus de deux cents témoignages. Le café du musée est bon.",
+    "survie": "Tendre l'oreille.",
+    "verite": "Le musée des Monstres marins a ouvert en 2009 dans une ancienne conserverie.",
+    "sources": "https://en.wikipedia.org/wiki/B%C3%ADldudalur",
+    "oeuvre": "« Vous êtes prévenus », Arnarfjörður",
+    "artiste": "photo Rob Oo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:You_have_been_warned...._%2831285143278%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -23.6,
+     65.685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-hvitserkur",
+    "nom": "Hvítserkur, le troll des cloches",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "dragon-head",
+    "lieu": "Hvítserkur, Vatnsnes",
+    "commune": "Vatnsnes",
+    "code_insee": "",
+    "departement": "Nord-Ouest",
+    "code_dep": "NV",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il habitait en face, et il entendait la cloche de l'abbaye de Þingeyrar. Il ne la supportait pas. Une nuit, il a traversé la baie à pied pour aller l'arracher. Il a mal calculé. Le matin l'a trouvé à quinze mètres du bord, penché en avant. Les gens y voient un dinosaure qui boit, ou un rhinocéros. Les oiseaux l'ont blanchi, d'où son nom : chemise blanche. Quelqu'un a cimenté ses pieds pour qu'il ne tombe pas. La cloche sonne encore.",
+    "survie": "Mettre des bouchons d'oreilles.",
+    "verite": "Un reste de lave de quinze mètres, percé de deux trous par la mer. Des phoques vivent à côté.",
+    "sources": "https://fr.wikipedia.org/wiki/Hv%C3%ADtserkur",
+    "oeuvre": "Hvítserkur",
+    "artiste": "photo Jakub Hałun",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hv%C3%ADtserkur%2C_a_basalt_stack_in_northwest_Iceland%2C_20240715_1123_0831.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -20.636,
+     65.606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-solveig",
+    "nom": "Solveig de Miklibær",
+    "autres_noms": "Miklabæjar-Solveig",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Miklibær, Skagafjörður",
+    "commune": "Skagafjörður",
+    "code_insee": "",
+    "departement": "Nord-Ouest",
+    "code_dep": "NV",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1786",
+    "texte": "Solveig aimait le pasteur Oddur. Il en a épousé une autre. Elle s'est tuée, et le règlement interdisait la terre bénite. Elle est venue en rêve : si tu ne veux pas me donner de tombe, tu n'en auras pas. Huit ans après, Oddur est rentré un soir d'hiver à cheval. On a entendu frapper à la vitre. On a trouvé le cheval, le fouet, un gant. Pas lui. Le domestique avait vu quelque chose et n'a jamais voulu le dire.",
+    "survie": "Lui donner sa tombe.",
+    "verite": "Oddur Gíslason disparut vraiment le 1er octobre 1786. En 1937, on enterra des os dits de Solveig en terre bénite, avec sa permission.",
+    "sources": "https://en.wikipedia.org/wiki/Miklib%C3%A6r",
+    "oeuvre": "L’église de Miklibær",
+    "artiste": "photo Eysteinn Guðni Guðnason",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Miklib%C3%A6r.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.35,
+     65.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-glamur",
+    "nom": "Glámur",
+    "autres_noms": "Le revenant de la saga de Grettir",
+    "famille": "spectre",
+    "icone": "flame-claws",
+    "lieu": "Vallée de Vatnsdalur",
+    "commune": "Vallée de Vatnsdalur",
+    "code_insee": "",
+    "departement": "Nord-Ouest",
+    "code_dep": "NV",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XIVe siècle (Saga de Grettir)",
+    "texte": "Un berger suédois, grand, gris, désagréable. Il a mangé de la viande la veille de Noël, et on l'a retrouvé mort dans la neige, bleu, gonflé comme un bœuf. On n'a pas pu le porter à l'église. Alors il est revenu. Il s'asseyait à cheval sur le toit et tapait des talons. Grettir l'a attendu, et la maison s'est cassée autour d'eux. Au dernier moment, la lune est sortie, et Glámur l'a regardé. Grettir a gagné. Il n'a plus jamais pu rester seul dans le noir.",
+    "survie": "Ne pas croiser son regard.",
+    "verite": "Grettir, hors-la-loi pendant dix-neuf ans, mourut sur l'île de Drangey. Un mot islandais pour « illusion » vient de Glámur.",
+    "sources": "https://en.wikipedia.org/wiki/Gl%C3%A1mr",
+    "oeuvre": "Grettir et Glámur",
+    "artiste": "Henry Justice Ford",
+    "annee": "1902",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_book_of_romance_-_b%26w_plate_facing_page_372.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -20.22,
+     65.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-galdraloftur",
+    "nom": "Loftur le sorcier",
+    "autres_noms": "Galdra-Loftur",
+    "famille": "figure",
+    "icone": "hooded-figure",
+    "lieu": "Cathédrale de Hólar",
+    "commune": "Cathédrale de Hólar",
+    "code_insee": "",
+    "departement": "Nord-Ouest",
+    "code_dep": "NV",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1722",
+    "texte": "Loftur étudiait à Hólar, et il en savait trop. Il lui manquait la Peau-Rouge, le livre de magie enterré avec le pire des évêques. Une nuit, il est monté en chaire et il a récité la messe à l'envers. Les tombes se sont ouvertes. L'évêque Gottskálk est sorti le dernier, avec le livre sous le bras. Il s'est moqué. Loftur a tendu la main, il touchait la couverture, et son ami, qui tenait la corde de la cloche, a tiré. Trop tôt. Il est mort en regardant une main grise sortir de l'eau.",
+    "survie": "Laisser l'ami tranquille avec la corde.",
+    "verite": "Loftur Þorsteinsson fut bien élève à Hólar vers 1720. Une pièce de 1914 l'a rendu célèbre.",
+    "sources": "https://en.wikipedia.org/wiki/Galdra-Loftur",
+    "oeuvre": "Signes magiques islandais",
+    "artiste": "Jón Árnason",
+    "annee": "1862",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:J%C3%B3n_%C3%81rnason_-_%C3%8Dslenzkar_%C3%BEj%C3%B3%C3%B0s%C3%B6gur_og_%C3%A6fint%C3%BDri_-_1862_-_p._446.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.112,
+     65.735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-djakninn",
+    "nom": "Le Diacre de Myrká",
+    "autres_noms": "Djákninn á Myrká",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Myrká, Hörgárdalur",
+    "commune": "Hörgárdalur",
+    "code_insee": "",
+    "departement": "Nord-Est",
+    "code_dep": "NE",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XIXe siècle (contes de Jón Árnason)",
+    "texte": "Le diacre devait venir chercher Guðrún pour Noël. La glace a cassé sous son cheval. Personne ne l'a dit à Guðrún. Le soir, il a frappé. Elle est montée derrière lui, avec un seul bras dans son manteau. La lune est sortie, son chapeau a glissé, et elle a vu l'os. Il a dit : la lune glisse, la mort chevauche, vois-tu la tache blanche à ma nuque, Garún, Garún ? Il ne pouvait pas prononcer son nom : Guð veut dire Dieu. La tombe était ouverte. Elle a tenu la corde de la cloche. Il a eu le manteau.",
+    "survie": "N'enfiler qu'une manche.",
+    "verite": "Le plus connu des contes de fantômes islandais, publié par Jón Árnason en 1862.",
+    "sources": "https://en.wikipedia.org/wiki/Deacon_of_Dark_River",
+    "oeuvre": "Le Diacre de Myrká",
+    "artiste": "gravure d’après Jules Worms",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dj%C3%A1kninn_%C3%A1_Myrk%C3%A1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -18.38,
+     65.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-gryla",
+    "nom": "Grýla et les treize lutins de Noël",
+    "autres_noms": "Jólasveinar",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Dimmuborgir, Mývatn",
+    "commune": "Mývatn",
+    "code_insee": "",
+    "departement": "Nord-Est",
+    "code_dep": "NE",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "Elle a mangé son premier mari, il l'ennuyait. Elle a quinze queues et un grand sac. Avant Noël, elle ramasse les enfants pénibles et elle en fait un ragoût. Ses treize fils descendent l'un après l'autre, un par nuit : Lèche-Cuillère, Claque-Porte, Vole-Saucisse, Renifle-Porte, Mendie-Bougie. Ils sont devenus gentils, ils laissent un cadeau dans la chaussure. Ou une pomme de terre. Leur mère, elle, n'a pas changé.",
+    "survie": "Cirer ses chaussures. Être gentil dès le 11.",
+    "verite": "En 1746, une ordonnance danoise interdit aux parents d'utiliser ces histoires pour effrayer les enfants.",
+    "sources": "https://fr.wikipedia.org/wiki/Gr%C3%BDla",
+    "oeuvre": "Grýla et sa marmite",
+    "artiste": "photo Andrii Gladii",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%D2%90%D1%80%D1%96%D0%BB%D0%B0_%28%D1%96%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%29_%D0%BD%D0%B0_%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B8%D1%89%D1%96_%D0%9A%D0%B5%D0%BF%D0%BB%D0%B0%D0%B2%D1%96%D0%BA.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.91,
+     65.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-thorgeirsboli",
+    "nom": "Le Taureau de Þorgeir",
+    "autres_noms": "Þorgeirsboli",
+    "famille": "bete",
+    "icone": "cow",
+    "lieu": "Fnjóskadalur",
+    "commune": "Fnjóskadalur",
+    "code_insee": "",
+    "departement": "Nord-Est",
+    "code_dep": "NE",
+    "region": "Islande",
+    "precision": "commune",
+    "attestation": "XVIIIe siècle",
+    "texte": "Þorgeir avait demandé une fille en mariage, et elle avait refusé. Il a acheté un veau nouveau-né et l'a écorché, mais pas jusqu'au bout. Puis il l'a envoyé. Le taureau traîne sa peau derrière lui, retenue à la queue. Les autres fantômes s'assoient dessus et se font tirer comme sur un traîneau. Il a rendu la fille folle. Ensuite, il est revenu demander du travail à Þorgeir. Þorgeir est mort sous un gros chat gris, qui était peut-être lui.",
+    "survie": "Accepter le refus.",
+    "verite": "Le sorcier Þorgeir Stefánsson vécut au XVIIIe siècle. Le peintre Jón Stefánsson a représenté la bête.",
+    "sources": "https://en.wikipedia.org/wiki/%C3%9Eorgeirsboli",
+    "oeuvre": "Fnjóskadalur",
+    "artiste": "photo Bjarki Sigursveinsson from Ísafjörður, Icela, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fnj%C3%B3skadalur_%284674551307%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.93,
+     65.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-asbyrgi",
+    "nom": "Ásbyrgi, l'empreinte de Sleipnir",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "horseshoe",
+    "lieu": "Ásbyrgi",
+    "commune": "Ásbyrgi",
+    "code_insee": "",
+    "departement": "Nord-Est",
+    "code_dep": "NE",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Odin passait au-dessus de l'Islande sur son cheval à huit pattes. Sleipnir a touché terre d'un seul sabot, un instant, et il est reparti. L'empreinte fait trois kilomètres et demi de long, avec des murs de cent mètres et une forêt dedans. Au fond, il y a un étang très calme. Dans la falaise, les elfes ont leur église, leur école et leur salle de concert. C'est la capitale. On vous demande de fermer la barrière.",
+    "survie": "Fermer la barrière.",
+    "verite": "Des crues énormes, venues d'un glacier, l'ont creusé il y a quelques milliers d'années.",
+    "sources": "https://fr.wikipedia.org/wiki/%C3%81sbyrgi",
+    "oeuvre": "Odin sur Sleipnir",
+    "artiste": "manuscrit islandais",
+    "annee": "XVIIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:S%C3%81M_66%2C_80v%2C_Odin_on_Sleipnir.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.503,
+     66.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-lagarfljot",
+    "nom": "Le Ver du Lagarfljót",
+    "autres_noms": "Lagarfljótsormur",
+    "famille": "marin",
+    "icone": "sea-serpent",
+    "lieu": "Lac Lagarfljót, Egilsstaðir",
+    "commune": "Egilsstaðir",
+    "code_insee": "",
+    "departement": "Est",
+    "code_dep": "AL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1345",
+    "texte": "On a donné à une petite fille un anneau d'or, et un petit ver à poser dessus, pour que l'or grandisse. C'est le ver qui a grandi. La boîte a craqué. Elle a jeté le tout dans le lac. Des Finnois sont venus chercher l'or. Ils sont remontés vite : il est attaché par les deux bouts, ont-ils dit, et il y a pire dessous. Quand son dos se lève, l'année sera mauvaise. En 2012, un fermier l'a filmé. Une commission a voté : sept voix contre six, la vidéo est vraie.",
+    "survie": "Poser le ver sur autre chose.",
+    "verite": "La commission de 2014 a vraiment siégé, pour savoir s'il fallait lui verser une prime promise.",
+    "sources": "https://fr.wikipedia.org/wiki/Lagarflj%C3%B3tsormur",
+    "oeuvre": "Le Lagarfljót",
+    "artiste": "photo Henna, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 1.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lagarfljot.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -14.72,
+     65.16
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-alfaborg",
+    "nom": "La Reine des elfes d'Álfaborg",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "elf-helmet",
+    "lieu": "Álfaborg, Borgarfjörður eystri",
+    "commune": "Borgarfjörður eystri",
+    "code_insee": "",
+    "departement": "Est",
+    "code_dep": "AL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Au milieu du village, il y a une colline ronde, et la reine de tous les elfes d'Islande y habite. On voulait bâtir l'église dessus. Quelqu'un a rêvé qu'elle venait en discuter, très courtoisement, et l'on a bâti l'église à côté. Le peintre Kjarval a fait le tableau de l'autel : Jésus prêche, debout sur la colline des elfes, et les gens du village écoutent. L'évêque a refusé de le bénir. Il est toujours là.",
+    "survie": "Bâtir à côté.",
+    "verite": "Le festival de musique du village, l'été, se tient chez elle, sous la colline.",
+    "sources": "https://en.wikipedia.org/wiki/Borgarfj%C3%B6r%C3%B0ur_eystri",
+    "oeuvre": "Álfaborg",
+    "artiste": "photo Schorle",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%C3%81lfaborg%2C_Iceland.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.806,
+     65.524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-hekla",
+    "nom": "L'Hekla, porte de l'Enfer",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "flame-claws",
+    "lieu": "Hekla",
+    "commune": "Hekla",
+    "code_insee": "",
+    "departement": "Sud",
+    "code_dep": "SL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1104",
+    "texte": "En 1104, elle a couvert la moitié du pays. Les moines d'Europe ont su tout de suite ce que c'était. L'un d'eux a écrit que la Sicile n'était qu'un petit fourneau à côté. On voyait des corbeaux de fer entrer et sortir : des âmes. On entendait pleurer. Quand il y avait une bataille quelque part, elle s'allumait. Personne n'y est monté avant 1750. Les sorcières y vont à Pâques. Elle se réveille avec trente minutes de préavis.",
+    "survie": "Descendre avant la trente et unième.",
+    "verite": "Un des volcans les plus actifs d'Islande. Sa dernière éruption remonte à l'an 2000.",
+    "sources": "https://fr.wikipedia.org/wiki/Hekla",
+    "oeuvre": "L’Hekla en éruption",
+    "artiste": "gravure",
+    "annee": "1683",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Hekla_%28Iceland%29_erupting%2C_1718.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.67,
+     63.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-reynisdrangar",
+    "nom": "Les Trolls de Reynisdrangar",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "stone-pile",
+    "lieu": "Reynisfjara, Vík",
+    "commune": "Vík",
+    "code_insee": "",
+    "departement": "Sud",
+    "code_dep": "SL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Deux trolls tiraient un trois-mâts vers la plage. Il était lourd, l'équipage criait, et ils se disaient : encore un peu. Le soleil est sorti de derrière Vík. Le navire aussi est devenu de la pierre. Un homme avait perdu sa femme, prise par ces deux-là. Il est venu leur faire jurer de ne plus tuer personne. Ils ont juré. La mer, en dessous, n'a rien juré du tout. Elle envoie parfois une vague beaucoup plus longue que les autres.",
+    "survie": "Ne jamais tourner le dos à la mer.",
+    "verite": "La plage de sable noir est vraiment dangereuse. Des panneaux et des feux préviennent des vagues.",
+    "sources": "https://fr.wikipedia.org/wiki/Reynisdrangar",
+    "oeuvre": "Reynisdrangar",
+    "artiste": "photo Redido964",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Reynisdrangar_Sea_Stacks_at_Reynisfjara_Beach.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.02,
+     63.402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-katla",
+    "nom": "Katla et la culotte magique",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "witch-face",
+    "lieu": "Mýrdalsjökull",
+    "commune": "Mýrdalsjökull",
+    "code_insee": "",
+    "departement": "Sud",
+    "code_dep": "SL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Katla tenait la maison à l'abbaye de Þykkvabær. Tout le monde la craignait. Elle avait une culotte qui permettait de courir sans jamais être fatigué. Barði, le berger, l'a empruntée pour rassembler les moutons. Elle l'a su. Elle l'a noyé dans le tonneau de petit-lait. L'hiver a passé, le tonneau a baissé, et elle répétait : on va bientôt voir Barði. Puis elle a mis la culotte, elle a couru vers le glacier et elle a sauté. Le volcan s'est ouvert derrière elle.",
+    "survie": "Demander avant d'emprunter.",
+    "verite": "Le volcan Katla a fait sa dernière grande éruption en 1918. On le surveille de près.",
+    "sources": "https://en.wikipedia.org/wiki/Katla_(volcano)",
+    "oeuvre": "L’éruption du Katla",
+    "artiste": "photo Kjartan Guðmundsson",
+    "annee": "1918",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Katla_1918.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.05,
+     63.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-skogafoss",
+    "nom": "Le Coffre de Þrasi",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Skógafoss",
+    "commune": "Skógafoss",
+    "code_insee": "",
+    "departement": "Sud",
+    "code_dep": "SL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "Xe siècle",
+    "texte": "Þrasi, le premier habitant, a caché son or derrière la cascade avant de mourir. Il y tenait et il l'a dit en vers. Longtemps, on a vu briller un coin du coffre, à travers l'eau, au soleil. Des jeunes gens sont entrés, ils ont attrapé l'anneau de la poignée, et ils ont tiré. L'anneau est venu. Le coffre, non. Il s'est enfoncé un peu plus. L'anneau a servi de poignée à la porte de l'église. Il est au musée. L'arc-en-ciel montre où chercher.",
+    "survie": "Suivre l'arc-en-ciel, avec un ciré.",
+    "verite": "L'anneau de fer se voit au musée de Skógar, à côté de la chute de soixante mètres.",
+    "sources": "https://fr.wikipedia.org/wiki/Sk%C3%B3gafoss",
+    "oeuvre": "Skógafoss",
+    "artiste": "photo pjt56",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sk%C3%B3gafoss-pjt.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.512,
+     63.532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "is-drekkingarhylur",
+    "nom": "La Mare aux Noyées",
+    "autres_noms": "Drekkingarhylur",
+    "famille": "eau",
+    "icone": "drowning",
+    "lieu": "Þingvellir",
+    "commune": "Þingvellir",
+    "code_insee": "",
+    "departement": "Sud",
+    "code_dep": "SL",
+    "region": "Islande",
+    "precision": "site",
+    "attestation": "1590-1749",
+    "texte": "On venait au Parlement en famille, on y vendait du cuir, on y trouvait un mari. Dans un coin de la rivière, sous le pont, il y a un trou d'eau très clair. On y mettait les femmes qui avaient eu un enfant sans permission. Dans un sac, avec une corde. Les hommes, on leur coupait la tête, à côté, ou on les laissait partir. Dix-huit noms connus. Des touristes y jettent une pièce en faisant un vœu. Ils n'ont pas lu le panneau.",
+    "survie": "Lire le panneau.",
+    "verite": "Þingvellir est au patrimoine mondial. L'Althing s'y réunit de 930 à 1798.",
+    "sources": "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
+    "oeuvre": "La Mare aux Noyées, Þingvellir",
+    "artiste": "photo Olga Ernst",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Drekkingarhylur%2C_%C3%9Eingvellir_%28Iceland%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -21.118,
+     64.258
+    ]
+   }
+  }
+ ]
+}

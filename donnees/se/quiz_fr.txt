@@ -1,0 +1,21 @@
+se-stallo|Qu'a-t-on vendu à Stallo pour mieux voir dans le noir ?|Un masque de plomb fondu|Des lunettes|Une lampe|Une carotte|Il a dit merci.
+se-storsjo|Avec quoi a-t-on voulu appâter le monstre du Storsjön ?|Un petit cochon|Un violon|Un pasteur|De la confiture d'airelles|Le roi avait cotisé pour le cochon.
+se-gavlebock|Qu'arrive-t-il presque chaque année au Bouc de Gävle ?|Il brûle|Il s'envole|Il se marie|Il mange le sapin|C'est de la paille. Il prend les choses avec chaleur.
+se-borgvattnet|Que reçoit-on après une nuit au presbytère de Borgvattnet ?|Un certificat|Une bénédiction|Un tricot|La facture du fantôme|Les trois dames ont tricoté sans s'arrêter.
+se-harga|Qu'y avait-il sous la botte du violoneux de Hårga ?|Un sabot|Un trou|Une semelle à ressort|Une dette|On danse très bien avec.
+se-fetmats|Comment la fiancée de Fet-Mats l'a-t-elle retrouvé après quarante-deux ans ?|Il n'avait pas vieilli|Il avait écrit|Il chantait|Il avait gardé le même chapeau|Elle, si.
+se-skogsra|À quoi reconnaît-on la Skogsrå ?|Elle est creuse par derrière|Elle sent le poisson|Elle a trois bras|Elle fume la pipe|On ne le voit que quand elle s'en va.
+se-lassemaja|Comment Lasse-Maja échappait-il aux gendarmes ?|Déguisé en femme|En creusant|En courant à l'envers|En se rendant|Il leur montrait même le chemin.
+se-silverpilen|Qui descend à Kymlinge, dit-on ?|Seuls les morts|Seuls les contrôleurs|Les touristes|Les élans|La correspondance est mauvaise.
+se-nacken|Que faut-il apporter à Näcken pour apprendre le violon ?|Un gigot|Un violon|Une partition|Une serviette|Si la viande est maigre, il s'arrête à l'accordage.
+se-blenda|Comment Blenda a-t-elle battu l'armée danoise ?|En l'invitant à dîner|Aux échecs|Avec un géant|En la perdant dans les bois|Le repas était très réussi.
+se-blakulla|Que renvoient par la poste des visiteurs de Blåkulla ?|Des cailloux|Des balais|Leur billet|Des chats noirs|Avec une lettre d'excuses.
+se-hoburg|Pourquoi le Vieux de Hoburgen a-t-il refusé le baptême ?|Thor était invité|Il n'avait rien à se mettre|C'était trop loin|Il n'aime pas les enfants|Il a envoyé un beau cadeau.
+se-rosenbom|Que faut-il faire du chapeau du vieux Rosenbom ?|Le soulever|L'essayer|Le brosser|L'acheter|C'est là qu'on met l'argent.
+se-finn|Que voulait le géant Finn pour bâtir la cathédrale de Lund ?|Le soleil et la lune|Trente sacs d'or|Un dimanche sur deux|Une vache|Il est encore accroché au pilier.
+=|10|Tous les doigts. Näcken peut commencer la leçon.|Apportez un gigot, un jeudi soir. Bien gras.
+=|8|Très bien. Le bouc est encore debout.|Pour ce soir.
+=|6|Les Vittror vous laissent passer|Prévenez quand même avant de jeter l'eau chaude.
+=|4|La Skogsrå vous a regardé de face|Ne lui donnez pas votre nom.
+=|2|Il reste de quoi soulever un chapeau|Rosenbom vous remercie.
+=|0|Stallo vous trouve très intelligent|Méfiez-vous du compliment.

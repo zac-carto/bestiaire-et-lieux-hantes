@@ -11,9 +11,11 @@ const CRIS = {
   geant: ['geant1', 'geant2', 'geant3', 'geant4'],
   spectre: ['spectre1', 'spectre2', 'spectre3', 'spectre4'],
   figure: ['spectre4', 'spectre2'],
+  marin: ['dragon_eau1', 'dragon_eau2', 'eau3'],
   // lieux (composer_lieux.py)
   chateau: ['chateau1', 'chateau2', 'chateau3'], sacre: ['sacre1', 'sacre2', 'sacre3'], foret: ['foret1', 'foret2', 'foret3'],
   eau: ['eau1', 'eau2', 'eau3'], pierre: ['pierre1', 'pierre2', 'pierre3'], ville: ['ville1', 'ville2', 'ville3'],
+  navire: ['noyade', 'eau3', 'spectre3'], ile: ['eau3', 'eau1', 'fee_mer1'],
 };
 const loups = ['loup2', 'loup1', 'loup3'], eaux = ['dragon_eau1', 'dragon_eau2', 'dragon3'], mer = ['fee_mer1', 'fee_mer2', 'fee3'];
 const CRIS_PROPRES = {

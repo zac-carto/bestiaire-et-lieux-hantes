@@ -1,0 +1,21 @@
+is-gunnuhver|Qu'a-t-on pris à Gunna pour ses dettes ?|Sa marmite|Son cheval|Son nom|Sa pelote|Elle a eu une très grande marmite, à la fin.
+is-marbendill|Combien de fois l'homme de mer a-t-il ri ?|Trois|Une|Jamais|Sept|Le fermier n'a pas trouvé cela drôle.
+is-snaefell|Par où ressort-on, chez Jules Verne, quand on entre par le Snæfellsjökull ?|Par l'Italie|Par la cave|Par Paris|On ne ressort pas|Le guide islandais n'a fait aucun commentaire.
+is-nabrok|Que faut-il obtenir avant de fabriquer le pantalon de peau ?|L'accord de l'ami, par écrit|Ses mesures|Du fil noir|Un miroir|Un vrai ami relit avant de signer.
+is-kerling|Que voulaient faire les trois trolls avec leurs pelles ?|Couper un morceau de l'Islande|Trouver de l'eau chaude|Enterrer un curé|Planter un arbre|Ils avaient presque fini. On dit toujours ça.
+is-bildudalur|Comment entend-on venir le coquillard ?|Ses coquilles sonnent|Il tousse|Il chante la messe|On ne l'entend pas|Un carillon, la nuit, sur les galets.
+is-hvitserkur|Pourquoi le troll Hvítserkur est-il sorti de chez lui ?|La cloche l'énervait|Il avait soif|Pour prendre le soleil|Pour voter|Il a eu le soleil quand même.
+is-djakninn|Pourquoi le diacre de Myrká dit-il Garún au lieu de Guðrún ?|Il ne peut pas dire le mot Dieu|Il a froid|Il s'est trompé de fille|Il lui manque la langue|C'est à cela qu'elle aurait dû faire attention.
+is-gryla|Qu'est-il arrivé au premier mari de Grýla ?|Elle l'a mangé|Il est au bureau|Il a fui en Norvège|Il est devenu le chat|Il l'ennuyait.
+is-thorgeirsboli|Que traîne le taureau de Þorgeir derrière lui ?|Sa propre peau|Une charrue|Une casserole|Un pasteur|Les autres fantômes s'en servent de traîneau.
+is-asbyrgi|Qu'est-ce qui a creusé Ásbyrgi ?|Le sabot de Sleipnir|La hache d'un nain|Une cuillère|Un éternuement|Un seul sabot. Il en a huit.
+is-lagarfljot|Qu'a décidé une commission en 2014 sur la vidéo du Ver ?|Qu'elle était vraie|Qu'elle était floue|Qu'il fallait la refaire|De démissionner|Sept voix contre six. Le ver s'est abstenu.
+is-hekla|Que voyait-on entrer dans l'Hekla ?|Des corbeaux de fer|Des touristes|Des moines|Des moutons|Des âmes, disait-on. Elles ne ressortaient pas bronzées.
+is-katla|Que permettait la culotte de Katla ?|De courir sans fatigue|De voler|De parler aux moutons|D'être invisible|Rendez toujours ce que vous empruntez.
+is-skogafoss|Qu'ont rapporté ceux qui tiraient sur le coffre de Þrasi ?|Une poignée|Tout l'or|Un rhume et un arc-en-ciel|Þrasi|Elle est au musée. Le coffre, non.
+=|10|Tous les doigts. Loftur vous passe le livre.|Ne tirez pas la cloche trop tôt.
+=|8|Très bien. Un cadeau dans la chaussure.|Grýla vous a rayé de la liste, pour cette année.
+=|6|Les elfes vous ouvrent la barrière|Refermez-la.
+=|4|Une pomme de terre|C'est toujours mieux que le ragoût.
+=|2|Vous tenez le bout du fil|Ne suivez pas la pelote.
+=|0|Le soleil se lève, et vous n'avez pas fini de creuser|Vous serez très photographié.

@@ -4,9 +4,11 @@ Une seule carte, un seul lien, plusieurs pays :
 
 - **France** : 176 créatures et 68 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer s'ouvrent dans un bandeau dépliant, sous la France, dans le volet des pays.
 - **Allemagne** : 108 créatures et 55 lieux, en français, en anglais et en allemand. Chaque Land a au moins trois légendes.
-- **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (20 et 11, îles des Antilles comprises), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
-- **États-Unis** (171 créatures et 99 lieux : deux fiches ou plus par État, davantage dans les plus grands, plus Porto Rico, les îles Vierges, Guam, les Mariannes et les Samoa), **Canada** (88 et 34, dans toutes les provinces et tous les territoires), **Nauru** (4 et 2) : en français et en anglais.
-- **Royaume-Uni** (137 et 48 : tous les comtés d'Angleterre, l'Écosse, le pays de Galles, l'Irlande du Nord, et quatorze îles et territoires dans le bandeau dépliant), **Irlande** (34 et 15, les vingt-six comtés) : en français et en anglais.
+- **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (19 et 12, îles des Antilles comprises), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
+- **États-Unis** (165 créatures et 105 lieux : deux fiches ou plus par État, davantage dans les plus grands, plus Porto Rico, les îles Vierges, Guam, les Mariannes et les Samoa), **Canada** (84 et 38, dans toutes les provinces et tous les territoires), **Nauru** (4 et 2) : en français et en anglais.
+- **Royaume-Uni** (136 et 49 : tous les comtés d'Angleterre, l'Écosse, le pays de Galles, l'Irlande du Nord, et quatorze îles et territoires dans le bandeau dépliant), **Irlande** (34 et 15, les vingt-six comtés) : en français et en anglais.
+- **Suède** (32 créatures, 18 lieux), **Norvège** (27 et 18, avec le Svalbard, Jan Mayen et l'île Bouvet), **Danemark** (23 et 8, avec les Féroé et le Groenland), **Finlande** (14 et 17, avec Åland), **Islande** (20 et 7) : en français et en anglais.
+- **Eaux internationales** (26 et 22, code `xw`) : monstres marins, vaisseaux fantômes, îles fantômes. Pas de pays : les « régions » sont les océans, et la ligne « Origine » de la fiche dit d'où vient la légende (colonnes `origine` et `origine_iso` du CSV). Les positions sont en grande partie indicatives.
 - **Continents** : toucher « Europe » réunit les fiches de tous ses pays ; l'onglet des départements y montre les pays. Rien à préparer : `js/pays.js` les assemble.
 
 **Pour l'ouvrir : double-clic sur `index.html`.** Aucun serveur ni installation. Une connexion internet sert seulement au fond détaillé (OpenStreetMap), qui apparaît quand on zoome.
@@ -19,7 +21,7 @@ Une seule carte, un seul lien, plusieurs pays :
 | `js/pays.js`, `js/monde.js` | La liste des pays et le volet « Continent et pays ». Au départ, la page ne charge que les données d'un pays |
 | `js/monde-fond.js` | Le fond mondial (généré par `construire_monde.py`) |
 | `drapeaux.webp`, `js/drapeaux.js` | Les drapeaux et blasons, dans une seule image (`construire_drapeaux.py`) ; origine de chacun dans `donnees/drapeaux.txt` |
-| `pays/xx.js`, `donnees/xx/` | Un pays (de, be, ch, nl, ad, mc, li, ca, us, nr). Exemple, l'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
+| `pays/xx.js`, `donnees/xx/` | Un pays (de, be, ch, nl, ad, mc, li, ca, us, nr, gb, ie, se, no, dk, fi, is, xw). Exemple, l'Allemagne : fichier généré, et ses sources (CSV, textes anglais et allemands, quiz, fonds) |
 | `donnees/creatures.csv` | **La table à modifier** (séparateur « ; », UTF-8) |
 | `donnees/creatures.geojson` | La même table, à glisser dans QGIS (WGS84) |
 | `donnees/*.geojson` | Fond : France, départements, pays voisins, cours d'eau et tracés lissés qui portent leurs noms |
@@ -104,3 +106,7 @@ Déposer tout le contenu du dossier dans un dépôt GitHub, puis Settings > Page
 - MapLibre GL JS, licence BSD 3 clauses.
 
 Zacharie Bonnin, géomaticien-cartographe, 2026.
+
+## Images
+
+Chaque fiche cherche une image de sa propre légende : statue du lieu, tableau, gravure, photo de l'endroit. Aucune image ne sert deux fois. Quand on n'a trouvé que l'image d'une légende voisine, le crédit le dit (colonne `equivalent`). Pour quelques monstres jamais dessinés, une silhouette a été ajoutée sur une vraie photo du lac ou de la mer : le crédit le dit aussi.

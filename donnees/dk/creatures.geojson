@@ -1,0 +1,1121 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-holger",
+    "nom": "Holger Danske",
+    "autres_noms": "Ogier le Danois",
+    "famille": "figure",
+    "icone": "viking-helmet",
+    "lieu": "Casemates de Kronborg, Elseneur",
+    "commune": "Elseneur",
+    "code_insee": "",
+    "departement": "Hovedstaden",
+    "code_dep": "HO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Il dort assis sous le château, l'épée sur les genoux. Sa barbe a poussé à travers la table. À Noël, un ange vient lui dire que tout va bien, et il se rendort. Quand le Danemark sera en danger, il se lèvera, et la table cassera. Un paysan est descendu un jour. Donne-moi la main, a dit le vieux. Le paysan lui a tendu une barre de fer. Holger l'a serrée. Bien, a-t-il dit, il y a encore des hommes au Danemark.",
+    "survie": "Tendre une barre de fer.",
+    "verite": "C'est l'Ogier des chansons de geste françaises. Un groupe de résistants prit son nom pendant la guerre.",
+    "sources": "https://fr.wikipedia.org/wiki/Ogier_de_Danemarche",
+    "oeuvre": "Holger Danske, Kronborg",
+    "artiste": "Hans Peder Pedersen-Dan, photo Superchilum",
+    "annee": "1907",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Holger_Danske%2C_Kronborg_2023.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.621,
+     56.039
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-sirene",
+    "nom": "La Petite Sirène",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Langelinie, Copenhague",
+    "commune": "Copenhague",
+    "code_insee": "",
+    "departement": "Hovedstaden",
+    "code_dep": "HO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1837 (Andersen)",
+    "texte": "Elle a donné sa voix pour des jambes, et chaque pas était un couteau. Le prince la trouvait gentille. Il en a épousé une autre. Ses sœurs ont coupé leurs cheveux et lui ont apporté une lame : tue-le, et tu redeviens sirène. Elle a jeté la lame dans l'eau, et elle est devenue de l'écume. Sur son rocher, à Copenhague, on lui a scié la tête deux fois, et le bras une fois. Elle n'a rien dit. Elle ne peut pas.",
+    "survie": "Lui parler de la mer.",
+    "verite": "La statue date de 1913. Beaucoup de visiteurs la trouvent petite. C'est dans le titre.",
+    "sources": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne_(Copenhague)",
+    "oeuvre": "Havfrue, la sirène",
+    "artiste": "Elisabeth Jerichau-Baumann, photo Elisabeth Baumann",
+    "annee": "1873",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Elisabeth_Jerichau_Baumann_havfruen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.599,
+     55.693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-gefion",
+    "nom": "Gefion et ses fils-bœufs",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "cow",
+    "lieu": "Fontaine de Gefion, Copenhague",
+    "commune": "Copenhague",
+    "code_insee": "",
+    "departement": "Hovedstaden",
+    "code_dep": "HO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "XIIIe siècle (Edda)",
+    "texte": "Le roi de Suède lui a dit en riant : tu auras toute la terre que tu pourras labourer en un jour et une nuit. Gefion avait quatre fils, d'un géant. Elle les a changés en bœufs. La charrue est entrée si profond que le morceau s'est détaché. Ils l'ont tiré jusqu'à la mer, vers l'ouest. C'est l'île de Sjælland. En Suède, il est resté un lac. Les caps de l'un entrent dans les baies de l'autre. Le roi ne rit plus.",
+    "survie": "Ne pas promettre de terre en riant.",
+    "verite": "Le lac laissé en Suède serait le Mälar. Sur une carte, c'est plutôt le Vänern qui ressemble.",
+    "sources": "https://fr.wikipedia.org/wiki/Gefjon",
+    "oeuvre": "La fontaine de Gefion",
+    "artiste": "photo Peter Elfelt",
+    "annee": "1925",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gefion_Fountain_photografed_by_Peter_Elfelt_in_1925.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5975,
+     55.6895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-krollebolle",
+    "nom": "Krølle-Bølle",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Langebjerg, Bornholm",
+    "commune": "Bornholm",
+    "code_insee": "",
+    "departement": "Hovedstaden",
+    "code_dep": "HO",
+    "region": "Danemark",
+    "precision": "commune",
+    "attestation": "1946",
+    "texte": "Il a deux cornes, une queue avec une houppe, et il habite avec ses parents dans une colline de Bornholm. Quand minuit sonne, sa mère dit le mot, la colline se lève sur des piliers, et ils sortent pêcher. Bobbasina, sa mère, a une seule dent. Bobbarækus, son père, fume. Un marin anglais l'a emmené un jour avec une glace à la vanille. Il est rentré à la nage. Depuis, il a une glace à son nom.",
+    "survie": "Offrir une glace.",
+    "verite": "Ludvig Mahler l'inventa pour ses enfants dans les années 1940, à partir des « gens d'en dessous » des légendes de l'île.",
+    "sources": "https://da.wikipedia.org/wiki/Kr%C3%B8lle-B%C3%B8lle",
+    "oeuvre": "Krølle-Bølle au feu vert, Rønne",
+    "artiste": "photo Fyrtaarn",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ampelm%C3%A4nnchen_Kr%C3%B8lle-B%C3%B8lle_gr%C3%BCn_%28mit_Hintergrund%29_%C3%98stergade_S%C3%B8ndergade_R%C3%B8nne_P1220036_2025-08-20_yj.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.755,
+     55.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-dragsholm",
+    "nom": "Le Château de Dragsholm",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Dragsholm",
+    "commune": "Dragsholm",
+    "code_insee": "",
+    "departement": "Sjælland",
+    "code_dep": "SJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1578",
+    "texte": "On y compte une centaine de fantômes, dont trois sérieux. La Dame grise remercie pour un mal de dents bien soigné. La Dame blanche était la fille du château : son père l'a murée. Dans les années 1930, des ouvriers ont ouvert un mur et trouvé un squelette en robe blanche. Le troisième est le comte de Bothwell, mari de la reine d'Écosse. Il est resté cinq ans enchaîné à un pilier. Il traverse la cour en voiture, à grand bruit.",
+    "survie": "Laisser passer la voiture.",
+    "verite": "Bothwell mourut là en 1578. Le château est aujourd'hui un hôtel.",
+    "sources": "https://en.wikipedia.org/wiki/Dragsholm_Castle",
+    "oeuvre": "Le château de Dragsholm",
+    "artiste": "photo Bococo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dragsholm_%28Sj%C3%A6lland%29.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.391,
+     55.771
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-elverkonge",
+    "nom": "Le Roi des elfes de Stevns",
+    "autres_noms": "Elverkongen",
+    "famille": "lutin",
+    "icone": "dolmen",
+    "lieu": "Stevns",
+    "commune": "Stevns",
+    "code_insee": "",
+    "departement": "Sjælland",
+    "code_dep": "SJ",
+    "region": "Danemark",
+    "precision": "indicatif",
+    "attestation": "Moyen Âge",
+    "texte": "Il règne sur la presqu'île de Stevns, et aucun roi de chair ne peut y passer la nuit. Ses soldats sont des chênes le jour. Ses filles dansent sur la colline. Elles ont invité messire Oluf, à cheval, la veille de son mariage. Il a dit non trois fois, poliment. L'une d'elles l'a touché entre les épaules. Il est rentré, il a demandé de l'eau. Au matin, la fiancée a soulevé la couverture rouge.",
+    "survie": "Changer de route la veille des noces.",
+    "verite": "De cette ballade, Goethe tira Le Roi des aulnes, par une erreur de traduction entre elfe et aulne.",
+    "sources": "https://en.wikipedia.org/wiki/Elveskud",
+    "oeuvre": "Messire Oluf à la colline des elfes",
+    "artiste": "Agnes Slott-Møller",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Agnes_Slott-M%C3%B8ller_-_Ridder_Oluf_ud_i_Elverh%C3%B8j.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.42,
+     55.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-isefjord",
+    "nom": "Le Troll de l'Isefjord",
+    "autres_noms": "Isefjordstrolden",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Bouche de l'Isefjord",
+    "commune": "Bouche de l'Isefjord",
+    "code_insee": "",
+    "departement": "Sjælland",
+    "code_dep": "SJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "Un troll barrait l'entrée du fjord. Un homme par bateau, c'était le tarif. On tirait au sort. Les chanoines de Roskilde ont écrit à Rome, et le pape a envoyé la tête de saint Lucius. Le bateau est arrivé au passage, le troll est sorti. On a levé la relique. Il a dit : Lucius et Roskilde, vous m'avez chassé, honte à vous. Il est parti. L'eau est restée un peu blanche, là où il était.",
+    "survie": "Avoir une tête de rechange.",
+    "verite": "Le crâne existe, conservé à Copenhague. Des analyses ont montré qu'il date d'après la mort du vrai Lucius.",
+    "sources": "https://da.wikipedia.org/wiki/Isefjordstrolden",
+    "oeuvre": "La cathédrale de Roskilde",
+    "artiste": "photo KDLarsen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:RoskildeDomkirke-OlufMortensen.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.83,
+     55.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-klintekonge",
+    "nom": "Le Roi de la falaise de Møn",
+    "autres_noms": "Klintekongen",
+    "famille": "geant",
+    "icone": "dwarf-king",
+    "lieu": "Møns Klint",
+    "commune": "Møns Klint",
+    "code_insee": "",
+    "departement": "Sjælland",
+    "code_dep": "SJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "La falaise est blanche, cent vingt-huit mètres, et il habite dedans. Il a un cheval noir, une calèche, et une femme très belle. Quand une guerre menace le Danemark, il sort avec son armée, et l'on entend passer des chevaux là où il n'y a que du vent. Il s'entend bien avec le roi de Stevns, et moins bien avec celui de Rügen. Certains disent que c'est Odin, à la retraite. Il a demandé qu'on ne fauche pas la dernière gerbe. Pour le cheval.",
+    "survie": "Laisser une gerbe.",
+    "verite": "La craie est faite de coquilles vieilles de soixante-dix millions d'années. On y cherche des fossiles.",
+    "sources": "https://da.wikipedia.org/wiki/M%C3%B8ns_Klint",
+    "oeuvre": "La falaise de Møn",
+    "artiste": "Carl Frederik Aagaard",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Carl_Frederik_Aagaard_-_Udsigt_mod_M%C3%B8ns_Klint.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.548,
+     54.966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-grendel",
+    "nom": "Grendel",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "flame-claws",
+    "lieu": "Gammel Lejre",
+    "commune": "Gammel Lejre",
+    "code_insee": "",
+    "departement": "Sjælland",
+    "code_dep": "SJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "VIIIe siècle environ",
+    "texte": "Le roi avait bâti la plus belle salle du monde, et l'on y chantait tard. Dans le marais, quelqu'un n'arrivait pas à dormir. Il est venu, une nuit, et il a emporté trente hommes. Il est revenu le lendemain. Cela a duré douze ans. Beowulf l'a attendu couché, sans épée, et lui a pris la main. Grendel a compris tout de suite. Il est rentré chez sa mère sans son bras. Elle n'a pas aimé cela du tout.",
+    "survie": "Chanter moins fort.",
+    "verite": "Le poème est anglais, mais l'histoire est danoise. À Lejre, on a retrouvé de très grandes salles de cette époque.",
+    "sources": "https://fr.wikipedia.org/wiki/Grendel_(monstre)",
+    "oeuvre": "Grendel",
+    "artiste": "J. R. Skelton",
+    "annee": "1908",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stories_of_beowulf_grendel.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.97,
+     55.606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-egeskov",
+    "nom": "La Poupée d'Egeskov",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Egeskov, Fionie",
+    "commune": "Fionie",
+    "code_insee": "",
+    "departement": "Danemark-du-Sud",
+    "code_dep": "SY",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1554",
+    "texte": "Le château est posé sur une forêt de chênes, plantée droit dans le lac. Sous la flèche de la tour, au grenier, il y a un coussin, et sur le coussin, un petit bonhomme de bois. Il ne faut pas le bouger. S'il quitte son coussin, le château descendra dans le lac, la nuit de Noël. On ne sait pas qui l'a mis là. À Noël, la famille lui parle doucement, et elle dort ailleurs.",
+    "survie": "Ne pas ranger.",
+    "verite": "Le château de 1554 repose vraiment sur des pieux de chêne. Le bonhomme est sous un drap, avec un écriteau.",
+    "sources": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d'Egeskov",
+    "oeuvre": "Le château d’Egeskov",
+    "artiste": "photo pedrik",
+    "annee": "1995",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Egeskov_Castle%2C_Denmark_-_1995-8.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.489,
+     55.176
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-spliid",
+    "nom": "Maren Spliid",
+    "autres_noms": "Maren Splids",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Ribe",
+    "commune": "Ribe",
+    "code_insee": "",
+    "departement": "Danemark-du-Sud",
+    "code_dep": "SY",
+    "region": "Danemark",
+    "precision": "commune",
+    "attestation": "1641",
+    "texte": "Didrik était tailleur, et son métier marchait mal. Celui du mari de Maren marchait bien. Une nuit, trois femmes sont entrées dans sa chambre, a-t-il dit, et l'une lui a soufflé dans la bouche. Le matin, il a vomi quelque chose qui bougeait. L'évêque a dit que ce n'était pas naturel. Le tribunal a acquitté Maren. Le tailleur est allé voir le roi. Le 9 novembre 1641, on l'a attachée à une échelle. Il avait enfin des clients.",
+    "survie": "Se méfier du concurrent.",
+    "verite": "Maren est la plus connue des sorcières danoises. Ribe a un musée des chasses aux sorcières.",
+    "sources": "https://en.wikipedia.org/wiki/Maren_Spliid",
+    "oeuvre": "La plaque de Maren Spliid, Ribe",
+    "artiste": "photo Wolfgang Sauber",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ribe_-_Hexenhaus_Inschrift.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.762,
+     55.328
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-jelling",
+    "nom": "Les Pierres de Jelling",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "dragon-spiral",
+    "lieu": "Jelling",
+    "commune": "Jelling",
+    "code_insee": "",
+    "departement": "Danemark-du-Sud",
+    "code_dep": "SY",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Vers 965",
+    "texte": "Harald à la Dent bleue a mis une grande pierre entre deux collines, en souvenir de son père et de sa mère, et surtout de lui-même. Dessus, un lion se bat contre un serpent, et le Christ se tient dans des branches, comme Odin. Son père devait être sous la butte nord. On a ouvert : un trou vide, bien rangé. Il était sous l'église, dans du tissu d'or. Son fils l'avait déménagé, le jour où il a changé de dieu.",
+    "survie": "Demander avant de déménager les morts.",
+    "verite": "La pierre est au patrimoine mondial. Le Bluetooth des téléphones porte le nom et les initiales runiques de Harald.",
+    "sources": "https://fr.wikipedia.org/wiki/Pierres_de_Jelling",
+    "oeuvre": "Le Christ de la pierre de Jelling, copie peinte",
+    "artiste": "photo Matt Brown",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jelling_Stone_image_of_Christ.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.42,
+     55.756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-tollund",
+    "nom": "L'Homme de Tollund",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Bjældskovdal, Silkeborg",
+    "commune": "Silkeborg",
+    "code_insee": "",
+    "departement": "Jutland central",
+    "code_dep": "MJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "IVe siècle avant notre ère",
+    "texte": "Deux frères coupaient de la tourbe, en 1950. Il y avait un visage. Ils ont appelé la police, il avait l'air mort de la veille. Un bonnet, une ceinture, une barbe de deux jours. Il plisse un peu le front, comme quelqu'un qui cherche un mot. Il avait mangé de la bouillie. Autour de son cou, une corde tressée, bien faite. On ne sait pas qui était fâché, des hommes ou des dieux. Il a deux mille quatre cents ans.",
+    "survie": "Parler doucement.",
+    "verite": "Sans doute un sacrifice. Au musée de Silkeborg, seule la tête est d'origine.",
+    "sources": "https://fr.wikipedia.org/wiki/Homme_de_Tollund",
+    "oeuvre": "L’Homme de Tollund",
+    "artiste": "photo Głosik",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:01973_Tollundmanden.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.39,
+     56.164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-molbo",
+    "nom": "Les Molbos",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Mols",
+    "commune": "Mols",
+    "code_insee": "",
+    "departement": "Jutland central",
+    "code_dep": "MJ",
+    "region": "Danemark",
+    "precision": "indicatif",
+    "attestation": "1771",
+    "texte": "Une cigogne piétinait le blé. Les gens de Mols ont envoyé le berger la chasser. Mais il avait de grands pieds, il allait tout abîmer. Alors ils l'ont assis sur une barrière, et ils sont entrés à huit dans le blé pour le porter. Une autre fois, la guerre venait, ils ont caché la cloche de l'église en mer. Pour la retrouver, ils ont fait une encoche dans le bord du bateau, juste à l'endroit où ils l'avaient jetée.",
+    "survie": "Faire confiance à l'encoche.",
+    "verite": "Chaque pays a son village de sots. Celui des Danois existe, et ses habitants en vendent les livres.",
+    "sources": "https://da.wikipedia.org/wiki/Molbohistorier",
+    "oeuvre": "Les Molbos cherchent leurs jambes",
+    "artiste": "gravure danoise",
+    "annee": "1887",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Molbos_leg_sorting.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.53,
+     56.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-valravn",
+    "nom": "Le Valravn",
+    "autres_noms": "Le corbeau des morts",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Himmelbjerget",
+    "commune": "Himmelbjerget",
+    "code_insee": "",
+    "departement": "Jutland central",
+    "code_dep": "MJ",
+    "region": "Danemark",
+    "precision": "indicatif",
+    "attestation": "Moyen Âge (ballades)",
+    "texte": "C'est un corbeau qui a mangé un roi mort sur le champ de bataille. Il a mangé le cœur, et il a pris l'esprit avec. La reine était en mer, le vent ne venait pas. Il s'est posé sur le mât. Je te donne le vent si tu me donnes ce qui est sous ta ceinture. Elle a jeté ses clés. Ce n'était pas les clés. Des années plus tard, il est revenu chercher le garçon. S'il boit le sang d'un enfant, il redevient chevalier.",
+    "survie": "Demander des précisions.",
+    "verite": "Il vient d'anciennes ballades danoises, comme celle de Germand Gladensvend.",
+    "sources": "https://fr.wikipedia.org/wiki/Valravn",
+    "oeuvre": "Corbeau des Féroé, timbre",
+    "artiste": "Postverk Føroya",
+    "annee": "1995",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stamp_of_Faroe_Islands_-_1995_-_Colnect_44429_-_Pied_Raven_Corvus_corax_varius.jpeg",
+    "equivalent": "un corbeau des Féroé",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.685,
+     56.105
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-marskstig",
+    "nom": "Marsk Stig, le hors-la-loi de Hjelm",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Île de Hjelm",
+    "commune": "Île de Hjelm",
+    "code_insee": "",
+    "departement": "Jutland central",
+    "code_dep": "MJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1286",
+    "texte": "Le roi Erik dormait dans une grange, à Finderup, la nuit de la Sainte-Cécile. Au matin, il avait cinquante-six blessures. On a condamné le maréchal Stig : le roi avait, dit la chanson, trop bien gardé sa femme pendant la guerre. Il est parti sur l'île de Hjelm, avec de la pierre, et il a frappé sa propre monnaie. Il y est mort. On l'a enterré de nuit, sans dire où. Ses deux filles ont marché jusqu'en Norvège en demandant leur pain.",
+    "survie": "Ne pas dormir dans la grange.",
+    "verite": "On n'a jamais su qui avait tué le roi. Les fausses pièces ont bien été retrouvées sur l'île.",
+    "sources": "https://en.wikipedia.org/wiki/Stig_Andersen_Hvide",
+    "oeuvre": "Les Conjurés quittent Finderup",
+    "artiste": "Otto Bache",
+    "annee": "1882",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Otto_Bache_-_De_sammensvorne_rider_fra_Finderup.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.804,
+     56.133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-voergaard",
+    "nom": "Ingeborg Skeel de Voergaard",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Château de Voergaard",
+    "commune": "Château de Voergaard",
+    "code_insee": "",
+    "departement": "Jutland du Nord",
+    "code_dep": "NJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1604",
+    "texte": "Elle fermait la mesure d'un coup sec, et il en manquait toujours un peu. L'architecte avait fini le château. Elle a demandé s'il pourrait en faire un plus beau. Oui, a-t-il dit. Elle l'a poussé dans la douve. Un pasteur l'a conjurée après sa mort et l'a envoyée au fond du marais. Elle revient d'un pas de coq par an. Quand elle sera au château, il s'écroulera. Elle a fait la moitié du chemin.",
+    "survie": "Répondre non, celui-ci est parfait.",
+    "verite": "Ingeborg Skeel a vécu ici jusqu'en 1604. Les archives la montrent plutôt généreuse avec les pauvres.",
+    "sources": "https://en.wikipedia.org/wiki/Voergaard_Castle",
+    "oeuvre": "Ingeborg Skeel",
+    "artiste": "anonyme",
+    "annee": "XVIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ingeborg_Skeel.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.353,
+     57.243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-borglum",
+    "nom": "L'Abbaye de Børglum",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Børglum",
+    "commune": "Børglum",
+    "code_insee": "",
+    "departement": "Jutland du Nord",
+    "code_dep": "NJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "L'évêque Oluf Glob voulait l'héritage de sa cousine. Elle est allée à Rome, elle a eu gain de cause, et lui l'a attendue. La nuit de Noël, son fils est entré dans l'église de Hvidbjerg avec des hommes en armes, et l'évêque est tombé devant l'autel. On le revoit, tête nue, avec sa crosse. Des moines sans tête l'accompagnent. Le sang est resté sur la pierre. On a changé la pierre. Il est resté.",
+    "survie": "Partager l'héritage.",
+    "verite": "Hans Christian Andersen raconta l'histoire dans L'Évêque de Børglum et son parent.",
+    "sources": "https://en.wikipedia.org/wiki/B%C3%B8rglum_Abbey",
+    "oeuvre": "L’abbaye de Børglum",
+    "artiste": "photo Gunnar Bach Pedersen",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:B%C3%B8rglum_Kloster4.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8,
+     57.367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-lindholm",
+    "nom": "Lindholm Høje",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Lindholm Høje, Nørresundby",
+    "commune": "Nørresundby",
+    "code_insee": "",
+    "departement": "Jutland du Nord",
+    "code_dep": "NJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Ve au XIe siècle",
+    "texte": "Sept cents tombes sur une colline, et chaque homme a son bateau. Un bateau de pierres, posées en pointe, avec la proue vers le fjord. Quand il était brûlé dedans, on considérait qu'il était parti. On pouvait alors reprendre les pierres pour le suivant. Une nuit, vers l'an mille, une tempête de sable a tout recouvert d'un coup. Sous le sable, il y avait un champ fraîchement labouré, avec la trace de la charrette, et d'un pied.",
+    "survie": "Marcher entre les bateaux.",
+    "verite": "C'est le plus grand cimetière viking de Scandinavie. Le sable l'a protégé pendant mille ans.",
+    "sources": "https://fr.wikipedia.org/wiki/Lindholm_H%C3%B8je",
+    "oeuvre": "Lindholm Høje",
+    "artiste": "photo Simon Wedege Petersen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lindholm_H%C3%B8je_2.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.913,
+     57.078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-skagen",
+    "nom": "L'Église ensablée de Skagen",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Skagen",
+    "commune": "Skagen",
+    "code_insee": "",
+    "departement": "Jutland du Nord",
+    "code_dep": "NJ",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1795",
+    "texte": "Le sable est monté doucement. D'abord les tombes, puis le mur, puis la porte. Le dimanche, les paroissiens apportaient des pelles et creusaient pour entrer à la messe. Cela a duré vingt ans. En 1795, le roi a dit qu'on pouvait arrêter. On a démoli l'église, et l'on a laissé la tour, pour les marins. Le reste est dessous, avec l'autel, et le plancher, et ceux qui avaient payé leur place.",
+    "survie": "Apporter sa pelle.",
+    "verite": "La dune est encore là. La tour blanche dépasse de dix-huit mètres.",
+    "sources": "https://en.wikipedia.org/wiki/Sand-Covered_Church",
+    "oeuvre": "La vieille église de Skagen, la nuit",
+    "artiste": "Johannes Wilhjelm",
+    "annee": "1910",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Johannes_Wilhjelm%2C_Skagens_gamle_kirke._Nat%2C_1910._SKM1393%2C_Skagens_Kunstmuseer.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.54,
+     57.713
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-kopakonan",
+    "nom": "La Femme-phoque de Mikladalur",
+    "autres_noms": "Kópakonan",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Mikladalur, Kalsoy",
+    "commune": "Kalsoy",
+    "code_insee": "",
+    "departement": "Îles Féroé",
+    "code_dep": "FO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "La treizième nuit, les phoques quittent leur peau sur la plage et dansent. Un garçon de Mikladalur en a caché une. La fille a dû le suivre. Ils ont eu des enfants. Il portait la clé du coffre à sa ceinture, et un jour, il l'a oubliée. Elle a éteint le feu, rangé les couteaux, et elle est partie. Plus tard, les hommes ont tué un grand phoque et ses deux petits. Elle est revenue pour le dîner. Il en mourra autant qu'il en faut pour faire le tour de l'île, en se tenant la main.",
+    "survie": "Rendre la peau.",
+    "verite": "La statue de bronze date de 2014. En 2015, une vague de onze mètres est passée dessus sans l'abîmer.",
+    "sources": "https://fr.wikipedia.org/wiki/K%C3%B3pakonan",
+    "oeuvre": "La Femme-phoque, timbre des Féroé",
+    "artiste": "Edward Fuglø",
+    "annee": "2007",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stamp_of_Faroe_Islands_-_2007_-_Colnect_461257_-_The_Seal_Woman.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.77,
+     62.336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-risin",
+    "nom": "Le Géant et la Sorcière",
+    "autres_noms": "Risin og Kellingin",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Pointe d'Eiði, Eysturoy",
+    "commune": "Eysturoy",
+    "code_insee": "",
+    "departement": "Îles Féroé",
+    "code_dep": "FO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Les géants d'Islande voulaient les Féroé. Ils ont envoyé un géant et sa femme les chercher, avec une corde. Lui est resté dans l'eau, elle est montée attacher la montagne. Elle a tiré : le sommet s'est fendu. Elle a recommencé. Ils ont tiré toute la nuit, ils se sont disputés, et ils n'ont pas regardé l'heure. Le soleil s'est levé. Ils sont encore là, debout dans les vagues, tournés vers l'Islande. Elle a les jambes écartées. C'est elle, la plus petite.",
+    "survie": "Mettre un réveil.",
+    "verite": "Deux rochers de plus de soixante-dix mètres. Des géologues pensent que la femme tombera dans une prochaine tempête.",
+    "sources": "https://en.wikipedia.org/wiki/Risin_og_Kellingin",
+    "oeuvre": "Risin et Kellingin",
+    "artiste": "photo David Cross - Davidx at wts wikivoyage",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 1.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Risin_and_Killingin%2C_sea_stacks_off_Eysturoy.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1,
+     62.325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-nykur",
+    "nom": "Le Nykur du Sørvágsvatn",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "horse-head",
+    "lieu": "Lac Sørvágsvatn, Vágar",
+    "commune": "Vágar",
+    "code_insee": "",
+    "departement": "Îles Féroé",
+    "code_dep": "FO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il vit au fond du lac, un petit cheval gris qui n'a l'air de rien. Ses sabots sont à l'envers, c'est à cela qu'on le reconnaît. Les enfants montent dessus, et ils restent collés. Un petit garçon était trop bas pour monter. Il a crié à son frère Niklas. Mais il ne parlait pas bien, il a dit : Nika ! Le cheval a cru entendre son nom. Il a tout lâché, et il a disparu.",
+    "survie": "Regarder les sabots.",
+    "verite": "Un cheval de fer se cabre aujourd'hui dans le lac. Vu de la falaise, le lac a l'air de flotter au-dessus de la mer.",
+    "sources": "https://fr.wikipedia.org/wiki/Nykur",
+    "oeuvre": "Le lac Sørvágsvatn",
+    "artiste": "photo Ekrem Canli, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:S%C3%B8rv%C3%A1gsvatn_from_Tr%C3%A6lan%C3%ADpa.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.24,
+     62.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-beinta",
+    "nom": "La Méchante Beinta",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Viðareiði",
+    "commune": "Viðareiði",
+    "code_insee": "",
+    "departement": "Îles Féroé",
+    "code_dep": "FO",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Beinta avait épousé un pasteur. Il est mort. Elle en a épousé un deuxième. Il est mort. Le troisième, Peter Arrheboe, était un homme bon, et on l'avait prévenu. On raconte qu'elle faisait dire la messe par la peur, qu'elle refusait le pain aux enfants, et qu'un sorcier est venu une nuit se battre avec elle, sans bruit, avec les yeux. Peter a perdu la raison. Elle lui a fermé la porte. Il neigeait.",
+    "survie": "Ne pas être le troisième.",
+    "verite": "Beinta Broberg vécut de 1667 à 1752. L'écrivain Jørgen-Frantz Jacobsen en fit son roman Barbara.",
+    "sources": "https://en.wikipedia.org/wiki/Beinta_Broberg",
+    "oeuvre": "L’église de Viðareiði",
+    "artiste": "photo Erik Christensen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Church_of_vidareidi%2C_faroe_islands2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.533,
+     62.362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-qivittoq",
+    "nom": "Le Qivittoq",
+    "autres_noms": "Celui qui est parti dans la montagne",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Fjord de Nuuk",
+    "commune": "Fjord de Nuuk",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Quelqu'un lui a parlé mal, ou une femme a dit non. Il est parti sans se retourner, vers l'intérieur. Le premier hiver, il faut qu'il meure un peu : ses doigts, son nez. S'il tient cinq jours, il comprend les renards. Après, il n'est plus un homme. Il vole, il court plus vite que le vent, il s'habille de peaux de lièvre. Il vient la nuit regarder par la fenêtre du village. On met un peu de viande dehors. Il a une famille, ici.",
+    "survie": "Lui parler gentiment avant.",
+    "verite": "Beaucoup de Groenlandais connaissent un récit de qivittoq dans leur propre famille.",
+    "sources": "https://en.wikipedia.org/wiki/Qivittoq",
+    "oeuvre": "L’homme de l’intérieur, conte groenlandais",
+    "artiste": "Aron de Kangeq",
+    "annee": "vers 1860",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aron_fra_Kangeq%2C_Usungussak-_Indlandsboen_tr%C3%A6kker_harpunen_ud_%2C_%2C_KKS13358m%2C_Statens_Museum_for_Kunst.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.6,
+     64.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-tupilak",
+    "nom": "Le Tupilak",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "goblin-head",
+    "lieu": "Tasiilaq",
+    "commune": "Tasiilaq",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "commune",
+    "attestation": "Tradition inuite",
+    "texte": "On le fabrique la nuit, sans le dire à personne. Un os de chien, une peau d'oiseau, quelque chose pris à un mort. On chante dessus, on le nourrit, on le met à la mer avec un nom. Il va trouver l'homme de ce nom. Mais si l'homme est plus fort que vous, le tupilak s'arrête, réfléchit, et il rentre. Il n'y a qu'une façon de s'en sortir : tout avouer, à voix haute, devant tout le monde. C'est ce que les gens détestent le plus.",
+    "survie": "Avouer.",
+    "verite": "Les premiers visiteurs voulaient en voir. On leur en a sculpté dans des dents de cachalot, et c'est devenu un art.",
+    "sources": "https://fr.wikipedia.org/wiki/Tupilak",
+    "oeuvre": "Tupilak",
+    "artiste": "photo Ansgar Walk",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tupilak_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -37.64,
+     65.61
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-sassuma",
+    "nom": "La Mère de la mer",
+    "autres_noms": "Sassuma Arnaa",
+    "famille": "marin",
+    "icone": "mermaid",
+    "lieu": "Rivage de Nuuk",
+    "commune": "Rivage de Nuuk",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Tradition inuite",
+    "texte": "Quand il n'y a plus de phoques, c'est que les gens se sont mal conduits. Leurs fautes tombent au fond et se prennent dans ses cheveux. Elle n'a pas de doigts pour se peigner. Alors, de colère, elle retient les bêtes sous elle, toutes. Un chaman doit descendre. Il passe devant le chien, il entre, il la prend par les cheveux, il la calme, et il la coiffe. Les phoques sortent un par un. Il remonte avec de la crasse plein les mains.",
+    "survie": "Descendre avec un peigne.",
+    "verite": "À Nuuk, la statue de Christian Rosing est dans l'eau à marée haute. Au Canada, on l'appelle Sedna.",
+    "sources": "https://fr.wikipedia.org/wiki/Sedna",
+    "oeuvre": "La Mère de la mer, Nuuk",
+    "artiste": "photo amanderson2",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mermaid_statue_Nuuk_Greenland.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.746,
+     64.181
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-hvalsey",
+    "nom": "L'Église de Hvalsey",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Hvalsey, Qaqortoq",
+    "commune": "Qaqortoq",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "1408",
+    "texte": "Le 16 septembre 1408, Thorstein Olafsson a épousé Sigrid Björnsdottir. Il y avait du monde, on a publié les bans trois dimanches. L'année d'avant, un homme avait été brûlé pour avoir séduit une femme avec des vers. Les mariés sont repartis en Islande. C'est la dernière chose qu'on sait des Vikings du Groenland. Après cinq siècles, ils ne répondent plus. Les murs sont debout, la fenêtre aussi. Aucun signe de bataille. On dirait qu'ils sont sortis.",
+    "survie": "Frapper quand même.",
+    "verite": "Le froid, l'isolement et le commerce de l'ivoire qui cessa expliquent sans doute leur départ.",
+    "sources": "https://fr.wikipedia.org/wiki/%C3%89glise_de_Hvalsey",
+    "oeuvre": "L’église de Hvalsey",
+    "artiste": "photo jtstewart",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hvalsey_Church_2014_04.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -45.782,
+     60.828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-egede",
+    "nom": "Le Monstre de Hans Egede",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-serpent",
+    "lieu": "Au large de Nuuk",
+    "commune": "Au large de Nuuk",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "6 juillet 1734",
+    "texte": "Hans Egede était pasteur, on le trouvait ennuyeux, et il ne mentait pas. Le 6 juillet 1734, une chose est sortie de l'eau plus haut que le mât. Une tête pointue, elle soufflait comme une baleine, avec de larges nageoires et la peau toute ridée. Le corps finissait comme celui d'un serpent. Elle est retombée en arrière, et la queue s'est levée à une longueur de navire de la tête. Il l'a noté dans son journal, entre la météo et les baptêmes.",
+    "survie": "Le noter à sa place.",
+    "verite": "Le dessin, fait par le missionnaire Bing, a fait le tour du monde. Peut-être une baleine, vue sous un drôle d'angle.",
+    "sources": "https://fr.wikipedia.org/wiki/Hans_Egede",
+    "oeuvre": "Le serpent de mer de Hans Egede",
+    "artiste": "d’après le missionnaire Bing",
+    "annee": "1734",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hans_Egede_1734_sea_serpent.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.6,
+     63.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-narval",
+    "nom": "La Femme-narval",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Uummannaq",
+    "commune": "Uummannaq",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "indicatif",
+    "attestation": "Tradition inuite",
+    "texte": "Une mère n'était pas bonne pour son fils aveugle. Il avait tué l'ours, elle a gardé la viande et lui a dit qu'il avait raté. Un plongeon l'a guéri en le trempant trois fois dans le lac. Il n'a rien dit. À la chasse au harpon, il a attaché la corde à la taille de sa mère. Il a visé la plus grosse bête. Elle a été tirée dans l'eau. Elle s'est enroulée dans ses cheveux, tournée, tournée, et ils sont devenus une corne. On l'entend dire : mon couteau, mon couteau.",
+    "survie": "Dire la vérité sur l'ours.",
+    "verite": "Le récit existe du Groenland à l'Alaska. La « corne » est une dent, qui peut dépasser deux mètres cinquante.",
+    "sources": "https://en.wikipedia.org/wiki/Narwhal",
+    "oeuvre": "Narval",
+    "artiste": "photo Газпром нефть",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.1,
+     70.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dk-capyork",
+    "nom": "La Femme, le Chien et la Tente",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Savissivik",
+    "commune": "Savissivik",
+    "code_insee": "",
+    "departement": "Groenland",
+    "code_dep": "GL",
+    "region": "Danemark",
+    "precision": "site",
+    "attestation": "Tradition inuite",
+    "texte": "Une femme, son chien et sa tente ont été jetés du ciel, on ne sait plus pour quelle faute. Ils sont tombés sur la glace, tout en fer. Pendant mille ans, on est venu de très loin leur prendre un petit morceau, avec une pierre, pour faire un couteau. On remerciait. En 1897, l'explorateur Peary a emporté les trois. La Tente pesait trente et une tonnes. Il a emmené aussi six personnes, pour qu'on les voie à New York. Une seule est revenue.",
+    "survie": "Remercier. En laisser.",
+    "verite": "C'est une météorite vieille d'environ dix mille ans sur Terre. La Tente est au musée d'histoire naturelle de New York.",
+    "sources": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orite_de_Cap_York",
+    "oeuvre": "La météorite Ahnighito et Robert Peary",
+    "artiste": "expédition Peary",
+    "annee": "1897",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:AhnighitoMeteorite.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.8,
+     76.15
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>du Danemark</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>du Danemark</span></small>",
+   "Tous les départements": "Toutes les régions",
+   "Choisissez un département": "Choisissez une région",
+   "Aucun département ne correspond.": "Aucune région ne correspond.",
+   "Département, créature, lieu": "Région, créature, lieu",
+   "Départements": "Régions",
+   "Département": "Région",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par région : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Régions » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Denmark</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Denmark</span></small>",
+   "Tous les départements": "All regions",
+   "Choisissez un département": "Choose a region",
+   "Aucun département ne correspond.": "No region matches.",
+   "Département, créature, lieu": "Region, creature, place",
+   "Départements": "Regions",
+   "Département": "Region",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per region: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Regions”: pick one, and night falls on the others.",
+   "Hovedstaden": "Capital Region",
+   "Sjælland": "Zealand",
+   "Danemark-du-Sud": "Southern Denmark",
+   "Jutland central": "Central Jutland",
+   "Jutland du Nord": "North Jutland",
+   "Îles Féroé": "Faroe Islands",
+   "Groenland": "Greenland",
+   "1 à 3": "1 to 3",
+   "4 à 6": "4 to 6",
+   "7 et plus": "7 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "dk-holger": [
+   "spectre4",
+   "spectre2"
+  ],
+  "dk-sirene": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "dk-gefion": [
+   "taureau1",
+   "taureau2"
+  ],
+  "dk-krollebolle": [
+   "lutin4",
+   "lutin3"
+  ],
+  "dk-dragsholm": [
+   "chateau1",
+   "chateau3"
+  ],
+  "dk-elverkonge": [
+   "lutin1",
+   "lutin4"
+  ],
+  "dk-isefjord": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "dk-klintekonge": [
+   "geant2",
+   "geant4"
+  ],
+  "dk-grendel": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "dk-egeskov": [
+   "chateau1",
+   "chateau3"
+  ],
+  "dk-spliid": [
+   "spectre4",
+   "chat2"
+  ],
+  "dk-jelling": [
+   "pierre2",
+   "pierre1"
+  ],
+  "dk-tollund": [
+   "spectre1",
+   "spectre3"
+  ],
+  "dk-molbo": [
+   "lutin1",
+   "ville2"
+  ],
+  "dk-valravn": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "dk-marskstig": [
+   "spectre4",
+   "spectre2"
+  ],
+  "dk-voergaard": [
+   "spectre2",
+   "spectre4"
+  ],
+  "dk-borglum": [
+   "sacre3",
+   "spectre1"
+  ],
+  "dk-lindholm": [
+   "pierre2",
+   "pierre1"
+  ],
+  "dk-skagen": [
+   "sacre3",
+   "spectre1"
+  ],
+  "dk-kopakonan": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "dk-risin": [
+   "geant1",
+   "geant3"
+  ],
+  "dk-nykur": [
+   "cheval1",
+   "cheval4"
+  ],
+  "dk-beinta": [
+   "spectre4",
+   "chat2"
+  ],
+  "dk-qivittoq": [
+   "spectre1",
+   "spectre3"
+  ],
+  "dk-tupilak": [
+   "lutin3",
+   "lutin1"
+  ],
+  "dk-sassuma": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "dk-hvalsey": [
+   "sacre3",
+   "spectre1"
+  ],
+  "dk-egede": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "dk-narval": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "dk-capyork": [
+   "pierre2",
+   "pierre1"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1 à 3"
+  ],
+  [
+   4,
+   "#a5482a",
+   "4 à 6"
+  ],
+  [
+   7,
+   "#e2602c",
+   "7 et plus"
+  ]
+ ]
+}

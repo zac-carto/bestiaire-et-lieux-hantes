@@ -7,6 +7,7 @@ const FAMILLES = {
   fee:     { nom: 'Fées et dames des eaux',        couleur: '#c0588c', icone: 'mermaid' },
   geant:   { nom: 'Géants et ogres',               couleur: '#d08a26', icone: 'giant' },
   spectre: { nom: 'Revenants et croque-mitaines',  couleur: '#8d93a8', icone: 'grim-reaper' },
+  marin:   { nom: 'Monstres des mers et des lacs', couleur: '#3f8fa8', icone: 'sea-serpent' },
   figure:  { nom: 'Figures de roman et d’histoire', couleur: '#d9c36a', icone: 'duality-mask' },
   // Lieux : mêmes règles, mais un médaillon carré
   chateau: { nom: 'Châteaux et prisons',            couleur: '#e08a7d', icone: 'castle',        sorte: 'lieu' },
@@ -15,6 +16,8 @@ const FAMILLES = {
   eau:     { nom: 'Lacs, fontaines et phares',      couleur: '#43c0c4', icone: 'well',          sorte: 'lieu' },
   pierre:  { nom: 'Grottes et rochers du Diable',   couleur: '#c79b72', icone: 'cave-entrance', sorte: 'lieu' },
   ville:   { nom: 'Rues et maisons maudites',       couleur: '#efe3c0', icone: 'spooky-house',  sorte: 'lieu' },
+  navire:  { nom: 'Vaisseaux fantômes et épaves',    couleur: '#7f9fd6', icone: 'caravel',       sorte: 'lieu' },
+  ile:     { nom: 'Îles fantômes et terres englouties', couleur: '#5fc79a', icone: 'island',     sorte: 'lieu' },
 };
 const SORTES = { bete: { nom: 'Bestiaire', icone: 'spiked-dragon-head' }, lieu: { nom: 'Lieux', icone: 'castle' } };
 const sorteDe = cle => FAMILLES[cle].sorte || 'bete', estLieu = c => sorteDe(c.famille) === 'lieu';
@@ -68,7 +71,7 @@ function traduireFiches() { // les textes de la langue choisie, ou le français
   creatures.forEach(c => {
     const f = FR.get(c.id), t = Langue.fiche(c.id) || [];
     c.nom = t[0] || f.nom; c.texte = t[1] || f.texte; c.survie = t[2] || f.survie; c.verite = t[3] || f.verite; c.lieu = t[4] || f.lieu;
-    c.index = sansAccent([c.nom, f.nom, c.autres_noms, c.lieu, f.lieu, c.commune, c.departement, regionDe(c), c.region].join(' ')); // on trouve aussi par le nom français
+    c.index = sansAccent([c.nom, f.nom, c.autres_noms, c.lieu, f.lieu, c.commune, c.departement, regionDe(c), c.region, c.origine || '', c.origine ? T(c.origine) : ''].join(' ')); // on trouve aussi par le nom français
   });
   creatures.sort((a, b) => cleTri(a).localeCompare(cleTri(b), Langue.code()));
   listeDeps = [...deps.values()].sort((a, b) => nomDep(a).localeCompare(nomDep(b), Langue.code()));
@@ -223,7 +226,7 @@ let zMonde = 3.4, recul = 0; // recul : les très grands pays se regardent de pl
 const COUCHES_PAYS = ['lueurs', 'filets', 'ancres', 'noms', 'creatures'];
 function reglerMonde() {
   const c = carte.cameraForBounds(Pays.fiche().vue, { padding: marges() });
-  const z = c?.zoom ?? 4.4, r = Math.max(-2.6, Math.min(0, z - 4)); zMonde = Math.max(0.9, Math.min(7, z - 0.75));
+  const large = Pays.code() === 'xw', z = c?.zoom ?? 4.4, r = Math.max(large ? -3.7 : -2.6, Math.min(0, z - 4)); zMonde = large ? 0 : Math.max(0.9, Math.min(7, z - 0.75)); // les eaux internationales occupent toute la planète
   if (r !== recul) {
     recul = r; plans.clear(); if (carte.getLayer('creatures')) carte.setLayoutProperty('creatures', 'icon-size', tailleIcone());
     for (const [id, m] of [['raccord', 4], ['lacs', 3.4], ['departements', 3.4], ['fleuves', 3.4]]) carte.setLayerZoomRange(id, m + r, Z_DETAIL);
@@ -232,7 +235,7 @@ function reglerMonde() {
   for (const id of COUCHES_PAYS) if (carte.getLayer(id)) carte.setLayerZoomRange(id, zMonde, 24);
   for (const id of ['dep-noms', 'dep-nombres']) carte.setLayerZoomRange(id, zMonde, Math.max(9, zMonde + 5)); // les plus petits pays se regardent de tout près
   carte.setFilter('monde-noms', ['all', ['>=', ['zoom'], ['get', 'z']], ['any', ['has', 'om'], ['!', DEDANS()]]]);
-  carte.setFilter('monde-nom-ici', ['all', DEDANS(), ['!', ['has', 'om']]]); carte.setLayerZoomRange('monde-nom-ici', 0, zMonde);
+  carte.setFilter('monde-nom-ici', ['all', DEDANS(), ['!', ['has', 'om']]]); carte.setLayerZoomRange('monde-nom-ici', 0, zMonde); carte.setLayerZoomRange('monde-noms', large ? 3 : 0, Z_DETAIL);
 }
 
 /* ---------- Écartement des médaillons ----------
@@ -512,7 +515,8 @@ function ouvrir(id, bouger = true) {
       ${c.survie ? `<p class="survie"><b>${T(estLieu(c) ? 'Si vous y allez' : 'Si vous le croisez')}</b>${txt(c.survie)}</p>` : ''}
       ${c.verite ? `<p class="vrai"><b>${T('Ce qu’on en sait.')}</b> ${txt(c.verite)}</p>` : ''}
       <dl>
-        <div><dt>${T('Lieu')}</dt><dd>${txt(c.lieu)}<br>${Drapeau(c.pays + '-' + c.code_dep)}${Pays.continent() ? Drapeau(c.pays) : ''}${txt(regionDe(c))} (${txt(c.code_dep)})${Pays.continent() ? ', ' + txt(T(Pays.LISTE[c.pays].nom)) : ''}</dd></div>
+        ${c.origine ? `<div><dt>${T('Origine')}</dt><dd>${Drapeau(c.origine_iso)}${txt(T(c.origine))}</dd></div>` : ''}
+        <div><dt>${T('Lieu')}</dt><dd>${txt(c.lieu)}<br>${Drapeau(c.pays + '-' + c.code_dep)}${Pays.continent() ? Drapeau(c.pays) : ''}${txt(regionDe(c))}${c.pays === 'xw' ? '' : ` (${txt(c.code_dep)})`}${Pays.continent() ? ', ' + txt(T(Pays.LISTE[c.pays].nom)) : ''}</dd></div>
         <div><dt>${T('Famille')}</dt><dd>${f.nom}</dd></div>
         ${c.attestation ? `<div><dt>${T('Repère')}</dt><dd>${txt(Langue.siecle(c.attestation))}</dd></div>` : ''}
         <div><dt>${T('Position')}</dt><dd>${position(c)}</dd></div>
@@ -548,7 +552,7 @@ function viser(c) {
     return carte.fitBounds(zones.get(c.zone), { padding: { top: m.top + b / 3, right: m.right + b, bottom: m.bottom + b / 3, left: m.left + b }, maxZoom: 9, animate: !calme, duration: 1400 });
   }
   const offset = mobile() ? [(m.left - m.right) / 2, (m.top - m.bottom) / 2] : [0, 0];
-  carte.flyTo({ center: c.lngLat, offset, zoom: Math.max(carte.getZoom(), 8.6), animate: !calme, duration: 1400 });
+  carte.flyTo({ center: c.lngLat, offset, zoom: Math.max(carte.getZoom(), c.pays === 'xw' ? 3.4 : 8.6), animate: !calme, duration: 1400 });
 }
 function fermer(bruit = true) {
   if (!selection) return;

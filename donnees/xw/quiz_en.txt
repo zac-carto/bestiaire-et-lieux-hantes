@@ -1,0 +1,21 @@
+xw-kraken|When is the Kraken dangerous?|When it goes back down|When it sings|On Sundays|When it is cold|The hole in the water swallows the boats. Nothing personal.
+xw-jasconius|What do Saint Brendan's monks do on Jasconius's back?|They say Easter Mass|They play bowls|They plant cabbages|They sleep for seven years|Seven times. He is very patient.
+xw-leviathan|What does God ask Job if he will catch Leviathan with?|A hook|A landing net|A butterfly net|Patience|The answer is no.
+xw-funayurei|What should you give Funayūrei who ask for a ladle?|A ladle with no bottom|A fork|An umbrella|Some soup|They scoop anyway. It is quite moving.
+xw-umibozu|What does the Umibōzu's head look like?|A monk's shaven head|A pumpkin|A lighthouse|An octopus in glasses|Two eyes and no mouth. He talks all the same.
+xw-baleine52|What sets the 52-hertz whale apart?|She sings too high for the others|She sings off-key on purpose|She is green|She only sings on Mondays|Nobody has answered yet.
+xw-bloop|Where did the Bloop probably come from?|A cracking iceberg|A Russian submarine|A whale with a cold|A technician's stomach|Very large, very old, and in a bad mood.
+xw-roc|What do Sindbad's sailors break on the beach?|A Roc's egg|Some china|The mast|A record|That is when the parents came home.
+xw-ligne|What do you get after the Crossing the Line ceremony?|A certificate|A chocolate medal|A goldfish|A boat licence|Keep it for life, just in case.
+xw-adamastor|What did Adamastor kiss, thinking it was a nymph?|A rock|Vasco da Gama|A seal|His own reflection|He turned into one himself.
+xw-crocker|What was Crocker Land?|A mirage|Painted pack ice|A ski resort|A biscuit|The banker it was named after was disappointed.
+xw-pointnemo|What is sent to its end at Point Nemo?|Old satellites|Old captains|Messages in bottles|Complaints|There is nobody to mind the noise.
+xw-frisland|Where did Frobisher land, thinking he had found Frisland?|Greenland|On a whale|England|The wrong date|England claimed it anyway.
+xw-catrineta|What does the boy on the Nau Catrineta want in exchange for land?|The captain's soul|His ship|One of his daughters|A dry pair of shoes|The captain had already eaten the shoes.
+xw-wheke|What did Kupe discover while chasing an octopus?|New Zealand|A recipe|Knitting|America|She owed him bait. She paid.
+=|10|Every finger. You have crossed the Line.|Neptune signs your certificate. Keep it for life.
+=|8|Good sea legs|The Kraken lets you take all the fish. Get home quickly.
+=|6|You are afloat|Jasconius is saving you a place on his back. No fires, please.
+=|4|You are taking on water|Someone is asking you for a ladle. Check the bottom.
+=|2|Two fingers on the rail|That still counts as holding on.
+=|0|You are at Point Nemo|Nobody can hear you count.

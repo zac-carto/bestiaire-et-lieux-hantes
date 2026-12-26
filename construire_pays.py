@@ -16,7 +16,7 @@ lire = lambda n: json.loads((src / n).read_text('utf8'))
 def lignes(n):
     return [[c.strip() for c in l.split('|')] for l in (src / n).read_text('utf8').splitlines() if l.strip() and not l.startswith('#')]
 toutes = json.loads((ici / 'donnees' / 'icones.json').read_text('utf8'))
-FAMILLES = {'dragon', 'bete', 'cheval', 'lutin', 'fee', 'geant', 'spectre', 'figure', 'chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville'}
+FAMILLES = {'dragon', 'bete', 'cheval', 'lutin', 'fee', 'geant', 'spectre', 'figure', 'marin', 'chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville', 'navire', 'ile'}
 reglages, regions = lire('pays.json'), lire('departements.geojson')
 codes = {f['properties']['code']: f for f in regions['features']}
 fiches, zones, erreurs = [], {}, []
@@ -65,7 +65,7 @@ d = {'creatures': collection, 'icones': {k: toutes[k] for k in sorted(utiles)}, 
      'fiches': textes, 'quiz': quiz, **reglages}
 (ici / 'pays').mkdir(exist_ok=True)
 (ici / 'pays' / f'{code}.js').write_text(f'// Fichier généré par construire_pays.py : ne pas modifier à la main.\nDONNEES.{code} = ' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';\n', 'utf8')
-lieux = sum(f['properties']['famille'] in ('chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville') for f in fiches)
+lieux = sum(f['properties']['famille'] in ('chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville', 'navire', 'ile') for f in fiches)
 s = (ici / 'js' / 'pays.js').read_text('utf8') # les comptes affichés dans le choix du pays
 s = re.sub(rf"(\n    {code}: \{{.*?creatures: )\d+(, lieux: )\d+", rf'\g<1>{len(fiches) - lieux}\g<2>{lieux}', s)
 (ici / 'js' / 'pays.js').write_text(s, 'utf8')

@@ -1,0 +1,21 @@
+no-nisse|Where had the maid hidden the nisse's butter?|At the bottom of the bowl|Under the cow|In her pocket|In the attic|The cow paid for the joke.
+no-gamleaker|What does the Gamle Aker dragon do some nights?|He moves to another mine|He rings the bells|He does his accounts|He snores in Latin|He goes under the river, with his things.
+no-dovre|What must the Mountain King's future son-in-law wear?|A tail|A kilt|His mother-in-law|Stilts|With a ribbon, for best.
+no-nokken|How do you make the Nøkk sink?|By saying his name|By tickling him|With a big stone|By lending him a boat|He sinks, you float.
+no-selma|What did a woman use to cut one of Selma's young in two?|A spade|A sabre|An oar|A cheese knife|The town put her on its coat of arms. Selma, not the spade.
+no-huldra|What does the huldra hide behind her?|A cow's tail|A knife|A rucksack|A sister|It drops off at a church wedding.
+no-preikestolen|When is Preikestolen due to fall?|When seven brothers marry seven sisters|At the next selfie|On the king's birthday|When a troll sneezes|They keep an eye on the banns.
+no-synal|Why did people climb up to trim Virgin Mary's Needle?|To delay the end of the world|To do some sewing|To make it pretty|To sell it in pieces|Nine centimetres. There is some leeway.
+no-torghatten|What made the hole in Torghatten?|An arrow|A giant's gimlet|A mouse|A tunnelling machine|It was a king's hat.
+no-septsoeurs|What is the waterfall facing the Seven Sisters called?|The Suitor|The Brother-in-Law|The Solicitor|The Tap|Seven refusals. He took to the bottle.
+no-draug|What does the Draug have instead of a head?|Seaweed|A lantern|A bucket|A cormorant|He rows very well without one.
+no-moskstraumen|What makes the Moskstraumen turn, says the tale?|A salt mill|A drunken whale|A swimming bear|A spoon|That is why the sea is salty.
+no-guovssahas|What must you not do under the northern lights?|Whistle|Eat|Sit down|Count|They come to see who it is.
+no-gufihtar|What do you do if you like one of the Gufihtar's reindeer?|Throw some metal over it|Offer it salt|Call it Rudolf|Ask the price|It is yours, and its children too.
+no-longyearbyen|What is strongly discouraged in Longyearbyen?|Dying|Whistling|Laughing|Repainting your door|Take a plane first.
+=|10|Every finger. The Mountain King gives you his daughter.|The tail is supplied.
+=|8|Very good. Eat your porridge.|The butter is at the bottom.
+=|6|The Bøyg has moved over a little|Go round.
+=|4|The nøkk lends you a boat|It is half full.
+=|2|Enough to tie three knots|Do not blow on them.
+=|0|The sun has caught you|You will make a very fine mountain.

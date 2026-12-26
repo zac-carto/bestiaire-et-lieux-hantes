@@ -1,0 +1,254 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Norvège</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Norvège</span></small>",
+   "Tous les départements": "Tous les comtés",
+   "Choisissez un département": "Choisissez un comté",
+   "Aucun département ne correspond.": "Aucun comté ne correspond.",
+   "Département, créature, lieu": "Comté, créature, lieu",
+   "Départements": "Comtés",
+   "Département": "Comté",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par comté : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Comtés » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Norway</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Norway</span></small>",
+   "Tous les départements": "All counties",
+   "Choisissez un département": "Choose a county",
+   "Aucun département ne correspond.": "No county matches.",
+   "Département, créature, lieu": "County, creature, place",
+   "Départements": "Counties",
+   "Département": "County",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per county: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Counties”: pick one, and night falls on the others.",
+   "Østfold": "Østfold",
+   "Akershus": "Akershus",
+   "Oslo": "Oslo",
+   "Innlandet": "Innlandet",
+   "Buskerud": "Buskerud",
+   "Vestfold": "Vestfold",
+   "Telemark": "Telemark",
+   "Agder": "Agder",
+   "Rogaland": "Rogaland",
+   "Vestland": "Vestland",
+   "Møre et Romsdal": "Møre og Romsdal",
+   "Trøndelag": "Trøndelag",
+   "Nordland": "Nordland",
+   "Troms": "Troms",
+   "Finnmark": "Finnmark",
+   "Svalbard": "Svalbard",
+   "Île Bouvet": "Bouvet Island",
+   "Jan Mayen": "Jan Mayen",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "no-fredriksten": [
+   "chateau1",
+   "chateau3"
+  ],
+  "no-nisse": [
+   "lutin1",
+   "lutin4"
+  ],
+  "no-akershus": [
+   "chateau1",
+   "chateau3"
+  ],
+  "no-gamleaker": [
+   "dragon1",
+   "dragon4"
+  ],
+  "no-jotnar": [
+   "geant1",
+   "geant3"
+  ],
+  "no-dovre": [
+   "geant2",
+   "geant4"
+  ],
+  "no-mjosorm": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "no-peergynt": [
+   "serpent1",
+   "serpent3"
+  ],
+  "no-nokken": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "no-fridheim": [
+   "ville1",
+   "ville3"
+  ],
+  "no-oseberg": [
+   "spectre2",
+   "spectre1"
+  ],
+  "no-selma": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "no-heddal": [
+   "geant1",
+   "geant3"
+  ],
+  "no-asgardsrei": [
+   "cheval3",
+   "chasse1"
+  ],
+  "no-fossegrim": [
+   "noyade",
+   "spectre3"
+  ],
+  "no-reiar": [
+   "cheval1",
+   "cheval4"
+  ],
+  "no-terjevigen": [
+   "eau3",
+   "noyade"
+  ],
+  "no-utstein": [
+   "sacre3",
+   "spectre1"
+  ],
+  "no-preikestolen": [
+   "pierre2",
+   "pierre1"
+  ],
+  "no-synal": [
+   "pierre2",
+   "pierre1"
+  ],
+  "no-huldra": [
+   "foret2",
+   "foret3"
+  ],
+  "no-rypa": [
+   "ankou",
+   "spectre3"
+  ],
+  "no-pedersdotter": [
+   "spectre4",
+   "chat2"
+  ],
+  "no-sunniva": [
+   "sacre1",
+   "sacre2"
+  ],
+  "no-hornelen": [
+   "spectre4",
+   "chat2"
+  ],
+  "no-trolltindene": [
+   "geant2",
+   "geant4"
+  ],
+  "no-runde": [
+   "noyade",
+   "spectre3"
+  ],
+  "no-septsoeurs": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "no-munknidaros": [
+   "spectre1",
+   "spectre3"
+  ],
+  "no-skalle": [
+   "ogre1",
+   "ogre2"
+  ],
+  "no-torghatten": [
+   "pierre2",
+   "pierre1"
+  ],
+  "no-moskstraumen": [
+   "eau3",
+   "noyade"
+  ],
+  "no-draug": [
+   "noyade",
+   "spectre3"
+  ],
+  "no-utrost": [
+   "eau3",
+   "eau1"
+  ],
+  "no-gufihtar": [
+   "lutin1",
+   "lutin4"
+  ],
+  "no-guovssahas": [
+   "spectre2",
+   "spectre4"
+  ],
+  "no-senja": [
+   "geant2",
+   "geant4"
+  ],
+  "no-vardo": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "no-beaivi": [
+   "spectre3",
+   "fee2"
+  ],
+  "no-poulsen": [
+   "spectre1",
+   "spectre3"
+  ],
+  "no-pyramiden": [
+   "ville1",
+   "ville3"
+  ],
+  "no-longyearbyen": [
+   "sacre3",
+   "spectre1"
+  ],
+  "no-andree": [
+   "spectre2",
+   "spectre4"
+  ],
+  "no-bouvet": [
+   "noyade",
+   "spectre3"
+  ],
+  "no-janmayen": [
+   "spectre2",
+   "spectre4"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>des eaux internationales</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>des eaux internationales</span></small>",
+   "Tous les départements": "Tous les océans",
+   "Choisissez un département": "Choisissez un océan",
+   "Aucun département ne correspond.": "Aucun océan ne correspond.",
+   "Département, créature, lieu": "Océan, créature, lieu",
+   "Départements": "Océans",
+   "Département": "Océan",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par océan : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Océans » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of international waters</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of international waters</span></small>",
+   "Tous les départements": "All oceans",
+   "Choisissez un département": "Choose an ocean",
+   "Aucun département ne correspond.": "No ocean matches.",
+   "Département, créature, lieu": "Ocean, creature, place",
+   "Départements": "Oceans",
+   "Département": "Ocean",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per ocean: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Oceans”: pick one, and night falls on the others.",
+   "Océan Arctique": "Arctic Ocean",
+   "Atlantique Nord": "North Atlantic",
+   "Atlantique Sud": "South Atlantic",
+   "Pacifique Nord": "North Pacific",
+   "Pacifique Sud": "South Pacific",
+   "Océan Indien": "Indian Ocean",
+   "Océan Austral": "Southern Ocean",
+   "Méditerranée et Baltique": "Mediterranean and Baltic",
+   "1 à 3": "1 to 3",
+   "4 à 6": "4 to 6",
+   "7 et plus": "7 and more"
+  }
+ },
+ "mots": {
+  "en": {
+   "Norvège, décrit par l’évêque Erik Pontoppidan": "Norway, described by Bishop Erik Pontoppidan",
+   "Scandinavie médiévale, raconté en Islande par Snorri Sturluson": "Medieval Scandinavia, told in Iceland by Snorri Sturluson",
+   "Norvège et Islande, dans le Miroir du roi": "Norway and Iceland, in the King’s Mirror",
+   "Égypte grecque, dans le Physiologus d’Alexandrie": "Greek Egypt, in the Physiologus of Alexandria",
+   "Irlande, dans le Voyage de saint Brendan": "Ireland, in the Voyage of Saint Brendan",
+   "Israël antique, dans la Bible hébraïque": "Ancient Israel, in the Hebrew Bible",
+   "Royaume-Uni, vu par le capitaine Peter M’Quhae": "United Kingdom, seen by Captain Peter M’Quhae",
+   "États-Unis, raconté par le second Owen Chase": "United States, told by first mate Owen Chase",
+   "Japon, légende des marins": "Japan, a sailors’ legend",
+   "Japon, né sur un forum internet": "Japan, born on an internet forum",
+   "États-Unis, enregistré par la NOAA": "United States, recorded by NOAA",
+   "États-Unis, suivie par William Watkins": "United States, tracked by William Watkins",
+   "Inde, dans le Mahâbhârata": "India, in the Mahabharata",
+   "Irak, dans les Mille et Une Nuits": "Iraq, in the Thousand and One Nights",
+   "Perse et monde arabe, rapporté par Marco Polo": "Persia and the Arab world, reported by Marco Polo",
+   "France, publié par Pierre Denys de Montfort": "France, published by Pierre Denys de Montfort",
+   "Nouvelle-Zélande, tradition maorie de Kupe": "New Zealand, the Māori tradition of Kupe",
+   "Royaume-Uni, décrit par Tobias Smollett": "United Kingdom, described by Tobias Smollett",
+   "Suisse, nommé par le savant Louis Agassiz": "Switzerland, named by the scientist Louis Agassiz",
+   "France et pays de marins": "France and all seafaring countries",
+   "Royaume-Uni, chanté par Samuel Coleridge": "United Kingdom, told in verse by Samuel Coleridge",
+   "États-Unis, imaginé par H. P. Lovecraft": "United States, imagined by H. P. Lovecraft",
+   "Portugal, chanté par Luís de Camões": "Portugal, told in verse by Luís de Camões",
+   "France, imaginé par Jules Verne": "France, imagined by Jules Verne",
+   "Islande, dans les Eddas et les sagas": "Iceland, in the Eddas and sagas",
+   "Portugal et Espagne, redoutée par l’équipage de Colomb": "Portugal and Spain, feared by Columbus’s crew",
+   "Royaume-Uni, raconté par Rupert Gould": "United Kingdom, told by Rupert Gould",
+   "Pays-Bas et Indonésie, paru dans la presse": "Netherlands and Indonesia, from the newspapers",
+   "Allemagne, paru dans la revue Globus": "Germany, printed in the magazine Globus",
+   "Danemark, navire-école disparu en 1928": "Denmark, a training ship lost in 1928",
+   "Portugal, chanson recueillie par Almeida Garrett": "Portugal, a ballad collected by Almeida Garrett",
+   "Italie, tracée par Nicolò Zeno à Venise": "Italy, drawn by Nicolò Zeno in Venice",
+   "Portugal, l’île des sept évêques": "Portugal, the island of the seven bishops",
+   "États-Unis, annoncée par Robert Peary": "United States, reported by Robert Peary",
+   "Marseille grecque, voyage de Pythéas": "Greek Marseille, the voyage of Pytheas",
+   "Russie, aperçue par Iakov Sannikov": "Russia, sighted by Yakov Sannikov",
+   "Pays-Bas, dessinée par John Lindestz Lindeman": "Netherlands, drawn by John Lindestz Lindeman",
+   "Grèce, racontée par Platon": "Greece, told by Plato",
+   "Royaume-Uni, inventé par James Churchward": "United Kingdom, invented by James Churchward",
+   "Royaume-Uni, proposée par Philip Sclater": "United Kingdom, proposed by Philip Sclater",
+   "États-Unis, signalée par le baleinier Asaph Taber, puis par Jules Verne": "United States, reported by the whaler Asaph Taber, then by Jules Verne",
+   "Croatie et Canada, calculé par Hrvoje Lukatela": "Croatia and Canada, worked out by Hrvoje Lukatela",
+   "Royaume-Uni, épave retrouvée par une équipe franco-américaine": "United Kingdom, wreck found by a French and American team",
+   "Japon, la mer du Diable": "Japan, the Devil’s Sea",
+   "Suède, trouvée par les plongeurs d’Ocean X": "Sweden, found by the Ocean X divers",
+   "Royaume-Uni, notée par l’équipage du Lima": "United Kingdom, logged by the crew of the Lima",
+   "Flandre, dessinée par Gérard Mercator": "Flanders, drawn by Gerardus Mercator"
+  }
+ },
+ "cris": {
+  "xw-kraken": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "xw-midgard": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "xw-hafgufa": [
+   "ogre2",
+   "baveux2"
+  ],
+  "xw-aspidochelone": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "xw-jasconius": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "xw-leviathan": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "xw-daedalus": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "xw-essex": [
+   "eau3",
+   "noyade"
+  ],
+  "xw-umibozu": [
+   "spectre1",
+   "spectre3"
+  ],
+  "xw-funayurei": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-ningen": [
+   "spectre2",
+   "spectre4"
+  ],
+  "xw-bloop": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "xw-baleine52": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "xw-timingila": [
+   "ogre2",
+   "baveux2"
+  ],
+  "xw-sindbad": [
+   "eau3",
+   "noyade"
+  ],
+  "xw-roc": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "xw-poulpe": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "xw-wheke": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "xw-davyjones": [
+   "diable",
+   "spectre4"
+  ],
+  "xw-megalodon": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "xw-ligne": [
+   "spectre4",
+   "spectre2"
+  ],
+  "xw-albatros": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "xw-cthulhu": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "xw-adamastor": [
+   "geant1",
+   "geant3"
+  ],
+  "xw-nemo": [
+   "eau3",
+   "noyade"
+  ],
+  "xw-ran": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-sargasses": [
+   "eau2",
+   "noyade"
+  ],
+  "xw-ellenaustin": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-ourangmedan": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-jenny": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-kobenhavn": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-catrineta": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-frisland": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-antillia": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-crocker": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-thule": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-sannikov": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-saxemberg": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-atlantide": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-mu": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-lemurie": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-tabor": [
+   "eau3",
+   "eau1"
+  ],
+  "xw-pointnemo": [
+   "eau3",
+   "noyade"
+  ],
+  "xw-titanic": [
+   "noyade",
+   "spectre3"
+  ],
+  "xw-merdiable": [
+   "eau3",
+   "noyade"
+  ],
+  "xw-anomalie": [
+   "pierre2",
+   "pierre1"
+  ],
+  "xw-merlait": [
+   "spectre3",
+   "fee2"
+  ],
+  "xw-rupesnigra": [
+   "eau3",
+   "eau1"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1 à 3"
+  ],
+  [
+   4,
+   "#a5482a",
+   "4 à 6"
+  ],
+  [
+   7,
+   "#e2602c",
+   "7 et plus"
+  ]
+ ]
+}

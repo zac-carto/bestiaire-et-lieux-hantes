@@ -1,0 +1,21 @@
+se-stallo|What was Stallo sold to see better in the dark?|A mask of molten lead|Spectacles|A lamp|A carrot|He said thank you.
+se-storsjo|What bait was meant for the Storsjön monster?|A small pig|A fiddle|A vicar|Lingonberry jam|The king had chipped in for the pig.
+se-gavlebock|What happens to the Gävle Goat almost every year?|It burns|It flies away|It gets married|It eats the tree|It is straw. It takes things warmly.
+se-borgvattnet|What do you get after a night at Borgvattnet vicarage?|A certificate|A blessing|A jumper|The ghost's bill|The three ladies never stopped knitting.
+se-harga|What was under the Hårga fiddler's boot?|A hoof|A hole|A spring sole|A debt|It is very good for dancing.
+se-fetmats|How did Fet-Mats's fiancée find him after forty-two years?|He had not aged|He had written|He was singing|He wore the same hat|She had.
+se-skogsra|How do you recognise the Skogsrå?|She is hollow from behind|She smells of fish|She has three arms|She smokes a pipe|You only see it when she leaves.
+se-lassemaja|How did Lasse-Maja escape the constables?|Dressed as a woman|By digging|By running backwards|By giving himself up|He even showed them the way.
+se-silverpilen|Who gets off at Kymlinge, they say?|Only the dead|Only ticket inspectors|Tourists|Moose|Connections are poor.
+se-nacken|What must you bring Näcken to learn the fiddle?|A leg of mutton|A fiddle|Sheet music|A towel|If the meat is lean, he stops at tuning.
+se-blenda|How did Blenda beat the Danish army?|By inviting it to dinner|At chess|With a giant|By losing it in the woods|The meal went very well.
+se-blakulla|What do some visitors to Blåkulla post back?|Stones|Broomsticks|Their ticket|Black cats|With a letter of apology.
+se-hoburg|Why did the Old Man of Hoburgen decline the christening?|Thor was invited|He had nothing to wear|It was too far|He dislikes children|He sent a handsome present.
+se-rosenbom|What should you do with old Rosenbom's hat?|Lift it|Try it on|Brush it|Buy it|That is where the money goes.
+se-finn|What did the giant Finn want for building Lund Cathedral?|The sun and the moon|Thirty sacks of gold|Every other Sunday|A cow|He is still hanging on to the pillar.
+=|10|Every finger. Näcken can start the lesson.|Bring a leg of mutton, on a Thursday evening. A fat one.
+=|8|Very good. The goat is still standing.|For tonight.
+=|6|The Vittra folk let you by|Do warn them before you throw out hot water.
+=|4|The Skogsrå has seen you from the front|Do not give her your name.
+=|2|Enough left to lift a hat|Rosenbom thanks you.
+=|0|Stallo thinks you are very clever|Beware of the compliment.

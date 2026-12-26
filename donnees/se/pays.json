@@ -1,0 +1,277 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Suède</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Suède</span></small>",
+   "Tous les départements": "Tous les comtés",
+   "Choisissez un département": "Choisissez un comté",
+   "Aucun département ne correspond.": "Aucun comté ne correspond.",
+   "Département, créature, lieu": "Comté, créature, lieu",
+   "Départements": "Comtés",
+   "Département": "Comté",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par comté : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Comtés » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Sweden</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Sweden</span></small>",
+   "Tous les départements": "All counties",
+   "Choisissez un département": "Choose a county",
+   "Aucun département ne correspond.": "No county matches.",
+   "Département, créature, lieu": "County, creature, place",
+   "Départements": "Counties",
+   "Département": "County",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per county: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Counties”: pick one, and night falls on the others.",
+   "Norrbotten": "Norrbotten",
+   "Västerbotten": "Västerbotten",
+   "Jämtland": "Jämtland",
+   "Västernorrland": "Västernorrland",
+   "Gävleborg": "Gävleborg",
+   "Dalécarlie": "Dalarna",
+   "Värmland": "Värmland",
+   "Örebro": "Örebro",
+   "Västmanland": "Västmanland",
+   "Uppsala": "Uppsala",
+   "Stockholm": "Stockholm",
+   "Södermanland": "Södermanland",
+   "Östergötland": "Östergötland",
+   "Västra Götaland": "Västra Götaland",
+   "Jönköping": "Jönköping",
+   "Kronoberg": "Kronoberg",
+   "Kalmar": "Kalmar",
+   "Gotland": "Gotland",
+   "Halland": "Halland",
+   "Blekinge": "Blekinge",
+   "Scanie": "Skåne",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "se-stallo": [
+   "ogre1",
+   "ogre2"
+  ],
+  "se-spokraket": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "se-vittra": [
+   "lutin1",
+   "lutin4"
+  ],
+  "se-vildman": [
+   "singe1",
+   "foret1"
+  ],
+  "se-storsjo": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "se-borgvattnet": [
+   "ville1",
+   "ville3"
+  ],
+  "se-dodafallet": [
+   "eau1",
+   "eau2"
+  ],
+  "se-torsaker": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "se-skuleberget": [
+   "pierre2",
+   "pierre1"
+  ],
+  "se-harga": [
+   "diable",
+   "spectre4"
+  ],
+  "se-gavlebock": [
+   "chevre1",
+   "chevre2"
+  ],
+  "se-gysinge": [
+   "loup3",
+   "loup2"
+  ],
+  "se-fetmats": [
+   "sacre3",
+   "spectre1"
+  ],
+  "se-alvdalen": [
+   "spectre4",
+   "chat2"
+  ],
+  "se-skogsra": [
+   "foret2",
+   "foret3"
+  ],
+  "se-sintram": [
+   "spectre4",
+   "spectre2"
+  ],
+  "se-trollkyrka": [
+   "foret2",
+   "foret3"
+  ],
+  "se-lassemaja": [
+   "spectre4",
+   "spectre2"
+  ],
+  "se-sala": [
+   "fee1",
+   "fee3"
+  ],
+  "se-engso": [
+   "chateau1",
+   "chateau3"
+  ],
+  "se-uppsala": [
+   "foret2",
+   "foret3"
+  ],
+  "se-silverpilen": [
+   "ville1",
+   "ville3"
+  ],
+  "se-spokslottet": [
+   "chateau2",
+   "chateau1"
+  ],
+  "se-vitafrun": [
+   "spectre2",
+   "spectre4"
+  ],
+  "se-ramsund": [
+   "dragon1",
+   "dragon4"
+  ],
+  "se-nykoping": [
+   "chateau1",
+   "chateau3"
+  ],
+  "se-nacken": [
+   "noyade",
+   "spectre3"
+  ],
+  "se-omberg": [
+   "geant1",
+   "geant3"
+  ],
+  "se-rok": [
+   "pierre2",
+   "pierre1"
+  ],
+  "se-trollhattan": [
+   "ogre1",
+   "ogre2"
+  ],
+  "se-vitlycke": [
+   "geant2",
+   "geant4"
+  ],
+  "se-alleberg": [
+   "spectre2",
+   "spectre1"
+  ],
+  "se-vist": [
+   "geant1",
+   "geant3"
+  ],
+  "se-skurugata": [
+   "pierre2",
+   "pierre1"
+  ],
+  "se-blenda": [
+   "spectre4",
+   "spectre2"
+  ],
+  "se-kyrkogrim": [
+   "loup1",
+   "meute"
+  ],
+  "se-blakulla": [
+   "spectre4",
+   "chat2"
+  ],
+  "se-trollskogen": [
+   "foret2",
+   "foret3"
+  ],
+  "se-hoburg": [
+   "geant2",
+   "geant4"
+  ],
+  "se-jungfrutornet": [
+   "chateau1",
+   "chateau3"
+  ],
+  "se-tjelvar": [
+   "eau3",
+   "noyade"
+  ],
+  "se-bocksten": [
+   "spectre1",
+   "spectre3"
+  ],
+  "se-kulknapp": [
+   "sacre3",
+   "spectre1"
+  ],
+  "se-rosenbom": [
+   "spectre4",
+   "spectre2"
+  ],
+  "se-bjorketorp": [
+   "pierre2",
+   "pierre1"
+  ],
+  "se-finn": [
+   "geant1",
+   "geant3"
+  ],
+  "se-ljungbyhorn": [
+   "chasse2",
+   "chasse1"
+  ],
+  "se-backahast": [
+   "cheval1",
+   "cheval4"
+  ],
+  "se-ale": [
+   "pierre2",
+   "pierre1"
+  ],
+  "se-glimminge": [
+   "chateau1",
+   "chateau3"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+fi-joulupukki|Que veut dire Joulupukki ?|Le bouc de Noël|Le gros monsieur|La neige rouge|Merci pour les biscuits|Il s'est rasé les cornes.
+fi-revontulet|Avec quoi le Renard de feu allume-t-il le ciel ?|Sa queue|Un briquet|Ses yeux|Son souffle|Il balaie la neige. Personne ne lui a demandé.
+fi-hiljainen|Que fait-on deux fois par an au Peuple silencieux ?|On le change|On le compte|On le fait chanter|On le tond|Mille tenues. Et pas un merci.
+fi-louhi|Que faut-il forger pour épouser la fille de Louhi ?|Le Sampo|Une bague|Un train|Une passoire|Un moulin qui fait du sel, de la farine et de l'or. Et des ennuis.
+fi-otso|Que dit-on à l'ours qu'on vient de tuer ?|Que ce n'était pas nous|Qu'il l'a cherché|Bonne nuit|Son poids|Il a glissé. Tout seul.
+fi-kummakivi|Que fait Kummakivi depuis onze mille ans ?|Il ne tombe pas|Il roule|Il grandit|Il siffle|Personne n'aime dormir à côté.
+fi-imatra|Quand rouvre-t-on les rapides d'Imatra, l'été ?|À six heures du soir|À la pleine lune|Quand un géant le demande|Jamais|Vingt minutes. Puis au lit.
+fi-vellamo|Qu'élève Vellamo au fond de la mer ?|Des vaches|Des huîtres|Des orphelins|Des chevaux de bois|Elles regardent toujours l'eau.
+fi-ikuturso|Par où Väinämöinen attrape-t-il Iku-Turso ?|Par les oreilles|Par la queue|Par surprise|Par le nez|Et il lui parle doucement.
+fi-theatre|Où s'assoient les fantômes du Théâtre national ?|Au sixième rang|Sur le lustre|Dans le trou du souffleur|Sur les genoux du directeur|Ils ont un avis sur le deuxième acte.
+fi-lalli|Que perd Lalli en ôtant la mitre de l'évêque ?|Ses cheveux|La mémoire|Une dent|Sa femme|Et le cuir avec. L'anneau a pris le doigt.
+fi-labyrinthe|À quoi servaient les labyrinthes aux pêcheurs ?|À semer la malchance|À faire sécher le poisson|À occuper les enfants|À trouver le nord|Elle cherche encore la sortie.
+fi-nakki|Que propose le Näkki à la fin de la leçon de violon ?|De comparer les pieds|De payer|De boire un verre|D'échanger les violons|Dites non.
+fi-kyopelinvuori|Que faut-il donner aux sorcières finlandaises de six ans ?|Un œuf|Un balai|Un os|Un bon conseil|En chocolat, de préférence.
+fi-olavinlinna|Qui a repoussé l'assaut d'Olavinlinna ?|Un bélier|Une cuisinière|Un fantôme sourd|La pluie|Il voulait juste voir ce qui se passait.
+=|10|Tous les doigts. Ne comparez pas vos pieds.|Le Näkki est très impressionné. Partez maintenant.
+=|8|Très bien. Personne ne vous le dira.|Ils se taisent. C'est un grand compliment.
+=|6|Votre siège est au sixième rang|À côté de la Dame grise.
+=|4|Vous tenez en équilibre|Kummakivi aussi, et regardez-le.
+=|2|Il manque quelques morceaux|Votre mère arrive avec un râteau.
+=|0|La mitre de l'évêque vous allait bien|Ne l'enlevez pas.

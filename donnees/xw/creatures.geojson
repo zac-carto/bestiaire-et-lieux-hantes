@@ -1,0 +1,1829 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-kraken",
+    "nom": "Le Kraken",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Mer de Norvège",
+    "commune": "Mer de Norvège",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1752 (Erik Pontoppidan)",
+    "texte": "Le fond remonte. Les pêcheurs norvégiens le savent : quand la sonde touche à vingt brasses là où il y en a cent, c'est lui. Le poisson abonde, juste au-dessus de son dos. On remplit la barque, vite. Puis une île apparaît, couverte d'algues, avec des bras hauts comme des mâts. Elle ne fait rien. Elle redescend. C'est le trou d'eau qu'elle laisse qui avale les bateaux.",
+    "survie": "Quand le fond monte, ramer. Garder quand même le poisson.",
+    "verite": "Un évêque de Bergen l'a décrit en 1752, sérieusement. Les calmars géants, treize mètres pour les plus longs, existent bien dans ces eaux.",
+    "sources": "https://fr.wikipedia.org/wiki/Kraken",
+    "oeuvre": "Le Kraken",
+    "artiste": "Monsters of the Sea, John Gibson",
+    "annee": "1887",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Giant_octopus_attacks_ship.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Norvège, décrit par l’évêque Erik Pontoppidan",
+    "origine_iso": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5,
+     66.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-midgard",
+    "nom": "Le Serpent de Midgard",
+    "autres_noms": "Jörmungand",
+    "famille": "marin",
+    "icone": "sea-serpent",
+    "lieu": "Tout l'océan, repère dans l'Atlantique Nord",
+    "commune": "repère dans l'Atlantique Nord",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "XIIIe siècle (Edda de Snorri)",
+    "texte": "Odin l'a jeté à la mer tout petit. Il a grandi. Il fait maintenant le tour du monde et se mord la queue. Un jour, Thor est venu pêcher, avec une tête de bœuf comme appât. La ligne a tiré si fort que ses pieds ont crevé la barque. La tête est sortie de l'eau, crachant le venin. Le géant Hymir a eu peur, et il a coupé la ligne. Le serpent attend toujours. Quand il lâchera sa queue, ce sera la fin.",
+    "survie": "Ne pas couper la ligne. Ne pas pêcher non plus.",
+    "verite": "Plusieurs pierres gravées montrent la scène de la pêche, comme celle d'Altuna, en Suède.",
+    "sources": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
+    "oeuvre": "Thor pêche le serpent de Midgard",
+    "artiste": "manuscrit islandais SÁM 66",
+    "annee": "1765",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Thor_and_Hymir.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Scandinavie médiévale, raconté en Islande par Snorri Sturluson",
+    "origine_iso": "is"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -31.0,
+     54.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-hafgufa",
+    "nom": "La Hafgufa",
+    "autres_noms": "Vapeur de mer",
+    "famille": "marin",
+    "icone": "gluttony",
+    "lieu": "Mer d'Irminger",
+    "commune": "Mer d'Irminger",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Vers 1250",
+    "texte": "Deux rochers dépassent, et la mer entre dans le passage. Ce ne sont pas des rochers, c'est son nez. Pour manger, elle ouvre la gueule et ne bouge plus. Elle rote un peu de nourriture, l'odeur attire les poissons, ils entrent par bancs entiers. Elle referme. Les vieux livres disent qu'il n'y en a que deux au monde, et qu'elles n'ont jamais de petits. Sinon il n'y aurait plus un poisson.",
+    "survie": "Ne pas passer entre deux rochers qui sentent mauvais.",
+    "verite": "En 2023, des chercheurs l'ont rapprochée d'une vraie façon de chasser des baleines : gueule ouverte, immobile, à la surface.",
+    "sources": "https://en.wikipedia.org/wiki/Hafgufa",
+    "oeuvre": "Les marins sur le dos de la bête, bestiaire de la Bibliothèque royale danoise",
+    "artiste": "anonyme",
+    "annee": "XIIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aspidochelone2-gks1633-danish-royal-library.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Norvège et Islande, dans le Miroir du roi",
+    "origine_iso": "is"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -31.0,
+     59.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-aspidochelone",
+    "nom": "L'Aspidochélon",
+    "autres_noms": "La tortue-île",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Atlantique, où les bestiaires la dessinent",
+    "commune": "où les bestiaires la dessinent",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "IIe siècle environ",
+    "texte": "Une plage, un peu d'herbe, pas de port. L'équipage descend quand même. On plante les pieux, on amarre, on allume le feu pour la soupe. Le sol frémit. Il a senti la chaleur. L'île plonge, avec les pieux, les cordes, le navire et la soupe. Quand elle a faim, elle ouvre la bouche, et il en sort un parfum si doux que les petits poissons entrent tout seuls.",
+    "survie": "Manger froid.",
+    "verite": "Les moines du Moyen Âge en faisaient une image du diable : on s'y croit en sécurité.",
+    "sources": "https://en.wikipedia.org/wiki/Aspidochelone",
+    "oeuvre": "Deux pêcheurs sur un aspidochélon",
+    "artiste": "anonyme",
+    "annee": "vers 1270",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Two_Fishermen_on_an_Aspidochelone%2C_c._1270.JPG",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Égypte grecque, dans le Physiologus d’Alexandrie",
+    "origine_iso": "eg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -32.0,
+     43.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-jasconius",
+    "nom": "Jasconius",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "gluttonous-smile",
+    "lieu": "Atlantique, à l'ouest de l'Irlande",
+    "commune": "à l'ouest de l'Irlande",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "IXe siècle environ",
+    "texte": "Saint Brendan a débarqué ses moines sur une île nue, pour la messe de Pâques. Lui est resté à bord. Il savait. Quand la marmite a commencé à bouillir, l'île est partie. Les moines ont couru. Mais Jasconius n'est pas méchant : c'est le premier et le plus grand des poissons, il essaie seulement de se mordre la queue et n'y arrive pas. Il est revenu tous les ans, à Pâques. On a dit la messe sur son dos sept fois.",
+    "survie": "Dire la messe. Sans marmite.",
+    "verite": "Le récit du voyage fut copié dans toute l'Europe. On en garde plus de cent manuscrits.",
+    "sources": "https://en.wikipedia.org/wiki/Aspidochelone",
+    "oeuvre": "Saint Brendan dit la messe sur la baleine",
+    "artiste": "anonyme",
+    "annee": "1621",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:St._Brendan_celebrating_a_mass.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Irlande, dans le Voyage de saint Brendan",
+    "origine_iso": "ie"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -32.0,
+     49.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-leviathan",
+    "nom": "Léviathan",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-dragon",
+    "lieu": "Méditerranée, entre Malte et la Crète",
+    "commune": "entre Malte et la Crète",
+    "code_insee": "",
+    "departement": "Méditerranée et Baltique",
+    "code_dep": "ME",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Ier millénaire avant notre ère",
+    "texte": "Ses éternuements font de la lumière. Une fumée sort de son nez comme d'une marmite. L'épée ne tient pas dans sa peau, et il prend le fer pour de la paille. Le livre de Job pose la question : le pêcheras-tu à l'hameçon ? Le mettras-tu en laisse pour tes petites filles ? Derrière lui, la mer reste blanche comme des cheveux de vieillard. À la fin des temps, dit la tradition, il sera servi aux justes.",
+    "survie": "Ne pas répondre à la question.",
+    "verite": "Avant la Bible, les textes d'Ougarit, en Syrie, parlaient déjà d'un serpent de mer tortueux nommé Lotan.",
+    "sources": "https://fr.wikipedia.org/wiki/L%C3%A9viathan",
+    "oeuvre": "La Destruction de Léviathan",
+    "artiste": "Gustave Doré",
+    "annee": "1865",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:122.The_Destruction_of_Leviathan.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Israël antique, dans la Bible hébraïque",
+    "origine_iso": "il"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-daedalus",
+    "nom": "Le Serpent du Daedalus",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-serpent",
+    "lieu": "Atlantique Sud, 24° 44′ S, 9° 22′ E",
+    "commune": "9° 22′ E",
+    "code_insee": "",
+    "departement": "Atlantique Sud",
+    "code_dep": "AS",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "6 août 1848",
+    "texte": "Le 6 août 1848, cinq heures du soir. Un aspirant montre quelque chose par le travers. Le capitaine, deux officiers et quatre marins de la frégate Daedalus regardent passer une tête de serpent, tenue à plus d'un mètre de l'eau, et vingt mètres de dos derrière. Elle passe tout près. Elle va quelque part, droit, sans tourner la tête. Vingt minutes. Personne n'a tiré. Le capitaine a noté la vitesse.",
+    "survie": "Noter la vitesse.",
+    "verite": "Le rapport à l'Amirauté fit les gros titres. Un grand rorqual qui se nourrit en surface ressemble beaucoup au dessin.",
+    "sources": "https://en.wikipedia.org/wiki/HMS_Daedalus_(1826)",
+    "oeuvre": "Le serpent de mer du Daedalus",
+    "artiste": "Illustrated London News",
+    "annee": "1848",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Daedalus_sea_serpent_1848.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, vu par le capitaine Peter M’Quhae",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.37,
+     -24.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-essex",
+    "nom": "Le Cachalot de l'Essex",
+    "autres_noms": "L'ancêtre de Moby Dick",
+    "famille": "marin",
+    "icone": "big-wave",
+    "lieu": "Pacifique, sur l'équateur, 119° O",
+    "commune": "119° O",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "20 novembre 1820",
+    "texte": "Il regardait le bateau. Un cachalot de vingt-six mètres, immobile, la tête vers la coque. Puis il a pris son élan. Le premier choc a jeté tout le monde à terre. Il est resté un moment étourdi à côté, il aurait suffi de tendre la main. Il est reparti, il a tourné, et il est revenu deux fois plus vite. L'Essex a coulé à trois mille kilomètres de la terre. Vingt hommes, trois canots. Huit sont rentrés. Ils n'ont pas aimé dire comment.",
+    "survie": "Ne pas demander ce qu'ils ont mangé.",
+    "verite": "Herman Melville lut le récit d'Owen Chase et rencontra son fils. Moby Dick parut en 1851.",
+    "sources": "https://fr.wikipedia.org/wiki/Essex_(baleinier)",
+    "oeuvre": "Moby Dick",
+    "artiste": "A. Burnham Shute",
+    "annee": "1892",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Moby_Dick_p510_illustration_%28cropped%29.jpg",
+    "equivalent": "Moby Dick, le roman né de ce naufrage",
+    "zone": "",
+    "origine": "États-Unis, raconté par le second Owen Chase",
+    "origine_iso": "us"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0,
+     -0.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-umibozu",
+    "nom": "L'Umibōzu",
+    "autres_noms": "Le moine de la mer",
+    "famille": "marin",
+    "icone": "hooded-figure",
+    "lieu": "Pacifique, au large du Japon",
+    "commune": "au large du Japon",
+    "code_insee": "",
+    "departement": "Pacifique Nord",
+    "code_dep": "PN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle environ",
+    "texte": "La mer est plate. Une tête sort, ronde, noire, chauve comme celle d'un moine, plus haute que le mât. Pas de bouche. Deux yeux. Le marin Tokuzō avait pris la mer le dernier jour du mois, ce qu'il ne faut pas faire. La chose a demandé : est-ce que je te fais peur ? Il a répondu que gagner sa vie lui faisait plus peur. La tête a réfléchi. Elle est redescendue.",
+    "survie": "Parler de ses factures.",
+    "verite": "Kuniyoshi a peint la rencontre au XIXe siècle. Une méduse géante ou une grosse vague pourraient expliquer la tête.",
+    "sources": "https://en.wikipedia.org/wiki/Umib%C5%8Dzu",
+    "oeuvre": "Le marin Tokuzō et l’umibōzu",
+    "artiste": "Utagawa Kuniyoshi",
+    "annee": "1845",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kuwana_-_The_sea-captain_and_the_monstrous_apparation_of_the_sea_monk_%285759534734%29.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Japon, légende des marins",
+    "origine_iso": "jp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     150.0,
+     32.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-funayurei",
+    "nom": "Les Funayūrei",
+    "autres_noms": "Les fantômes de bateau",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Pacifique, à l'est du Japon",
+    "commune": "à l'est du Japon",
+    "code_insee": "",
+    "departement": "Pacifique Nord",
+    "code_dep": "PN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Époque d'Edo",
+    "texte": "La nuit, dans la brume, une barque accoste la vôtre. Elle est pleine de gens mouillés. Ils demandent une louche, poliment. Rien d'autre. Si vous la donnez, ils puisent la mer et la versent chez vous. Chacun puise, il y a mille louches. Vous coulez, et vous montez avec eux. Il manque toujours quelqu'un à bord. Les vieux marins emportent une louche sans fond, exprès.",
+    "survie": "Prêter la louche percée.",
+    "verite": "On la fabriquait vraiment. Certains jetaient aussi des boulettes de riz à la mer.",
+    "sources": "https://fr.wikipedia.org/wiki/Funay%C5%ABrei",
+    "oeuvre": "Funayūrei",
+    "artiste": "Takehara Shunsen",
+    "annee": "1841",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:ShunsenFunayurei.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Japon, légende des marins",
+    "origine_iso": "jp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     162.0,
+     37.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-ningen",
+    "nom": "Le Ningen",
+    "autres_noms": "L'humain des glaces",
+    "famille": "marin",
+    "icone": "spectre",
+    "lieu": "Océan Austral",
+    "commune": "Océan Austral",
+    "code_insee": "",
+    "departement": "Océan Austral",
+    "code_dep": "AU",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Années 2000",
+    "texte": "On l'a pris pour un sous-marin. Blanc, trente mètres, lisse. Puis il a tourné la tête. Il a des bras, des mains à cinq doigts, parfois des jambes. Pour visage, deux trous et une fente. Des employés d'un navire de recherche japonais l'auraient vu la nuit, entre les glaces. Ils ont des photos. Sur les photos, on voit de la glace.",
+    "survie": "Regarder la glace. Elle regarde.",
+    "verite": "L'histoire apparaît sur un forum japonais au début des années 2000. Aucun marin ne l'a jamais racontée sous son nom.",
+    "sources": "https://en.wikipedia.org/wiki/Ningen_(folklore)",
+    "oeuvre": "Île Franklin, Antarctique",
+    "artiste": "photo owamux, silhouette ajoutée pour cette carte",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Franklin_Island_Spire.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Japon, né sur un forum internet",
+    "origine_iso": "jp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.0,
+     -62.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-bloop",
+    "nom": "Le Bloop",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Pacifique Sud, 50° S, 100° O",
+    "commune": "100° O",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1997",
+    "texte": "Un seul son. Été 1997, des micros posés au fond du Pacifique l'entendent en même temps, à cinq mille kilomètres les uns des autres. Il monte pendant une minute, comme une voix. Aucune bête connue ne crie aussi fort. Il faudrait qu'elle soit plus grande qu'une baleine bleue. Beaucoup plus. On l'a appelé le Bloop. Il n'a pas recommencé. Il n'a peut-être pas aimé le nom.",
+    "survie": "Ne pas répondre.",
+    "verite": "La NOAA l'attribue aux glaces de l'Antarctique : un iceberg qui se fend fait exactement ce bruit.",
+    "sources": "https://fr.wikipedia.org/wiki/Bloop",
+    "oeuvre": "Les entrailles d’un iceberg",
+    "artiste": "photo Andreas Weith",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_look_inside_an_iceberg_%282%29%2C_Liefdefjord%2C_Svalbard.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "États-Unis, enregistré par la NOAA",
+    "origine_iso": "us"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.0,
+     -50.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-baleine52",
+    "nom": "La Baleine de 52 hertz",
+    "autres_noms": "La baleine la plus seule du monde",
+    "famille": "marin",
+    "icone": "mermaid",
+    "lieu": "Pacifique Nord",
+    "commune": "Pacifique Nord",
+    "code_insee": "",
+    "departement": "Pacifique Nord",
+    "code_dep": "PN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1989",
+    "texte": "Elle chante trop haut. Les autres baleines bleues appellent entre dix et quarante hertz. Elle, cinquante-deux. Depuis 1989, des micros de la marine américaine la suivent, de l'Alaska au Mexique, tous les ans, seule. Elle appelle. Personne ne répond : on ne sait pas si les autres l'entendent. Personne ne l'a jamais vue. On ne connaît d'elle que la question.",
+    "survie": "Lui répondre, si l'on a la voix.",
+    "verite": "Des chercheurs de Woods Hole l'ont écoutée douze ans. Elle est peut-être née de deux espèces différentes.",
+    "sources": "https://fr.wikipedia.org/wiki/Baleine_52_hertz",
+    "oeuvre": "Baleines bleues vues d’avion",
+    "artiste": "photo National Marine Sanctuaries",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:CINMS_-_Two_Blue_Whales_Aerial_Photo_%2827877575362%29.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "États-Unis, suivie par William Watkins",
+    "origine_iso": "us"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -146.0,
+     43.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-timingila",
+    "nom": "Le Timingila",
+    "autres_noms": "L'avaleur de baleines",
+    "famille": "marin",
+    "icone": "gluttony",
+    "lieu": "Océan Indien, au sud de Ceylan",
+    "commune": "au sud de Ceylan",
+    "code_insee": "",
+    "departement": "Océan Indien",
+    "code_dep": "IN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Antiquité",
+    "texte": "Il y a le timi, un poisson énorme. Il y a le timingila, qui avale le timi d'un coup. Et il y a le timingilagila, qui avale le timingila. Les vieux textes s'arrêtent là, sans doute par politesse. Sur une pierre sculptée de Bharhut, un navire entre dans une gueule, avec son équipage. Les hommes ont prié tous ensemble. La gueule s'est refermée, doucement, sans eux.",
+    "survie": "Ne pas demander qui mange le suivant.",
+    "verite": "La pierre de Bharhut, au musée de Calcutta, a plus de deux mille ans.",
+    "sources": "https://en.wikipedia.org/wiki/Mahabharata",
+    "oeuvre": "Médaillon de Bharhut",
+    "artiste": "sculpteur indien",
+    "annee": "IIe siècle av. J.-C.",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bharhut_medallion.jpg",
+    "equivalent": "une autre scène du même monument",
+    "zone": "",
+    "origine": "Inde, dans le Mahâbhârata",
+    "origine_iso": "in"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.0,
+     -6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-sindbad",
+    "nom": "L'Île-baleine de Sindbad",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "big-wave",
+    "lieu": "Océan Indien, sur la route de Bassora",
+    "commune": "sur la route de Bassora",
+    "code_insee": "",
+    "departement": "Océan Indien",
+    "code_dep": "IN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Moyen Âge",
+    "texte": "Premier voyage. L'île est petite, avec des arbres et de l'eau fraîche. Les marchands font la lessive et mettent le mouton à rôtir. Le capitaine hurle depuis le pont : ce n'est pas une île ! C'est un poisson endormi, si vieux que la terre s'est mise dessus. Il vient de sentir la braise. Sindbad reste avec un baquet en bois. Il fera six autres voyages. On ne peut rien pour lui.",
+    "survie": "Garder le baquet.",
+    "verite": "Des géographes arabes du IXe siècle racontaient déjà cette pêche manquée.",
+    "sources": "https://fr.wikipedia.org/wiki/Sinbad_le_marin",
+    "oeuvre": "L’île était un poisson",
+    "artiste": "John D. Batten",
+    "annee": "1893",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fairy_tales_from_the_Arabian_nights_-_Batten_illustration_at_page_220.png",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Irak, dans les Mille et Une Nuits",
+    "origine_iso": "iq"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     64.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-roc",
+    "nom": "L'Oiseau Roc",
+    "autres_noms": "Rokh, Rukh",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Océan Indien, à l'est de Madagascar",
+    "commune": "à l'est de Madagascar",
+    "code_insee": "",
+    "departement": "Océan Indien",
+    "code_dep": "IN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "XIIIe siècle (Marco Polo)",
+    "texte": "Le soleil s'est caché. C'était une aile. Le Roc prend un éléphant dans chaque serre, il monte, il lâche, et il mange ce qui reste. Les marins de Sindbad ont trouvé un dôme blanc sur une plage, sans porte. Ils l'ont cassé pour voir. C'était un œuf. Les parents sont arrivés avec des rochers. Le premier est tombé à côté.",
+    "survie": "Laisser les dômes tranquilles.",
+    "verite": "Madagascar avait un oiseau de trois mètres, l'Æpyornis, dont l'œuf contenait huit litres. Il a disparu il y a environ mille ans.",
+    "sources": "https://fr.wikipedia.org/wiki/Rokh",
+    "oeuvre": "Sindbad dans le nid du Roc",
+    "artiste": "Virginia Frances Sterrett",
+    "annee": "1928",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sindbad-Roc.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Perse et monde arabe, rapporté par Marco Polo",
+    "origine_iso": "ir"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     66.0,
+     -24.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-poulpe",
+    "nom": "Le Poulpe colossal",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Atlantique, au large de l'Angola",
+    "commune": "au large de l'Angola",
+    "code_insee": "",
+    "departement": "Atlantique Sud",
+    "code_dep": "AS",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1802",
+    "texte": "Des marins de Saint-Malo rentraient d'Angola. Un bras est monté le long du mât, puis un autre. Le navire penchait. Ils ont pris les haches, en promettant un tableau à saint Thomas s'ils s'en tiraient. Ils ont coupé. La bête a lâché. Le tableau fut accroché dans la chapelle, à Saint-Malo. Un savant l'a vu, l'a cru, et l'a fait graver. Ses collègues ne lui ont plus jamais rien demandé.",
+    "survie": "Promettre un tableau.",
+    "verite": "Montfort mourut pauvre et moqué vers 1820. Trente ans après, la science reconnut le calmar géant.",
+    "sources": "https://en.wikipedia.org/wiki/Pierre_Denys_de_Montfort",
+    "oeuvre": "Le Poulpe colossal",
+    "artiste": "Pierre Denys de Montfort",
+    "annee": "1802",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Histoire_naturelle%2C_g%C3%A9n%C3%A9rale_et_particuli%C3%A8re_des_mollusques_%286261008252%29.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "France, publié par Pierre Denys de Montfort",
+    "origine_iso": "fr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5,
+     -13.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-wheke",
+    "nom": "Te Wheke-a-Muturangi",
+    "autres_noms": "La pieuvre de Muturangi",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Pacifique Sud, entre Hawaiki et Aotearoa",
+    "commune": "entre Hawaiki et Aotearoa",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "À Hawaiki, une pieuvre volait les appâts sur les lignes. Toutes les lignes, toutes les nuits. Kupe est allé se plaindre à son maître, Muturangi, qui a haussé les épaules. Alors Kupe a mis sa pirogue à l'eau, avec sa famille, et il l'a poursuivie. Il l'a poursuivie si loin qu'au bout, il y avait un pays que personne ne connaissait. Il a tué la pieuvre dans le détroit. Il a gardé le pays.",
+    "survie": "Suivre la pieuvre.",
+    "verite": "Le récit explique la découverte de la Nouvelle-Zélande. Plusieurs lieux du détroit de Cook gardent la trace du combat.",
+    "sources": "https://en.wikipedia.org/wiki/Kupe",
+    "oeuvre": "Kupe et la pieuvre",
+    "artiste": "sculpture maorie",
+    "annee": "XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:KupeWheke.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Nouvelle-Zélande, tradition maorie de Kupe",
+    "origine_iso": "nz"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -171.0,
+     -29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-davyjones",
+    "nom": "Davy Jones",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "devil-mask",
+    "lieu": "Le fond de l'Atlantique",
+    "commune": "Le fond de l'Atlantique",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1751 (Tobias Smollett)",
+    "texte": "Il s'assoit dans les cordages avant les tempêtes. De gros yeux ronds, trois rangées de dents, des cornes, une queue, et une fumée bleue qui sort du nez. Il compte les hommes. Ceux qui tombent vont dans son coffre, au fond, et le coffre ne se remplit jamais. Personne ne sait qui était le premier Jones. Les marins disent son nom doucement, comme celui d'un propriétaire.",
+    "survie": "Ne pas demander à voir le coffre.",
+    "verite": "Le nom apparaît en 1726. On y a vu un pirate, un aubergiste, ou le prophète Jonas mal prononcé.",
+    "sources": "https://en.wikipedia.org/wiki/Davy_Jones's_locker",
+    "oeuvre": "Davy Jones",
+    "artiste": "George Cruikshank",
+    "annee": "1832",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Davy_Jones_by_George_Cruikshank.png",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, décrit par Tobias Smollett",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -42.0,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-megalodon",
+    "nom": "Le Mégalodon",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "croc-jaws",
+    "lieu": "Pacifique Sud, grands fonds",
+    "commune": "grands fonds",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1843",
+    "texte": "Ses dents sont plus grandes que votre main. On les a longtemps prises pour des langues de dragon, tombées du ciel les nuits sans lune, et on les trempait dans le vin contre le poison. Puis on a compris à qui elles étaient. Un requin de quinze mètres au moins. Il a disparu il y a trois millions et demi d'années. On le répète souvent. On drague encore ses dents au fond du Pacifique, et elles sont en très bon état.",
+    "survie": "Compter ses propres orteils.",
+    "verite": "Le navire Challenger en a remonté dans les années 1870. Ce sont des fossiles : aucun mégalodon ne vit plus.",
+    "sources": "https://fr.wikipedia.org/wiki/M%C3%A9galodon",
+    "oeuvre": "Les mâchoires du mégalodon, musée de New York",
+    "artiste": "American Museum of Natural History",
+    "annee": "1909",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Carcharodon_megalodon.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Suisse, nommé par le savant Louis Agassiz",
+    "origine_iso": "ch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.0,
+     -19.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-ligne",
+    "nom": "Le Bonhomme la Ligne",
+    "autres_noms": "Neptune, roi de l'équateur",
+    "famille": "figure",
+    "icone": "beard",
+    "lieu": "Atlantique, sur l'équateur",
+    "commune": "sur l'équateur",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "XVIe siècle",
+    "texte": "La veille, une voix sort de l'eau et demande qui passe chez lui sans payer. Le lendemain, il monte à bord par l'avant : barbe d'étoupe, couronne en fer-blanc, trident, et une reine qui a des mollets de gabier. On assoit les nouveaux sur une planche, on les rase avec un sabre de bois et du goudron, et la planche bascule. Dans le baquet, il fait très froid pour l'équateur. Après, on reçoit un papier. Il faut le garder toute sa vie.",
+    "survie": "Montrer le papier.",
+    "verite": "La cérémonie est décrite dès le XVIe siècle. Elle se pratique encore dans plusieurs marines, en plus doux.",
+    "sources": "https://fr.wikipedia.org/wiki/Passage_de_la_ligne",
+    "oeuvre": "Le Passage de la Ligne",
+    "artiste": "caricature anglaise",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Crossing_the_Line_%28caricature%29_RMG_PU0156.tiff",
+    "equivalent": "",
+    "zone": "",
+    "origine": "France et pays de marins",
+    "origine_iso": "fr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -29.0,
+     3.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-albatros",
+    "nom": "L'Albatros du vieux marin",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Océan Austral, au-delà du cap Horn",
+    "commune": "au-delà du cap Horn",
+    "code_insee": "",
+    "departement": "Océan Austral",
+    "code_dep": "AU",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1798",
+    "texte": "L'oiseau est venu du brouillard, et la glace s'est ouverte. Il mangeait dans la main. Le vieux marin a pris son arbalète. Il n'a jamais su dire pourquoi. Le vent est tombé. L'équipage lui a pendu l'oiseau au cou. Puis ils sont morts, un par un, en le regardant. Lui, non. Depuis, il arrête les gens à la porte des mariages, il les tient par la manche, et il raconte. Cela dure longtemps.",
+    "survie": "Éviter les vieux marins, les jours de mariage.",
+    "verite": "En 1719, un officier du corsaire Speedwell, Simon Hatley, abattit vraiment un albatros noir près du cap Horn.",
+    "sources": "https://fr.wikipedia.org/wiki/La_Complainte_du_vieux_marin",
+    "oeuvre": "L’Albatros",
+    "artiste": "Gustave Doré",
+    "annee": "1876",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, chanté par Samuel Coleridge",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.0,
+     -61.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-cthulhu",
+    "nom": "Cthulhu et la cité de R'lyeh",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "sea-creature",
+    "lieu": "Pacifique Sud, 47° 9′ S, 126° 43′ O",
+    "commune": "126° 43′ O",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "1928 (H. P. Lovecraft)",
+    "texte": "La ville est au fond, et ses angles sont faux. Ce qui est penché est droit, ce qui est creux est plein. Dans sa maison, il rêve en attendant. En mars 1925, la terre a tremblé, la ville est remontée, et un marin norvégien a poussé une porte. Il a vu une tête de pieuvre, des ailes, une montagne qui marchait. Il a foncé dessus avec son bateau. La chose s'est refermée derrière lui. Puis tout est redescendu. Les étoiles n'étaient pas bien placées.",
+    "survie": "Vérifier les étoiles.",
+    "verite": "Une pure invention, parue dans la revue Weird Tales. Le point est voisin de l'endroit le plus isolé de tous les océans.",
+    "sources": "https://fr.wikipedia.org/wiki/Cthulhu",
+    "oeuvre": "Cthulhu, croquis de sa main",
+    "artiste": "H. P. Lovecraft",
+    "annee": "1934",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cthulhu3.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "États-Unis, imaginé par H. P. Lovecraft",
+    "origine_iso": "us"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -126.72,
+     -47.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-adamastor",
+    "nom": "Adamastor",
+    "autres_noms": "Le géant du cap des Tempêtes",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Atlantique Sud, au large du cap de Bonne-Espérance",
+    "commune": "au large du cap de Bonne-Espérance",
+    "code_insee": "",
+    "departement": "Atlantique Sud",
+    "code_dep": "AS",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1572 (Les Lusiades)",
+    "texte": "Un nuage noir, la nuit, au-dessus de la flotte de Vasco de Gama. Il a pris un visage. La barbe pleine de terre, les dents jaunes, les yeux creux. Il a énuméré tous les naufrages qu'il préparait, avec les noms. Vasco lui a demandé qui il était. Alors le géant a soupiré. Il aimait la nymphe Thétis. On lui avait promis un rendez-vous, il a couru l'embrasser, et c'était un rocher. Lui aussi, maintenant.",
+    "survie": "Lui demander qui il est. Personne ne le fait.",
+    "verite": "Camões avait doublé le cap et connu un naufrage. Lisbonne a sa statue du géant.",
+    "sources": "https://fr.wikipedia.org/wiki/Adamastor",
+    "oeuvre": "Adamastor, belvédère de Santa Catarina, Lisbonne",
+    "artiste": "photo Ingo Mehling",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Adamastor_Statue.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Portugal, chanté par Luís de Camões",
+    "origine_iso": "pt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.0,
+     -41.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-nemo",
+    "nom": "Le Capitaine Nemo",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "big-wave",
+    "lieu": "Atlantique, à bord du Nautilus",
+    "commune": "à bord du Nautilus",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1870 (Jules Verne)",
+    "texte": "Les journaux parlaient d'un monstre, long, luisant, plus rapide qu'une baleine. Un harponneur l'a frappé : ça a sonné comme de la tôle. À l'intérieur, il y avait un salon, douze mille livres, et un orgue. Un homme en jouait, le visage dans les mains entre deux morceaux. Il ne vous fera aucun mal. Il ne vous laissera pas repartir non plus. On mange très bien, tout vient de la mer.",
+    "survie": "Ne pas lui parler de la terre.",
+    "verite": "Nemo veut dire « personne » en latin. Dans L'Île mystérieuse, Verne en fait un prince indien.",
+    "sources": "https://fr.wikipedia.org/wiki/Capitaine_Nemo",
+    "oeuvre": "Le capitaine Nemo sur la plate-forme du Nautilus",
+    "artiste": "Alphonse de Neuville",
+    "annee": "1871",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nautilus_Nemo_bridge.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "France, imaginé par Jules Verne",
+    "origine_iso": "fr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -27.5,
+     46.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-ran",
+    "nom": "Rán",
+    "autres_noms": "La voleuse des mers",
+    "famille": "fee",
+    "icone": "drowning",
+    "lieu": "Atlantique, à l'ouest de l'Islande",
+    "commune": "à l'ouest de l'Islande",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "XIIIe siècle",
+    "texte": "Elle a un filet. Elle le tend sous les bateaux, et elle remonte les noyés, un par un, pour les avoir à sa table. Il y fait bon, dit-on, et la bière est bonne. Ses neuf filles sont les vagues. Dans une saga, le héros voit la tempête grossir. Il casse un anneau d'or et donne un morceau à chacun de ses hommes. On n'arrive pas chez Rán les mains vides. Cela ne se fait pas.",
+    "survie": "Avoir un peu d'or sur soi.",
+    "verite": "Au Moyen Âge, « aller chez Rán » voulait simplement dire se noyer.",
+    "sources": "https://en.wikipedia.org/wiki/R%C3%A1n",
+    "oeuvre": "Rán",
+    "artiste": "Johannes Gehrts",
+    "annee": "1901",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ran_by_Johannes_Gehrts.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Islande, dans les Eddas et les sagas",
+    "origine_iso": "is"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -31.0,
+     64.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-sargasses",
+    "nom": "La Mer des Sargasses",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Atlantique Nord",
+    "commune": "Atlantique Nord",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "1492 (Christophe Colomb)",
+    "texte": "L'eau est devenue jaune et verte. Les hommes de Colomb ont cru voir la terre : c'était de l'herbe, sur la mer, jusqu'au bout. Pas de vent. On jetait les chevaux par-dessus bord pour économiser l'eau. On racontait que l'herbe se referme derrière la coque, et qu'au milieu dérivent tous les navires qui n'en sont pas sortis, bord contre bord, depuis les Romains. Les anguilles d'Europe y vont toutes, une fois. Elles n'en reviennent pas.",
+    "survie": "Ne pas suivre les anguilles.",
+    "verite": "C'est la seule mer sans rivage. L'algue flotte par nappes et n'a jamais arrêté un navire.",
+    "sources": "https://fr.wikipedia.org/wiki/Mer_des_Sargasses",
+    "oeuvre": "Les naufragés de la mer des Sargasses",
+    "artiste": "gravure",
+    "annee": "1896",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_pearl_divers_and_Crusoes_of_the_Sargasso_Sea_%281896%29_%2814762144481%29.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Portugal et Espagne, redoutée par l’équipage de Colomb",
+    "origine_iso": "pt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -50.0,
+     27.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-ellenaustin",
+    "nom": "L'Ellen Austin",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Au milieu de l'Atlantique",
+    "commune": "Au milieu de l'Atlantique",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1881",
+    "texte": "Une goélette dérivait, voiles mises, personne à bord. La cargaison était en ordre. Le capitaine de l'Ellen Austin a fait passer quelques hommes dessus, pour la ramener au port. Une brume. Deux jours. Quand la goélette est reparue, elle allait de travers. Personne à bord. Pas un mot, pas une chaussure. On a demandé des volontaires pour une deuxième fois. Le silence fut très long.",
+    "survie": "Ne pas être volontaire.",
+    "verite": "Le navire a existé. L'histoire n'apparaît que dans un livre de 1944, et les détails s'ajoutent d'un auteur à l'autre.",
+    "sources": "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+    "oeuvre": "La Mary Celeste",
+    "artiste": "gravure",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_engraving.jpg",
+    "equivalent": "la Mary Celeste, autre navire trouvé vide",
+    "zone": "",
+    "origine": "Royaume-Uni, raconté par Rupert Gould",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -47.0,
+     32.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-ourangmedan",
+    "nom": "L'Ourang Medan",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Pacifique, au sud-est des îles Marshall",
+    "commune": "au sud-est des îles Marshall",
+    "code_insee": "",
+    "departement": "Pacifique Nord",
+    "code_dep": "PN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1940 (presse)",
+    "texte": "Un message en morse. Tous les officiers sont morts, le capitaine aussi, peut-être tout l'équipage. Puis des lettres sans suite. Puis deux mots clairs : je meurs. Quand les secours montent à bord, ils sont tous là, sur le dos, les bras tendus, les yeux grands ouverts vers le soleil. Le chien aussi. Pas une blessure. On passe une remorque. Une fumée sort de la cale. On coupe la remorque juste à temps.",
+    "survie": "Couper la remorque.",
+    "verite": "Aucun registre ne connaît ce navire. Les journaux ont déplacé l'histoire de plusieurs océans en huit ans.",
+    "sources": "https://fr.wikipedia.org/wiki/Ourang_Medan",
+    "oeuvre": "Le Papanui, cargo brûlé et abandonné",
+    "artiste": "anonyme",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Papanui_%281898%29_abandoned_as_a_burnt_out_wreck_off_St_Helena._RMG_P00836.tiff",
+    "equivalent": "un autre cargo brûlé en mer",
+    "zone": "",
+    "origine": "Pays-Bas et Indonésie, paru dans la presse",
+    "origine_iso": "nl"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.8,
+     6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-jenny",
+    "nom": "La Jenny",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Passage de Drake",
+    "commune": "Passage de Drake",
+    "code_insee": "",
+    "departement": "Océan Austral",
+    "code_dep": "AU",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1862 (revue Globus)",
+    "texte": "La glace s'est ouverte et un navire en est sorti. Voiles raides, pont blanc. Le baleinier Hope est monté à bord en 1840. Dans la cabine, le capitaine était assis, la plume à la main. Il écrivait qu'il n'y avait rien à manger depuis soixante et onze jours, et qu'il était le dernier. La page datait de 1823. À côté, sa femme, et un chien. Le froid les avait gardés comme on garde des fleurs.",
+    "survie": "Lire la dernière page. Refermer.",
+    "verite": "Le récit est anonyme et rien ne le confirme. Une falaise de l'Antarctique porte pourtant le nom de la Jenny.",
+    "sources": "https://en.wikipedia.org/wiki/Jenny_(schooner)",
+    "oeuvre": "L’Erebus et la Terror dans l’Antarctique",
+    "artiste": "John Wilson Carmichael",
+    "annee": "1847",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:HMS_Erebus_and_Terror_in_the_Antarctic_by_John_Wilson_Carmichael.jpg",
+    "equivalent": "deux navires anglais dans les mêmes glaces",
+    "zone": "",
+    "origine": "Allemagne, paru dans la revue Globus",
+    "origine_iso": "de"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.0,
+     -61.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-kobenhavn",
+    "nom": "Le København",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Atlantique Sud, entre Buenos Aires et l'Australie",
+    "commune": "entre Buenos Aires et l'Australie",
+    "code_insee": "",
+    "departement": "Atlantique Sud",
+    "code_dep": "AS",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1928",
+    "texte": "Le plus grand voilier du monde, cinq mâts, soixante personnes à bord, presque tous des élèves. Il a quitté Buenos Aires en décembre 1928. Le 22, un cargo l'a croisé : tout va bien. Plus rien ensuite. Les années suivantes, on a vu passer un cinq-mâts, au large du Chili, au large du Pérou, un soir de brume, toutes voiles dehors. Il ne répondait pas aux signaux. Des cinq-mâts, il n'en restait presque plus.",
+    "survie": "Lui faire signe quand même.",
+    "verite": "Le navire a peut-être heurté un iceberg. Les recherches durèrent des mois, jusqu'à Tristan da Cunha.",
+    "sources": "https://fr.wikipedia.org/wiki/K%C3%B8benhavn_(voilier)",
+    "oeuvre": "Le København",
+    "artiste": "State Library Victoria",
+    "annee": "années 1920",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:K%C3%B8benhavn_%28ship%2C_1921%29_-_SLV_H99.220-3005.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Danemark, navire-école disparu en 1928",
+    "origine_iso": "dk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -26.5,
+     -41.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-catrineta",
+    "nom": "La Nau Catrineta",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Atlantique, entre les Açores et l'Amérique",
+    "commune": "entre les Açores et l'Amérique",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "XVIe siècle (chanson)",
+    "texte": "Un an et un jour en mer. Ils ont mis leurs chaussures à tremper pour le dîner, et la semelle était trop dure. Ils ont tiré au sort qui l'on mangerait : le capitaine. Il a envoyé un garçon dans la mâture regarder s'il voyait la terre. Je vois trois filles sous un oranger, dit le garçon. Le capitaine lui offre l'or, le bateau, ses trois filles. Le garçon ne veut que son âme. Le garçon n'en était pas un.",
+    "survie": "Demander au mousse de montrer ses pieds.",
+    "verite": "Dans la chanson, le capitaine refuse et saute à l'eau. Un ange le rattrape, et le navire se pose sur la plage.",
+    "sources": "https://pt.wikipedia.org/wiki/Nau_Catrineta",
+    "oeuvre": "Naufrage d’une nau portugaise",
+    "artiste": "Livro das Armadas",
+    "annee": "XVIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Naufr%C3%A1gio_da_nau_de_Vicente_Sodr%C3%A9_e_de_Br%C3%A1s_do_Sodr%C3%A9.png",
+    "equivalent": "le naufrage d’une autre nau",
+    "zone": "",
+    "origine": "Portugal, chanson recueillie par Almeida Garrett",
+    "origine_iso": "pt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -36.0,
+     35.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-frisland",
+    "nom": "Frisland",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Au sud-ouest de l'Islande",
+    "commune": "Au sud-ouest de l'Islande",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1558",
+    "texte": "Une grande île, avec des caps, des ports, et des noms pour chaque ville. Elle figure sur toutes les bonnes cartes pendant un siècle. Un Vénitien a publié le voyage de ses ancêtres, qui y auraient servi un prince. Des navires la cherchaient, en passaient tout près, et ne trouvaient que du brouillard. L'explorateur Frobisher y a débarqué. C'était le Groenland. L'Angleterre l'a quand même réclamée, sur le papier.",
+    "survie": "Faire confiance au brouillard.",
+    "verite": "La carte mélangeait sans doute l'Islande et les Féroé. On l'effaça peu à peu au XVIIe siècle.",
+    "sources": "https://fr.wikipedia.org/wiki/Frisland",
+    "oeuvre": "Frisland",
+    "artiste": "Gérard Mercator",
+    "annee": "1595",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Frisland_Mercator.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Italie, tracée par Nicolò Zeno à Venise",
+    "origine_iso": "it"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -31.5,
+     61.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-antillia",
+    "nom": "Antillia",
+    "autres_noms": "L'île des Sept Cités",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Atlantique, à l'ouest des Açores",
+    "commune": "à l'ouest des Açores",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1424 (première carte)",
+    "texte": "Quand le royaume est tombé, sept évêques ont pris la mer avec leurs fidèles. Au bout de l'eau, une île en forme de brique. Ils ont brûlé les bateaux, pour que personne n'ait de regrets, et bâti sept villes. Des siècles après, des marins portugais y ont été reçus. On leur a demandé si on parlait encore leur langue, là-bas. Le sable qu'ils avaient pris pour frotter les marmites était plein d'or.",
+    "survie": "Ne pas brûler le bateau.",
+    "verite": "Colomb comptait s'y arrêter en 1492. Son nom est resté aux Antilles.",
+    "sources": "https://fr.wikipedia.org/wiki/Antillia",
+    "oeuvre": "Antillia sur la carte de Bartolomeo Pareto",
+    "artiste": "Bartolomeo Pareto",
+    "annee": "1455",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pareto_1455.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Portugal, l’île des sept évêques",
+    "origine_iso": "pt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -44.0,
+     36.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-crocker",
+    "nom": "La Terre de Crocker",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Océan Arctique, au nord du Canada",
+    "commune": "au nord du Canada",
+    "code_insee": "",
+    "departement": "Océan Arctique",
+    "code_dep": "AR",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1906 (Robert Peary)",
+    "texte": "Des montagnes blanches, des vallées, à deux cents kilomètres sur la mer gelée. Peary les a vues à la jumelle. Il leur a donné le nom d'un banquier généreux. En 1914, une expédition est partie les chercher en traîneau. Les explorateurs les ont vues aussi : des collines, des pics, partout. Leur guide, Piugaattoq, a regardé et a dit : de la brume. Ils ont marché encore cinq jours. Les montagnes reculaient. Le soir, elles s'éteignaient.",
+    "survie": "Écouter le guide.",
+    "verite": "Un mirage, qu'on appelle une fata morgana. Peary n'en avait pas dit un mot dans son journal de bord.",
+    "sources": "https://fr.wikipedia.org/wiki/Terre_de_Crocker",
+    "oeuvre": "Une fata morgana dans l’Arctique",
+    "artiste": "photo David Stanley",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Fata_Morgana_Mirage_-_Flickr_-_D-Stanley.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "États-Unis, annoncée par Robert Peary",
+    "origine_iso": "us"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.0,
+     85.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-thule",
+    "nom": "Thulé",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "À six jours au nord de la Bretagne",
+    "commune": "À six jours au nord de la Bretagne",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "IVe siècle avant notre ère",
+    "texte": "Pythéas est parti de Marseille et il est allé trop loin. À six jours de mer au nord de la Bretagne, il y avait une île où le soleil d'été ne se couchait pas. Un jour plus loin, ce n'était plus de la mer, ni de la terre, ni de l'air. C'était tout à la fois, mou comme une méduse. On ne pouvait ni marcher ni ramer. Il est rentré le raconter. À Marseille, on l'a traité de menteur.",
+    "survie": "Faire demi-tour à la méduse.",
+    "verite": "L'Islande, la Norvège ou les Shetland : on en discute encore. La méduse serait de la glace en train de se former, dans la brume.",
+    "sources": "https://fr.wikipedia.org/wiki/Thul%C3%A9",
+    "oeuvre": "Tile sur la Carta marina",
+    "artiste": "Olaus Magnus",
+    "annee": "1539",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tile_Carta_Marina.JPG",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Marseille grecque, voyage de Pythéas",
+    "origine_iso": "fr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.5,
+     68.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-sannikov",
+    "nom": "La Terre de Sannikov",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Océan Arctique, au nord de la Sibérie",
+    "commune": "au nord de la Sibérie",
+    "code_insee": "",
+    "departement": "Océan Arctique",
+    "code_dep": "AR",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1811 (Iakov Sannikov)",
+    "texte": "Au printemps, les oies volent vers le nord, au-dessus de la glace, là où il n'y a rien. Elles vont bien quelque part. Le marchand Sannikov a vu des montagnes de ce côté-là, en 1811. Le baron Toll les a vues aussi. Il y est retourné en 1902, avec trois hommes, à pied sur la banquise. On a retrouvé sa cabane, ses instruments, et une lettre très calme. Les oies continuent de passer.",
+    "survie": "Ne pas suivre les oies.",
+    "verite": "Des navires soviétiques vérifièrent en 1937 : de l'eau. Une île de glace et de terre a pu fondre entre-temps.",
+    "sources": "https://fr.wikipedia.org/wiki/Terre_de_Sannikov",
+    "oeuvre": "La Zarya, le navire du baron Toll",
+    "artiste": "anonyme",
+    "annee": "vers 1901",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Russian_schooner_Zarya%2C_1910.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Russie, aperçue par Iakov Sannikov",
+    "origine_iso": "ru"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.0,
+     82.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-saxemberg",
+    "nom": "L'Île Saxemberg",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Atlantique Sud, 30° 40′ S, 19° 30′ O",
+    "commune": "19° 30′ O",
+    "code_insee": "",
+    "departement": "Atlantique Sud",
+    "code_dep": "AS",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "1670",
+    "texte": "Un capitaine hollandais l'a vue en 1670 et en a fait un dessin soigné : basse, avec une pointe au milieu. On y est retourné. Rien. En 1809, un autre capitaine l'a longée pendant des heures, il a vu des arbres. En 1816, encore un autre l'a vue six heures de suite. Chacun a noté la position. Le lendemain, il y avait de l'eau, avec un peu de houle, l'air de rien.",
+    "survie": "Accoster tout de suite, ou jamais.",
+    "verite": "Sans doute un nuage bas, toujours formé au même endroit. Elle est restée sur des cartes jusqu'au XIXe siècle.",
+    "sources": "https://en.wikipedia.org/wiki/Saxemberg_Island",
+    "oeuvre": "Les îles fantômes de l’Atlantique Sud",
+    "artiste": "carte ancienne",
+    "annee": "1929",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Phantom_islands_in_Southern_Atlantic.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Pays-Bas, dessinée par John Lindestz Lindeman",
+    "origine_iso": "nl"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -19.5,
+     -30.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-atlantide",
+    "nom": "L'Atlantide",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Au-delà des colonnes d'Hercule",
+    "commune": "Au-delà des colonnes d'Hercule",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Vers 360 avant notre ère (Platon)",
+    "texte": "Des anneaux de terre et d'eau, un temple couvert d'argent, des éléphants, dix rois qui jugeaient la nuit en robe bleue. Ils avaient tout. Ils ont voulu le reste. Ils sont venus attaquer Athènes. Zeus a réuni les dieux pour en parler, et le texte de Platon s'arrête là, au milieu de la phrase. En un jour et une nuit, l'île a disparu. Il n'a jamais écrit la fin.",
+    "survie": "Finir ses phrases.",
+    "verite": "Platon a sans doute inventé l'île pour donner une leçon. On l'a cherchée partout depuis, jusque dans le Sahara.",
+    "sources": "https://fr.wikipedia.org/wiki/Atlantide",
+    "oeuvre": "L’Atlantide",
+    "artiste": "Athanasius Kircher",
+    "annee": "1678",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Atlantis_Kircher_Mundus_subterraneus_1678.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Grèce, racontée par Platon",
+    "origine_iso": "gr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -38.0,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-mu",
+    "nom": "Le Continent de Mu",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Au milieu du Pacifique",
+    "commune": "Au milieu du Pacifique",
+    "code_insee": "",
+    "departement": "Pacifique Nord",
+    "code_dep": "PN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1926 (James Churchward)",
+    "texte": "Soixante-quatre millions d'habitants, de grandes routes, sept villes, pas un pauvre. Puis des gaz ont crevé sous le sol, et le continent est descendu, d'un coup, dans le feu et l'eau. Il n'est resté que des miettes : Hawaï, l'île de Pâques. Le colonel Churchward l'avait lu sur des tablettes, dans un temple, en Inde. Un prêtre les lui avait montrées. Il n'a jamais voulu dire quel temple.",
+    "survie": "Demander quel temple.",
+    "verite": "Le nom vient d'une mauvaise lecture d'un manuscrit maya, au XIXe siècle. Aucun continent n'a sombré dans le Pacifique.",
+    "sources": "https://fr.wikipedia.org/wiki/Mu_(continent)",
+    "oeuvre": "The Lost Continent of Mu",
+    "artiste": "James Churchward",
+    "annee": "1926",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:James-Churchward_The-Lost-Continent-of-Mu.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, inventé par James Churchward",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -172.0,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-lemurie",
+    "nom": "La Lémurie",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Au milieu de l'océan Indien",
+    "commune": "Au milieu de l'océan Indien",
+    "code_insee": "",
+    "departement": "Océan Indien",
+    "code_dep": "IN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1864 (Philip Sclater)",
+    "texte": "Il y avait des os de lémuriens en Inde, et des lémuriens à Madagascar. Entre les deux, de l'eau. Un savant a dessiné un continent pour qu'ils passent à pied. C'était raisonnable. Puis d'autres l'ont peuplé : des géants de quatre mètres, bruns, avec un troisième œil derrière la tête, et qui pondaient des œufs. Les lémuriens n'étaient plus au courant.",
+    "survie": "Surveiller les gens qui ont un œil derrière.",
+    "verite": "La dérive des continents a tout expliqué sans elle. Au sud de l'Inde, des récits tamouls parlent d'une autre terre engloutie, Kumari Kandam.",
+    "sources": "https://fr.wikipedia.org/wiki/L%C3%A9murie",
+    "oeuvre": "La Lémurie",
+    "artiste": "carte",
+    "annee": "1876",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cropped-Lemuria.webp",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, proposée par Philip Sclater",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0,
+     -15.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-tabor",
+    "nom": "L'Île Tabor",
+    "autres_noms": "Le récif Maria-Theresa",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Pacifique Sud, 37° S, 151° O",
+    "commune": "151° O",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "1843",
+    "texte": "En 1843, le baleinier Maria Theresa a noté des brisants, au milieu de nulle part. On a mis un point sur la carte. Jules Verne a lu la carte et il a mis une île sur le point, avec le capitaine Grant dessus, puis un traître abandonné douze ans qui avait oublié comment on parle. Des navires sont venus voir : quatre mille mètres de fond. Le point est resté longtemps sur les cartes. On ne sait jamais.",
+    "survie": "Laisser le point.",
+    "verite": "Les recherches de 1957 et de 1983 n'ont rien trouvé. Le nom a survécu dans les atlas français.",
+    "sources": "https://fr.wikipedia.org/wiki/%C3%8Ele_Tabor",
+    "oeuvre": "Les Enfants du capitaine Grant",
+    "artiste": "Édouard Riou",
+    "annee": "1868",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%27The_Children_of_Captain_Grant%27_by_%C3%89douard_Riou_173.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "États-Unis, signalée par le baleinier Asaph Taber, puis par Jules Verne",
+    "origine_iso": "us"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -151.2,
+     -37.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-pointnemo",
+    "nom": "Le Point Nemo",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Pacifique Sud, 48° 52′ S, 123° 23′ O",
+    "commune": "123° 23′ O",
+    "code_insee": "",
+    "departement": "Pacifique Sud",
+    "code_dep": "PS",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "1992",
+    "texte": "C'est l'endroit de la mer le plus loin de toute terre. Deux mille six cent quatre-vingt-huit kilomètres, dans trois directions. Presque rien n'y vit. Les humains les plus proches sont souvent au-dessus, dans la station spatiale. C'est là qu'on fait tomber les satellites morts, exprès. La station Mir y est, en morceaux, par quatre mille mètres de fond. Un cimetière, avec personne pour y venir.",
+    "survie": "Lever la tête de temps en temps.",
+    "verite": "Un ingénieur l'a trouvé par le calcul en 1992, sans y aller. Nemo : « personne ».",
+    "sources": "https://fr.wikipedia.org/wiki/Point_Nemo",
+    "oeuvre": "La station Mir, qui repose au point Nemo",
+    "artiste": "NASA",
+    "annee": "1998",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mir_on_12_June_1998edit1.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Croatie et Canada, calculé par Hrvoje Lukatela",
+    "origine_iso": "hr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.39,
+     -48.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-titanic",
+    "nom": "Le Titanic",
+    "autres_noms": "",
+    "famille": "navire",
+    "icone": "caravel",
+    "lieu": "Atlantique Nord, 41° 44′ N, 49° 57′ O",
+    "commune": "49° 57′ O",
+    "code_insee": "",
+    "departement": "Atlantique Nord",
+    "code_dep": "AN",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "15 avril 1912",
+    "texte": "Quatorze ans avant, un romancier avait raconté le naufrage d'un paquebot géant, réputé insubmersible, contre un iceberg, une nuit d'avril. Il l'avait appelé le Titan. Puis c'est arrivé. On a dit qu'une momie maudite voyageait à bord. On a dit que l'orchestre avait joué jusqu'au bout, et cela, c'est vrai. L'épave est dans le noir, à trois mille huit cents mètres. La proue est debout. Des chaussures sont posées par paires, là où il y avait quelqu'un.",
+    "survie": "Se taire.",
+    "verite": "Environ mille cinq cents morts. La momie n'a jamais quitté le British Museum. Le roman, Futility, date bien de 1898.",
+    "sources": "https://fr.wikipedia.org/wiki/Titanic",
+    "oeuvre": "La proue du Titanic",
+    "artiste": "NOAA",
+    "annee": "2004",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, épave retrouvée par une équipe franco-américaine",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -49.95,
+     41.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-merdiable",
+    "nom": "Le Triangle du Dragon",
+    "autres_noms": "La mer du Diable",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Pacifique, au sud-est du Japon",
+    "commune": "au sud-est du Japon",
+    "code_insee": "",
+    "departement": "Pacifique Nord",
+    "code_dep": "PN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "Années 1950",
+    "texte": "Un dragon habite sous l'eau, disaient les vieux récits, et parfois il se retourne. En 1952, un navire de recherche est allé voir une île qui venait de naître au milieu de la mer. Elle a explosé pendant qu'il la regardait. Trente et un hommes. Ensuite, on a compté les bateaux perdus dans le coin, on a tracé un triangle, et on a dit que le triangle avait faim.",
+    "survie": "Ne pas s'approcher d'une île neuve.",
+    "verite": "Le volcan sous-marin Myōjin-shō explique le drame. Les autres disparitions étaient surtout des bateaux de pêche pris par le mauvais temps.",
+    "sources": "https://fr.wikipedia.org/wiki/Mer_du_Diable",
+    "oeuvre": "L’éruption du Myōjin-shō",
+    "artiste": "garde-côtes japonais",
+    "annee": "1952",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Myojin-sho_19520917.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Japon, la mer du Diable",
+    "origine_iso": "jp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.0,
+     26.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-anomalie",
+    "nom": "L'Anomalie de la Baltique",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Golfe de Botnie, au large, position gardée secrète",
+    "commune": "position gardée secrète",
+    "code_insee": "",
+    "departement": "Méditerranée et Baltique",
+    "code_dep": "ME",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "2011",
+    "texte": "Un rond parfait, soixante mètres de large, posé sur un pilier, à quatre-vingt-dix mètres de fond. Derrière, une longue trace, comme s'il avait glissé avant de s'arrêter. Des chercheurs d'épaves suédois l'ont vu sur leur sonar en 2011. Ils ont dit que leurs appareils s'éteignaient au-dessus. Un vaisseau, a dit internet. Les plongeurs ont rapporté un morceau. C'était du caillou. Internet a dit que c'était ce qu'on voulait nous faire croire.",
+    "survie": "Garder le caillou.",
+    "verite": "Des géologues y voient une roche déposée par les glaciers. L'équipe n'a jamais donné la position exacte.",
+    "sources": "https://fr.wikipedia.org/wiki/Anomalie_de_la_mer_Baltique",
+    "oeuvre": "Une forme au fond, vue au sonar",
+    "artiste": "photo ATSB",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Side_Scan_Sonar_-_Category_1_contact_-_Mosaic_of_high_resolution_side_scan_data.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Suède, trouvée par les plongeurs d’Ocean X",
+    "origine_iso": "se"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.6,
+     61.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-merlait",
+    "nom": "La Mer de lait",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "candle-flame",
+    "lieu": "Au large de la Corne de l'Afrique",
+    "commune": "Au large de la Corne de l'Afrique",
+    "code_insee": "",
+    "departement": "Océan Indien",
+    "code_dep": "IN",
+    "region": "Eaux internationales",
+    "precision": "indicatif",
+    "attestation": "1995",
+    "texte": "Une nuit sans lune, tout l'horizon s'est éclairé par en dessous. Le navire Lima est entré dedans. La mer était blanche, sans vague, sans écume, jusqu'au bout. On aurait dit de la neige, ou des nuages : le bateau n'avait plus l'air de flotter sur rien. Cela a duré six heures. Puis le noir, d'un coup, derrière une ligne nette. Les marins le racontaient depuis des siècles. On leur disait de moins boire.",
+    "survie": "Noter l'heure. On finira par vous croire.",
+    "verite": "En 2005, un satellite a confirmé cette nuit-là : une tache grande comme un pays. Ce sont des bactéries qui brillent.",
+    "sources": "https://en.wikipedia.org/wiki/Milky_seas_effect",
+    "oeuvre": "La mer de lait au sud de Java, août 2019",
+    "artiste": "photo Ganesha's crew",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Photography_of_the_2019_milky_sea_event_south_of_Java.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Royaume-Uni, notée par l’équipage du Lima",
+    "origine_iso": "gb"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.0,
+     9.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xw-rupesnigra",
+    "nom": "La Rupes Nigra",
+    "autres_noms": "Le Rocher noir du pôle",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Pôle Nord",
+    "commune": "Pôle Nord",
+    "code_insee": "",
+    "departement": "Océan Arctique",
+    "code_dep": "AR",
+    "region": "Eaux internationales",
+    "precision": "site",
+    "attestation": "1569 (Mercator)",
+    "texte": "Au pôle, il y a une montagne. Noire, luisante, cinquante kilomètres de tour, et tout en aimant : voilà pourquoi les boussoles regardent par là. La mer se jette autour par quatre fleuves et tombe dans la terre. Si vous y entrez, aucun vent ne vous en sortira. Sur l'un des quatre pays vivent des gens d'un mètre vingt. Mercator l'a dessinée avec soin. Il avait tout pris dans un livre perdu.",
+    "survie": "Retirer les clous du bateau.",
+    "verite": "Le livre s'appelait Inventio Fortunata, écrit par un moine anglais au XIVe siècle. Personne ne l'a revu.",
+    "sources": "https://en.wikipedia.org/wiki/Rupes_Nigra",
+    "oeuvre": "La Rupes Nigra",
+    "artiste": "Gérard Mercator",
+    "annee": "1595",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rupes_Nigra.jpg",
+    "equivalent": "",
+    "zone": "",
+    "origine": "Flandre, dessinée par Gérard Mercator",
+    "origine_iso": "be"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.0,
+     86.0
+    ]
+   }
+  }
+ ]
+}

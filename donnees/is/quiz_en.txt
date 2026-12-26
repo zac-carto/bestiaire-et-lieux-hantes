@@ -1,0 +1,21 @@
+is-gunnuhver|What was taken from Gunna for her debts?|Her pot|Her horse|Her name|Her ball of yarn|She got a very large pot in the end.
+is-marbendill|How many times did the merman laugh?|Three|Once|Never|Seven|The farmer did not find it funny.
+is-snaefell|In Jules Verne, where do you come out if you go in by Snæfellsjökull?|Italy|The cellar|Paris|You do not|The Icelandic guide made no comment.
+is-nabrok|What must you obtain before making the skin trousers?|The friend's written consent|His measurements|Black thread|A mirror|A true friend reads before signing.
+is-kerling|What did the three trolls want to do with their shovels?|Cut off a piece of Iceland|Find hot water|Bury a priest|Plant a tree|They were nearly done. That is what they all say.
+is-bildudalur|How do you hear the shell monster coming?|Its shells jingle|It coughs|It sings Mass|You do not|A chime, at night, on the pebbles.
+is-hvitserkur|Why did the troll Hvítserkur leave home?|The bell got on his nerves|He was thirsty|To catch some sun|To vote|He got the sun anyway.
+is-djakninn|Why does the deacon of Myrká say Garún instead of Guðrún?|He cannot say the word God|He is cold|He has the wrong girl|His tongue is missing|That should have been her first clue.
+is-gryla|What happened to Grýla's first husband?|She ate him|He is at the office|He fled to Norway|He became the cat|He bored her.
+is-thorgeirsboli|What does Þorgeir's bull drag behind him?|His own hide|A plough|A saucepan|A vicar|The other ghosts use it as a sledge.
+is-asbyrgi|What made Ásbyrgi?|Sleipnir's hoof|A dwarf's axe|A spoon|A sneeze|A single hoof. He has eight legs.
+is-lagarfljot|What did a commission decide in 2014 about the video of the Worm?|That it was genuine|That it was blurry|That it should be redone|To resign|Seven votes to six. The worm abstained.
+is-hekla|What was seen going into Hekla?|Iron ravens|Tourists|Monks|Sheep|Souls, people said. In for a warm.
+is-katla|What did Katla's breeches let you do?|Run without tiring|Fly|Talk to sheep|Be invisible|Always return what you borrow.
+is-skogafoss|What did those who pulled at Þrasi's chest bring back?|A handle|All the gold|A cold and a rainbow|Þrasi|It is in the museum. The chest is not.
+=|10|Every finger. Loftur hands you the book.|Do not ring the bell too soon.
+=|8|Very good. A present in your shoe.|Grýla has crossed you off the list, for this year.
+=|6|The elves open the gate for you|Do close it.
+=|4|A potato|Still better than the stew.
+=|2|You have hold of the thread|Do not follow the ball.
+=|0|The sun is rising, and you have not finished digging|You will be much photographed.

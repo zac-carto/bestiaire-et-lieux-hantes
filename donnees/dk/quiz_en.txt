@@ -1,0 +1,21 @@
+dk-holger|What does the farmer hold out when Holger Danske asks for his hand?|An iron bar|A glove|A herring|His sister|The old man found it firm.
+dk-sirene|What does the Little Mermaid give for legs?|Her voice|Her hair|A pearl|Her name|In Copenhagen they also took her head. Twice.
+dk-gefion|What does Gefion plough Sweden with?|Her four sons|A dragon|A fork|The king|Turned into oxen. They pulled well.
+dk-krollebolle|What bears the name of Krølle-Bølle today?|An ice cream|A submarine|A perfume|A ministry|Vanilla, naturally.
+dk-dragsholm|Why did the Grey Lady of Dragsholm come back?|To say thank you|For revenge|For her keys|For breakfast|They had cured her toothache.
+dk-isefjord|What drove the troll out of the Isefjord?|A saint's head|A tax|A foghorn|A smell|It may have been the wrong head. Do not tell him.
+dk-grendel|Why did Grendel attack the king's hall?|The noise kept him awake|He wanted the recipe|He was cold|He was looking for his cat|We all know a neighbour like that. One or the other.
+dk-egeskov|What happens if you move the Egeskov doll?|The castle sinks|She cries|The roof opens|You become a duke|The family sleeps elsewhere at Christmas.
+dk-jelling|What is named after King Harald Bluetooth?|Bluetooth|A toothpaste|A cheese|A planet|His initials are on your phone.
+dk-molbo|Where did the Molbos mark the spot of their sunken bell?|On the side of the boat|On the bell|On the neighbour's map|On a wave|It was right above it, at the time.
+dk-voergaard|How fast is Ingeborg Skeel returning to her castle?|One cock's stride a year|At a gallop|One dream a century|On the architect's back|She is halfway there.
+dk-skagen|What did churchgoers bring to Mass in Skagen?|Shovels|Umbrellas|Deckchairs|Their beds|Twenty years, every Sunday.
+dk-nykur|What is special about the Nykur's hooves?|They are back to front|They glow|There are six|They are wooden|You always think he is leaving.
+dk-sassuma|How do you soothe the Mother of the Sea?|By combing her hair|By singing off-key|With fish|With a written apology|She has no fingers to do it herself.
+dk-tupilak|How do you escape when your tupilak comes back for you?|Confess everything in public|Run in circles|Change your name|Play dead|Nothing could be more unpleasant.
+=|10|Every finger. Holger shakes your hand.|Better offer the iron bar.
+=|8|Very good. Have an ice cream.|Krølle-Bølle owes you one.
+=|6|The bell is down there|You notched the boat in the right place.
+=|4|The Nykur seems to be leaving|Look at the hooves again.
+=|2|Enough to hold a shovel|Mass is at ten.
+=|0|The Mother of the Sea understands|She has no fingers either.

@@ -17,8 +17,8 @@ try:
 except NameError:  # console Python de QGIS
     ICI = 'C:/Users/zakk4/Documents/Creatures_folklore_francais'
 
-FAMILLES = {'dragon', 'bete', 'cheval', 'lutin', 'fee', 'geant', 'spectre', 'figure',
-            'chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville'}  # seconde ligne : les lieux
+FAMILLES = {'dragon', 'bete', 'cheval', 'lutin', 'fee', 'geant', 'spectre', 'figure', 'marin',
+            'chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville', 'navire', 'ile'}  # seconde ligne : les lieux
 # Tracés allégés pour l'écran (dossier allege/), le reste tel quel
 FONDS = {'departements': 'allege/departements', 'zones': 'allege/zones', 'pays': 'allege/pays', 'raccord': 'allege/raccord', 'frontieres': 'frontieres_ne', 'cours_eau_ne': 'cours_eau_ne', 'cours_eau_etiquettes': 'cours_eau_etiquettes'}
 

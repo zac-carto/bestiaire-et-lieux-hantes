@@ -191,3 +191,20 @@ Montserrat | Montserrat | Montserrat | Montserrat | Montserrat | 蒙特塞拉特
 Sainte-Hélène, Ascension et Tristan da Cunha | Saint Helena, Ascension and Tristan da Cunha | Santa Elena, Ascensión y Tristán de Acuña | St. Helena, Ascension und Tristan da Cunha | Saint Helena, Ascension ha Tristan da Cunha | 圣赫勒拿、阿森松和特里斯坦-达库尼亚
 Îles Pitcairn | Pitcairn Islands | Islas Pitcairn | Pitcairninseln | Inizi Pitcairn | 皮特凯恩群岛
 Géorgie du Sud | South Georgia | Georgia del Sur | Südgeorgien | Georgia ar Su | 南乔治亚岛
+Monstres des mers et des lacs | Sea and lake monsters | Monstruos de mares y lagos | Ungeheuer der Meere und Seen | Euzhviled ar morioù hag al lennoù | 海怪与湖怪
+Vaisseaux fantômes et épaves | Ghost ships and wrecks | Barcos fantasma y naufragios | Geisterschiffe und Wracks | Listri-tasmant ha peñseoù | 幽灵船与沉船
+Îles fantômes et terres englouties | Phantom islands and drowned lands | Islas fantasma y tierras hundidas | Phantominseln und versunkene Länder | Inizi-tasmant ha douaroù beuzet | 幻影岛与沉没之地
+Origine | Origin | Origen | Herkunft | Orin | 起源
+Eaux internationales | International waters | Aguas internacionales | Internationale Gewässer | Dourioù etrebroadel | 国际水域
+Suède | Sweden | Suecia | Schweden | Sveden | 瑞典
+Norvège | Norway | Noruega | Norwegen | Norvegia | 挪威
+Danemark | Denmark | Dinamarca | Dänemark | Danmark | 丹麦
+Finlande | Finland | Finlandia | Finnland | Finland | 芬兰
+Islande | Iceland | Islandia | Island | Island | 冰岛
+Îles lointaines | Distant islands | Islas lejanas | Ferne Inseln | Inizi pell | 远方岛屿
+Îles Féroé et Groenland | Faroe Islands and Greenland | Islas Feroe y Groenlandia | Färöer und Grönland | Inizi Faero ha Greunland | 法罗群岛与格陵兰
+Archipel d’Åland | Åland archipelago | Archipiélago de Åland | Åland-Archipel | Enezeg Åland | 奥兰群岛
+Île Bouvet | Bouvet Island | Isla Bouvet | Bouvetinsel | Enez Bouvet | 布韦岛
+Îles Féroé | Faroe Islands | Islas Feroe | Färöer | Inizi Faero | 法罗群岛
+Groenland | Greenland | Groenlandia | Grönland | Greunland | 格陵兰
+Îles Åland | Åland Islands | Islas Åland | Ålandinseln | Inizi Åland | 奥兰群岛

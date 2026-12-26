@@ -1,0 +1,1121 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-joulupukki",
+    "nom": "Joulupukki",
+    "autres_noms": "Le bouc de Noël",
+    "famille": "figure",
+    "icone": "goat",
+    "lieu": "Rovaniemi, et le mont Korvatunturi",
+    "commune": "et le mont Korvatunturi",
+    "code_insee": "",
+    "departement": "Laponie",
+    "code_dep": "LA",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Son nom veut dire le bouc de Noël. Autrefois, il ne donnait rien : il arrivait avec des cornes et un masque d'écorce, et il réclamait à boire. Les enfants se cachaient. Puis un animateur de radio, en 1927, a dit qu'il habitait le Korvatunturi, la montagne en forme d'oreille, d'où il entend tout le monde. Il s'est rasé les cornes. Il reçoit maintenant tous les jours, avec des lunettes. Regardez quand il se penche.",
+    "survie": "Dire ce qu'on veut près de la montagne.",
+    "verite": "Le père Noël finlandais a bien pris la place d'un vieux masque de bouc. On fête encore les nuuttipukki le 13 janvier.",
+    "sources": "https://fr.wikipedia.org/wiki/Joulupukki",
+    "oeuvre": "Nuuttipukki",
+    "artiste": "anonyme, photo Toivo Kaukoranta",
+    "annee": "1928",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nuuttipukki_1928.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.848,
+     66.543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-ukonsaari",
+    "nom": "Ukonsaari, l'île sacrée",
+    "autres_noms": "Äijih",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Lac Inari",
+    "commune": "Lac Inari",
+    "code_insee": "",
+    "departement": "Laponie",
+    "code_dep": "LA",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Tradition samie",
+    "texte": "Une bosse noire au milieu du lac, comme un dos. On y venait en barque, et l'on montait à genoux. Dans une fente, on laissait des bois de renne, et une part de la pêche. Quand l'orage arrivait, les femmes chantaient : grand-père, prends tes rennes, prends tes enfants, passe sans nous voir. L'archéologue Evans, celui de Cnossos, est venu en 1873. Il a trouvé un bijou d'argent, et il l'a pris.",
+    "survie": "Laisser quelque chose.",
+    "verite": "Le bijou, venu de la région de l'Oural, est à Oxford. Les Samis d'Inari demandent qu'on ne débarque plus sur l'île.",
+    "sources": "https://en.wikipedia.org/wiki/Ukonsaari",
+    "oeuvre": "Ukonsaari",
+    "artiste": "photo Trogain",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ukonkivi.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.32,
+     68.923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-revontulet",
+    "nom": "Le Renard de feu",
+    "autres_noms": "Revontulet",
+    "famille": "bete",
+    "icone": "candle-flame",
+    "lieu": "Sodankylä",
+    "commune": "Sodankylä",
+    "code_insee": "",
+    "departement": "Laponie",
+    "code_dep": "LA",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un renard court sur les montagnes, en Laponie, la nuit, sans s'arrêter. Sa queue balaie la neige et fait voler des étincelles. Elles montent, vertes, rouges, et elles restent là-haut. En finnois, aurore boréale se dit : les feux du renard. Si on l'attrapait, on serait riche pour toujours. Des hommes l'ont suivi, à skis. On voit leurs traces, puis on ne voit plus que celles du renard.",
+    "survie": "Regarder sans courir.",
+    "verite": "Sodankylä a un observatoire qui étudie les aurores depuis 1913.",
+    "sources": "https://en.wikipedia.org/wiki/Aurora",
+    "oeuvre": "Aurores boréales",
+    "artiste": "Werner Holmberg",
+    "annee": "1849",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Holmberg%2C_Revontulet.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.6,
+     67.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-jatinkirkko",
+    "nom": "L'Église des géants de Kastelli",
+    "autres_noms": "Jätinkirkko",
+    "famille": "pierre",
+    "icone": "giant",
+    "lieu": "Kastelli, Raahe",
+    "commune": "Raahe",
+    "code_insee": "",
+    "departement": "Ostrobotnie du Nord",
+    "code_dep": "PP",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "2500 avant notre ère",
+    "texte": "Un mur de pierres, soixante mètres sur trente-cinq, en pleine forêt. Pas d'autel, pas de toit, mais six portes. Les paysans disaient : c'est leur église, aux géants. Ils sont partis quand on a planté des clochers. L'un d'eux a essayé de jeter une pierre sur le plus proche, et il a manqué. Les savants ont compté une quarantaine de ces enclos, tous au bord de l'ancienne mer. Ils ne savent pas à quoi ça servait. Eux non plus.",
+    "survie": "Entrer par la bonne porte.",
+    "verite": "Des chasseurs de phoques les bâtirent il y a quatre à cinq mille ans. On n'en connaît que sur cette côte.",
+    "sources": "https://en.wikipedia.org/wiki/Giant's_Church",
+    "oeuvre": "L’église des géants de Kastelli",
+    "artiste": "anonyme",
+    "annee": "1961",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kastelli_Giant%27s_Church_1961_%28JOKAKAL3B-9585%29.tif",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.73,
+     64.665
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-hiljainen",
+    "nom": "Le Peuple silencieux",
+    "autres_noms": "Hiljainen kansa",
+    "famille": "foret",
+    "icone": "hooded-figure",
+    "lieu": "Route 5, Suomussalmi",
+    "commune": "Suomussalmi",
+    "code_insee": "",
+    "departement": "Kainuu",
+    "code_dep": "KA",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1994",
+    "texte": "Mille personnes debout dans un champ, au bord de la route. Une tête de tourbe et d'herbe, un pull, une veste. Personne ne parle. Quand le vent se lève, les manches font signe. Deux fois par an, on les change, avec des habits donnés. Le chorégraphe qui les a installés refuse de dire ce qu'ils représentent. On demande souvent. Il répond qu'il faut leur demander à eux. On s'arrête, on descend de voiture, et l'on se tait aussi.",
+    "survie": "Se tenir droit.",
+    "verite": "Une œuvre de Reijo Kela. Beaucoup y voient les morts de la bataille de Suomussalmi, en 1939.",
+    "sources": "https://fr.wikipedia.org/wiki/Le_peuple_silencieux",
+    "oeuvre": "Le Peuple silencieux",
+    "artiste": "photo Timo Newton-Syms",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hiljainen_kansa_%282484476228%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.93,
+     65.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-louhi",
+    "nom": "Louhi, la maîtresse de Pohjola",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "raven",
+    "lieu": "Pays du Nord, repère à Kajaani",
+    "commune": "repère à Kajaani",
+    "code_insee": "",
+    "departement": "Kainuu",
+    "code_dep": "KA",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "1835 (Le Kalevala)",
+    "texte": "Elle n'a plus beaucoup de dents, mais elle a des filles superbes, et elle choisit le gendre. Il faut lui forger le Sampo, un moulin qui fait de la farine, du sel et de l'or. On le lui a forgé. Puis on le lui a volé. Elle s'est changée en aigle, avec des faux pour griffes et cent hommes sous les ailes, et elle s'est posée sur le mât. Le moulin s'est cassé dans la mer. Alors elle a enfermé le soleil et la lune dans la montagne.",
+    "survie": "Ne pas voler sa belle-mère.",
+    "verite": "Elias Lönnrot, médecin à Kajaani, tira Le Kalevala de vieux chants. Gallen-Kallela a peint la bataille en 1896.",
+    "sources": "https://fr.wikipedia.org/wiki/Louhi",
+    "oeuvre": "La Défense du Sampo",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1896",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sammon_puolustus.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.73,
+     64.225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-koli",
+    "nom": "Koli, la colline des dieux",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Ukko-Koli, Lieksa",
+    "commune": "Lieksa",
+    "code_insee": "",
+    "departement": "Carélie du Nord",
+    "code_dep": "PK",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le sommet s'appelle Ukko, comme le dieu du tonnerre. À côté, sa femme, Akka, et un peu plus loin Paha, le Mauvais, qu'on n'a pas laissé trop près. On montait jeter une pièce dans une fente, pour la chance. On y jugeait aussi, dit-on : un accusé poussé de la falaise du silence revenait innocent, ou ne revenait pas. Aujourd'hui, les Finlandais y viennent pour regarder le lac. Ils ne disent rien. C'est le plus grand compliment.",
+    "survie": "Se taire.",
+    "verite": "Le paysage a inspiré des peintres comme Eero Järnefelt et, dit-on, Sibelius, qui y passa son voyage de noces.",
+    "sources": "https://en.wikipedia.org/wiki/Koli_National_Park",
+    "oeuvre": "Koli",
+    "artiste": "Eero Järnefelt",
+    "annee": "vers 1900",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Jarnefelt_Koli.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.81,
+     63.097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-otso",
+    "nom": "Otso, le roi de la forêt",
+    "autres_noms": "L'ours, celui qu'on ne nomme pas",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Ilomantsi, Carélie",
+    "commune": "Carélie",
+    "code_insee": "",
+    "departement": "Carélie du Nord",
+    "code_dep": "PK",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "On ne dit pas son nom. On dit pomme de la forêt, front large, patte de miel. Il est né au ciel, sur la Grande Ourse, et on l'a descendu dans un berceau d'or. Si on le tue, il faut lui expliquer que ce n'était pas nous : il a glissé. On lui fait une noce, avec un marié ou une mariée, de la bière et des chansons. Puis on accroche son crâne dans un pin, face au levant, pour qu'il retourne chez lui et revienne.",
+    "survie": "L'appeler autrement.",
+    "verite": "Ces banquets de l'ours ont duré jusqu'au XIXe siècle. Le finnois a plus de deux cents noms détournés pour lui.",
+    "sources": "https://en.wikipedia.org/wiki/Bear_worship",
+    "oeuvre": "Le banquet de l’ours",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1907",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Karhunpeijaiset_%28Seitsem%C3%A4st%C3%A4_veljeksest%C3%A4%29.jpg",
+    "equivalent": "",
+    "zone": "PK,KA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.92,
+     62.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-kummakivi",
+    "nom": "Kummakivi, la pierre étrange",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Ruokolahti",
+    "commune": "Ruokolahti",
+    "code_insee": "",
+    "departement": "Carélie du Sud",
+    "code_dep": "EK",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un rocher de sept mètres, posé sur un autre par un point grand comme un oreiller. Il devrait rouler. On a poussé, à plusieurs. Rien. Les vieux disaient que des trolls l'avaient porté là pour jouer, et qu'ils n'avaient pas fini la partie. Un petit pin a poussé dessus. Il se tient très droit, lui, et il ne regarde pas en bas. Cela dure depuis onze mille ans. Personne n'aime dormir à côté.",
+    "survie": "Pousser quand même, une fois.",
+    "verite": "Le glacier l'a déposé en fondant. Son nom veut dire « pierre bizarre ».",
+    "sources": "https://en.wikipedia.org/wiki/Kummakivi",
+    "oeuvre": "Kummakivi",
+    "artiste": "photo Kotivalo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kummakivi_balancing_rock_in_Ruokolahti%2C_Finland.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.445,
+     61.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-imatra",
+    "nom": "La Course des trois rivières",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Rapides d'Imatra",
+    "commune": "Rapides d'Imatra",
+    "code_insee": "",
+    "departement": "Carélie du Sud",
+    "code_dep": "EK",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Trois sœurs, trois rivières : Vuoksi, Oulu et Kemi. Elles se sont couchées ensemble en se promettant de partir au matin vers la mer. Vuoksi s'est levée la première, en cachette, et elle a pris tout droit. Elle a foncé dans la montagne et s'est cassé la figure à Imatra, dans un bruit qu'on entendait à dix kilomètres. Les deux autres ont dormi, et elles sont arrivées tranquillement. On a mis Vuoksi derrière un barrage. L'été, à six heures du soir, on la laisse sortir vingt minutes.",
+    "survie": "Être là à six heures.",
+    "verite": "La tsarine Catherine II vint voir les rapides en 1772. Le barrage date de 1929.",
+    "sources": "https://fr.wikipedia.org/wiki/Imatra",
+    "oeuvre": "Imatra en hiver",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1893",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gallen%2C_Imatra.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.776,
+     61.168
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-vellamo",
+    "nom": "Vellamo, la dame des vagues",
+    "autres_noms": "",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Kotka",
+    "commune": "Kotka",
+    "code_insee": "",
+    "departement": "Vallée de la Kymi",
+    "code_dep": "KY",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elle est grande, elle sort de l'eau en se peignant, et sa robe est en écume. Elle élève des vaches au fond de la mer. Les matins de brume, elle les fait paître sur les îles, et l'on voit passer des dos gris sur les prés de roseaux. Si vous réussissez à faire le tour d'une bête avec du feu et du fer avant qu'elle retourne à l'eau, elle est à vous. Elle donnera du lait comme quatre. Elle regardera toujours la mer.",
+    "survie": "Ne pas laisser la vache seule sur la plage.",
+    "verite": "Le centre maritime de Kotka porte son nom, dans un bâtiment en forme de vague.",
+    "sources": "https://en.wikipedia.org/wiki/Vellamo",
+    "oeuvre": "Aino rejoint les filles de Vellamo",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1891",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gallen_Kallela_The_Aino_Triptych-2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941,
+     60.473
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-verla",
+    "nom": "Les Élans rouges de Verla",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Verla, Kouvola",
+    "commune": "Kouvola",
+    "code_insee": "",
+    "departement": "Vallée de la Kymi",
+    "code_dep": "KY",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Vers 4000 avant notre ère",
+    "texte": "Sur la falaise, en face du vieux moulin, il y a huit élans, deux hommes et des signes que personne ne lit. Ils sont rouges, avec du sang ou de la graisse d'ours, disait-on. Pendant cent ans, les ouvriers de l'usine ont mangé leur casse-croûte devant sans rien voir. En 1974, quelqu'un a levé la tête. Tous les élans vont vers la gauche, sauf un. Lui vous regarde.",
+    "survie": "Lever la tête.",
+    "verite": "C'est de l'ocre, vieille de six mille ans. L'usine de Verla est au patrimoine mondial.",
+    "sources": "https://en.wikipedia.org/wiki/Verla",
+    "oeuvre": "Peintures rupestres de Verla",
+    "artiste": "photo Antti T. Nissinen",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kalliomaalauksia_%287552111724%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.64,
+     61.062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-ikuturso",
+    "nom": "Iku-Turso",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Golfe de Finlande, au large d'Helsinki",
+    "commune": "au large d'Helsinki",
+    "code_insee": "",
+    "departement": "Uusimaa",
+    "code_dep": "UU",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "1551 (Mikael Agricola)",
+    "texte": "Fils de la Vieillesse, mille cornes, le dos comme une île. Il a sorti la tête à côté du bateau de Väinämöinen. Le vieux chanteur ne s'est pas affolé : il l'a pris par les oreilles et il a demandé, tout doucement, ce qu'il venait faire là. Le monstre a dit qu'il voulait les tuer tous, mais que si on le lâchait, il ne reviendrait plus tant que la lune éclairerait. Il a tenu parole. Un sous-marin et un astéroïde portent son nom. La lune éclaire toujours.",
+    "survie": "Le prendre par les oreilles.",
+    "verite": "L'évêque Agricola en fait, en 1551, un dieu de la guerre. L'astéroïde fut découvert à Turku.",
+    "sources": "https://fr.wikipedia.org/wiki/Iku-Turso",
+    "oeuvre": "Väinämöinen et Iku-Turso",
+    "artiste": "Hugo Simberg",
+    "annee": "vers 1897",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_V%C3%A4in%C3%A4m%C3%B6inen_ja_Ikiturso_%281897%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.99,
+     60.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-theatre",
+    "nom": "Les Fantômes du Théâtre national",
+    "autres_noms": "",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Théâtre national, Helsinki",
+    "commune": "Helsinki",
+    "code_insee": "",
+    "departement": "Uusimaa",
+    "code_dep": "UU",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1937",
+    "texte": "Trois fantômes, tous du métier. Aarne Leppänen, un acteur, mort en 1937. Ruth Snellman, une étoile. Et la Dame grise, qui n'a jamais dit son rôle. Ils ne font pas peur. Ils viennent aux répétitions et s'assoient au fond, au sixième rang. Un siège se baisse tout seul. Si, à la fin du deuxième acte, il remonte d'un coup, on change quelque chose au deuxième acte.",
+    "survie": "Leur garder trois places.",
+    "verite": "La maison de granit date de 1902. Le comédien Leppänen fut abattu lors d'une querelle.",
+    "sources": "https://en.wikipedia.org/wiki/Finnish_National_Theatre",
+    "oeuvre": "Le Théâtre national, la nuit",
+    "artiste": "photo Earth-Bound Misfit, I",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Finnish_National_Theatre_%284212005542%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.944,
+     60.1717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-tuonela",
+    "nom": "Le Cygne de Tuonela",
+    "autres_noms": "",
+    "famille": "eau",
+    "icone": "grim-reaper",
+    "lieu": "Fleuve des morts, repère au lac de Tuusula",
+    "commune": "repère au lac de Tuusula",
+    "code_insee": "",
+    "departement": "Uusimaa",
+    "code_dep": "UU",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "1835 (Le Kalevala)",
+    "texte": "Un fleuve noir fait le tour du pays des morts. Un cygne y glisse, sans bruit. Lemminkäinen devait l'abattre d'une seule flèche pour avoir la fille. Un vacher aveugle l'attendait. On l'a coupé en huit et jeté à l'eau. Chez lui, son peigne s'est mis à saigner. Sa mère a pris un râteau. Elle a ratissé le fleuve, elle a remis les morceaux ensemble, un par un, elle a cousu les veines. Il manquait la parole. Elle a envoyé une abeille.",
+    "survie": "Regarder son peigne.",
+    "verite": "Sibelius et Gallen-Kallela, qui vivaient près du lac de Tuusula, en ont fait une musique et des tableaux.",
+    "sources": "https://fr.wikipedia.org/wiki/Tuonela",
+    "oeuvre": "La Mère de Lemminkäinen",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1897",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Lemmink%C3%A4inen%27s_Mother_-_Google_Art_Project.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.03,
+     60.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-tonttu",
+    "nom": "Le Tonttu du château de Turku",
+    "autres_noms": "",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Château de Turku",
+    "commune": "Château de Turku",
+    "code_insee": "",
+    "departement": "Finlande du Sud-Ouest",
+    "code_dep": "VS",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1849 (Zacharias Topelius)",
+    "texte": "Il a sept cents ans, une barbe si longue qu'elle fait deux fois le tour de sa taille, et le dos voûté. Il habite sous le château. Le matin, il balaie, il remonte l'horloge, il vérifie les serrures. Il n'est jamais allé en ville. Une fois, il a vu une petite fille perdue dans le souterrain, et il l'a ramenée. Elle ne l'a pas oublié. Dans la salle du fond, le vieux Väinämöinen dort, et ils discutent un peu, à Noël.",
+    "survie": "Essuyer ses pieds.",
+    "verite": "Le conte est de Topelius. Le château, commencé vers 1280, fut celui de nombreux prisonniers.",
+    "sources": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Turku",
+    "oeuvre": "Le château de Turku, la nuit",
+    "artiste": "photo Tn.kuvat",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Turku_Castle_in_February_2024.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.228,
+     60.435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-lalli",
+    "nom": "Lalli et l'évêque Henri",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "meat-cleaver",
+    "lieu": "Lac Köyliö",
+    "commune": "Lac Köyliö",
+    "code_insee": "",
+    "departement": "Satakunta",
+    "code_dep": "SA",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1156",
+    "texte": "L'évêque Henri s'est servi chez Lalli, du pain, de la bière, du foin, et il a payé. La femme de Lalli n'a pas parlé du paiement. Lalli a mis ses skis et l'a rattrapé sur la glace. Il l'a tué à la hache. Il est rentré avec la mitre sur la tête. Quand il l'a ôtée, les cheveux sont venus avec, et le cuir. L'anneau a pris le doigt. Les souris l'ont poursuivi jusqu'en haut d'un arbre, puis dans le lac.",
+    "survie": "Demander si c'est payé.",
+    "verite": "Rien ne prouve que Lalli ait existé. En 2004, les Finlandais l'ont classé quatorzième dans une émission sur leurs grands hommes.",
+    "sources": "https://en.wikipedia.org/wiki/Lalli",
+    "oeuvre": "Les funérailles de saint Henri",
+    "artiste": "plaque du sarcophage de Nousiainen, photo P. O. Welin",
+    "annee": "vers 1430",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saint_Henry_funeral_procession.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.35,
+     61.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-sammallahdenmaki",
+    "nom": "Le Plancher de l'église",
+    "autres_noms": "",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Sammallahdenmäki, Rauma",
+    "commune": "Rauma",
+    "code_insee": "",
+    "departement": "Satakunta",
+    "code_dep": "SA",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Âge du bronze",
+    "texte": "Trente-six tas de pierres sur une colline, au milieu des lichens. L'un d'eux est carré, plat, seize mètres sur dix-neuf. On l'appelle le plancher de l'église, et c'était, disent les vieux, une église de géants. Ils n'ont pas eu le temps de faire les murs. On a fouillé sous les pierres. Un peu de charbon, un peu d'os. Et beaucoup de place, comme si l'on attendait quelqu'un de très grand.",
+    "survie": "Ne pas s'allonger pour mesurer.",
+    "verite": "Un cimetière du bronze, vieux de plus de trois mille ans, au patrimoine mondial.",
+    "sources": "https://fr.wikipedia.org/wiki/Site_fun%C3%A9raire_de_l'%C3%A2ge_du_bronze_de_Sammallahdenm%C3%A4ki",
+    "oeuvre": "Sammallahdenmäki",
+    "artiste": "photo EskoRä",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kallioaluetta_hautar%C3%B6ykki%C3%B6iden_vierell%C3%A4.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.777,
+     61.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-labyrinthe",
+    "nom": "Les Jardins des Jatulis",
+    "autres_noms": "Jatulintarhat",
+    "famille": "pierre",
+    "icone": "snake-spiral",
+    "lieu": "Côte de Korsnäs",
+    "commune": "Côte de Korsnäs",
+    "code_insee": "",
+    "departement": "Ostrobotnie",
+    "code_dep": "PO",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "XIIIe au XVIIIe siècle",
+    "texte": "Des cercles de cailloux, sur les îles, avec un seul chemin qui tourne et retourne jusqu'au milieu. On les attribue aux Jatulis, un peuple de géants. Les pêcheurs s'en servaient. Le matin, l'un d'eux marchait dedans lentement, et les petits lutins de la malchance le suivaient à la file. Arrivé au centre, il courait tout droit, il sautait dans la barque, et l'on poussait. Les lutins cherchaient encore la sortie.",
+    "survie": "Marcher lentement, puis courir.",
+    "verite": "On compte environ deux cents labyrinthes en Finlande, presque tous au bord de la mer.",
+    "sources": "https://en.wikipedia.org/wiki/Troy_Town",
+    "oeuvre": "Le labyrinthe de Nauvo",
+    "artiste": "photo Alphaios",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nauvon_jatulintarha.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.12,
+     62.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-nakki",
+    "nom": "Le Näkki et le violoneux",
+    "autres_noms": "",
+    "famille": "marin",
+    "icone": "drowning",
+    "lieu": "Kaustinen",
+    "commune": "Kaustinen",
+    "code_insee": "",
+    "departement": "Ostrobotnie centrale",
+    "code_dep": "KP",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "On dit aux enfants : ne te penche pas au bord du ponton, le Näkki t'attrapera. Vu de devant, c'est un bel homme. Vu de dos, c'est poilu. Il aime la musique. À la Saint-Jean, on pouvait lui louer ses doigts, assis sur la même pierre, dans la rivière, attaché à lui par une ficelle. À la fin, il proposait de comparer les pieds. Il fallait dire non. Un violoneux de Kaustinen jouait trop bien. On n'a jamais vu ses pieds.",
+    "survie": "Garder ses chaussettes.",
+    "verite": "Kaustinen a son grand festival de musique. Son art du violon est au patrimoine de l'Unesco depuis 2021.",
+    "sources": "https://fr.wikipedia.org/wiki/N%C3%A4kki",
+    "oeuvre": "Strömkarlen",
+    "artiste": "Ernst Josephson",
+    "annee": "1884",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ernst_Josephson_Sketch_for_the_Water_Sprite_Thielska_166c.tif",
+    "equivalent": "son cousin suédois",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.69,
+     63.545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-kyopelinvuori",
+    "nom": "Kyöpelinvuori",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "witch-face",
+    "lieu": "Montagne des sorcières, repère près de Kuopio",
+    "commune": "repère près de Kuopio",
+    "code_insee": "",
+    "departement": "Savonie du Nord",
+    "code_dep": "PS",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "Avant Pâques, entre le vendredi et le dimanche, Dieu est mort et personne ne surveille. Les sorcières coupent une oreille de vache, un peu de laine de mouton, et elles s'envolent vers Kyöpelinvuori. On allumait des feux pour les empêcher de se poser. Aujourd'hui, le dimanche des Rameaux, elles sonnent chez vous. Elles ont six ans, un foulard, des taches de rousseur dessinées, une cafetière en cuivre. Elles vous donnent une branche. Il faut leur donner un œuf.",
+    "survie": "Avoir un œuf.",
+    "verite": "Le nom veut dire « montagne hantée ». Plusieurs collines de Finlande le portent.",
+    "sources": "https://en.wikipedia.org/wiki/Blockula",
+    "oeuvre": "Sorcières de Pâques",
+    "artiste": "anonyme",
+    "annee": "1970",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Easter_witches_1970_%28JOKA%C3%96N3B_A24-1%29.tif",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.68,
+     62.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-olavinlinna",
+    "nom": "Olavinlinna, le bélier et le sorbier",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Olavinlinna, Savonlinna",
+    "commune": "Savonlinna",
+    "code_insee": "",
+    "departement": "Savonie du Sud",
+    "code_dep": "ES",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1475",
+    "texte": "La fille du gouverneur a ouvert la porte à son amoureux, qui était de l'autre camp. On l'a murée. Un sorbier a poussé contre le mur, avec des fleurs blanches comme elle et des baies rouges comme son sang. Plus tard, les Russes ont grimpé à l'assaut, une nuit. Le bélier noir du château s'est dressé sur le rempart et il a bêlé. Dans l'éclair, ils ont vu le diable avec ses cornes, et ils sont partis. Le bélier est tombé à l'eau.",
+    "survie": "Nourrir le bélier.",
+    "verite": "Il y eut toujours un bélier au château. Un opéra d'Aulis Sallinen raconte le sorbier et la bête.",
+    "sources": "https://fr.wikipedia.org/wiki/Olavinlinna",
+    "oeuvre": "Olavinlinna, la nuit",
+    "artiste": "photo Mikkoau",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Olavinlinna_Savonlinna.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.901,
+     61.864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-astuvansalmi",
+    "nom": "La Femme à l'arc d'Astuvansalmi",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Astuvansalmi, Ristiina",
+    "commune": "Ristiina",
+    "code_insee": "",
+    "departement": "Savonie du Sud",
+    "code_dep": "ES",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Vers 3000 avant notre ère",
+    "texte": "La falaise a un front, un nez, une bouche. C'est un visage, vu du lac, et l'on y venait pour cela. Dessus, quatre-vingts figures rouges : des élans avec un point à la place du cœur, des barques, des mains, et une femme avec un arc. Au pied, dans l'eau, on a retrouvé trois petites têtes d'ambre. Quelqu'un les y avait jetées. Le visage regarde toujours le même endroit.",
+    "survie": "Saluer le visage.",
+    "verite": "Le plus grand ensemble de peintures sur roche de Finlande, vieux de cinq mille ans environ.",
+    "sources": "https://en.wikipedia.org/wiki/Astuvansalmi_rock_paintings",
+    "oeuvre": "La Femme à l’arc",
+    "artiste": "photo Ohto Kokko",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Astuvansalmi_tellervo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.05,
+     61.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-hiisi",
+    "nom": "Le Hiisi et son élan",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Finlande centrale, repère à Jyväskylä",
+    "commune": "repère à Jyväskylä",
+    "code_insee": "",
+    "departement": "Finlande centrale",
+    "code_dep": "KS",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "D'abord, c'était un bois sacré. Puis les prêtres sont venus, et c'est devenu un monstre qui y habitait. Il a un gros nez, il va avec sa famille en désordre, et si vous le croisez en route, tenez la main d'une fillette : il a peur des enfants sages. Il baratte son beurre dans des trous ronds, au milieu du granit. Avec du bois pourri, des roseaux et une souche, il a fait un élan que personne ne rattrape. Lemminkäinen l'a rattrapé. Une minute.",
+    "survie": "Tenir la main d'une fillette.",
+    "verite": "Les « barattes du Hiisi » sont des trous creusés par les torrents sous la glace.",
+    "sources": "https://fr.wikipedia.org/wiki/Hiisi",
+    "oeuvre": "Lemminkäinen et l’élan de Hiisi",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gallen-Kallela%2C_Hiiden_hirven_hiihto.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.75,
+     62.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-hajyt",
+    "nom": "Les Häjyt de Härmä",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "meat-cleaver",
+    "lieu": "Kauhava",
+    "commune": "Kauhava",
+    "code_insee": "",
+    "departement": "Ostrobotnie du Sud",
+    "code_dep": "EP",
+    "region": "Finlande",
+    "precision": "commune",
+    "attestation": "1840-1880",
+    "texte": "On les entendait arriver aux noces, avant de les voir : trois traîneaux, des grelots, une chanson. Personne ne les avait invités. Antti Isotalo et Antti Rannanjärvi portaient le gilet rouge et le couteau à deux lames. Ils cassaient les fenêtres pour entrer, et ils dansaient avec la mariée. Le shérif n'osait pas. Un nouveau shérif a osé, en 1867, et il les a mis aux fers. La chanson, elle, se chante toujours, et tout le monde la connaît.",
+    "survie": "Les inviter.",
+    "verite": "Ces bandes sévirent en Ostrobotnie au XIXe siècle. Kauhava fabrique encore des couteaux célèbres.",
+    "sources": "https://en.wikipedia.org/wiki/Puukkojunkkari",
+    "oeuvre": "Antti Rannanjärvi et Antti Isotalo",
+    "artiste": "anonyme",
+    "annee": "1869",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Antti_Rannanjarvi_ja_Antti_Isotalo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.07,
+     63.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-susiluola",
+    "nom": "La Grotte aux loups",
+    "autres_noms": "Susiluola",
+    "famille": "pierre",
+    "icone": "cave-entrance",
+    "lieu": "Mont Pyhävuori, Karijoki",
+    "commune": "Karijoki",
+    "code_insee": "",
+    "departement": "Ostrobotnie du Sud",
+    "code_dep": "EP",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "Vers 120 000 ans",
+    "texte": "Les bergers n'y laissaient pas entrer les chiens. En 1996, on a voulu vider la grotte de sa terre, et il y avait des cailloux, taillés, ou peut-être cassés. Dans une couche plus vieille que la glace. Si c'est vrai, quelqu'un s'est assis là il y a cent vingt mille ans, et ce n'était pas quelqu'un comme nous. Les savants se disputent encore. La grotte est basse. Au fond, il fait un peu plus chaud qu'il ne devrait.",
+    "survie": "Laisser les chiens dehors.",
+    "verite": "Ce serait la seule trace de Néandertaliens si loin au nord. Beaucoup de chercheurs en doutent.",
+    "sources": "https://en.wikipedia.org/wiki/Susiluola_Cave",
+    "oeuvre": "Susiluola, la grotte du loup",
+    "artiste": "photo Roquai",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Susiluola_6.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.67,
+     62.305
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-elina",
+    "nom": "La Mort d'Elina",
+    "autres_noms": "Elinan surma",
+    "famille": "spectre",
+    "icone": "burning-tree",
+    "lieu": "Manoir de Laukko, Vesilahti",
+    "commune": "Vesilahti",
+    "code_insee": "",
+    "departement": "Pirkanmaa",
+    "code_dep": "PI",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Klaus Kurki avait une jeune femme, Elina, et une ancienne gouvernante, Kirsti. Kirsti lui a dit : fais semblant de partir, et reviens regarder. Elle avait mis la robe d'Elina. Il a mis le feu à la maison. À la fenêtre, Elina tenait le bébé. Sa mère a supplié. Il a jeté le bois lui-même. Après, il a croisé un vieil homme sur la route, qui savait tout : Elina est au ciel, Kirsti à ses pieds en enfer, et toi, on t'attend. Il a sauté à cheval dans l'eau.",
+    "survie": "Ne pas revenir en cachette.",
+    "verite": "La ballade fut publiée dans la Kanteletar en 1840. Un Klaus Kurki a bien vécu à Laukko.",
+    "sources": "https://en.wikipedia.org/wiki/Laukko",
+    "oeuvre": "La Mort d’Elina au Théâtre national",
+    "artiste": "anonyme",
+    "annee": "vers 1910",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Suomen_Kansallisteatteri_Elinan_surma_Esityskuva_%28TeaMK0000-097-052%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5,
+     61.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-kullervo",
+    "nom": "Kullervo",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "flame-claws",
+    "lieu": "Repère à Hämeenlinna",
+    "commune": "Repère à Hämeenlinna",
+    "code_insee": "",
+    "departement": "Kanta-Häme",
+    "code_dep": "KH",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "1835 (Le Kalevala)",
+    "texte": "À trois jours, il a cassé son berceau. On l'a mis dans un tonneau, dans le feu, à la potence : il gravait des dessins sur le poteau. On l'a vendu. La femme du forgeron a cuit une pierre dans son pain, et la pierre a cassé son couteau, tout ce qui lui restait de son père. Il lui a envoyé des ours à la place des vaches. À la fin, il a demandé à son épée si elle voulait bien. Elle a répondu : pourquoi pas ?",
+    "survie": "Vérifier le pain.",
+    "verite": "Sibelius, né à Hämeenlinna, en fit une symphonie, et Tolkien le modèle de son Túrin.",
+    "sources": "https://fr.wikipedia.org/wiki/Kullervo",
+    "oeuvre": "La Malédiction de Kullervo",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1899",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Kullervo_Cursing_-_Google_Art_Project.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.46,
+     60.995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-lahti",
+    "nom": "Le Départ de Väinämöinen",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "beard",
+    "lieu": "Repère à Lahti",
+    "commune": "Repère à Lahti",
+    "code_insee": "",
+    "departement": "Päijät-Häme",
+    "code_dep": "PH",
+    "region": "Finlande",
+    "precision": "indicatif",
+    "attestation": "1835 (Le Kalevala)",
+    "texte": "Il est né vieux. Il a chanté un jeune prétentieux jusqu'au cou dans un marais. Avec la mâchoire d'un brochet, il a fait un kantele, et l'ours est monté sur la barrière pour écouter, et lui-même a pleuré. Puis une vierge a eu un fils, et l'enfant de deux semaines lui a fait la leçon. Le vieux a chanté un bateau de cuivre. Il est parti vers le bas du ciel. Il a dit qu'on aurait encore besoin de lui. Il a laissé l'instrument.",
+    "survie": "Garder le kantele accordé.",
+    "verite": "Le récit marque l'arrivée du christianisme. Lahti a un musée du kantele et un grand orchestre Sibelius.",
+    "sources": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%A4m%C3%B6inen",
+    "oeuvre": "Le Départ de Väinämöinen",
+    "artiste": "Akseli Gallen-Kallela",
+    "annee": "1906",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:V%C3%A4in%C3%A4m%C3%B6isen_l%C3%A4hto.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.66,
+     60.985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-kastelholm",
+    "nom": "Les Sorcières de Kastelholm",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Kastelholm, Åland",
+    "commune": "Åland",
+    "code_insee": "",
+    "departement": "Îles Åland",
+    "code_dep": "AX",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1666",
+    "texte": "On a pris Karin Persdotter, une mendiante qui prédisait. Elle a dit que le diable lui avait appris. Puis elle a donné treize noms, un par un, parce qu'on le lui demandait. Le juge avait étudié en Allemagne et il lisait des livres très savants. Il a cherché les marques, et il en a trouvé, on en trouve toujours. Sept femmes. Le quatorzième nom était celui de quelqu'un d'important. L'affaire s'est arrêtée là.",
+    "survie": "Avoir un nom important.",
+    "verite": "Le procès dura de 1665 à 1668. Le roi déchu Erik XIV avait aussi été enfermé dans ce château.",
+    "sources": "https://en.wikipedia.org/wiki/Kastelholm_Castle",
+    "oeuvre": "Le château de Kastelholm",
+    "artiste": "gravure",
+    "annee": "XVIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kastelholms_slott_vid_slutet_av_1600-talet_%28ur_Svenska_Familj-Journalen%29.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.081,
+     60.233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fi-bomarsund",
+    "nom": "La Forteresse de Bomarsund",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Bomarsund, Åland",
+    "commune": "Åland",
+    "code_insee": "",
+    "departement": "Îles Åland",
+    "code_dep": "AX",
+    "region": "Finlande",
+    "precision": "site",
+    "attestation": "1854",
+    "texte": "Le tsar voulait un Gibraltar du Nord. On a bâti pendant vingt-deux ans. Il en manquait les trois quarts quand les Français et les Anglais sont arrivés, en août 1854. Cela a duré quelques jours. Ils ont fait sauter le reste. Sur l'île d'en face, les cimetières sont bien rangés : les orthodoxes, les luthériens, les juifs, les musulmans, les catholiques. Il y a encore des boulets dans les murs. Les pins poussent dans les chambres.",
+    "survie": "Lire les six cimetières.",
+    "verite": "Le traité de 1856 a démilitarisé les îles. Elles le sont toujours.",
+    "sources": "https://en.wikipedia.org/wiki/Battle_of_Bomarsund",
+    "oeuvre": "La prise de Bomarsund",
+    "artiste": "gravure",
+    "annee": "1854",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bomarsund_Taken_by_Assault.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.24,
+     60.213
+    ]
+   }
+  }
+ ]
+}

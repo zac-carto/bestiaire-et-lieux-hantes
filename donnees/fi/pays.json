@@ -1,0 +1,199 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Finlande</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Finlande</span></small>",
+   "Tous les départements": "Toutes les régions",
+   "Choisissez un département": "Choisissez une région",
+   "Aucun département ne correspond.": "Aucune région ne correspond.",
+   "Département, créature, lieu": "Région, créature, lieu",
+   "Départements": "Régions",
+   "Département": "Région",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par région : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Régions » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Finland</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Finland</span></small>",
+   "Tous les départements": "All regions",
+   "Choisissez un département": "Choose a region",
+   "Aucun département ne correspond.": "No region matches.",
+   "Département, créature, lieu": "Region, creature, place",
+   "Départements": "Regions",
+   "Département": "Region",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per region: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Regions”: pick one, and night falls on the others.",
+   "Laponie": "Lapland",
+   "Ostrobotnie du Nord": "North Ostrobothnia",
+   "Kainuu": "Kainuu",
+   "Carélie du Nord": "North Karelia",
+   "Carélie du Sud": "South Karelia",
+   "Vallée de la Kymi": "Kymenlaakso",
+   "Uusimaa": "Uusimaa",
+   "Finlande du Sud-Ouest": "Southwest Finland",
+   "Satakunta": "Satakunta",
+   "Ostrobotnie": "Ostrobothnia",
+   "Ostrobotnie centrale": "Central Ostrobothnia",
+   "Savonie du Nord": "North Savo",
+   "Savonie du Sud": "South Savo",
+   "Finlande centrale": "Central Finland",
+   "Ostrobotnie du Sud": "South Ostrobothnia",
+   "Pirkanmaa": "Pirkanmaa",
+   "Kanta-Häme": "Kanta-Häme",
+   "Päijät-Häme": "Päijät-Häme",
+   "Îles Åland": "Åland Islands",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "fi-joulupukki": [
+   "chevre1",
+   "chevre2"
+  ],
+  "fi-ukonsaari": [
+   "pierre2",
+   "pierre1"
+  ],
+  "fi-revontulet": [
+   "spectre3",
+   "fee2"
+  ],
+  "fi-jatinkirkko": [
+   "geant1",
+   "geant3"
+  ],
+  "fi-hiljainen": [
+   "spectre1",
+   "spectre3"
+  ],
+  "fi-louhi": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "fi-koli": [
+   "pierre2",
+   "pierre1"
+  ],
+  "fi-otso": [
+   "fauve1",
+   "foret2"
+  ],
+  "fi-kummakivi": [
+   "pierre2",
+   "pierre1"
+  ],
+  "fi-imatra": [
+   "eau3",
+   "noyade"
+  ],
+  "fi-vellamo": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "fi-verla": [
+   "pierre2",
+   "pierre1"
+  ],
+  "fi-ikuturso": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "fi-theatre": [
+   "ville1",
+   "ville3"
+  ],
+  "fi-tuonela": [
+   "ankou",
+   "spectre3"
+  ],
+  "fi-tonttu": [
+   "lutin1",
+   "lutin4"
+  ],
+  "fi-lalli": [
+   "hachoir",
+   "spectre4"
+  ],
+  "fi-sammallahdenmaki": [
+   "sacre3",
+   "spectre1"
+  ],
+  "fi-labyrinthe": [
+   "serpent1",
+   "serpent3"
+  ],
+  "fi-nakki": [
+   "noyade",
+   "spectre3"
+  ],
+  "fi-kyopelinvuori": [
+   "spectre4",
+   "chat2"
+  ],
+  "fi-olavinlinna": [
+   "chateau1",
+   "chateau3"
+  ],
+  "fi-astuvansalmi": [
+   "pierre2",
+   "pierre1"
+  ],
+  "fi-hiisi": [
+   "ogre1",
+   "ogre2"
+  ],
+  "fi-hajyt": [
+   "hachoir",
+   "spectre4"
+  ],
+  "fi-susiluola": [
+   "pierre2",
+   "pierre1"
+  ],
+  "fi-elina": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "fi-kullervo": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "fi-lahti": [
+   "spectre4",
+   "spectre2"
+  ],
+  "fi-kastelholm": [
+   "chateau1",
+   "chateau3"
+  ],
+  "fi-bomarsund": [
+   "chateau1",
+   "chateau3"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

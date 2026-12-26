@@ -1,0 +1,21 @@
+no-nisse|Où la servante avait-elle caché le beurre du nisse ?|Au fond du bol|Sous la vache|Dans sa poche|Au grenier|La vache a payé pour la plaisanterie.
+no-gamleaker|Que fait le dragon de Gamle Aker certaines nuits ?|Il change de mine|Il sonne les cloches|Il fait ses comptes|Il ronfle en latin|Il passe sous la rivière, avec ses affaires.
+no-dovre|Que doit porter le fiancé de la fille du Roi de la montagne ?|Une queue|Un kilt|La belle-mère|Des échasses|Avec un ruban, pour les grandes occasions.
+no-nokken|Comment fait-on couler le Nøkk ?|En disant son nom|En le chatouillant|Avec un gros caillou|En lui prêtant une barque|Il coule, vous flottez.
+no-selma|Avec quoi une femme a-t-elle coupé en deux un petit de Selma ?|Une pelle|Un sabre|Une rame|Un couteau à fromage|La commune l'a mise sur ses armoiries. Selma, pas la pelle.
+no-huldra|Que cache la huldra dans son dos ?|Une queue de vache|Un couteau|Un sac à dos|Une sœur|Elle tombe si l'on se marie à l'église.
+no-preikestolen|Quand Preikestolen doit-il tomber ?|Quand sept frères épouseront sept sœurs|Au prochain selfie|Le jour de la fête du roi|Quand un troll éternuera|On surveille les bans.
+no-synal|Pourquoi montait-on raboter l'Aiguille de la Vierge ?|Pour retarder la fin du monde|Pour la recoudre|Pour faire joli|Pour la vendre en morceaux|Neuf centimètres. Il y a de la marge.
+no-torghatten|Qui a fait le trou de Torghatten ?|Une flèche|Une vrille de géant|Une souris|Le tunnelier|C'était le chapeau d'un roi.
+no-septsoeurs|Comment s'appelle la cascade en face des Sept Sœurs ?|Le Prétendant|Le Beau-Frère|Le Notaire|Le Robinet|Sept refus. Il a pris la bouteille.
+no-draug|Qu'a le Draug à la place de la tête ?|Du varech|Une lanterne|Un seau|Un cormoran|Il rame très bien sans.
+no-moskstraumen|Qu'est-ce qui fait tourner le Moskstraumen, dit le conte ?|Un moulin à sel|Une baleine ivre|Un ours qui nage|Une cuillère|Voilà pourquoi la mer est salée.
+no-guovssahas|Que ne faut-il pas faire sous l'aurore boréale ?|Siffler|Manger|S'asseoir|Compter|Elle vient voir qui c'est.
+no-gufihtar|Que faire si un renne des Gufihtar vous plaît ?|Jeter du métal par-dessus|Lui offrir du sel|L'appeler Rudolf|Demander le prix|Il est à vous, et ses enfants aussi.
+no-longyearbyen|Que déconseille-t-on fortement à Longyearbyen ?|De mourir|De siffler|De rire|De repeindre sa porte|Prenez l'avion avant.
+=|10|Tous les doigts. Le Roi de la montagne vous donne sa fille.|La queue est fournie.
+=|8|Très bien. Mangez votre bouillie.|Le beurre est au fond.
+=|6|La Bøyg s'est poussée un peu|Faites le tour.
+=|4|Le nøkk vous prête une barque|Elle est à moitié pleine.
+=|2|Assez pour faire trois nœuds|Ne soufflez pas dessus.
+=|0|Le jour s'est levé sur vous|Vous ferez une très belle montagne.

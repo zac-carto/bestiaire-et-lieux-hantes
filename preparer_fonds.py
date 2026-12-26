@@ -1,5 +1,5 @@
 """Prépare les fonds d'un pays (contour, régions, voisins, fleuves, lacs), ou de l'outre-mer français.
-Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, gb, ie, ou fr pour l'outre-mer). Demande shapely.
+Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, gb, ie, se, no, dk, fi, is, ou fr pour l'outre-mer). Demande shapely.
 Sources : Natural Earth 1:10 000 000 (régions : adm1.json) ; Andorre, Liechtenstein, Monaco et Nauru, trop petits pour lui : OpenStreetMap (osm.json, ODbL) ;
 départements d'outre-mer : france-geojson. Pour un nouveau pays, ajouter un bloc à REGLAGES : cadre, régions (code, nom français, nom local), fleuves."""
 import json, math, os, pathlib, sys
@@ -261,6 +261,76 @@ WD|Waterford|Waterford
 WH|Westmeath|Westmeath
 WX|Wexford|Wexford
 WW|Wicklow|Wicklow""")),
+ 'se': dict(iso='SWE', nom='Suède', vue=(10.8, 55.2, 24.3, 69.2), tol=.012, mini=.0008, lac=.02, trait=.8, regions=R("""BD|Norrbotten|Norrbotten
+AC|Västerbotten|Västerbotten
+Z|Jämtland|Jämtland
+Y|Västernorrland|Västernorrland
+X|Gävleborg|Gävleborg
+W|Dalécarlie|Dalarna
+S|Värmland|Värmland
+T|Örebro|Örebro
+U|Västmanland|Västmanland
+C|Uppsala|Uppsala
+AB|Stockholm|Stockholm
+D|Södermanland|Södermanland
+E|Östergötland|Östergötland
+O|Västra Götaland|Västra Götaland
+F|Jönköping|Jönköping
+G|Kronoberg|Kronoberg
+H|Kalmar|Kalmar
+I|Gotland|Gotland
+N|Halland|Halland
+K|Blekinge|Blekinge
+M|Scanie|Skåne""")),
+ 'no': dict(iso='NOR', nom='Norvège', vue=(4.4, 57.8, 31.3, 71.3), tol=.014, mini=.0025, lac=.02, trait=.8, regions=R("""OF|Østfold|Østfold|01
+AK|Akershus|Akershus|02
+OS|Oslo|Oslo|03
+IN|Innlandet|Innlandet|04 05
+BU|Buskerud|Buskerud|06
+VF|Vestfold|Vestfold|07
+TE|Telemark|Telemark|08
+AG|Agder|Agder|09 10
+RO|Rogaland|Rogaland|11
+VL|Vestland|Vestland|12 14
+MR|Møre et Romsdal|Møre og Romsdal|15
+TR|Trøndelag|Trøndelag|16 17
+NL|Nordland|Nordland|18
+TM|Troms|Troms|19
+FM|Finnmark|Finnmark|20"""), ailleurs=R("""SV|Svalbard|Svalbard|NO-21
+BV|Île Bouvet|Bouvet Island|NO-X01~
+JM|Jan Mayen|Jan Mayen|NO-18""")),
+ 'dk': dict(iso='DNK', nom='Danemark', vue=(7.9, 54.4, 15.3, 57.9), tol=.004, mini=.0004, lac=.004, regions=R("""HO|Hovedstaden|Capital Region|84
+SJ|Sjælland|Zealand|85
+SY|Danemark-du-Sud|Southern Denmark|83
+MJ|Jutland central|Central Jutland|82
+NJ|Jutland du Nord|North Jutland|81"""), ailleurs=R("""FO|Îles Féroé|Faroe Islands|fo
+GL|Groenland|Greenland|gl""")),
+ 'fi': dict(iso='FIN', nom='Finlande', vue=(19.3, 59.6, 31.7, 70.2), tol=.012, mini=.0008, lac=.02, trait=.8, regions=R("""LA|Laponie|Lapland|10
+PP|Ostrobotnie du Nord|North Ostrobothnia|14
+KA|Kainuu|Kainuu|05
+PK|Carélie du Nord|North Karelia|13
+EK|Carélie du Sud|South Karelia|02
+KY|Vallée de la Kymi|Kymenlaakso|09
+UU|Uusimaa|Uusimaa|18
+VS|Finlande du Sud-Ouest|Southwest Finland|19
+SA|Satakunta|Satakunta|17
+PO|Ostrobotnie|Ostrobothnia|12
+KP|Ostrobotnie centrale|Central Ostrobothnia|07
+PS|Savonie du Nord|North Savo|15
+ES|Savonie du Sud|South Savo|04
+KS|Finlande centrale|Central Finland|08
+EP|Ostrobotnie du Sud|South Ostrobothnia|03
+PI|Pirkanmaa|Pirkanmaa|11
+KH|Kanta-Häme|Kanta-Häme|06
+PH|Päijät-Häme|Päijät-Häme|16"""), ailleurs=R("""AX|Îles Åland|Åland Islands|ax""")),
+ 'is': dict(iso='ISL', nom='Islande', vue=(-24.7, 63.2, -13.3, 66.7), tol=.006, mini=.0006, lac=.01, regions=R("""RK|Région de Reykjavik|Capital Region|0 1
+SN|Suðurnes|Southern Peninsula|2
+VL|Ouest|West|3
+VF|Fjords de l’Ouest|Westfjords|4
+NV|Nord-Ouest|Northwest|5
+NE|Nord-Est|Northeast|6
+AL|Est|East|7
+SL|Sud|South|8""")),
  'nr': dict(iso='NRU', nom='Nauru', osm=1, vue=(166.9, -0.56, 166.965, -0.5), regions=R('\n'.join(f'{c}|{n}|{n}|{n}' for c, n in zip('AI AB AN AR BA BO BU DE EW IJ ME NI UA YA'.split(), 'Aiwo Anabar Anetan Anibare Baitsi Boe Buada Denigomodu Ewa Ijuw Meneng Nibok Uaboe Yaren'.split())))),
 }
 FLEUVES = [ # noms dans Natural Earth, français, anglais, rang (petit = large)
@@ -268,6 +338,7 @@ FLEUVES = [ # noms dans Natural Earth, français, anglais, rang (petit = large)
  (('Rhone', 'Rhône'), 'Rhône', 'Rhône', 5), (('Aare',), 'Aar', 'Aare', 6), (('Reuss',), 'Reuss', 'Reuss', 7), (('Inn',), 'Inn', 'Inn', 7), (('Ticino',), 'Tessin', 'Ticino', 7), (('Limmat',), 'Limmat', 'Limmat', 9), (('Doubs',), 'Doubs', 'Doubs', 8), (('Vecht',), 'Vecht', 'Vecht', 9),
  (('Mississippi',), 'Mississippi', 'Mississippi', 4), (('Missouri',), 'Missouri', 'Missouri', 5), (('Ohio',), 'Ohio', 'Ohio', 5), (('Colorado',), 'Colorado', 'Colorado', 5), (('Rio Grande',), 'Rio Grande', 'Rio Grande', 5), (('Columbia',), 'Columbia', 'Columbia', 5), (('Arkansas',), 'Arkansas', 'Arkansas', 6), (('Snake',), 'Snake', 'Snake', 6), (('Red',), 'Rivière Rouge', 'Red River', 6), (('Tennessee',), 'Tennessee', 'Tennessee', 7), (('Hudson',), 'Hudson', 'Hudson', 7), (('Platte',), 'Platte', 'Platte', 7),
  (('Thames',), 'Tamise', 'Thames', 6), (('Severn',), 'Severn', 'Severn', 6), (('Trent',), 'Trent', 'Trent', 7), (('Great Ouse', 'Ouse'), 'Ouse', 'Ouse', 8), (('Tay',), 'Tay', 'Tay', 7), (('Clyde',), 'Clyde', 'Clyde', 8), (('Tweed',), 'Tweed', 'Tweed', 8), (('Wye',), 'Wye', 'Wye', 8), (('Mersey',), 'Mersey', 'Mersey', 8), (('Tyne',), 'Tyne', 'Tyne', 8), (('Spey',), 'Spey', 'Spey', 8), (('Shannon',), 'Shannon', 'Shannon', 6), (('Barrow',), 'Barrow', 'Barrow', 8), (('Blackwater',), 'Blackwater', 'Blackwater', 8), (('Lee',), 'Lee', 'Lee', 9), (('Bann',), 'Bann', 'Bann', 8), (('Boyne',), 'Boyne', 'Boyne', 8), (('Suir',), 'Suir', 'Suir', 8),
+ (('Göta älv', 'Gta lv', 'Göta'), 'Göta älv', 'Göta älv', 7), (('Dalälven', 'Dalalven', 'Österdalälven'), 'Dalälven', 'Dalälven', 6), (('Klarälven', 'Klaralven', 'Klarälven/Trysilelva', 'Klarlven'), 'Klarälven', 'Klarälven', 7), (('Ångermanälven', 'Angermanalven', 'Ångermanalven', 'ngermanlven'), 'Ångermanälven', 'Ångermanälven', 6), (('Indalsälven', 'Indalsalven'), 'Indalsälven', 'Indalsälven', 7), (('Umeälven', 'Umealven', 'Umea'), 'Umeälven', 'Umeälven', 6), (('Luleälven', 'Lulealven', 'Lule lv', 'Lule älv'), 'Luleälven', 'Luleälven', 6), (('Torneälven', 'Tornealven', 'Torne', 'Tornionjoki', 'Muonio', 'Muonioälven'), 'Torne', 'Torne', 6), (('Glomma', 'Glåma'), 'Glomma', 'Glomma', 6), (('Lågen', 'Gudbrandsdalslågen'), 'Lågen', 'Lågen', 7), (('Tana', 'Tenojoki'), 'Tana', 'Tana', 7), (('Kemijoki', 'Kemi'), 'Kemijoki', 'Kemijoki', 6), (('Oulujoki', 'Oulu'), 'Oulujoki', 'Oulujoki', 7), (('Kokemäenjoki', 'Kokemaen', 'Kokemenjoki'), 'Kokemäenjoki', 'Kokemäenjoki', 8), (('Gudenå', 'Guden'), 'Gudenå', 'Gudenå', 8), (('Þjórsá', 'Thjórsá', 'Pjórsá', 'Þjorsá'), 'Þjórsá', 'Þjórsá', 7), (('Jökulsá á Fjöllum', 'Jokulsa a Fjollum', 'Jökulsá'), 'Jökulsá á Fjöllum', 'Jökulsá á Fjöllum', 7),
  (('Yukon',), 'Yukon', 'Yukon', 4), (('Mackenzie',), 'Mackenzie', 'Mackenzie', 4), (('St. Lawrence', 'Saint Lawrence'), 'Saint-Laurent', 'St. Lawrence', 4), (('Fraser',), 'Fraser', 'Fraser', 6), (('Saskatchewan', 'South Saskatchewan', 'North Saskatchewan'), 'Saskatchewan', 'Saskatchewan', 6), (('Nelson',), 'Nelson', 'Nelson', 6), (('Peace',), 'Rivière de la Paix', 'Peace', 6), (('Slave',), 'Rivière des Esclaves', 'Slave', 6), (('Churchill',), 'Churchill', 'Churchill', 6), (('Ottawa',), 'Outaouais', 'Ottawa', 6)]
 arr = lambda g, n: json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), n))
 lit = lambda n: [f for f in json.load(open(f'{S}/{n}.json'))['features'] if f['geometry']]
@@ -323,6 +394,7 @@ else:
     G = [polys(unary_union([pre[k] for k in (londres if g == ['*'] else g)]).buffer(1e-6)) for g in G] # une région peut réunir plusieurs codes (comtés d'Angleterre) ; « * » : les arrondissements de Londres
     if code in ('gb', 'ie'): print('codes sans région', [k for k in pre if k not in pris and k not in londres])
     G = [MultiPolygon([shapely.transform(p, lambda q: q - [360, 0]) if code == 'us' and p.centroid.x > 0 else p for p in g.geoms]) for g in G] # les Aléoutiennes passent la ligne de changement de date
+if code == 'no': G = [MultiPolygon([p for p in g.geoms if p.centroid.x > 0]) for g in G] # Jan Mayen est rattachée au Nordland, bien plus loin
 G = [polys(shapely.make_valid(g)) for g in shapely.coverage_simplify([g for g in G], {'mc': 1e-5, 'nr': 5e-5}.get(code, 2e-4) if petit else P.get('tol', .002))]
 regions = []
 for (c, (fr, en, *_)), g in zip(P['regions'].items(), G):
@@ -331,7 +403,7 @@ for (c, (fr, en, *_)), g in zip(P['regions'].items(), G):
 # Les îles lointaines du pays : dessinées avec le reste, marquées « om » (elles ne comptent pas dans le cadre du pays)
 loin = []
 for c, (fr, en, src) in P.get('ailleurs', {}).items():
-    g = adm(src[:2] if '-' in src else src); g = g[src] if '-' in src else unary_union(list(g.values())); g = polys(shapely.make_valid(polys(g).simplify(.002))); p = centre(g)
+    g = adm(src[:2] if '-' in src else src); g = g[src] if '-' in src else unary_union(list(g.values())); g = MultiPolygon([p for p in g.geoms if p.centroid.x < 0]) if c == 'JM' else g; g = polys(shapely.make_valid(polys(g).simplify(.03 if c == 'GL' else .01 if c == 'SV' else .002))); g = MultiPolygon([p for p in g.geoms if p.area > (.01 if c == 'GL' else .002 if c == 'SV' else 0)]); p = centre(g)
     loin.append((g, {'code': c, 'nom': fr, 'nom_en': en, 'x': round(p.x, 3), 'y': round(p.y, 3), 'om': 1})); print(c, [round(v, 2) for v in g.bounds])
 e = jeu / 20; gros = 'tol' in P; J = dict(join_style='mitre') if gros else {}; pays = polys(unary_union([g.buffer(e, **J) for g, _ in regions]).buffer(-e, **J))
 pays = MultiPolygon([Polygon(p.exterior, [i for i in p.interiors if Polygon(i).area > (1e-6 if petit else .002)]) for p in pays.geoms]); dec = 5 if petit else 3 if gros else 4

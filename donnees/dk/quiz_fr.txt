@@ -1,0 +1,21 @@
+dk-holger|Que tend le paysan à Holger Danske qui lui demande la main ?|Une barre de fer|Un gant|Un hareng|Sa sœur|Le vieux l'a trouvée ferme.
+dk-sirene|Que donne la Petite Sirène pour avoir des jambes ?|Sa voix|Ses cheveux|Une perle|Son nom|À Copenhague, on lui a aussi pris la tête. Deux fois.
+dk-gefion|Avec quoi Gefion laboure-t-elle la Suède ?|Ses quatre fils|Un dragon|Une fourchette|Le roi|Changés en bœufs. Ils ont bien tiré.
+dk-krollebolle|Qu'est-ce qui porte aujourd'hui le nom de Krølle-Bølle ?|Une glace|Un sous-marin|Un parfum|Un ministère|À la vanille, bien sûr.
+dk-dragsholm|Pourquoi la Dame grise de Dragsholm est-elle revenue ?|Pour dire merci|Pour se venger|Pour ses clés|Pour le petit déjeuner|On lui avait soigné une dent.
+dk-isefjord|Qu'est-ce qui a chassé le troll de l'Isefjord ?|La tête d'un saint|Un impôt|Un cor de brume|Une odeur|Ce n'était peut-être pas la bonne tête. Ne lui dites pas.
+dk-grendel|Pourquoi Grendel attaquait-il la salle du roi ?|Le bruit l'empêchait de dormir|Il voulait la recette|Il avait froid|Il cherchait son chat|On connaît tous un voisin comme ça. L'un ou l'autre.
+dk-egeskov|Que se passe-t-il si l'on bouge la poupée d'Egeskov ?|Le château coule|Elle pleure|Le toit s'ouvre|On devient duc|La famille dort ailleurs à Noël.
+dk-jelling|Qu'est-ce qui porte le nom du roi Harald à la Dent bleue ?|Le Bluetooth|Un dentifrice|Un fromage|Une planète|Ses initiales sont sur votre téléphone.
+dk-molbo|Où les Molbos ont-ils marqué l'endroit de leur cloche coulée ?|Sur le bord du bateau|Sur la cloche|Sur la carte du voisin|Sur une vague|C'était pile au-dessus, à ce moment-là.
+dk-voergaard|À quelle vitesse Ingeborg Skeel revient-elle à son château ?|Un pas de coq par an|Au galop|Un rêve par siècle|Sur le dos de l'architecte|Elle a fait la moitié du chemin.
+dk-skagen|Qu'apportaient les fidèles à la messe de Skagen ?|Des pelles|Des parapluies|Des chaises longues|Leur lit|Vingt ans, tous les dimanches.
+dk-nykur|Qu'ont de spécial les sabots du Nykur ?|Ils sont à l'envers|Ils brillent|Il en a six|Ils sont en bois|On croit toujours qu'il s'en va.
+dk-sassuma|Comment calme-t-on la Mère de la mer ?|En la coiffant|En chantant faux|Avec du poisson|En s'excusant par écrit|Elle n'a pas de doigts pour le faire.
+dk-tupilak|Comment se sauver quand votre tupilak revient vers vous ?|Tout avouer en public|Courir en rond|Changer de nom|Faire le mort|Il n'y a pas plus désagréable.
+=|10|Tous les doigts. Holger vous serre la main.|Tendez plutôt la barre de fer.
+=|8|Très bien. Prenez une glace.|Krølle-Bølle vous en doit une.
+=|6|La cloche est là-dessous|Vous avez fait une encoche au bon endroit.
+=|4|Le Nykur a l'air de s'en aller|Regardez mieux les sabots.
+=|2|De quoi tenir une pelle|La messe est à dix heures.
+=|0|La Mère de la mer vous comprend|Elle non plus n'a plus de doigts.
