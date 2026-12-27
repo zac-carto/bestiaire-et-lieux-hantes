@@ -113,4 +113,4 @@ Les fiches de créatures montrent toujours une créature ou un personnage, jamai
 
 ## Icône
 
-`icone.svg` est le dessin d'origine : une bête cornue devant la lune, dans la brume. `icone.png`, `icone-512.png` et `icone-masque.png` (marges pour Android) en sont tirées ; `icone.webp` sert dans l'onglet du navigateur.
+`icone.svg` est le dessin d'origine : une tête de bête en aplats gris, qui se défait dans la brume, sans cadre. `icone-512.png` et `icone.webp` (onglet) en sont tirées. `icone-masque.png` et `icone.png` ont le fond de nuit de la carte : les téléphones découpent l'icône eux-mêmes et mettraient du blanc derrière une image transparente.
