@@ -113,4 +113,4 @@ Les fiches de créatures montrent toujours une créature ou un personnage, jamai
 
 ## Icône
 
-`icone.svg` est le dessin d'origine : une tête de bête en aplats gris, qui se défait dans la brume, sans cadre. `icone-512.png` et `icone.webp` (onglet) en sont tirées. `icone-masque.png` et `icone.png` ont le fond de nuit de la carte : les téléphones découpent l'icône eux-mêmes et mettraient du blanc derrière une image transparente.
+`icone-loup.svg` est le dessin d'origine : une tête de loup-garou de face, en aplats gris, sans cadre, dans la brume. `icone-loup.png` et `icone-loup.webp` (onglet) en sont tirées. `icone-loup-masque.png` et `icone-loup-192.png` ont le fond de nuit de la carte : les téléphones découpent l'icône eux-mêmes et mettraient du blanc derrière une image transparente. Pour changer d'icône, donner un nouveau nom aux fichiers : les téléphones gardent longtemps l'ancienne image d'un même nom.
