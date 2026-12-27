@@ -133,13 +133,13 @@ const Quiz = (() => {
   const boite = document.querySelector('#quiz'), $$ = s => boite.querySelector(s);
   const melanger = t => { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
   /* Le territoire du quiz est réglé à part de la carte : au départ, le pays d'où le visiteur se connecte (Pays.chezLui),
-     puis ce qu'il choisit dans le volet de côté : le monde, un continent, un pays ou un territoire (om).
+     puis ce qu'il choisit dans le volet de côté : le monde, un continent ou un pays, territoires lointains compris.
      Un continent et le monde piochent chaque partie dans quatre pays au plus : inutile de tout charger. */
-  let portee = { code: Pays.chezLui(), om: null }, lot = new Map(), membres = [];
+  let portee = Pays.chezLui(), lot = new Map(), membres = [];
   const nomDe = id => lot.get(id);
-  const nomPortee = () => portee.om ? Pays.OUTRE_MER[portee.om].nom : portee.code === 'monde' ? 'Le monde entier' : Pays.FICHES[portee.code].nom;
+  const nomPortee = () => portee === 'monde' ? 'Le monde entier' : Pays.FICHES[portee].nom;
   function choisirMembres() {
-    const l = portee.code === 'monde' ? Object.keys(Pays.LISTE) : Pays.membresDe(portee.code), poids = p => Math.sqrt(Pays.LISTE[p].creatures + Pays.LISTE[p].lieux); // les pays fournis sortent plus souvent
+    const l = portee === 'monde' ? Object.keys(Pays.LISTE) : Pays.membresDe(portee), poids = p => Math.sqrt(Pays.LISTE[p].creatures + Pays.LISTE[p].lieux); // les pays fournis sortent plus souvent
     return l.map(p => [Math.random() ** (1 / poids(p)), p]).sort((a, b) => b[0] - a[0]).slice(0, 4).map(x => x[1]);
   }
   // Les fiches des pays joués, dans la langue affichée
@@ -147,39 +147,35 @@ const Quiz = (() => {
     lot = new Map();
     for (const p of membres) for (const { properties: f } of DONNEES[p].creatures.features) {
       const t = Langue.fiche(f.id) || [], region = p === 'fr' ? f.departement : DONNEES[p].ui?.[Langue.code()]?.[f.departement] ?? T(f.departement);
-      lot.set(f.id, { id: f.id, pays: p, famille: f.famille, equivalent: f.equivalent, code: f.code_dep, nom: t[0] || f.nom, lieu: t[4] || f.lieu, region: membres.length > 1 && p !== 'xw' ? `${region}, ${T(Pays.LISTE[p].nom)}` : region });
+      lot.set(f.id, { id: f.id, pays: p, famille: f.famille, equivalent: f.equivalent, nom: t[0] || f.nom, lieu: t[4] || f.lieu, region: membres.length > 1 && p !== 'xw' ? `${region}, ${T(Pays.LISTE[p].nom)}` : region });
     }
   }
   // La France a ses questions ici et dans langues/xx.js ; les autres pays dans leur fichier
   const propre = p => p === 'fr' ? { questions: LANGUES[Langue.code()]?.quiz || Q, verdicts: LANGUES[Langue.code()]?.verdicts || VERDICTS } : DONNEES[p].quiz[Langue.code()] || DONNEES[p].quiz.en;
-  const dIci = id => !portee.om || lot.get(id)?.code === portee.om; // un territoire passe d'abord ; s'il est trop petit, son pays complète
   function questions() { // une question de chaque pays à tour de rôle
     const l = membres.map(p => melanger(propre(p).questions)), t = [];
     for (let i = 0; l.some(x => i < x.length); i++) for (const x of l) if (x[i]) t.push(x[i]);
-    return t.sort((a, b) => dIci(b[0]) - dIci(a[0]));
+    return t;
   }
   const verdicts = () => propre(melanger(membres)[0]).verdicts;
   let serie = [], rang = 0, doigts = 10, dernieres = new Set();
 
   function tirer() {
-    const ici = portee.om ? [...lot.keys()].filter(dIci).length : 0; // un territoire a peu de questions écrites : plus de portraits, pour rester chez lui
-    const ecrites = portee.om ? new Set(questions().filter(q => dIci(q[0])).map(q => q[0])).size : 7, nbTextes = portee.om ? Math.min(7, Math.max(ecrites, 10 - ici)) : 7;
     const textes = [], pris = new Set(), toutes = questions(), neuves = toutes.filter(q => !dernieres.has(q[1]));
     for (const q of [...neuves, ...toutes]) { // d'abord celles que la partie précédente n'a pas posées
-      if (textes.length === nbTextes) break;
+      if (textes.length === 7) break;
       if (!pris.has(q[0])) { pris.add(q[0]); textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] }); }
     }
-    for (const q of toutes) if (textes.length < nbTextes && !textes.some(t => t.q === q[1])) textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] });
+    for (const q of toutes) if (textes.length < 7 && !textes.some(t => t.q === q[1])) textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] });
     dernieres = new Set(textes.map(t => t.q));
     // Portraits : seulement les œuvres qui montrent la créature elle-même, avec des intrus de la même famille
     const tous = [...lot.values()];
     const sorte = c => FAMILLES[c.famille].sorte || 'bete';
-    const libres = melanger(tous).sort((a, b) => dIci(b.id) - dIci(a.id) || !!a.equivalent - !!b.equivalent || pris.has(a.id) - pris.has(b.id)); // un petit pays n'a pas dix fiches
-    const portraits = libres.slice(0, 10 - textes.length).map(c => {
+    const libres = melanger(tous).sort((a, b) => !!a.equivalent - !!b.equivalent || pris.has(a.id) - pris.has(b.id)); // un petit pays n'a pas dix fiches
+    const portraits = libres.slice(0, 3).map(c => {
       const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).concat(melanger(tous.filter(x => sorte(x) !== sorte(c)))).filter((x, i, l) => x.nom !== c.nom && l.findIndex(y => y.nom === x.nom) === i).slice(0, 3);
       return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.region}.` };
     });
-    if (portraits.length !== 3) return melanger([...textes, ...portraits]);
     const s = melanger(textes);
     [2, 5, 8].forEach((p, i) => s.splice(p, 0, portraits[i]));
     return s;
@@ -203,7 +199,7 @@ const Quiz = (() => {
     return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? T('Image à reconnaître') : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
   }
   // En tête : les mains, le territoire joué (il ouvre le volet de côté) et le numéro de la question
-  const entete = texte => `<div class="haut">${main()}<div class="cote"><button type="button" class="territoire" aria-expanded="false" aria-label="${T('Territoire du quiz')} : ${T(nomPortee())}" title="${T('Territoire du quiz')}">${portee.code === 'monde' ? GLOBE : portee.om ? Drapeau(Pays.OUTRE_MER[portee.om].pays + '-' + portee.om) : Monde.dessin(portee.code)}<b>${T(nomPortee())}</b>${Monde.CHEVRON}</button><p class="rang">${texte}</p></div></div>`;
+  const entete = texte => `<div class="haut">${main()}<div class="cote"><button type="button" class="territoire" aria-expanded="false" aria-label="${T('Territoire du quiz')} : ${T(nomPortee())}" title="${T('Territoire du quiz')}">${portee === 'monde' ? GLOBE : Monde.dessin(portee)}<b>${T(nomPortee())}</b>${Monde.CHEVRON}</button><p class="rang">${texte}</p></div></div>`;
   const GLOBE = '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-7 6-7 13 0 19M12 2.5c7 6 7 13 0 19"/></svg>';
   let langueJouee, attente = false, repondu = false, essai = 0;
   async function commencer() {
@@ -222,19 +218,17 @@ const Quiz = (() => {
   // Le volet de côté : la même liste que « Continent et pays »
   const choix = boite.querySelector('.du-quiz'), plis = {};
   const choixOuvert = () => !choix.hidden;
-  const ecrireChoix = () => { const v = choix.querySelector('.volet'), h = v?.scrollTop || 0; choix.innerHTML = `<div class="volet" role="group" aria-label="${T('Territoire du quiz')}"><h2>${T('Territoire du quiz')}</h2>${Monde.liste({ ...portee, ...plis, monde: true })}</div>`; choix.firstChild.scrollTop = h; };
+  const ecrireChoix = () => { const v = choix.querySelector('.volet'), h = v?.scrollTop || 0; choix.innerHTML = `<div class="volet" role="group" aria-label="${T('Territoire du quiz')}"><h2>${T('Territoire du quiz')}</h2>${Monde.liste({ code: portee, ...plis, monde: true, entiers: true })}</div>`; choix.firstChild.scrollTop = h; };
   function fermerChoix() { if (!choixOuvert()) return; choix.hidden = true; $$('.territoire')?.setAttribute('aria-expanded', false); $$('.territoire')?.focus({ preventScroll: true }); }
   function ouvrirChoix() {
-    plis.continent = Pays.FICHES[portee.code]?.continent; plis.ailleurs = portee.om ? portee.code : null;
+    plis.continent = Pays.FICHES[portee]?.continent;
     choix.hidden = false; ecrireChoix(); $$('.territoire').setAttribute('aria-expanded', true); choix.querySelector('[aria-pressed=true]')?.scrollIntoView({ block: 'center' });
   }
   choix.onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
-    const d = b.dataset, plier = (cle, v) => { plis[cle] = plis[cle] === v ? null : v; ecrireChoix(); choix.querySelector(`[data-${cle}="${v}"]`).focus({ preventScroll: true }); Ambiance.bruit('page'); };
-    if (d.continent) return plier('continent', d.continent);
-    if (d.ailleurs) return plier('ailleurs', d.ailleurs);
-    const n = 'monde' in d ? { code: 'monde', om: null } : d.om ? { code: Pays.OUTRE_MER[d.om].pays, om: d.om } : { code: d.pays, om: null };
-    const pareil = n.code === portee.code && n.om === portee.om; portee = n; fermerChoix(); if (!pareil || !serie.length) commencer();
+    const d = b.dataset;
+    if (d.continent) { plis.continent = plis.continent === d.continent ? null : d.continent; ecrireChoix(); choix.querySelector(`[data-continent="${d.continent}"]`).focus({ preventScroll: true }); return Ambiance.bruit('page'); }
+    const n = 'monde' in d ? 'monde' : d.pays, pareil = n === portee; portee = n; fermerChoix(); if (!pareil || !serie.length) commencer();
   };
   function poser() {
     attente = repondu = false;
