@@ -44,7 +44,7 @@ Une seule carte, un seul lien, plusieurs pays :
 | `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt`. Puis lancer `python construire_langues.py` |
 | `js/tutoriel.js` | Le petit tutoriel fléché : 5 étapes, à la première visite ; les Paramètres le relancent |
 | `js/version.js` | Reconnaît seul un ordinateur ou un téléphone, et suit la fenêtre |
-| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. L'image de la créature accompagne chaque question |
+| `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. Le quiz porte d'office sur le pays d'où l'on se connecte ; le bouton à côté des mains ouvre le choix du territoire (monde, continent, pays, territoire), sans toucher à la carte. L'image de la créature accompagne chaque question |
 | `sons/`, `js/ambiance.js` | Ambiance sonore originale (2 min 30 en boucle) et son lecteur ; `composer_ambiance.py` la recompose. `juste.mp3` et `faux.mp3` sont les sons du quiz (`composer_bruitages.py`) ; la musique baisse pendant le quiz |
 | `js/cris.js`, `sons/cris/` | Les cris : quels sons pour chaque famille (dragons et serpents séparés) et pour les créatures très typées. Le son change à chaque clic. `composer_cris.py` les fabrique, `composer_lieux.py` fait les sons des lieux et les petits bruitages (`departement.mp3`, `page.mp3`...), `sons/CREDITS.txt` cite les prises. Deux boutons dans les Paramètres : la note coupe la musique, le loup coupe tous les bruitages |
 | `lib/`, `polices/`, `textures/` | MapLibre GL JS 5.24.2, Grenze Gotisch et Alegreya (OFL), brume |
@@ -110,3 +110,7 @@ Zacharie Bonnin, géomaticien-cartographe, 2026.
 ## Images
 
 Les fiches de créatures montrent toujours une créature ou un personnage, jamais un paysage : celui de la légende quand une image libre existe, sinon un autre de la même famille (un géant pour un géant, un troll pour un troll), et la fiche le dit (colonne `equivalent`). Les fiches de lieux montrent le lieu. Aucune image ne sert deux fois.
+
+## Icône
+
+`icone.svg` est le dessin d'origine : une bête cornue devant la lune, dans la brume. `icone.png`, `icone-512.png` et `icone-masque.png` (marges pour Android) en sont tirées ; `icone.webp` sert dans l'onglet du navigateur.

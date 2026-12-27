@@ -2,7 +2,7 @@
    Q : [créature, question, bonne réponse, trois mauvaises, explication]. La bonne réponse est toujours en premier ici,
    l'ordre est mélangé à l'affichage. Trois questions « portrait » s'ajoutent à partir des œuvres du site.
    L'image de la créature accompagne chaque question ; CACHES liste celles dont le nom donnerait la réponse. */
-(() => {
+const Quiz = (() => {
   const Q = [
     ['quasimodo', 'Pourquoi Quasimodo est-il sourd ?', 'À cause des cloches', ['À cause des pigeons', 'D’un coup de crosse', 'Il fait semblant'], 'Elles lui ont pris l’oreille à quatorze ans. Il ne leur en a jamais voulu.'],
     ['fantomeopera', 'Quelle loge faut-il laisser vide au Palais Garnier ?', 'La loge n° 5', ['La loge n° 13', 'La loge royale', 'Celle derrière le pilier'], 'Elle existe, avec une plaque. Personne ne vérifie s’il vient.'],
@@ -132,29 +132,54 @@
   const CACHES = new Set(['chairsalee']);
   const boite = document.querySelector('#quiz'), $$ = s => boite.querySelector(s);
   const melanger = t => { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
-  const nomDe = id => parId.get(id);
+  /* Le territoire du quiz est réglé à part de la carte : au départ, le pays d'où le visiteur se connecte (Pays.chezLui),
+     puis ce qu'il choisit dans le volet de côté : le monde, un continent, un pays ou un territoire (om).
+     Un continent et le monde piochent chaque partie dans quatre pays au plus : inutile de tout charger. */
+  let portee = { code: Pays.chezLui(), om: null }, lot = new Map(), membres = [];
+  const nomDe = id => lot.get(id);
+  const nomPortee = () => portee.om ? Pays.OUTRE_MER[portee.om].nom : portee.code === 'monde' ? 'Le monde entier' : Pays.FICHES[portee.code].nom;
+  function choisirMembres() {
+    const l = portee.code === 'monde' ? Object.keys(Pays.LISTE) : Pays.membresDe(portee.code), poids = p => Math.sqrt(Pays.LISTE[p].creatures + Pays.LISTE[p].lieux); // les pays fournis sortent plus souvent
+    return l.map(p => [Math.random() ** (1 / poids(p)), p]).sort((a, b) => b[0] - a[0]).slice(0, 4).map(x => x[1]);
+  }
+  // Les fiches des pays joués, dans la langue affichée
+  function lireLot() {
+    lot = new Map();
+    for (const p of membres) for (const { properties: f } of DONNEES[p].creatures.features) {
+      const t = Langue.fiche(f.id) || [], region = p === 'fr' ? f.departement : DONNEES[p].ui?.[Langue.code()]?.[f.departement] ?? T(f.departement);
+      lot.set(f.id, { id: f.id, pays: p, famille: f.famille, equivalent: f.equivalent, code: f.code_dep, nom: t[0] || f.nom, lieu: t[4] || f.lieu, region: membres.length > 1 && p !== 'xw' ? `${region}, ${T(Pays.LISTE[p].nom)}` : region });
+    }
+  }
   // La France a ses questions ici et dans langues/xx.js ; les autres pays dans leur fichier
-  // Un continent mélange les questions de tous ses pays
   const propre = p => p === 'fr' ? { questions: LANGUES[Langue.code()]?.quiz || Q, verdicts: LANGUES[Langue.code()]?.verdicts || VERDICTS } : DONNEES[p].quiz[Langue.code()] || DONNEES[p].quiz.en;
-  const questions = () => Pays.membres().flatMap(p => propre(p).questions), verdicts = () => propre(melanger(Pays.membres())[0]).verdicts;
+  const dIci = id => !portee.om || lot.get(id)?.code === portee.om; // un territoire passe d'abord ; s'il est trop petit, son pays complète
+  function questions() { // une question de chaque pays à tour de rôle
+    const l = membres.map(p => melanger(propre(p).questions)), t = [];
+    for (let i = 0; l.some(x => i < x.length); i++) for (const x of l) if (x[i]) t.push(x[i]);
+    return t.sort((a, b) => dIci(b[0]) - dIci(a[0]));
+  }
+  const verdicts = () => propre(melanger(membres)[0]).verdicts;
   let serie = [], rang = 0, doigts = 10, dernieres = new Set();
 
   function tirer() {
-    const textes = [], pris = new Set();
-    for (const q of [...melanger(questions().filter(q => !dernieres.has(q[1]))), ...melanger(questions())]) { // d'abord celles que la partie précédente n'a pas posées
-      if (textes.length === 7) break;
+    const ici = portee.om ? [...lot.keys()].filter(dIci).length : 0; // un territoire a peu de questions écrites : plus de portraits, pour rester chez lui
+    const ecrites = portee.om ? new Set(questions().filter(q => dIci(q[0])).map(q => q[0])).size : 7, nbTextes = portee.om ? Math.min(7, Math.max(ecrites, 10 - ici)) : 7;
+    const textes = [], pris = new Set(), toutes = questions(), neuves = toutes.filter(q => !dernieres.has(q[1]));
+    for (const q of [...neuves, ...toutes]) { // d'abord celles que la partie précédente n'a pas posées
+      if (textes.length === nbTextes) break;
       if (!pris.has(q[0])) { pris.add(q[0]); textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] }); }
     }
-    for (const q of melanger(questions())) if (textes.length < 7 && !textes.some(t => t.q === q[1])) textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] });
+    for (const q of toutes) if (textes.length < nbTextes && !textes.some(t => t.q === q[1])) textes.push({ id: q[0], q: q[1], ok: q[2], non: q[3], dire: q[4] });
     dernieres = new Set(textes.map(t => t.q));
     // Portraits : seulement les œuvres qui montrent la créature elle-même, avec des intrus de la même famille
-    const tous = [...creatures];
+    const tous = [...lot.values()];
     const sorte = c => FAMILLES[c.famille].sorte || 'bete';
-    const libres = melanger(tous).sort((a, b) => !!a.equivalent - !!b.equivalent || pris.has(a.id) - pris.has(b.id)); // un petit pays n'a pas dix fiches
-    const portraits = libres.slice(0, 3).map(c => {
-      const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).concat(melanger(tous.filter(x => sorte(x) !== sorte(c)))).slice(0, 3);
-      return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${regionDe(c)}.` };
+    const libres = melanger(tous).sort((a, b) => dIci(b.id) - dIci(a.id) || !!a.equivalent - !!b.equivalent || pris.has(a.id) - pris.has(b.id)); // un petit pays n'a pas dix fiches
+    const portraits = libres.slice(0, 10 - textes.length).map(c => {
+      const intrus = melanger(tous.filter(x => x !== c && x.famille === c.famille)).concat(melanger(tous.filter(x => x.famille !== c.famille && sorte(x) === sorte(c)))).concat(melanger(tous.filter(x => sorte(x) !== sorte(c)))).filter((x, i, l) => x.nom !== c.nom && l.findIndex(y => y.nom === x.nom) === i).slice(0, 3);
+      return { id: c.id, portrait: true, q: T(sorte(c) === 'lieu' ? 'Où êtes-vous ?' : 'Qui vous regarde ?'), ok: c.nom, non: intrus.map(x => x.nom), dire: `${c.lieu}, ${c.region}.` };
     });
+    if (portraits.length !== 3) return melanger([...textes, ...portraits]);
     const s = melanger(textes);
     [2, 5, 8].forEach((p, i) => s.splice(p, 0, portraits[i]));
     return s;
@@ -174,16 +199,48 @@
 
   // La créature dont on parle : son œuvre, et son nom quand il ne donne pas la réponse
   function tableau(s, muette) {
-    const c = nomDe(s.id), [x, y] = CADRAGES[s.id] || [50, 30];
+    const c = nomDe(s.id), [x, y] = DONNEES[c.pays].cadrages[s.id] || [50, 30];
     return `<figure><img src="portraits/${s.id}.webp" alt="${muette ? T('Image à reconnaître') : c.nom.replace(/"/g, '')}" style="object-position:${x}% ${y}%"><figcaption${muette ? ' hidden' : ''}><b>${c.nom}</b>${c.lieu}</figcaption></figure>`;
   }
-  let langueJouee, paysJoue, attente = false, repondu = false;
-  function commencer() { langueJouee = Langue.code(); paysJoue = Pays.code(); Ambiance.bruit('page'); serie = tirer(); rang = 0; doigts = 10; poser(); }
+  // En tête : les mains, le territoire joué (il ouvre le volet de côté) et le numéro de la question
+  const entete = texte => `<div class="haut">${main()}<div class="cote"><button type="button" class="territoire" aria-expanded="false" aria-label="${T('Territoire du quiz')} : ${T(nomPortee())}" title="${T('Territoire du quiz')}">${portee.code === 'monde' ? GLOBE : portee.om ? Drapeau(Pays.OUTRE_MER[portee.om].pays + '-' + portee.om) : Monde.dessin(portee.code)}<b>${T(nomPortee())}</b>${Monde.CHEVRON}</button><p class="rang">${texte}</p></div></div>`;
+  const GLOBE = '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-7 6-7 13 0 19M12 2.5c7 6 7 13 0 19"/></svg>';
+  let langueJouee, attente = false, repondu = false, essai = 0;
+  async function commencer() {
+    const n = ++essai; langueJouee = Langue.code(); Ambiance.bruit('page'); serie = []; rang = 0; doigts = 10; attente = false; membres = choisirMembres();
+    if (membres.some(p => !DONNEES[p])) {
+      const annoncer = (t, bouton = '') => { $$('.feuille').className = 'feuille en-jeu'; $$('.feuille').innerHTML = `${entete(t)}${bouton}`; };
+      annoncer(T('Préparation des questions…'));
+      try { await Promise.all(membres.map(Pays.charger)); } catch {
+        if (n === essai) { annoncer(T('Pas de connexion. Réessayez.'), `<div class="reponses"><button type="button" class="continuer">${T('Rejouer')}</button></div>`); $$('.continuer').onclick = commencer; }
+        return;
+      }
+      if (n !== essai) return; // un autre territoire a été choisi entre-temps
+    }
+    lireLot(); serie = tirer(); poser();
+  }
+  // Le volet de côté : la même liste que « Continent et pays »
+  const choix = boite.querySelector('.du-quiz'), plis = {};
+  const choixOuvert = () => !choix.hidden;
+  const ecrireChoix = () => { const v = choix.querySelector('.volet'), h = v?.scrollTop || 0; choix.innerHTML = `<div class="volet" role="group" aria-label="${T('Territoire du quiz')}"><h2>${T('Territoire du quiz')}</h2>${Monde.liste({ ...portee, ...plis, monde: true })}</div>`; choix.firstChild.scrollTop = h; };
+  function fermerChoix() { if (!choixOuvert()) return; choix.hidden = true; $$('.territoire')?.setAttribute('aria-expanded', false); $$('.territoire')?.focus({ preventScroll: true }); }
+  function ouvrirChoix() {
+    plis.continent = Pays.FICHES[portee.code]?.continent; plis.ailleurs = portee.om ? portee.code : null;
+    choix.hidden = false; ecrireChoix(); $$('.territoire').setAttribute('aria-expanded', true); choix.querySelector('[aria-pressed=true]')?.scrollIntoView({ block: 'center' });
+  }
+  choix.onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const d = b.dataset, plier = (cle, v) => { plis[cle] = plis[cle] === v ? null : v; ecrireChoix(); choix.querySelector(`[data-${cle}="${v}"]`).focus({ preventScroll: true }); Ambiance.bruit('page'); };
+    if (d.continent) return plier('continent', d.continent);
+    if (d.ailleurs) return plier('ailleurs', d.ailleurs);
+    const n = 'monde' in d ? { code: 'monde', om: null } : d.om ? { code: Pays.OUTRE_MER[d.om].pays, om: d.om } : { code: d.pays, om: null };
+    const pareil = n.code === portee.code && n.om === portee.om; portee = n; fermerChoix(); if (!pareil || !serie.length) commencer();
+  };
   function poser() {
     attente = repondu = false;
     const s = serie[rang];
     $$('.feuille').className = 'feuille en-jeu';
-    $$('.feuille').innerHTML = `<div class="haut">${main()}<p class="rang">${T('Question {n} sur 10', { n: rang + 1 })}</p></div>
+    $$('.feuille').innerHTML = `${entete(T('Question {n} sur 10', { n: rang + 1 }))}
       ${tableau(s, s.portrait || CACHES.has(s.id))}
       <h2 tabindex="-1">${s.q}</h2><div class="reponses"></div>`;
     for (const r of melanger([s.ok, ...s.non])) {
@@ -212,17 +269,27 @@
     const [, titre, texte] = verdicts().find(v => doigts >= v[0]);
     const voir = melanger(serie)[0].id;
     $$('.feuille').className = 'feuille';
-    $$('.feuille').innerHTML = `${main()}<p class="rang">${T(doigts > 1 ? 'Il vous reste {n} doigts sur 10' : 'Il vous reste {n} doigt sur 10', { n: doigts })}</p><h2 tabindex="-1">${titre}</h2><p class="verdict">${texte}</p>
+    $$('.feuille').innerHTML = `${entete(T(doigts > 1 ? 'Il vous reste {n} doigts sur 10' : 'Il vous reste {n} doigt sur 10', { n: doigts }))}<h2 tabindex="-1">${titre}</h2><p class="verdict">${texte}</p>
       ${tableau({ id: voir })}
       <div class="reponses"><button type="button" class="continuer">${T('Rejouer')}</button><button type="button" id="voir"></button></div>`;
     $$('.continuer').onclick = commencer;
     $$('#voir').textContent = T('Lire la fiche : {n}', { n: nomDe(voir).nom });
-    $$('#voir').onclick = () => { boite.close(); ouvrir(voir); };
+    $$('#voir').onclick = async () => { boite.close(); if (!parId.has(voir)) await changerPays(Pays.paysDe(voir)).catch(() => dire(T('Pas de connexion. Réessayez.'))); if (parId.has(voir)) ouvrir(voir); };
     $$('h2').focus({ preventScroll: true });
   }
-  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9 || langueJouee !== Langue.code() || paysJoue !== Pays.code()) commencer(); };
-  boite.addEventListener('close', () => Ambiance.attenuer(false));
-  boite.addEventListener('click', e => { if (attente && !e.target.closest('#fermer-quiz')) { e.preventDefault(); suivante(); } });
+  document.querySelector('#ouvrir-quiz').onclick = () => { boite.showModal(); Ambiance.attenuer(true); if (!serie.length || rang > 9 || langueJouee !== Langue.code()) commencer(); };
+  boite.addEventListener('close', () => { choix.hidden = true; Ambiance.attenuer(false); });
+  boite.addEventListener('click', e => {
+    if (e.target.closest('.territoire')) { choixOuvert() ? fermerChoix() : ouvrirChoix(); return Ambiance.bruit('clic'); }
+    if (e.target.closest('.du-quiz') || !e.target.isConnected) return; // la liste se réécrit quand on la déplie
+    if (choixOuvert() && !e.target.closest('#fermer-quiz')) return fermerChoix();
+    if (attente && !e.target.closest('#fermer-quiz')) { e.preventDefault(); suivante(); }
+  });
   $$('#fermer-quiz').onclick = () => boite.close();
-  boite.addEventListener('keydown', e => { if (e.key === 'Escape') e.stopPropagation(); else if (attente && (e.key === 'Enter' || e.key === ' ') && document.activeElement.id !== 'fermer-quiz') { e.preventDefault(); suivante(); } }); // ne referme pas aussi la fiche
+  boite.addEventListener('cancel', e => { if (choixOuvert()) { e.preventDefault(); fermerChoix(); } });
+  boite.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { e.stopPropagation(); if (choixOuvert()) { e.preventDefault(); fermerChoix(); } } // ne referme pas aussi la fiche
+    else if (attente && !choixOuvert() && (e.key === 'Enter' || e.key === ' ') && !document.activeElement.matches('#fermer-quiz, .territoire')) { e.preventDefault(); suivante(); }
+  });
+  return { choixOuvert, fermerChoix };
 })();

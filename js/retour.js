@@ -5,7 +5,7 @@
 const Retour = (() => {
   const doigt = matchMedia('(pointer: coarse)').matches;
   const image = () => document.querySelector('.portrait'), quiz = document.querySelector('#quiz'), volet = () => document.body.classList.contains('deplie');
-  const etat = () => ({ pays: Pays.code(), monde: Monde.ouvert(), fond, dep: depChoisi, sel: selection, plein: !!(selection && image()?.classList.contains('plein')), volet: !selection && volet(), quiz: quiz.open, reg: Reglages.ouvert(), fam: actives.size === CLES.length ? '' : [...actives].sort().join() });
+  const etat = () => ({ pays: Pays.code(), monde: Monde.ouvert(), fond, dep: depChoisi, sel: selection, plein: !!(selection && image()?.classList.contains('plein')), volet: !selection && volet(), quiz: quiz.open, qc: quiz.open && Quiz.choixOuvert(), reg: Reglages.ouvert(), fam: actives.size === CLES.length ? '' : [...actives].sort().join() });
   const pareil = (a, b) => !!a && !!b && Object.keys(a).every(k => a[k] === b[k]);
   const adresse = () => location.pathname + location.search + (selection ? '#' + selection : Pays.adresse());
   const vues = new Map(); // position de la carte et de la liste à chaque étape
@@ -28,6 +28,7 @@ const Retour = (() => {
     if (e.pays !== Pays.code()) { attendu = true; return changerPays(e.pays).then(() => { attendu = false; remettre(e, n); }, () => { attendu = false; }); }
     if (!e.monde) Monde.fermer();
     if (quiz.open && !e.quiz) quiz.close();
+    if (!e.qc) Quiz.fermerChoix();
     if (Reglages.ouvert() !== !!e.reg) e.reg ? Reglages.ouvrir() : Reglages.fermer();
     const fam = e.fam ? e.fam.split(',') : CLES;
     if (fam.length !== actives.size || fam.some(f => !actives.has(f))) { actives.clear(); fam.forEach(f => actives.add(f)); Ambiance.bruit('famille'); filtrer(); }

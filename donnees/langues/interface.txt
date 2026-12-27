@@ -208,3 +208,5 @@ Archipel d’Åland | Åland archipelago | Archipiélago de Åland | Åland-Arch
 Îles Féroé | Faroe Islands | Islas Feroe | Färöer | Inizi Faero | 法罗群岛
 Groenland | Greenland | Groenlandia | Grönland | Greunland | 格陵兰
 Îles Åland | Åland Islands | Islas Åland | Ålandinseln | Inizi Åland | 奥兰群岛
+Territoire du quiz | Quiz area | Territorio del cuestionario | Quizgebiet | Tiriad ar c’hwiz | 问答地区
+Préparation des questions… | Preparing the questions… | Preparando las preguntas… | Die Fragen werden vorbereitet … | O prientiñ ar goulennoù… | 正在准备问题……
