@@ -203,3 +203,40 @@ Italie | Italien
 Saint-Marin | San Marino
 Vatican | Vatikanstaten
 Îles Canaries | Kanarieöarna
+Combat | Strid
+Combat de bêtes | Bestarnas strid
+Choisissez votre bête | Välj din best
+Votre bête | Din best
+Adversaire | Motståndare
+Joueur {n} | Spelare {n}
+2 joueurs | 2 spelare
+Facile | Lätt
+Normal | Normal
+Difficile | Svår
+Force | Styrka
+Vitesse | Snabbhet
+Combattre | Slåss
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Backa för att blockera. Din kraft laddas när du träffar.
+Coup | Slag
+Fort | Hårt
+Pouvoir | Kraft
+Manche {n} | Rond {n}
+Combattez ! | Slåss!
+Temps écoulé | Tiden är ute
+{nom} gagne | {nom} vinner
+Égalité | Oavgjort
+Revanche | Revansch
+Adversaire suivant | Nästa motståndare
+Changer de bête | Byt best
+Voir la fiche | Läs sägnen
+Tout le bestiaire est à terre | Hela bestiariet är besegrat
+Pause | Paus
+Reprendre | Fortsätt
+La Bête du Gévaudan | Besten i Gévaudan
+L’Ankou | Ankou
+Le Basajaun | Basajaun
+Mélusine | Melusine
+Le Krampus | Krampus
+La Banshee | Banshee
+Le Draug | Draugen
+Mothman | Mothman

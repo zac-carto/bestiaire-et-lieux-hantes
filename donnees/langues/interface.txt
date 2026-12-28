@@ -223,3 +223,40 @@ Melilla | Melilla | Melilla | Melilla | Melilla | 梅利利亚
 Açores | Azores | Azores | Azoren | Azorez | 亚速尔群岛
 Madère | Madeira | Madeira | Madeira | Madeira | 马德拉
 Apparitions | Apparitions | Apariciones | Erscheinungen | Tasmantoù | 突然现身
+Combat | Fight | Combate | Kampf | Emgann | 对战
+Combat de bêtes | Beast fight | Combate de bestias | Kampf der Bestien | Emgann loened | 怪兽对战
+Choisissez votre bête | Choose your beast | Elija su bestia | Wählen Sie Ihre Bestie | Dibabit ho loen | 选择你的怪兽
+Votre bête | Your beast | Su bestia | Ihre Bestie | Ho loen | 你的怪兽
+Adversaire | Opponent | Rival | Gegner | Enebour | 对手
+Joueur {n} | Player {n} | Jugador {n} | Spieler {n} | C’hoarier {n} | 玩家 {n}
+2 joueurs | 2 players | 2 jugadores | 2 Spieler | 2 c’hoarier | 双人
+Facile | Easy | Fácil | Leicht | Aes | 简单
+Normal | Normal | Normal | Normal | Boutin | 普通
+Difficile | Hard | Difícil | Schwer | Diaes | 困难
+Force | Strength | Fuerza | Stärke | Nerzh | 力量
+Vitesse | Speed | Velocidad | Tempo | Tizh | 速度
+Combattre | Fight | Combatir | Kämpfen | Stourm | 开战
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Step back to block. Your power refills as you hit. | Retroceda para bloquear. Su poder se recarga al golpear. | Zurückweichen zum Abwehren. Ihre Kraft lädt sich durch Treffer auf. | Kilit evit en em zifenn. Adkargañ a ra ho kalloud pa skoit. | 后退即可格挡。击中对手可恢复绝招能量。
+Coup | Hit | Golpe | Schlag | Taol | 轻击
+Fort | Strong | Fuerte | Stark | Kreñv | 重击
+Pouvoir | Power | Poder | Kraft | Galloud | 绝招
+Manche {n} | Round {n} | Asalto {n} | Runde {n} | Abadenn {n} | 第 {n} 回合
+Combattez ! | Fight! | ¡A luchar! | Kämpft! | Stourmit! | 开战！
+Temps écoulé | Time’s up | Tiempo agotado | Zeit abgelaufen | Echu an amzer | 时间到
+{nom} gagne | {nom} wins | Gana {nom} | {nom} gewinnt | {nom} a c’hounez | {nom} 获胜
+Égalité | Draw | Empate | Unentschieden | Kevatal | 平局
+Revanche | Rematch | Revancha | Revanche | Adc’hoari | 再战
+Adversaire suivant | Next opponent | Siguiente rival | Nächster Gegner | Enebour da-heul | 下一个对手
+Changer de bête | Change beast | Cambiar de bestia | Bestie wechseln | Cheñch loen | 更换怪兽
+Voir la fiche | Read its story | Ver la ficha | Zur Legende | Gwelet ar fichenn | 查看传说
+Tout le bestiaire est à terre | The whole bestiary is down | Todo el bestiario ha caído | Das ganze Bestiarium liegt am Boden | Trec’het eo an holl loened | 所有怪兽都倒下了
+Pause | Pause | Pausa | Pause | Ehan | 暂停
+Reprendre | Resume | Continuar | Weiter | Kenderc’hel | 继续
+La Bête du Gévaudan | The Beast of Gévaudan | La Bestia de Gévaudan | Die Bestie des Gévaudan | Loen Gévaudan | 热沃当怪兽
+L’Ankou | The Ankou | El Ankou | Der Ankou | An Ankoù | 安寇死神
+Le Basajaun | Basajaun | El Basajaun | Der Basajaun | Basajaun | 巴萨尧恩
+Mélusine | Melusine | Melusina | Melusine | Melusina | 美露莘
+Le Krampus | Krampus | El Krampus | Der Krampus | Krampus | 坎普斯
+La Banshee | The Banshee | La Banshee | Die Banshee | Ar Banshee | 报丧女妖
+Le Draug | The Draug | El Draug | Der Draug | An Draug | 海尸德劳格
+Mothman | Mothman | Mothman | Mothman | Mothman | 天蛾人

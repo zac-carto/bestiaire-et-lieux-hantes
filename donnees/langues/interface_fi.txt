@@ -203,3 +203,40 @@ Italie | Italia
 Saint-Marin | San Marino
 Vatican | Vatikaani
 Îles Canaries | Kanariansaaret
+Combat | Taistelu
+Combat de bêtes | Petojen taistelu
+Choisissez votre bête | Valitse petosi
+Votre bête | Sinun petosi
+Adversaire | Vastustaja
+Joueur {n} | Pelaaja {n}
+2 joueurs | 2 pelaajaa
+Facile | Helppo
+Normal | Normaali
+Difficile | Vaikea
+Force | Voima
+Vitesse | Nopeus
+Combattre | Taistele
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Torju perääntymällä. Voimasi latautuu osumista.
+Coup | Isku
+Fort | Kova
+Pouvoir | Voima
+Manche {n} | Erä {n}
+Combattez ! | Taistelkaa!
+Temps écoulé | Aika loppui
+{nom} gagne | Voittaja: {nom}
+Égalité | Tasapeli
+Revanche | Uusintaottelu
+Adversaire suivant | Seuraava vastustaja
+Changer de bête | Vaihda petoa
+Voir la fiche | Lue tarina
+Tout le bestiaire est à terre | Koko bestiaario on kaadettu
+Pause | Tauko
+Reprendre | Jatka
+La Bête du Gévaudan | Gévaudanin peto
+L’Ankou | Ankou
+Le Basajaun | Basajaun
+Mélusine | Melusine
+Le Krampus | Krampus
+La Banshee | Banshee
+Le Draug | Draug
+Mothman | Mothman

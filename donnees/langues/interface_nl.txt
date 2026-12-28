@@ -203,3 +203,40 @@ Italie | Italië
 Saint-Marin | San Marino
 Vatican | Vaticaanstad
 Îles Canaries | Canarische Eilanden
+Combat | Gevecht
+Combat de bêtes | Beestengevecht
+Choisissez votre bête | Kies je beest
+Votre bête | Jouw beest
+Adversaire | Tegenstander
+Joueur {n} | Speler {n}
+2 joueurs | 2 spelers
+Facile | Makkelijk
+Normal | Normaal
+Difficile | Moeilijk
+Force | Kracht
+Vitesse | Snelheid
+Combattre | Vechten
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Stap achteruit om te blokken. Je kracht laadt op als je raakt.
+Coup | Slag
+Fort | Hard
+Pouvoir | Kracht
+Manche {n} | Ronde {n}
+Combattez ! | Vecht!
+Temps écoulé | Tijd is om
+{nom} gagne | {nom} wint
+Égalité | Gelijkspel
+Revanche | Revanche
+Adversaire suivant | Volgende tegenstander
+Changer de bête | Ander beest
+Voir la fiche | Bekijk het verhaal
+Tout le bestiaire est à terre | Het hele bestiarium is verslagen
+Pause | Pauze
+Reprendre | Verder
+La Bête du Gévaudan | Het Beest van Gévaudan
+L’Ankou | De Ankou
+Le Basajaun | De Basajaun
+Mélusine | Melusine
+Le Krampus | De Krampus
+La Banshee | De Banshee
+Le Draug | De Draug
+Mothman | Mothman

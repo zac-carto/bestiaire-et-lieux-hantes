@@ -203,3 +203,40 @@ Italie | Italia
 Saint-Marin | San Marino
 Vatican | Città del Vaticano
 Îles Canaries | Isole Canarie
+Combat | Combattimento
+Combat de bêtes | Combattimento di bestie
+Choisissez votre bête | Scegli la tua bestia
+Votre bête | La tua bestia
+Adversaire | Avversario
+Joueur {n} | Giocatore {n}
+2 joueurs | 2 giocatori
+Facile | Facile
+Normal | Normale
+Difficile | Difficile
+Force | Forza
+Vitesse | Velocità
+Combattre | Combatti
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Indietreggia per parare. Il tuo potere si ricarica colpendo.
+Coup | Colpo
+Fort | Forte
+Pouvoir | Potere
+Manche {n} | Round {n}
+Combattez ! | Combattete!
+Temps écoulé | Tempo scaduto
+{nom} gagne | Vince {nom}
+Égalité | Pareggio
+Revanche | Rivincita
+Adversaire suivant | Prossimo avversario
+Changer de bête | Cambia bestia
+Voir la fiche | Vedi la scheda
+Tout le bestiaire est à terre | Tutto il bestiario è a terra
+Pause | Pausa
+Reprendre | Riprendi
+La Bête du Gévaudan | La Bestia del Gévaudan
+L’Ankou | L’Ankou
+Le Basajaun | Il Basajaun
+Mélusine | Melusina
+Le Krampus | Il Krampus
+La Banshee | La Banshee
+Le Draug | Il Draug
+Mothman | Mothman

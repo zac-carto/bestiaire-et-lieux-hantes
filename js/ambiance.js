@@ -79,5 +79,5 @@ const Ambiance = (() => {
   // La carte d'abord : les sons ne se chargent qu'une fois qu'elle est dessinée
   const ensuite = () => { if (!document.body.dataset.pret) return setTimeout(ensuite, 300); lancer(); Object.values(effets).forEach(e => { e.preload = 'auto'; e.load(); }); };
   ensuite();
-  return { attenuer, effet, bruit: effet, crier, taire, surgir };
+  return { attenuer, effet, bruit: effet, crier, taire, surgir, bruits: () => !sansBruits, musique: () => !muet };
 })();

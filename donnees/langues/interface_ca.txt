@@ -203,3 +203,40 @@ Italie | Itàlia
 Saint-Marin | San Marino
 Vatican | Ciutat del Vaticà
 Îles Canaries | Illes Canàries
+Combat | Combat
+Combat de bêtes | Combat de bèsties
+Choisissez votre bête | Trieu la vostra bèstia
+Votre bête | La vostra bèstia
+Adversaire | Rival
+Joueur {n} | Jugador {n}
+2 joueurs | 2 jugadors
+Facile | Fàcil
+Normal | Normal
+Difficile | Difícil
+Force | Força
+Vitesse | Velocitat
+Combattre | Combatre
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Reculeu per parar els cops. El vostre poder es recarrega colpejant.
+Coup | Cop
+Fort | Fort
+Pouvoir | Poder
+Manche {n} | Assalt {n}
+Combattez ! | Lluiteu!
+Temps écoulé | Temps esgotat
+{nom} gagne | Guanya {nom}
+Égalité | Empat
+Revanche | Revenja
+Adversaire suivant | Rival següent
+Changer de bête | Canviar de bèstia
+Voir la fiche | Veure la fitxa
+Tout le bestiaire est à terre | Tot el bestiari és a terra
+Pause | Pausa
+Reprendre | Continuar
+La Bête du Gévaudan | La Bèstia del Gavaldà
+L’Ankou | L’Ankou
+Le Basajaun | El Basajaun
+Mélusine | Melusina
+Le Krampus | El Krampus
+La Banshee | La Banshee
+Le Draug | El Draug
+Mothman | Mothman

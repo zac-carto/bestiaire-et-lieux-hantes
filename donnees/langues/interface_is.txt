@@ -203,3 +203,40 @@ Italie | Ítalía
 Saint-Marin | San Marínó
 Vatican | Vatíkanið
 Îles Canaries | Kanaríeyjar
+Combat | Bardagi
+Combat de bêtes | Skrímslabardagi
+Choisissez votre bête | Veldu skrímslið þitt
+Votre bête | Þitt skrímsli
+Adversaire | Andstæðingur
+Joueur {n} | Leikmaður {n}
+2 joueurs | 2 leikmenn
+Facile | Létt
+Normal | Venjulegt
+Difficile | Erfitt
+Force | Styrkur
+Vitesse | Hraði
+Combattre | Berjast
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Bakkaðu til að verjast. Krafturinn hleðst þegar þú hittir.
+Coup | Högg
+Fort | Fast
+Pouvoir | Kraftur
+Manche {n} | Lota {n}
+Combattez ! | Berjist!
+Temps écoulé | Tíminn er búinn
+{nom} gagne | Sigurvegari: {nom}
+Égalité | Jafntefli
+Revanche | Hefnd
+Adversaire suivant | Næsti andstæðingur
+Changer de bête | Skipta um skrímsli
+Voir la fiche | Lesa söguna
+Tout le bestiaire est à terre | Allar skepnurnar eru fallnar
+Pause | Hlé
+Reprendre | Halda áfram
+La Bête du Gévaudan | Skrímslið í Gévaudan
+L’Ankou | Ankou
+Le Basajaun | Basajaun
+Mélusine | Melúsína
+Le Krampus | Krampus
+La Banshee | Banshee
+Le Draug | Draugurinn
+Mothman | Mothman

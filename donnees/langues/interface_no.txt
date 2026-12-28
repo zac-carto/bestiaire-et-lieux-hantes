@@ -203,3 +203,40 @@ Italie | Italia
 Saint-Marin | San Marino
 Vatican | Vatikanstaten
 Îles Canaries | Kanariøyene
+Combat | Kamp
+Combat de bêtes | Beistkamp
+Choisissez votre bête | Velg ditt beist
+Votre bête | Ditt beist
+Adversaire | Motstander
+Joueur {n} | Spiller {n}
+2 joueurs | 2 spillere
+Facile | Lett
+Normal | Normal
+Difficile | Vanskelig
+Force | Styrke
+Vitesse | Fart
+Combattre | Kjemp
+Reculez pour parer. Votre pouvoir se recharge en frappant. | Gå bakover for å blokkere. Kraften lades når du treffer.
+Coup | Slag
+Fort | Hardt
+Pouvoir | Kraft
+Manche {n} | Runde {n}
+Combattez ! | Kjemp!
+Temps écoulé | Tiden er ute
+{nom} gagne | {nom} vinner
+Égalité | Uavgjort
+Revanche | Omkamp
+Adversaire suivant | Neste motstander
+Changer de bête | Bytt beist
+Voir la fiche | Les sagnet
+Tout le bestiaire est à terre | Hele bestiariet er slått
+Pause | Pause
+Reprendre | Fortsett
+La Bête du Gévaudan | Beistet i Gévaudan
+L’Ankou | Ankou
+Le Basajaun | Basajaun
+Mélusine | Melusine
+Le Krampus | Krampus
+La Banshee | Banshee
+Le Draug | Draugen
+Mothman | Mothman

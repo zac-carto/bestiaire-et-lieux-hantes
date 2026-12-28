@@ -1,11 +1,11 @@
 /* La touche « retour » du téléphone : elle défait la dernière action faite sur la carte (fiche, département, onglet,
-   filtre, quiz, paramètres, image agrandie), une à une, puis ramène au menu de départ (langue, ordinateur ou téléphone).
+   filtre, quiz, combat, paramètres, image agrandie), une à une, puis ramène au menu de départ (langue, ordinateur ou téléphone).
    Elle ne quitte pas le plein écran : c'est le rôle du petit bouton cadre (voir js/ecran.js).
    Chaque action ajoute une étape à l'historique du navigateur, avec l'état de la carte à ce moment-là. */
 const Retour = (() => {
   const doigt = matchMedia('(pointer: coarse)').matches;
   const image = () => document.querySelector('.portrait'), quiz = document.querySelector('#quiz'), volet = () => document.body.classList.contains('deplie');
-  const etat = () => ({ pays: Pays.code(), monde: Monde.ouvert(), fond, dep: depChoisi, sel: selection, plein: !!(selection && image()?.classList.contains('plein')), volet: !selection && volet(), quiz: quiz.open, qc: quiz.open && Quiz.choixOuvert(), reg: Reglages.ouvert(), fam: actives.size === CLES.length ? '' : [...actives].sort().join() });
+  const etat = () => ({ pays: Pays.code(), monde: Monde.ouvert(), fond, dep: depChoisi, sel: selection, plein: !!(selection && image()?.classList.contains('plein')), volet: !selection && volet(), quiz: quiz.open, qc: quiz.open && Quiz.choixOuvert(), reg: Reglages.ouvert(), combat: Combat.phase(), fam: actives.size === CLES.length ? '' : [...actives].sort().join() });
   const pareil = (a, b) => !!a && !!b && Object.keys(a).every(k => a[k] === b[k]);
   const adresse = () => location.pathname + location.search + (selection ? '#' + selection : Pays.adresse());
   const vues = new Map(); // position de la carte et de la liste à chaque étape
@@ -21,7 +21,7 @@ const Retour = (() => {
   }
   const bientot = () => setTimeout(noter, 0);
   for (const t of ['click', 'pointerup', 'keyup']) addEventListener(t, bientot, true);
-  quiz.addEventListener('close', bientot);
+  quiz.addEventListener('close', bientot); document.querySelector('#combat').addEventListener('close', bientot);
 
   // Remet la carte dans l'état d'une étape
   function remettre(e, n) {
@@ -29,6 +29,7 @@ const Retour = (() => {
     if (!e.monde) Monde.fermer();
     if (quiz.open && !e.quiz) quiz.close();
     if (!e.qc) Quiz.fermerChoix();
+    if (Combat.phase() !== (e.combat || '')) Combat.aller(e.combat);
     if (Reglages.ouvert() !== !!e.reg) e.reg ? Reglages.ouvrir() : Reglages.fermer();
     const fam = e.fam ? e.fam.split(',') : CLES;
     if (fam.length !== actives.size || fam.some(f => !actives.has(f))) { actives.clear(); fam.forEach(f => actives.add(f)); Ambiance.bruit('famille'); filtrer(); }
@@ -52,7 +53,7 @@ const Retour = (() => {
     if (h.n > 0 && !entre) { entre = true; Version.entrer(); } // « suivant » depuis le menu de départ
     if (!entre) return;
     if (Tutoriel.ouvert()) { Tutoriel.arreter(); return history.forward(); }
-    if (h.n === 0) { if (quiz.open) quiz.close(); Reglages.fermer(); Monde.fermer(); entre = false; return Version.menu(); }
+    if (h.n === 0) { if (quiz.open) quiz.close(); Combat.aller(''); Reglages.fermer(); Monde.fermer(); entre = false; return Version.menu(); }
     if (h.etat && !pareil(h.etat, etat())) remettre(h.etat, h.n);
   });
 

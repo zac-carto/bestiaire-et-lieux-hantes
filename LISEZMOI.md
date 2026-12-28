@@ -120,3 +120,12 @@ Les fiches de créatures montrent toujours une créature ou un personnage, jamai
 ## Icône
 
 `icone-loup.svg` est le dessin d'origine : une tête de loup-garou de face, en aplats gris, sans cadre, dans la brume. `icone-loup.png` et `icone-loup.webp` (onglet) en sont tirées. `icone-loup-masque.png` et `icone-loup-192.png` ont le fond de nuit de la carte : les téléphones découpent l'icône eux-mêmes et mettraient du blanc derrière une image transparente. Pour changer d'icône, donner un nouveau nom aux fichiers : les téléphones gardent longtemps l'ancienne image d'un même nom.
+
+## Le combat de bêtes
+
+Le bouton « Combat », à côté du quiz, ouvre un petit jeu de combat : huit bêtes de la carte, seul contre la machine (trois niveaux) ou à deux sur le même clavier. Il ne se charge qu'au premier clic et n'utilise aucune image : tout est dessiné par la page.
+
+- `js/combat/betes.js` : les bêtes, leur force, leur vitesse, leurs coups et leur pouvoir (`FICHES`).
+- `js/combat/decors.js` : les huit décors.
+- `js/combat/jeu.js` : les règles (`COUPS`, `TIRS`), l'adversaire (`penser`), les commandes et les sons.
+- `css/combat.css` : la présentation. Les textes sont dans `donnees/langues/interface*.txt`.

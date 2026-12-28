@@ -1,0 +1,80 @@
+/* Le combat de bêtes (js/combat/) */
+#combat{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#05060a;color:var(--os);overflow:hidden;font:500 17px/1.25 "Alegreya Sans",sans-serif;user-select:none;-webkit-user-select:none}
+#combat::backdrop{background:#05060a}
+#combat [hidden]{display:none!important}
+#combat h2{margin:0;font:700 40px/1 "Grenze Gotisch",serif;text-wrap:balance}
+#combat canvas{display:block}
+#combat>canvas{position:absolute;inset:0;width:100%;height:100%}
+#combat button{border:1px solid var(--trait);background:var(--tourbe);color:var(--os);font-weight:800;touch-action:manipulation}
+#combat button:hover{background:#1d2527}#combat button:focus-visible{outline:2px solid #f08a5c;outline-offset:2px}
+#combat .suite{height:52px;padding:0 30px;border-color:var(--braise);background:var(--braise);color:var(--nuit);font-size:20px}#combat .suite:hover{background:#f07a48}
+.fermer-combat,.pause{position:absolute;z-index:5;top:calc(12px + env(safe-area-inset-top,0px));display:grid;place-items:center;width:44px;height:44px;padding:0}
+.fermer-combat{right:calc(12px + env(safe-area-inset-right,0px));font-size:20px!important}.pause{right:calc(64px + env(safe-area-inset-right,0px))}[data-phase=choix] .pause{display:none}
+
+/* Barres de vie */
+.tableau{position:absolute;z-index:2;top:calc(12px + env(safe-area-inset-top,0px));left:calc(20px + env(safe-area-inset-left,0px));right:calc(124px + env(safe-area-inset-right,0px));display:grid;grid-template-columns:1fr 84px 1fr;gap:8px;pointer-events:none}
+[data-phase=choix] .tableau{display:none}
+.tableau b{display:block;overflow:hidden;height:30px;font:700 27px/1.1 "Grenze Gotisch",serif;white-space:nowrap;text-overflow:ellipsis;text-shadow:0 1px 4px #000,0 0 14px #000}
+.cote-d b{text-align:right}
+.vie,.jauge{position:relative;overflow:hidden;background:rgba(6,7,11,.82);border:2px solid #d9d0ba}
+.vie{height:22px}.vie :is(i,u),.jauge i{position:absolute;inset:0;transform-origin:0 50%}
+.cote-a .vie :is(i,u),.cote-a .jauge i{transform-origin:100% 50%}
+.vie i{background:linear-gradient(#f2b347,#d9641f 55%,#a8380f)}.vie u{background:#f6ead0}.mal .vie i{background:linear-gradient(#ff6a4a,#c4180f 60%,#7c0808)}
+.sous{display:flex;align-items:center;gap:10px;margin-top:5px}.cote-a .sous{flex-direction:row-reverse}
+.jauge{flex:0 1 46%;height:10px;border-width:1px;border-color:#7b7768}.jauge i{background:#56707c}.jauge.prete i{background:#5fc3e6}.jauge.pleine i{background:#fff3c0;animation:pleine .5s infinite alternate}@keyframes pleine{to{background:#ff9d3c}}
+.manches{display:flex;gap:6px}.manches i{width:13px;height:13px;border:2px solid #d9d0ba;transform:rotate(45deg);background:rgba(6,7,11,.8)}.manches .fait{background:var(--braise)}
+.chrono{align-self:start;text-align:center;font:700 62px/.95 "Grenze Gotisch",serif;text-shadow:0 2px 8px #000,0 0 20px #000}
+.serie{position:absolute;margin-top:14px;font:700 46px/1 "Grenze Gotisch",serif;color:#ffd27a;text-shadow:0 2px 6px #000;opacity:0;transform:translateY(6px);transition:.15s}.serie.la{opacity:1;transform:none}.cote-d .serie{right:0}
+.annonce{position:absolute;z-index:3;left:12px;right:12px;top:34%;text-align:center;font:700 clamp(52px,11vw,124px)/.95 "Grenze Gotisch",serif;color:#f7ecd2;text-shadow:0 3px 0 #5a160a,0 6px 24px #000,0 0 60px #000;opacity:0;pointer-events:none;text-wrap:balance}
+.annonce.la{animation:annonce 1.5s ease-out both}.annonce.vif.la{animation-duration:.95s}.annonce.vif{color:#ffb35c;font-size:clamp(64px,14vw,160px)}
+@keyframes annonce{0%{opacity:0;transform:scale(1.5)}12%{opacity:1;transform:none}78%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){@keyframes annonce{0%,85%{opacity:1}100%{opacity:0}}}
+
+/* Choix des bêtes */
+[data-phase=jeu] .choix{display:none}
+[data-phase=choix]>canvas{height:52%!important}
+.choix{position:absolute;z-index:2;left:0;right:0;top:46%;bottom:0;display:flex;flex-direction:column;align-items:center;gap:12px;padding:54px 20px 14px;overflow:auto;background:linear-gradient(transparent,var(--nuit) 60px)}
+.choix h2{position:absolute;top:2px;text-shadow:0 2px 8px #000}
+.choix .qui{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:min(700px,100%)}
+.choix .qui button{display:grid;gap:1px;padding:7px 14px;text-align:left}.choix .qui small{color:var(--cendre);font-weight:500;font-size:15px}.choix .qui b{overflow:hidden;font:700 25px/1.05 "Grenze Gotisch",serif;text-overflow:ellipsis;white-space:nowrap}
+#combat .choix button[aria-pressed=true]{border-color:#f08a5c;box-shadow:inset 0 0 0 1px #f08a5c}
+.grille{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;width:min(1000px,100%)}
+.grille button{position:relative;overflow:hidden;padding:0!important;aspect-ratio:104/90}.grille canvas{width:100%;height:100%;transition:transform .15s}.grille button:hover canvas{transform:scale(1.06)}
+.grille .battu canvas{filter:grayscale(1) brightness(.5)}.grille .battu::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 2px),#c4301c calc(50% - 2px),#c4301c calc(50% + 2px),transparent calc(50% + 2px))}
+.notes{display:flex;gap:26px;min-height:20px}.notes span{display:flex;align-items:center;gap:8px}.note{gap:4px!important}.note i{width:16px;height:9px;background:#2b3335}.note .on{background:#f08a5c}
+.bas-choix{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.niveaux{display:flex}.niveaux button{height:52px;padding:0 16px}.niveaux button+button{margin-left:-1px}
+.aide{margin:0;color:#b4b8b2;text-align:center;font-size:16px;text-wrap:balance}.aide b{color:var(--os)}
+
+/* Fin et pause */
+.fin,.arret{position:absolute;z-index:4;left:50%;top:50%;display:grid;gap:9px;width:min(400px,calc(100vw - 32px));max-height:calc(100dvh - 24px);overflow:auto;padding:22px;transform:translate(-50%,-50%);border:1px solid var(--braise);background:rgba(11,14,17,.94);text-align:center;box-shadow:0 20px 60px #000}
+.fin h2,.arret h2{margin-bottom:8px!important}.fin button,.arret button{min-height:50px;padding:6px 14px}.fin small{display:block;color:var(--cendre);font-weight:500;font-size:15px}
+.rangs{display:flex;justify-content:center;align-items:center;gap:7px;margin:0 0 6px}.rangs i{width:14px;height:14px;transform:rotate(45deg);border:2px solid #8b8573}.rangs .fait{border-color:var(--braise);background:var(--braise)}.rangs b{margin-left:8px}
+
+/* Au doigt */
+.touches{position:absolute;z-index:3;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;padding:0 calc(22px + env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) calc(22px + env(safe-area-inset-left,0px));pointer-events:none}
+[data-phase=choix] .touches{display:none!important}
+.croix{position:relative;width:158px;height:158px;border-radius:50%;border:2px solid rgba(228,221,204,.34);background:rgba(8,10,14,.42);touch-action:none;pointer-events:auto}
+.croix i{position:absolute;left:50%;top:50%;width:0;height:0;margin:-13px;border:13px solid transparent;border-bottom-color:rgba(228,221,204,.72);pointer-events:none}
+.croix .h{transform:translateY(-56px)}.croix .b{transform:translateY(56px) rotate(180deg)}.croix .g{transform:translateX(-56px) rotate(-90deg)}.croix .d{transform:translateX(56px) rotate(90deg)}
+.v-h .h,.v-b .b,.v-g .g,.v-d .d{border-bottom-color:#ff9a62}
+.poings{position:relative;width:190px;height:164px;pointer-events:none}
+#combat .poings button{position:absolute;display:grid;place-items:center;width:84px;height:84px;padding:0;border:2px solid rgba(228,221,204,.5);border-radius:50%;background:rgba(8,10,14,.55);font-size:17px;touch-action:none;pointer-events:auto}
+#combat .poings [data-k=l]{left:0;bottom:0}#combat .poings [data-k=h2]{right:0;bottom:22px}#combat .poings [data-k=p]{left:38px;top:-14px;width:76px;height:76px;font-size:15px;opacity:.5}
+#combat .poings [data-k=p].prete{opacity:1;border-color:#5fc3e6;color:#c8f0ff}#combat .poings .v{background:var(--braise);color:var(--nuit)}
+
+/* Téléphone debout : l'arène en haut, les commandes dessous */
+@media (max-aspect-ratio:1/1){
+  [data-phase=jeu]>canvas{top:0!important;bottom:auto!important;height:min(112vw,60dvh)!important}
+  [data-phase=choix]>canvas{height:36%!important}
+  .choix{top:30%;gap:10px;padding:52px 12px calc(14px + env(safe-area-inset-bottom,0px))}#combat .choix h2{font-size:33px}
+  .grille{grid-template-columns:repeat(4,1fr);gap:6px}.choix .qui b{font-size:21px}.choix .qui button{padding:6px 10px}.niveaux button{height:46px!important;padding:0 12px!important}.bas-choix{width:100%}.bas-choix .suite{flex:1 1 100%}.aide{font-size:15px}
+  .tableau{left:10px;right:10px;top:calc(62px + env(safe-area-inset-top,0px));grid-template-columns:1fr 52px 1fr;gap:6px}.tableau b{font-size:20px;height:23px}.vie{height:17px}.chrono{font-size:42px}.serie{font-size:34px}
+  .annonce{top:20dvh}.fin,.arret{top:50%}
+  .touches{top:min(112vw,60dvh);align-items:center;padding:0 16px env(safe-area-inset-bottom,0px)}.croix{width:172px;height:172px}
+}
+@media (max-height:560px) and (min-aspect-ratio:1/1){
+  #combat h2{font-size:30px}.tableau b{font-size:21px;height:23px}.vie{height:16px}.chrono{font-size:44px}
+  .choix{top:0;left:44%;gap:8px;padding:10px 64px 10px 14px;background:linear-gradient(90deg,transparent,var(--nuit) 50px)}.choix h2{position:static}[data-phase=choix]>canvas{height:100%!important;width:52%!important}
+  .grille{grid-template-columns:repeat(4,1fr);max-width:380px;gap:5px}.niveaux button,#combat .suite{height:42px!important;padding:0 12px!important;font-size:16px}.aide{display:none}.choix .qui b{font-size:19px}.choix .qui button{padding:4px 10px}
+  .fin,.arret{grid-template-columns:1fr 1fr;width:min(560px,calc(100vw - 32px));padding:14px}.fin :is(h2,p,.suite),.arret h2{grid-column:1/3}
+}

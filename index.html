@@ -6,7 +6,7 @@
 <title>Bestiaire et lieux hantés, la carte des légendes</title>
 <meta name="description" content="Carte interactive des créatures du folklore et des lieux hantés de France et d’Allemagne : dragons, revenants, ogres, châteaux, forêts et lacs maudits, avec leurs images anciennes animées.">
 <meta name="theme-color" content="#07090c">
-<script src="js/version.js?v=20"></script>
+<script src="js/version.js?v=21"></script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bestiaire">
@@ -16,7 +16,7 @@
 <link rel="icon" href="icone-loup.webp" type="image/webp">
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="stylesheet" href="lib/maplibre-gl.css">
-<link rel="stylesheet" href="css/style.css?v=20">
+<link rel="stylesheet" href="css/style.css?v=21">
 </head>
 <body>
 <div id="seuil" role="dialog" aria-modal="true" aria-labelledby="seuil-titre">
@@ -74,7 +74,7 @@
   <button id="parametres" type="button" aria-label="Paramètres" title="Paramètres" data-tl="Paramètres" aria-expanded="false" aria-controls="reglages"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h9M18 6h3M3 12h3M12 12h9M3 18h10M19 18h2"/><circle cx="15" cy="6" r="2.6"/><circle cx="9" cy="12" r="2.6"/><circle cx="16" cy="18" r="2.6"/></svg></button>
   <button id="plein-ecran" type="button" aria-label="Plein écran" aria-expanded="false" aria-controls="bulle-plein"></button>
   <div id="fond" role="group" aria-label="Fond de carte"><button type="button" value="creatures" aria-pressed="true" data-t>Carte</button><button type="button" value="deps" aria-pressed="false" data-t>Départements</button></div>
-  <button id="ouvrir-quiz" type="button" data-t>Quiz</button>
+  <button id="ouvrir-quiz" type="button" data-t>Quiz</button><button id="ouvrir-combat" type="button" data-t>Combat</button>
   <div class="monde"></div>
   <div id="bulle-plein" role="dialog" aria-label="Plein écran" hidden><p></p><button type="button" class="oui"></button><button type="button" class="non" data-t>Annuler</button></div>
   <div id="reglages" role="dialog" aria-label="Paramètres" data-tl="Paramètres" hidden>
@@ -95,22 +95,38 @@
   <div class="feuille"></div>
   <div class="monde du-quiz" hidden></div>
 </dialog>
+<dialog id="combat" aria-label="Combat de bêtes" data-tl="Combat de bêtes">
+  <canvas aria-hidden="true"></canvas>
+  <div class="tableau" aria-hidden="true">
+    <div class="cote-a"><b></b><div class="vie"><u></u><i></i></div><div class="sous"><div class="jauge"><i></i></div><span class="manches"><i></i><i></i></span></div><em class="serie"></em></div>
+    <div class="chrono">60</div>
+    <div class="cote-d"><b></b><div class="vie"><u></u><i></i></div><div class="sous"><div class="jauge"><i></i></div><span class="manches"><i></i><i></i></span></div><em class="serie"></em></div>
+  </div>
+  <div class="annonce" role="status"></div>
+  <div class="choix"></div>
+  <div class="touches" hidden><div class="croix"><i class="g"></i><i class="d"></i><i class="h"></i><i class="b"></i></div><div class="poings"><button type="button" data-k="l" data-t>Coup</button><button type="button" data-k="h2" data-t>Fort</button><button type="button" data-k="p" data-t>Pouvoir</button></div></div>
+  <div class="fin" hidden></div>
+  <div class="arret" hidden><h2 data-t>Pause</h2><button type="button" value="go" data-t>Reprendre</button><button type="button" value="choix" data-t>Changer de bête</button></div>
+  <button type="button" class="pause" aria-label="Pause" data-tl="Pause"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+  <button type="button" class="fermer-combat" aria-label="Fermer" data-tl="Fermer">✕</button>
+</dialog>
 <script src="lib/maplibre-gl.js"></script>
-<script src="js/monde-fond.js?v=20"></script>
-<script src="js/drapeaux.js?v=20"></script>
-<script src="js/pays.js?v=20"></script>
-<script src="js/langues.js?v=20"></script>
-<script src="js/portrait.js?v=20"></script>
-<script src="js/cris.js?v=20"></script>
-<script src="js/ambiance.js?v=20"></script>
-<script src="js/brume.js?v=20"></script>
-<script src="js/carte.js?v=20"></script>
-<script src="js/quiz.js?v=20"></script>
-<script src="js/monde.js?v=20"></script>
-<script src="js/reglages.js?v=20"></script>
-<script src="js/apparition.js?v=20"></script>
-<script src="js/retour.js?v=20"></script>
-<script src="js/ecran.js?v=20"></script>
-<script src="js/tutoriel.js?v=20"></script>
+<script src="js/monde-fond.js?v=21"></script>
+<script src="js/drapeaux.js?v=21"></script>
+<script src="js/pays.js?v=21"></script>
+<script src="js/langues.js?v=21"></script>
+<script src="js/portrait.js?v=21"></script>
+<script src="js/cris.js?v=21"></script>
+<script src="js/ambiance.js?v=21"></script>
+<script src="js/brume.js?v=21"></script>
+<script src="js/carte.js?v=21"></script>
+<script src="js/quiz.js?v=21"></script>
+<script src="js/monde.js?v=21"></script>
+<script src="js/reglages.js?v=21"></script>
+<script src="js/apparition.js?v=21"></script>
+<script src="js/combat.js?v=21"></script>
+<script src="js/retour.js?v=21"></script>
+<script src="js/ecran.js?v=21"></script>
+<script src="js/tutoriel.js?v=21"></script>
 </body>
 </html>

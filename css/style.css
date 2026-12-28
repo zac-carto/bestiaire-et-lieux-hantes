@@ -188,7 +188,7 @@ dt{color:var(--cendre)}dd{margin:0}
 .un-pays.charge{opacity:.55;pointer-events:none}
 .entree .monde{display:inline-block;margin:22px 0 0}.entree .monde .ici{height:48px;padding:0 16px;border:1px solid var(--braise);background:var(--tourbe);font:800 18px/1 "Alegreya Sans",sans-serif}
 .entree .monde .volet{left:50%;transform:translateX(-50%)}.entree .monde+.langues{margin-top:14px}
-#commandes .monde{order:0}#commandes #fond,#commandes #ouvrir-quiz{order:1}
+#commandes .monde{order:0}#commandes #fond,#commandes #ouvrir-quiz,#commandes #ouvrir-combat{order:1}
 #fond{display:flex}
 #fond button+button{border-left:0}
 #fond button[aria-pressed=true]{background:var(--os);border-color:var(--os);color:var(--nuit)}
@@ -196,8 +196,9 @@ dt{color:var(--cendre)}dd{margin:0}
 #bulle-plein{position:absolute;top:50px;left:0;width:min(330px,calc(100vw - 16px));padding:16px;border:1px solid var(--braise);background:var(--tourbe);box-shadow:0 14px 40px #000}
 #bulle-plein p{margin:0 0 14px;font:400 18px/1.35 "Alegreya",serif}
 #commandes #bulle-plein .oui{background:var(--braise);border-color:var(--braise);color:var(--nuit);margin-right:8px}
-#ouvrir-quiz{border-color:var(--braise)!important;color:#f08a5c}
-#commandes #ouvrir-quiz:hover{background:var(--braise);color:var(--nuit)}
+#ouvrir-quiz,#ouvrir-combat{border-color:var(--braise)!important;color:#f08a5c}#ouvrir-combat.charge{opacity:.55}
+#combat:not([open]){display:none}
+#commandes :is(#ouvrir-quiz,#ouvrir-combat):hover{background:var(--braise);color:var(--nuit)}
 
 /* Tutoriel */
 #tutoriel{position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer}
@@ -272,7 +273,9 @@ html:not(.tel) body{min-width:860px}
 /* tout tient sur un rang ; la fiche ouverte a besoin de la place */
 .tel #commandes{gap:5px;flex-wrap:wrap;right:58px}.tel #commandes .monde{order:2}.tel #commandes .monde .volet{max-height:calc(100dvh - 130px)}.tel:has(#commandes .monde.ouvert) #commandes{z-index:8}.tel .lecture #commandes .monde{display:none}.tel #commandes #fond button,.tel #commandes #ouvrir-quiz{padding:0 9px;font-size:15px}
 .tel #parametres,.tel #plein-ecran{width:44px}
-.tel .lecture #commandes #ouvrir-quiz{display:none}
+.tel .lecture #commandes :is(#ouvrir-quiz,#ouvrir-combat){display:none}
+.tel #commandes :is(#ouvrir-quiz,#ouvrir-combat){order:3}
+.en-combat #scene{visibility:hidden}
 .tel #bulle-plein,.tel #reglages{top:52px}.tel #reglages{max-height:calc(100dvh - 70px)}.tel:has(#reglages:not([hidden])) #commandes{z-index:8}.tel #reglages{z-index:7}.tel #bulle-plein button{margin-bottom:6px}
 .tel .lecture .credit-carte{display:none}
 .tel .dans-dep header{display:none}
