@@ -5,10 +5,11 @@
 #combat::backdrop{background:var(--fond)}
 #combat [hidden]{display:none!important}
 #combat h2{margin:0;font:700 42px/1 Jersey,"Alegreya Sans",sans-serif;text-wrap:balance;text-shadow:3px 3px 0 var(--bord)}
+#combat,#combat *{-webkit-tap-highlight-color:transparent}
 #combat canvas{display:block;image-rendering:pixelated}
 #combat>canvas{position:absolute;inset:0;width:100%;height:100%}
 #combat button{border:3px solid var(--bord);background:var(--panneau);color:inherit;font-weight:700;touch-action:manipulation;box-shadow:inset 0 3px 0 var(--clair),inset 0 -4px 0 #281d39}
-#combat button:hover{background:#48386180;background:#483861}#combat button:active{transform:translateY(2px)}#combat button:focus-visible{outline:3px solid var(--or);outline-offset:1px}
+#combat button:hover{background:#48386180;background:#483861}#combat button:active{border-color:#fff6e0}#combat button:focus-visible{outline:3px solid var(--or);outline-offset:1px}
 #combat .suite{height:58px;padding:0 34px;background:#f08a24;color:#2a1206;font-size:28px;box-shadow:inset 0 4px 0 #ffc46a,inset 0 -5px 0 #b4530f}#combat .suite:hover{background:#ff9c38}
 .fermer-combat,.pause,.son-combat{position:absolute;z-index:5;top:calc(10px + env(safe-area-inset-top,0px));display:grid;place-items:center;width:46px;height:46px;padding:0}
 .fermer-combat{right:calc(10px + env(safe-area-inset-right,0px));font-size:23px!important}.pause{right:calc(60px + env(safe-area-inset-right,0px))}.son-combat{right:calc(110px + env(safe-area-inset-right,0px))}[data-phase=choix] .son-combat{right:calc(60px + env(safe-area-inset-right,0px))}[data-phase=choix] .pause{display:none}
@@ -24,7 +25,7 @@
 .cote-a .vie :is(i,u),.cote-a .jauge i{transform-origin:100% 50%}
 .vie u{background:#fff}.cote-a .vie i{background:linear-gradient(#a6f05a 35%,#58c13c 35% 75%,#2f8a35 75%)}.cote-d .vie i{background:linear-gradient(#ff9a7a 35%,#e8483c 35% 75%,#a5222e 75%)}.cote-a.mal .vie i{background:linear-gradient(#ffe27a 35%,#f2a52a 35% 75%,#b76a14 75%)}
 .sous{display:flex;align-items:center;gap:8px;margin-top:4px}.cote-a .sous{flex-direction:row-reverse}
-.jauge{flex:0 1 52%;height:14px}.jauge i{background:#5a6f8c}.jauge.prete i{background:linear-gradient(#a5ecff 40%,#3fb2ee 40%)}.jauge.pleine i{background:linear-gradient(#fff3b0 40%,#ffc21f 40%);animation:pleine .4s steps(2) infinite}@keyframes pleine{to{filter:brightness(1.35)}}
+.jauge{flex:0 1 52%;height:14px}.jauge i{background:#5a6f8c}.jauge.prete i{background:linear-gradient(#a5ecff 40%,#3fb2ee 40%)}.jauge.pleine i{background:linear-gradient(#fff3b0 40%,#ffc21f 40%);animation:pleine .4s steps(2) infinite}@keyframes pleine{to{background:#fff3b0}}
 .manches{display:flex;gap:5px}.manches i{width:16px;height:16px;border:3px solid var(--bord);background:#4d3d63}.manches .fait{background:var(--or)}
 .chrono{align-self:start;border:3px solid var(--bord);background:var(--panneau);box-shadow:inset 0 3px 0 var(--clair);text-align:center;font-weight:700;font-size:42px;line-height:44px}
 .serie{position:absolute;margin-top:10px;font-style:normal;font-weight:700;font-size:44px;line-height:1;color:var(--or);text-shadow:3px 3px 0 var(--bord);opacity:0}.serie.la{opacity:1}.cote-d .serie{right:0}
@@ -61,10 +62,10 @@
 .manette::before{content:"";position:absolute;inset:-26px} /* le doigt peut tomber un peu à côté */
 .manette i{width:70px;height:70px;border:4px solid var(--bord);border-radius:50%;background:#e9ddf7;box-shadow:inset 0 5px 0 #fff,inset 0 -7px 0 #a48fc4;pointer-events:none}.manette.v i{background:var(--or);box-shadow:inset 0 5px 0 #ffe9a6,inset 0 -7px 0 #c48a12}
 .poings{position:relative;width:196px;height:168px;pointer-events:none}
-#combat .poings button{position:absolute;display:grid;place-items:center;width:92px;height:78px;padding:0;font-size:22px;touch-action:none;pointer-events:auto;opacity:.92}
+#combat .poings button{position:absolute;display:grid;place-items:center;width:92px;height:78px;padding:0;font-size:22px;touch-action:none;pointer-events:auto}
 #combat .poings [data-k=l]{left:0;bottom:0;background:#3f7fd0;box-shadow:inset 0 4px 0 #8fc2ff,inset 0 -5px 0 #24508c}#combat .poings [data-k=h2]{right:0;top:0;background:#d8443c;box-shadow:inset 0 4px 0 #ff9a84,inset 0 -5px 0 #8e222a}#combat .poings [data-k=p]{left:0;top:0;font-size:20px;opacity:.6}
 #combat .poings [data-k=saut]{right:0;bottom:0;background:#46a83c;box-shadow:inset 0 4px 0 #9be86a,inset 0 -5px 0 #26702b}
-#combat .poings [data-k=p].prete{opacity:1;background:#f0b024;color:#2a1a06;box-shadow:inset 0 4px 0 #ffe58a,inset 0 -5px 0 #a8700e}#combat .poings .v{transform:translateY(4px);filter:brightness(1.25)}
+#combat .poings [data-k=p].prete{opacity:1;background:#f0b024;color:#2a1a06;box-shadow:inset 0 4px 0 #ffe58a,inset 0 -5px 0 #a8700e}#combat .poings .v{border-color:#fff6e0;box-shadow:inset 0 5px 0 rgba(0,0,0,.35)}
 
 /* Téléphone debout : l'arène en haut, les commandes dessous */
 @media (max-aspect-ratio:1/1){

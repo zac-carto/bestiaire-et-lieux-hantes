@@ -3,7 +3,7 @@
    « Auto » laisse la bête se battre seule et enchaîne les adversaires ; « ×2 » accélère. */
 const JeuCombat = (() => {
   const F = Betes.FICHES, IDS = Object.keys(F), boite = document.querySelector('#combat'), $c = s => boite.querySelector(s);
-  const toile = $c('canvas'), G = toile.getContext('2d', { alpha: false, willReadFrequently: false }), borne = (v, a, b) => Math.max(a, Math.min(b, v)), alea = (a, b) => a + Math.random() * (b - a), tactile = () => matchMedia('(pointer: coarse)').matches;
+  const toile = $c('canvas'), G = toile.getContext('2d', { alpha: false, willReadFrequently: true }), borne = (v, a, b) => Math.max(a, Math.min(b, v)), alea = (a, b) => a + Math.random() * (b - a), tactile = () => matchMedia('(pointer: coarse)').matches;
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Poses ---------- */
