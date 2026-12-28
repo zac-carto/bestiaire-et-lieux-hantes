@@ -1,0 +1,24 @@
+# mots des dates et des licences : français | traduction
+Début du | Begin
+Fin du | Eind
+Vers | Rond
+avant J.-C. | v.Chr.
+Avant | Vóór
+Moyen Âge | Middeleeuwen
+Tradition orale | Mondelinge overlevering
+Tradition locale | Plaatselijke overlevering
+Antiquité | Oudheid
+selon la légende | volgens de sage
+légende | sage
+tradition | overlevering
+Date inconnue | Datum onbekend
+sans date | zonder datum
+Domaine public | Publiek domein
+Sans restriction connue | Geen bekende beperkingen
+Licence Art Libre | Free Art License
+années | jaren
+publication | publicatie
+début du | begin
+fin du | eind
+vers | rond
+avant | vóór

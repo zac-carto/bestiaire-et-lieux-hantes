@@ -1,0 +1,24 @@
+# mots des dates et des licences : français | traduction
+Début du | Alku
+Fin du | Loppu
+Vers | Noin
+avant J.-C. | eaa.
+Avant | Ennen
+Moyen Âge | Keskiaika
+Tradition orale | Suullinen perinne
+Tradition locale | Paikallinen perinne
+Antiquité | Antiikki
+selon la légende | tarinan mukaan
+légende | tarina
+tradition | perinne
+Date inconnue | Aika tuntematon
+sans date | ajoittamaton
+Domaine public | Tekijänoikeudeton
+Sans restriction connue | Ei tunnettuja rajoituksia
+Licence Art Libre | Free Art License
+années | vuodet
+publication | julkaisu
+début du | alku
+fin du | loppu
+vers | noin
+avant | ennen

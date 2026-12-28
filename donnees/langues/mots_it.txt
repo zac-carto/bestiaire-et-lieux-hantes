@@ -1,0 +1,24 @@
+# mots des dates et des licences : français | traduction
+Début du | Inizio del
+Fin du | Fine del
+Vers | Verso il
+avant J.-C. | a.C.
+Avant | Prima del
+Moyen Âge | Medioevo
+Tradition orale | Tradizione orale
+Tradition locale | Tradizione locale
+Antiquité | Antichità
+selon la légende | secondo la leggenda
+légende | leggenda
+tradition | tradizione
+Date inconnue | Data ignota
+sans date | senza data
+Domaine public | Pubblico dominio
+Sans restriction connue | Nessuna restrizione nota
+Licence Art Libre | Licenza Arte Libera
+années | anni
+publication | pubblicazione
+début du | inizio del
+fin du | fine del
+vers | verso il
+avant | prima del

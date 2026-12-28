@@ -1,0 +1,205 @@
+# français | traduction (les noms de pays et de territoires viennent du CLDR)
+auteur | Höfundur: Zacharie Bonnin
+Langue | Tungumál
+Plein écran | Allur skjárinn
+Quitter le plein écran | Hætta í fullum skjá
+Passer en plein écran | Fara í fullan skjá
+Compris | Skilið
+Annuler | Hætta við
+Mettez un casque, il y a du son. | Settu á þig heyrnartól, hér er hljóð.
+Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis « Sur l’écran d’accueil » : la carte s’ouvrira en grand. | Síminn leyfir þetta ekki af vefsíðu. Ýttu á Deila og svo „Bæta á heimaskjá“: þá opnast kortið á öllum skjánum.
+Pour en sortir : retouchez le petit bouton cadre sur la carte. La touche Retour du téléphone, elle, revient à l’action précédente. | Til að komast út: ýttu aftur á litla rammahnappinn á kortinu. Til baka-hnappur símans fer í fyrra skref.
+Pour en sortir : touche Échap, ou le même bouton sur la carte. | Til að komast út: Esc, eða sami hnappur á kortinu.
+Agrandir ou réduire le panneau | Stækka eða minnka spjaldið
+Ce que l’on évitait de nommer après la tombée du jour, et les endroits où il valait mieux ne pas s’attarder. | Það sem menn forðuðust að nefna eftir myrkur, og staðirnir þar sem best var að staldra ekki við.
+Chercher une créature, un lieu ou une commune | Leita að veru, stað eða byggð
+Créature, lieu ou commune | Vera, staður eða byggð
+Au hasard | Af handahófi
+Familles | Ættir
+Tout afficher | Sýna allt
+Déplier les familles | Opna ættirnar
+Bestiaire | Þjóðsagnaverur
+Lieux | Staðir
+Dragons et serpents | Drekar og ormar
+Loups et bêtes étranges | Úlfar og kynjaskepnur
+Chevaux enchantés | Töfrahestar
+Lutins et petit peuple | Álfar og smáfólk
+Fées et dames des eaux | Huldukonur og vatnadísir
+Géants et ogres | Risar og tröll
+Revenants et croque-mitaines | Draugar og grýlur
+Figures de roman et d’histoire | Persónur úr skáldsögum og sögu
+Châteaux et prisons | Kastalar og fangelsi
+Abbayes et cimetières | Klaustur og kirkjugarðar
+Forêts enchantées | Töfraskógar
+Lacs, fontaines et phares | Vötn, lindir og vitar
+Grottes et rochers du Diable | Hellar og klettar Kölska
+Rues et maisons maudites | Bölvaðar götur og hús
+Créature, là où la légende la place | Vera, þar sem sagan segir hana vera
+Lieu hanté ou magique | Reimleikastaður eða töfrastaður
+Créature régionale | Svæðisbundin vera
+: choisissez-la pour éclairer la zone où on la raconte | : veldu hana til að lýsa upp svæðið þar sem sagan er sögð
+Zacharie Bonnin, géomaticien-cartographe, 2026. | Zacharie Bonnin, landupplýsinga- og kortagerðarmaður, 2026.
+pied | Sögurnar eru endursagðar eftir Wikipediu og heimildum á hverri síðu og þýddar úr frönsku. Myndir: frjáls verk af Wikimedia Commons, skorin, dekkt og hreyfð; höfundur og leyfi eru á stækkuðu myndinni. Þar sem engin frjáls mynd fannst af verunni kemur svipuð vera úr annarri hefð í staðinn, og það stendur við myndina. Grunnkort: OpenFreeMap (OpenStreetMap), Natural Earth. Tónlist: frumsamin. Óp og hljóð: klippt úr frjálsum upptökum frá Wildfire Games (0 A.D.), VoxeLibre og Freesound, <a href="sons/CREDITS.txt">höfundar og leyfi</a> (CC BY-SA 4.0). Tákn: game-icons.net (CC BY 3.0). Fánar og skjaldarmerki: Wikimedia Commons og flag-icons, <a href="donnees/drapeaux.txt">listi</a>.
+Paramètres | Stillingar
+Son | Hljóð
+Musique | Tónlist
+Bruitages | Hljóðbrellur
+activé | á
+coupé | af
+Aide | Hjálp
+Revoir le tutoriel | Sjá leiðbeiningar aftur
+Revenir au menu de départ | Aftur í upphafsvalmynd
+Fermer | Loka
+Carte | Kort
+Quiz | Spurningaleikur
+Passer | Sleppa
+Touchez un médaillon | Ýttu á kringlu
+une créature | vera
+un lieu | staður
+Son histoire s’ouvre, avec son bruit. | Sagan opnast, með sínu hljóði.
+Triez | Flokkaðu
+Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles. | Ýttu á Þjóðsagnaverur eða Staðir til að sjá aðeins annað. Litla örin opnar ættirnar.
+Cherchez près de chez vous | Leitaðu nálægt þér
+Réglez | Stilltu
+Paramètres : la langue, la musique et les bruitages. À côté, le plein écran. | Stillingar: tungumál, tónlist og hljóðbrellur. Við hliðina: allur skjárinn.
+{n} créature | {n} vera
+{n} créatures | {n} verur
+{n} lieu | {n} staður
+{n} lieux | {n} staðir
+rien, pour l’instant | ekkert, enn sem komið er
+Rien de recensé ici. Du moins, personne n’est revenu en parler. | Ekkert er þekkt hér. Að minnsta kosti hefur enginn snúið aftur til að segja frá.
+Rien ne correspond. Essayez une commune ou un département voisin. | Ekkert fannst. Prófaðu byggð í grenndinni.
+aucune | engin
+Retour | Til baka
+Agrandir | Stækka
+Réduire | Minnka
+equivalent | Staðgengilsmynd: svipuð vera eða staður úr annarri hefð.
+Si vous y allez | Ef þú ferð þangað
+Si vous le croisez | Ef þú mætir þessu
+Ce qu’on en sait. | Hvað er vitað.
+Lieu | Staður
+Famille | Ætt
+Repère | Tími
+Position | Staðsetning
+Source | Heimild
+Ce qui rôde à côté | Hvað er á sveimi í grenndinni
+au même endroit | á sama stað
+à {n} km à vol d’oiseau | {n} km í beinni línu
+Site précis cité par la légende | Nákvæmur staður úr sögunni
+Repère au centre de la commune citée | Merki í miðri byggðinni sem nefnd er
+Repère indicatif : l’endroit exact n’est pas donné | Merki til viðmiðunar: nákvæmur staður er ekki gefinn upp
+siecle | {a}. öld
+siecles | {a}.–{b}. öld
+Où êtes-vous ? | Hvar ertu?
+Qui vous regarde ? | Hver horfir á þig?
+Il vous reste {n} doigts sur 10 | Þú átt {n} fingur eftir af 10
+Il vous reste {n} doigt sur 10 | Þú átt {n} fingur eftir af 10
+Image à reconnaître | Mynd til að þekkja
+Question {n} sur 10 | Spurning {n} af 10
+Exact. | Rétt.
+Raté, un doigt en moins. | Rangt, einum fingri færra.
+Rejouer | Spila aftur
+Lire la fiche : {n} | Lesa síðuna: {n}
+Créature régionale : la zone éclairée montre les départements où on la raconte | Svæðisbundin vera: upplýsta svæðið sýnir hvar sagan er sögð
+Continent et pays | Heimsálfa og land
+Changer de pays | Skipta um land
+Le monde entier | Allur heimurinn
+bientôt | bráðum
+légendes | sagnir
+Pas de connexion. Réessayez. | Engin tenging. Reyndu aftur.
+{p} : pas encore de légendes ici. | {p}: engar sagnir hér enn.
+Voir tout le pays | Sýna allt landið
+Voyagez | Ferðastu
+Ce bouton change de pays. | Þessi hnappur skiptir um land.
+titre-page | Þjóðsagnaverur og reimleikastaðir
+Entrer | Ganga inn
+Touchez l’écran pour continuer | Ýttu á skjáinn til að halda áfram
+Outre-mer | Handan hafsins
+Installer la carte sur l’écran d’accueil | Setja kortið á heimaskjáinn
+Antilles néerlandaises | Hollensku Antillaeyjar
+Alaska, Hawaï et îles | Alaska, Havaí og eyjar
+Saint-Eustache | Sint Eustatius
+Hawaï | Havaí
+Îles et territoires d’outre-mer | Eyjar og yfirráðasvæði handan hafsins
+Sainte-Hélène, Ascension et Tristan da Cunha | Sankti Helena, Ascension og Tristan da Cunha
+Géorgie du Sud | Suður-Georgía
+Monstres des mers et des lacs | Skrímsli í sjó og vötnum
+Vaisseaux fantômes et épaves | Draugaskip og flök
+Îles fantômes et terres englouties | Draugaeyjar og sokkin lönd
+Origine | Uppruni
+Eaux internationales | Alþjóðlegt hafsvæði
+Îles lointaines | Fjarlægar eyjar
+Îles Féroé et Groenland | Færeyjar og Grænland
+Archipel d’Åland | Álandseyjar
+Territoire du quiz | Svæði spurningaleiks
+Préparation des questions… | Spurningar undirbúnar…
+Canaries, Ceuta et Melilla | Kanaríeyjar, Ceuta og Melilla
+Açores et Madère | Asóreyjar og Madeira
+Açores | Asóreyjar
+Madère | Madeira
+Apparitions | Vitranir
+Europe | Evrópa
+Afrique | Afríka
+Asie | Asía
+Amérique du Nord | Norður-Ameríka
+Amérique du Sud | Suður-Ameríka
+Océanie | Eyjaálfa
+France | Frakkland
+Allemagne | Þýskaland
+Belgique | Belgía
+Suisse | Sviss
+Pays-Bas | Holland
+Andorre | Andorra
+Monaco | Mónakó
+Liechtenstein | Liechtenstein
+Guadeloupe | Gvadelúpeyjar
+Martinique | Martiník
+Guyane | Franska Gvæjana
+La Réunion | Réunion
+Mayotte | Mayotte
+Saint-Pierre-et-Miquelon | Sankti Pierre og Miquelon
+Saint-Barthélemy | Sankti Bartólómeusareyjar
+Saint-Martin | Saint-Martin
+Terres australes et antarctiques | Frönsku suðlægu landsvæðin
+Wallis-et-Futuna | Wallis- og Fútúnaeyjar
+Polynésie française | Franska Pólýnesía
+Nouvelle-Calédonie | Nýja-Kaledónía
+Canada | Kanada
+États-Unis | Bandaríkin
+Nauru | Nárú
+Aruba | Arúba
+Curaçao | Curacao
+Porto Rico | Púertó Ríkó
+Îles Vierges américaines | Bandarísku Jómfrúaeyjar
+Guam | Gvam
+Îles Mariannes du Nord | Norður-Maríanaeyjar
+Samoa américaines | Bandaríska Samóa
+Royaume-Uni | Bretland
+Irlande | Írland
+Île de Man | Mön
+Jersey | Jersey
+Guernesey | Guernsey
+Gibraltar | Gíbraltar
+Bermudes | Bermúdaeyjar
+Îles Caïmans | Caymaneyjar
+Îles Vierges britanniques | Bresku Jómfrúaeyjar
+Anguilla | Angvilla
+Montserrat | Montserrat
+Îles Turks-et-Caïcos | Turks- og Caicoseyjar
+Îles Malouines | Falklandseyjar
+Îles Pitcairn | Pitcairn-eyjar
+Suède | Svíþjóð
+Norvège | Noregur
+Danemark | Danmörk
+Finlande | Finnland
+Islande | Ísland
+Île Bouvet | Bouveteyja
+Îles Féroé | Færeyjar
+Groenland | Grænland
+Îles Åland | Álandseyjar
+Espagne | Spánn
+Portugal | Portúgal
+Italie | Ítalía
+Saint-Marin | San Marínó
+Vatican | Vatíkanið
+Îles Canaries | Kanaríeyjar

@@ -1,0 +1,12 @@
+ad-dama|Què reclamava el bisbe a la Dama d’Auvinyà?|Impostos|Un petó|El castell|Un passi per al gos|El bisbe no es va tornar a veure. Un llop, sí.
+ad-tamarro|Què s’ha d’aguantar durant la caça del tamarro?|El sac|El llum|Només la llengua|Un capellà|Els altres són al poble.
+ad-menairons|Què diuen els Menairons quan s’obre el canut?|«Què farem? Què direm?»|«Tanqueu la porta!»|«Cinc minuts més!»|«A taula!»|Sense resposta, us maten.
+ad-boris|Quant va regnar, si fa no fa, Boris I d’Andorra?|Una setmana|Una hora|Deu anys|Encara regna|N’hi va haver prou amb quatre guàrdies.
+ad-engolasters|Què els passa a les estrelles que miren l’estany d’Engolasters?|Hi cauen|S’apaguen|Fan l’ullet|Es tornen guerxes|S’hi quedaran fins a la fi del món.
+ad-meritxell|Sota què van trobar la Mare de Déu de Meritxell?|Un roser silvestre florit, en ple hivern|Una vaca|Una roca partida|Un hostal|Hi tornava tota sola cada vegada.
+ad-charlemagne|Què té de dolent la carta de Carlemany?|És falsa|És il·legible|És en xinès|Hi falta el segell|Es va escriure molt després de la seva mort.
+=|10|El Consell us ofereix la corona|Deu dits. Rebutgeu-la amb educació.
+=|8|Els Menairons volen feina|Doneu-los pedres per comptar. De pressa.
+=|5|Us han donat el sac|El bosc és tranquil. Molt tranquil.
+=|2|El llop seu als peus del llit|Ha portat l’imprès dels impostos.
+=|0|Sou al fons de l’estany|Hi ha estrelles precioses, i ningú per comptar-les amb els dits.

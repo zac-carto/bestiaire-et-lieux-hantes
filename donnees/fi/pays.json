@@ -43,10 +43,55 @@
    "Päijät-Häme": "Päijät-Häme",
    "Îles Åland": "Åland Islands",
    "3 et plus": "3 and more"
+  },
+  "fi": {
+   "titre-seuil": "Bestiaari <small>ja kummittelupaikat<br>Suomessa</small>",
+   "titre-carte": "Bestiaari <small>ja kummittelupaikat <span>Suomessa</span></small>",
+   "Tous les départements": "Kaikki maakunnat",
+   "Choisissez un département": "Valitse maakunta",
+   "Aucun département ne correspond.": "Mikään maakunta ei täsmää.",
+   "Département, créature, lieu": "Maakunta, olento, paikka",
+   "Départements": "Maakunnat",
+   "Département": "Maakunta",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Tarinoiden määrä maakunnittain: olennot ja paikat",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "”Maakunnat”: valitse yksi, niin yö laskeutuu muiden ylle.",
+   "Laponie": "Lappi",
+   "Ostrobotnie du Nord": "Pohjois-Pohjanmaa",
+   "Kainuu": "Kainuu",
+   "Carélie du Nord": "Pohjois-Karjala",
+   "Carélie du Sud": "Etelä-Karjala",
+   "Vallée de la Kymi": "Kymenlaakso",
+   "Uusimaa": "Uusimaa",
+   "Finlande du Sud-Ouest": "Varsinais-Suomi",
+   "Satakunta": "Satakunta",
+   "Ostrobotnie": "Pohjanmaa",
+   "Ostrobotnie centrale": "Keski-Pohjanmaa",
+   "Savonie du Nord": "Pohjois-Savo",
+   "Savonie du Sud": "Etelä-Savo",
+   "Finlande centrale": "Keski-Suomi",
+   "Ostrobotnie du Sud": "Etelä-Pohjanmaa",
+   "Pirkanmaa": "Pirkanmaa",
+   "Kanta-Häme": "Kanta-Häme",
+   "Päijät-Häme": "Päijät-Häme",
+   "Îles Åland": "Ahvenanmaa",
+   "3 et plus": "3 tai enemmän"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "fi": {
+   "Tradition orale": "Suullinen perinne",
+   "Tradition samie": "Saamelainen perinne",
+   "2500 avant notre ère": "2500 eaa.",
+   "1835 (Le Kalevala)": "1835 (Kalevala)",
+   "Vers 4000 avant notre ère": "Noin 4000 eaa.",
+   "Âge du bronze": "Pronssikausi",
+   "XIIIe au XVIIIe siècle": "1200–1700-luku",
+   "XVIIe siècle": "1600-luku",
+   "Vers 3000 avant notre ère": "Noin 3000 eaa.",
+   "Vers 120 000 ans": "Noin 120 000 vuotta sitten",
+   "XVe siècle": "1400-luku"
+  }
  },
  "cris": {
   "fi-joulupukki": [

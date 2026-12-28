@@ -1,0 +1,21 @@
+fi-joulupukki|Mikä Joulupukki alun perin oli?|Sarvipäinen pukki|Iso herrasmies|Punainen lumi|Keksintehtailija|Hän viilasi sarvet pois.
+fi-revontulet|Millä Tulikettu sytyttää taivaan?|Hännällään|Sytyttimellä|Silmillään|Hengityksellään|Se lakaisee lunta. Kukaan ei ole pyytänyt.
+fi-hiljainen|Mitä Hiljaiselle kansalle tehdään kahdesti vuodessa?|Se puetaan uudelleen|Se lasketaan|Se laulatetaan|Se leikataan|Tuhat asua. Eikä yhtään kiitosta.
+fi-louhi|Mitä pitää takoa, jotta saa Louhen tyttären?|Sampo|Sormus|Juna|Siivilä|Mylly, joka tekee suolaa, jauhoja ja kultaa. Ja harmeja.
+fi-otso|Mitä sanotaan karhulle, joka on juuri kaadettu?|Ettei se ollut me|Että se oli sen oma vika|Hyvää yötä|Sen paino|Se liukastui. Ihan itse.
+fi-kummakivi|Mitä Kummakivi on tehnyt yksitoistatuhatta vuotta?|Ollut putoamatta|Vierinyt|Kasvanut|Viheltänyt|Kukaan ei mielellään nuku sen vieressä.
+fi-imatra|Milloin Imatrankoski päästetään kesällä irti?|Kuudelta illalla|Täysikuulla|Kun jättiläinen pyytää|Ei koskaan|Kaksikymmentä minuuttia. Sitten nukkumaan.
+fi-vellamo|Mitä Vellamo kasvattaa meren pohjassa?|Lehmiä|Ostereita|Orpoja|Puuhevosia|Ne katsovat aina vettä.
+fi-ikuturso|Mistä Väinämöinen ottaa Iku-Tursoa kiinni?|Korvista|Hännästä|Yllättäen|Nenästä|Ja puhuu sille hiljaa.
+fi-theatre|Missä Kansallisteatterin kummitukset istuvat?|Kuudennella rivillä|Kattokruunussa|Kuiskaajan kopissa|Johtajan sylissä|Heillä on mielipide toisesta näytöksestä.
+fi-lalli|Mitä Lalli menettää, kun hän ottaa piispanhiipan pois?|Tukkansa|Muistinsa|Hampaan|Vaimonsa|Ja päänahan samalla. Sormus vei sormen.
+fi-labyrinthe|Mihin kalastajat käyttivät jatulintarhoja?|Epäonnen eksyttämiseen|Kalan kuivaamiseen|Lasten viihdyttämiseen|Pohjoisen etsimiseen|Se etsii yhä ulospääsyä.
+fi-nakki|Mitä Näkki ehdottaa viulutunnin lopuksi?|Jalkojen vertaamista|Maksua|Ryyppyä|Viulujen vaihtoa|Kieltäydy.
+fi-kyopelinvuori|Mitä Suomen kuusivuotiaille noidille pitää antaa?|Muna|Luuta|Luu|Hyvä neuvo|Mieluiten suklaata.
+fi-olavinlinna|Kuka torjui hyökkäyksen Olavinlinnaan?|Pässi|Kokki|Kuuro kummitus|Sade|Se halusi vain nähdä, mitä tapahtuu.
+=|10|Kaikki sormet. Älä vertaa jalkoja.|Näkki on hyvin vaikuttunut. Lähde heti.
+=|8|Oikein hyvä. Kukaan ei sano sitä sinulle.|He eivät sano mitään. Se on suuri kehu.
+=|6|Paikkasi on kuudennella rivillä|Harmaan rouvan vieressä.
+=|4|Pysyt tasapainossa|Niin pysyy Kummakivikin, ja katso nyt sitä.
+=|2|Muutama pala puuttuu|Äitisi tulee haravan kanssa.
+=|0|Piispanhiippa sopi sinulle|Älä ota sitä pois.

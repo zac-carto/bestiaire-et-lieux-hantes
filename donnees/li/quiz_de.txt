@@ -1,0 +1,12 @@
+li-wildmannli|An welchen Tagen kamen die Wildmandli nicht zum Füttern?|Bei Föhn|Sonntags|Freitag, den 13.|Bei Vollmond|Einmal vergass man, im Tal Bescheid zu sagen.
+li-schwestern|Was verweigerten die Drei Schwestern der schönen Dame?|Ein paar Beeren|Einen Kuss|Den Weg|Einen Tanz|Ihre Herzen waren schon aus Stein.
+li-schimmel|Warum galoppiert der Ritter vom Malanser noch immer?|Er muss zurückzahlen, was er nahm|Er hat den Schlüssel verloren|Er trainiert|Das Pferd hält nicht an|Bei einer Nacht pro Nacht.
+li-tobelhocker|Wer sind die Tobelhocker, die im Tobel sitzen?|Die, die die Hexen anzeigten|Die Hexen|Notare|Verirrte Senner|Auch ihre Nachkommen, bis ins neunte Glied.
+li-gutenberg|Was wollen die Mauern von Balzers, wie man sagt?|Wieder hinauf zur Burg|Auf den Vorsteher fallen|Das Meer sehen|Schlafen|Ihre Steine hatte man von dort oben geholt.
+li-schalun|Was war noch im Wildschloss, als es brannte?|Fast nichts, es war ausgeräumt|Ein Schatz|Dreissig Gäste|Ein Drache|Die Mauern sind zwei Meter dick.
+li-schellenberg|Wie viele Burgruinen gibt es in Schellenberg?|Zwei|Eine|Dreizehn|Eineinhalb|Sie kehrten einander den Rücken zu.
+=|10|Die Kühe sind gefüttert|Zehn Finger. Biizi und Baazi wären stolz.
+=|8|Ihre Mauer steht noch|Sie hat sich heute Nacht ein wenig bewegt. Das ist der Föhn.
+=|5|Sie haben wegen ein paar Beeren die Messe verpasst|Eine Dame kommt. Teilen Sie.
+=|2|Am Steintisch ist ein Platz für Sie frei|Bis ins neunte Glied. Sagen Sie es den Kindern.
+=|0|Sie sind die vierte Schwester|Sie haben keine Finger mehr, aber eine herrliche Aussicht.

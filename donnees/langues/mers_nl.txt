@@ -1,0 +1,261 @@
+# mers et pays du monde : français (ou code du pays) | traduction
+Océan Atlantique | Atlantische Oceaan
+Océan Pacifique | Grote Oceaan
+Océan Indien | Indische Oceaan
+Océan Arctique | Noordelijke IJszee
+Manche | Het Kanaal
+Mer Méditerranée | Middellandse Zee
+Mer Adriatique | Adriatische Zee
+Mer Tyrrhénienne | Tyrreense Zee
+Mer Ionienne | Ionische Zee
+Mer du Nord | Noordzee
+Mer Baltique | Oostzee
+Mer Noire | Zwarte Zee
+Mer Caspienne | Kaspische Zee
+Mer Rouge | Rode Zee
+Mer d’Arabie | Arabische Zee
+Golfe du Bengale | Golf van Bengalen
+Mer de Chine méridionale | Zuid-Chinese Zee
+Mer du Japon | Japanse Zee
+Mer des Caraïbes | Caribische Zee
+Golfe du Mexique | Golf van Mexico
+Baie d’Hudson | Hudsonbaai
+Mer de Corail | Koraalzee
+Mer de Tasman | Tasmanzee
+zw | Zimbabwe
+zm | Zambia
+ye | Jemen
+vn | Vietnam
+ve | Venezuela
+va | Vaticaanstad
+vu | Vanuatu
+uz | Oezbekistan
+uy | Uruguay
+fm | Micronesia
+mh | Marshalleilanden
+mp | Noordelijke Marianen
+vi | Amerikaanse Maagdeneilanden
+gu | Guam
+as | Amerikaans-Samoa
+pr | Puerto Rico
+us | Verenigde Staten
+gs | Zuid-Georgia en Zuidelijke Sandwicheilanden
+io | Brits Indische Oceaanterritorium
+sh | Sint-Helena
+pn | Pitcairneilanden
+ai | Anguilla
+fk | Falklandeilanden
+ky | Kaaimaneilanden
+bm | Bermuda
+vg | Britse Maagdeneilanden
+tc | Turks- en Caicoseilanden
+ms | Montserrat
+je | Jersey
+gg | Guernsey
+im | Isle of Man
+gb | Verenigd Koninkrijk
+ae | Verenigde Arabische Emiraten
+ua | Oekraïne
+ug | Oeganda
+tm | Turkmenistan
+tr | Turkije
+tn | Tunesië
+tt | Trinidad en Tobago
+to | Tonga
+tg | Togo
+tl | Oost-Timor
+th | Thailand
+tz | Tanzania
+tj | Tadzjikistan
+tw | Taiwan
+sy | Syrië
+ch | Zwitserland
+se | Zweden
+sz | Eswatini
+sr | Suriname
+ss | Zuid-Soedan
+sd | Soedan
+lk | Sri Lanka
+es | Spanje
+kr | Zuid-Korea
+za | Zuid-Afrika
+so | Somalië
+sb | Salomonseilanden
+sk | Slowakije
+si | Slovenië
+sg | Singapore
+sl | Sierra Leone
+sc | Seychellen
+rs | Servië
+sn | Senegal
+sa | Saoedi-Arabië
+st | Sao Tomé en Principe
+sm | San Marino
+ws | Samoa
+vc | Saint Vincent en de Grenadines
+lc | Saint Lucia
+kn | Saint Kitts en Nevis
+rw | Rwanda
+ru | Rusland
+ro | Roemenië
+qa | Qatar
+pt | Portugal
+pl | Polen
+ph | Filipijnen
+pe | Peru
+py | Paraguay
+pg | Papoea-Nieuw-Guinea
+pa | Panama
+pw | Palau
+pk | Pakistan
+om | Oman
+no | Noorwegen
+kp | Noord-Korea
+ng | Nigeria
+ne | Niger
+ni | Nicaragua
+nz | Nieuw-Zeeland
+nu | Niue
+ck | Cookeilanden
+nl | Nederland
+aw | Aruba
+cw | Curaçao
+np | Nepal
+nr | Nauru
+na | Namibië
+mz | Mozambique
+ma | Marokko
+eh | Westelijke Sahara
+me | Montenegro
+mn | Mongolië
+md | Moldavië
+mc | Monaco
+mx | Mexico
+mu | Mauritius
+mr | Mauritanië
+mt | Malta
+ml | Mali
+mv | Maldiven
+my | Maleisië
+mw | Malawi
+mg | Madagaskar
+mk | Noord-Macedonië
+lu | Luxemburg
+lt | Litouwen
+li | Liechtenstein
+ly | Libië
+lr | Liberia
+ls | Lesotho
+lb | Libanon
+lv | Letland
+la | Laos
+kg | Kirgizië
+kw | Koeweit
+xk | Kosovo
+ki | Kiribati
+ke | Kenia
+kz | Kazachstan
+jo | Jordanië
+jp | Japan
+jm | Jamaica
+it | Italië
+il | Israël
+ps | Palestijnse gebieden
+ie | Ierland
+iq | Irak
+ir | Iran
+id | Indonesië
+in | India
+is | IJsland
+hu | Hongarije
+hn | Honduras
+ht | Haïti
+gy | Guyana
+gw | Guinee-Bissau
+gn | Guinee
+gt | Guatemala
+gd | Grenada
+gr | Griekenland
+gh | Ghana
+de | Duitsland
+ge | Georgië
+gm | Gambia
+ga | Gabon
+fr | Frankrijk
+pm | Saint-Pierre en Miquelon
+wf | Wallis en Futuna
+mf | Saint-Martin
+bl | Saint-Barthélemy
+pf | Frans-Polynesië
+nc | Nieuw-Caledonië
+tf | Franse Gebieden in de zuidelijke Indische Oceaan
+ax | Åland
+fi | Finland
+fj | Fiji
+et | Ethiopië
+ee | Estland
+er | Eritrea
+gq | Equatoriaal-Guinea
+sv | El Salvador
+eg | Egypte
+ec | Ecuador
+do | Dominicaanse Republiek
+dm | Dominica
+dj | Djibouti
+gl | Groenland
+fo | Faeröer
+dk | Denemarken
+cz | Tsjechië
+cy | Cyprus
+cu | Cuba
+hr | Kroatië
+ci | Ivoorkust
+cr | Costa Rica
+cd | Congo-Kinshasa
+cg | Congo-Brazzaville
+km | Comoren
+co | Colombia
+cn | China
+mo | Macau SAR van China
+hk | Hongkong SAR van China
+cl | Chili
+td | Tsjaad
+cf | Centraal-Afrikaanse Republiek
+cv | Kaapverdië
+ca | Canada
+cm | Kameroen
+kh | Cambodja
+mm | Myanmar (Birma)
+bi | Burundi
+bf | Burkina Faso
+bg | Bulgarije
+bn | Brunei
+br | Brazilië
+bw | Botswana
+ba | Bosnië en Herzegovina
+bo | Bolivia
+bt | Bhutan
+bj | Benin
+bz | Belize
+be | België
+by | Belarus
+bb | Barbados
+bd | Bangladesh
+bh | Bahrein
+bs | Bahama’s
+az | Azerbeidzjan
+at | Oostenrijk
+au | Australië
+hm | Heard en McDonaldeilanden
+nf | Norfolk
+am | Armenië
+ar | Argentinië
+ag | Antigua en Barbuda
+ao | Angola
+ad | Andorra
+dz | Algerije
+al | Albanië
+af | Afghanistan
+aq | Antarctica
+sx | Sint-Maarten
+tv | Tuvalu

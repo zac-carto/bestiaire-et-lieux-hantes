@@ -1,0 +1,20 @@
+pt-cocamoncao|Em Monção, o que acontece se São Jorge cai do cavalo?|A colheita será má|Recomeça-se na segunda-feira|A Coca torna-se presidente da câmara|Chove|Há homens dentro do dragão. Empurram.
+pt-lethes|Como provou o general que não tinha esquecido nada?|Chamou os soldados pelo nome|Recitou um poema|Disse as horas|Cantou|Um a um, da outra margem.
+pt-farricoco|O que gritavam dantes os Farricocos às janelas?|Os pecados dos moradores|O preço do peixe|O tempo|Boa noite|Com nomes.
+pt-bucaco|A que se arriscava quem cortasse uma árvore no Buçaco?|À excomunhão|A uma multa|A nada|A uma árvore na cabeça|Os monges partiram, as árvores ficaram.
+pt-damapecabra|O que nunca se deve fazer diante da Dama Pé de Cabra?|O sinal da cruz|A loiça|Falar de queijo|Assobiar|Ele esqueceu-se, ao jantar.
+pt-inesdecastro|O que teve a corte de fazer diante de Inês morta?|Beijar-lhe a mão|Dançar|Calar-se um ano|Cortar-lhe o cabelo|Ela usava a coroa muito direita.
+pt-monsanto|O que atiraram das muralhas de Monsanto?|Uma vitela bem alimentada|Um traidor|Azeite|Uma carta|O inimigo foi-se embora, desanimado.
+pt-marafona|Porque se põe a Marafona debaixo da cama dos noivos?|Não vê nem ouve nada|Assusta os ratos|Canta|Conta carneiros|Não tem cara. É a melhor das convidadas.
+pt-sebastiao|Quando deve voltar D. Sebastião?|Numa manhã de nevoeiro|No Natal|No ano 2000|Quando o chamarem|As pessoas olham, como quem não quer a coisa.
+pt-mafra|Quem protege os livros em Mafra?|Morcegos|Monges|Ratazanas gigantes|Um gato|As ratazanas estão em baixo.
+pt-espichel|Quem deixou de facto as pegadas da mula do Cabo Espichel?|Dinossauros|Cavalos|Um escultor|Uma mula|Em manada.
+pt-capeladosossos|O que esperam os ossos de Évora?|Os vossos|A primavera|Um cão|Desculpas|Está escrito por cima da porta.
+pt-sagres|Que som fazia o sol ao pôr-se em Sagres?|O chiar do ferro em brasa|Um gongo|Um suspiro|Nenhum|Os deuses dormiam lá. Saía-se antes.
+pt-setecidades|De onde vêm as duas cores da Lagoa das Sete Cidades?|Das lágrimas de dois apaixonados|De tinta|De dois dragões|Do vinho|Olhos azuis, olhos verdes.
+=|10|O galo cantou por si|Está inocente. O juiz perdeu o apetite.
+=|8|Muito bem. Os corvos embarcam consigo.|Um à proa, outro à popa.
+=|6|Atravessou o rio do esquecimento|Ainda se lembra de metade.
+=|4|Está a gritar para a Caldeira de Pêro Botelho|Ele respondeu.
+=|2|Viram-no com um pé de cabra|Ninguém disse nada. Toda a gente olhou.
+=|0|O nevoeiro levanta. Ainda aí está.|Não era por si que esperavam.

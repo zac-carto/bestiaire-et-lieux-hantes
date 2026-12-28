@@ -33,10 +33,48 @@
    "1 à 3": "1 to 3",
    "4 à 6": "4 to 6",
    "7 et plus": "7 and more"
+  },
+  "da": {
+   "titre-seuil": "Bestiarium <small>og hjemsøgte steder<br>i Danmark</small>",
+   "titre-carte": "Bestiarium <small>og hjemsøgte steder <span>i Danmark</span></small>",
+   "Tous les départements": "Alle regioner",
+   "Choisissez un département": "Vælg en region",
+   "Aucun département ne correspond.": "Ingen region passer.",
+   "Département, créature, lieu": "Region, væsen, sted",
+   "Départements": "Regioner",
+   "Département": "Region",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Antal sagn pr. region: væsener og steder",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "»Regioner«: vælg en, så falder natten over de andre.",
+   "Hovedstaden": "Hovedstaden",
+   "Sjælland": "Sjælland",
+   "Danemark-du-Sud": "Syddanmark",
+   "Jutland central": "Midtjylland",
+   "Jutland du Nord": "Nordjylland",
+   "Îles Féroé": "Færøerne",
+   "Groenland": "Grønland",
+   "1 à 3": "1 til 3",
+   "4 à 6": "4 til 6",
+   "7 et plus": "7 og flere"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "da": {
+   "XVIe siècle": "1500-tallet",
+   "XIIIe siècle (Edda)": "1200-tallet (Edda)",
+   "Moyen Âge": "Middelalderen",
+   "XIe siècle": "1000-tallet",
+   "Tradition orale": "Mundtlig overlevering",
+   "VIIIe siècle environ": "Omkring 700-tallet",
+   "Vers 965": "Omkring 965",
+   "IVe siècle avant notre ère": "4. århundrede f.Kr.",
+   "Moyen Âge (ballades)": "Middelalderen (folkeviser)",
+   "XIIIe siècle": "1200-tallet",
+   "Ve au XIe siècle": "400–1000-tallet",
+   "XVIIIe siècle": "1700-tallet",
+   "Tradition inuite": "Inuitisk overlevering",
+   "6 juillet 1734": "6. juli 1734"
+  }
  },
  "cris": {
   "dk-holger": [

@@ -2,7 +2,7 @@
 
 Une seule carte, un seul lien, plusieurs pays :
 
-- **France** : 176 créatures et 68 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer s'ouvrent dans un bandeau dépliant, sous la France, dans le volet des pays.
+- **France** : 176 créatures et 69 lieux, en six langues, Corse et outre-mer compris. Chaque département de métropole a au moins deux légendes ; les douze territoires d'outre-mer s'ouvrent dans un bandeau dépliant, sous la France, dans le volet des pays.
 - **Allemagne** : 108 créatures et 55 lieux, en français, en anglais et en allemand. Chaque Land a au moins trois légendes.
 - **Belgique** (16 créatures, 10 lieux), **Suisse** (18 et 8), **Pays-Bas** (19 et 12, îles des Antilles comprises), **Andorre** (5 et 2), **Liechtenstein** (3 et 4), **Monaco** (4 et 1) : en français et en anglais.
 - **États-Unis** (165 créatures et 105 lieux : deux fiches ou plus par État, davantage dans les plus grands, plus Porto Rico, les îles Vierges, Guam, les Mariannes et les Samoa), **Canada** (84 et 38, dans toutes les provinces et tous les territoires), **Nauru** (4 et 2) : en français et en anglais.
@@ -40,9 +40,10 @@ Une seule carte, un seul lien, plusieurs pays :
 | `js/brume.js` | La brume, accrochée au terrain : elle glisse et grandit avec la carte |
 | `js/ecran.js` | Le plein écran : la façon d'en sortir est expliquée avant d'y entrer (sur iPhone, on propose l'ajout à l'écran d'accueil) |
 | `js/retour.js` | La touche « retour » du téléphone : elle défait la dernière action sur la carte, étape par étape, jusqu'au menu de départ. Sur Android, elle coupe d'office le plein écran : la page y revient aussitôt, ou au premier toucher. Installée sur l'écran d'accueil, la carte n'a pas ce défaut |
-| `js/reglages.js` | Le bouton Paramètres : langue, musique, bruitages, tutoriel, menu de départ |
-| `js/langues.js`, `langues/` | Français, anglais, espagnol, allemand, breton, chinois. Les fichiers de `langues/` sont générés |
-| `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt`. Puis lancer `python construire_langues.py` |
+| `js/apparition.js`, `textures/apparition-*.webp` | La bête qui surgit de temps à autre après deux minutes sans rien toucher ; se coupe dans les Paramètres. Images : `construire_apparitions.py`, sons : `composer_mer.py` |
+| `js/reglages.js` | Le bouton Paramètres : langue, musique, bruitages, apparitions, tutoriel, menu de départ |
+| `js/langues.js`, `langues/` | Français et anglais partout ; en France aussi espagnol, allemand, breton, chinois ; ailleurs la langue du pays, seulement dans ce pays (champ `langues` de `LISTE`, `js/pays.js`). Les fichiers de `langues/` et `pays/langues/` sont générés |
+| `donnees/langues/` | **Les traductions à corriger** : `interface.txt`, `mots.txt`, `fiches_xx.txt`, `quiz_xx.txt` ; pour les autres langues, `interface_xx.txt`, `mots_xx.txt`, `mers_xx.txt`. Puis lancer `python construire_langues.py`. Les fiches d'un pays dans sa langue sont dans `donnees/<pays>/` (`italien.txt`, `suedois.txt`...) : `python construire_pays.py <pays>` |
 | `js/tutoriel.js` | Le petit tutoriel fléché : 5 étapes, à la première visite ; les Paramètres le relancent |
 | `js/version.js` | Reconnaît seul un ordinateur ou un téléphone, et suit la fenêtre |
 | `js/quiz.js` | Le questionnaire : dix questions au hasard parmi une centaine de questions écrites et les portraits. Pour en ajouter une, compléter la liste `Q` en tête du fichier. Le quiz porte d'office sur le pays d'où l'on se connecte ; le bouton à côté des mains ouvre le choix du territoire (monde, continent ou pays, ses territoires lointains compris), sans toucher à la carte. L'image de la créature accompagne chaque question |
@@ -63,6 +64,10 @@ exec(open('C:/Users/zakk4/Documents/Creatures_folklore_francais/construire_donne
 Colonnes de la fiche : `texte` (récit), `survie` (« Si vous le croisez »), `verite` (« Ce qu'on en sait »), `oeuvre`, `artiste`, `annee`, `licence`, `lien_oeuvre`, `equivalent` (à remplir quand l'image montre une créature d'une autre tradition).
 
 Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page montre un simple zoom lent : l'animation complète a besoin du site en ligne.
+
+## Paquets et chargement
+
+De loin, les médaillons trop serrés se regroupent en paquets avec leur nombre (`regrouper`, `js/carte.js`) ; ils s'ouvrent quand on zoome ou qu'on les touche. Chaque pays est coupé en trois sortes de fichiers, chargés seulement au besoin : `pays/xx.js`, `pays/xx-regions.js`, `pays/langues/xx-yy.js`. Les visages ne se chargent que pour les créatures visibles.
 
 ## Ajouter un pays
 

@@ -37,10 +37,42 @@
    "Gamprin": "Gamprin",
    "Ruggell": "Ruggell",
    "Schellenberg": "Schellenberg"
+  },
+  "de": {
+   "titre-seuil": "Bestiarium <small>und Spukorte<br>Liechtensteins</small>",
+   "titre-carte": "Bestiarium <small>und Spukorte <span>Liechtensteins</span></small>",
+   "Tous les départements": "Alle Gemeinden",
+   "Choisissez un département": "Wählen Sie eine Gemeinde",
+   "Aucun département ne correspond.": "Keine passende Gemeinde.",
+   "Département, créature, lieu": "Gemeinde, Wesen, Ort",
+   "Départements": "Gemeinden",
+   "Département": "Gemeinde",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Zahl der Sagen je Gemeinde: Wesen und Orte",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "«Gemeinden»: Wählen Sie eine, über die anderen fällt die Nacht.",
+   "Balzers": "Balzers",
+   "Triesen": "Triesen",
+   "Triesenberg": "Triesenberg",
+   "Vaduz": "Vaduz",
+   "Schaan": "Schaan",
+   "Planken": "Planken",
+   "Eschen": "Eschen",
+   "Mauren": "Mauren",
+   "Gamprin": "Gamprin",
+   "Ruggell": "Ruggell",
+   "Schellenberg": "Schellenberg",
+   "3 ou 4": "3 oder 4",
+   "5 et plus": "5 und mehr",
+   "3 et plus": "3 und mehr"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "de": {
+   "Tradition orale": "Mündliche Überlieferung",
+   "XVe siècle": "15. Jahrhundert",
+   "XVIIe siècle": "17. Jahrhundert",
+   "XIIe siècle": "12. Jahrhundert"
+  }
  },
  "classes": [
   [

@@ -1,0 +1,261 @@
+# mers et pays du monde : français (ou code du pays) | traduction
+Océan Atlantique | Oceà Atlàntic
+Océan Pacifique | Oceà Pacífic
+Océan Indien | Oceà Índic
+Océan Arctique | Oceà Àrtic
+Manche | Canal de la Mànega
+Mer Méditerranée | Mar Mediterrània
+Mer Adriatique | Mar Adriàtica
+Mer Tyrrhénienne | Mar Tirrena
+Mer Ionienne | Mar Jònica
+Mer du Nord | Mar del Nord
+Mer Baltique | Mar Bàltica
+Mer Noire | Mar Negra
+Mer Caspienne | Mar Càspia
+Mer Rouge | Mar Roja
+Mer d’Arabie | Mar d’Aràbia
+Golfe du Bengale | Golf de Bengala
+Mer de Chine méridionale | Mar de la Xina Meridional
+Mer du Japon | Mar del Japó
+Mer des Caraïbes | Mar Carib
+Golfe du Mexique | Golf de Mèxic
+Baie d’Hudson | Badia de Hudson
+Mer de Corail | Mar del Corall
+Mer de Tasman | Mar de Tasmània
+zw | Zimbàbue
+zm | Zàmbia
+ye | Iemen
+vn | Vietnam
+ve | Veneçuela
+va | Ciutat del Vaticà
+vu | Vanuatu
+uz | Uzbekistan
+uy | Uruguai
+fm | Micronèsia
+mh | Illes Marshall
+mp | Illes Marianes del Nord
+vi | Illes Verges dels Estats Units
+gu | Guam
+as | Samoa Americana
+pr | Puerto Rico
+us | Estats Units
+gs | Illes Geòrgia del Sud i Sandwich del Sud
+io | Territori Britànic de l’Oceà Índic
+sh | Santa Helena
+pn | Illes Pitcairn
+ai | Anguilla
+fk | Illes Falkland
+ky | Illes Caiman
+bm | Bermudes
+vg | Illes Verges Britàniques
+tc | Illes Turks i Caicos
+ms | Montserrat
+je | Jersey
+gg | Guernsey
+im | Illa de Man
+gb | Regne Unit
+ae | Emirats Àrabs Units
+ua | Ucraïna
+ug | Uganda
+tm | Turkmenistan
+tr | Turquia
+tn | Tunísia
+tt | Trinidad i Tobago
+to | Tonga
+tg | Togo
+tl | Timor-Leste
+th | Tailàndia
+tz | Tanzània
+tj | Tadjikistan
+tw | Taiwan
+sy | Síria
+ch | Suïssa
+se | Suècia
+sz | Eswatini
+sr | Surinam
+ss | Sudan del Sud
+sd | Sudan
+lk | Sri Lanka
+es | Espanya
+kr | Corea del Sud
+za | Sud-àfrica
+so | Somàlia
+sb | Illes Salomó
+sk | Eslovàquia
+si | Eslovènia
+sg | Singapur
+sl | Sierra Leone
+sc | Seychelles
+rs | Sèrbia
+sn | Senegal
+sa | Aràbia Saudí
+st | São Tomé i Príncipe
+sm | San Marino
+ws | Samoa
+vc | Saint Vincent i les Grenadines
+lc | Saint Lucia
+kn | Saint Kitts i Nevis
+rw | Ruanda
+ru | Rússia
+ro | Romania
+qa | Qatar
+pt | Portugal
+pl | Polònia
+ph | Filipines
+pe | Perú
+py | Paraguai
+pg | Papua Nova Guinea
+pa | Panamà
+pw | Palau
+pk | Pakistan
+om | Oman
+no | Noruega
+kp | Corea del Nord
+ng | Nigèria
+ne | Níger
+ni | Nicaragua
+nz | Nova Zelanda
+nu | Niue
+ck | Illes Cook
+nl | Països Baixos
+aw | Aruba
+cw | Curaçao
+np | Nepal
+nr | Nauru
+na | Namíbia
+mz | Moçambic
+ma | Marroc
+eh | Sàhara Occidental
+me | Montenegro
+mn | Mongòlia
+md | Moldàvia
+mc | Mònaco
+mx | Mèxic
+mu | Maurici
+mr | Mauritània
+mt | Malta
+ml | Mali
+mv | Maldives
+my | Malàisia
+mw | Malawi
+mg | Madagascar
+mk | Macedònia del Nord
+lu | Luxemburg
+lt | Lituània
+li | Liechtenstein
+ly | Líbia
+lr | Libèria
+ls | Lesotho
+lb | Líban
+lv | Letònia
+la | Lao
+kg | Kirguizstan
+kw | Kuwait
+xk | Kosovo
+ki | Kiribati
+ke | Kenya
+kz | Kazakhstan
+jo | Jordània
+jp | Japó
+jm | Jamaica
+it | Itàlia
+il | Israel
+ps | Territoris palestins
+ie | Irlanda
+iq | Iraq
+ir | Iran
+id | Indonèsia
+in | Índia
+is | Islàndia
+hu | Hongria
+hn | Hondures
+ht | Haití
+gy | Guyana
+gw | Guinea Bissau
+gn | Guinea
+gt | Guatemala
+gd | Grenada
+gr | Grècia
+gh | Ghana
+de | Alemanya
+ge | Geòrgia
+gm | Gàmbia
+ga | Gabon
+fr | França
+pm | Saint-Pierre-et-Miquelon
+wf | Wallis i Futuna
+mf | Saint Martin
+bl | Saint-Barthélemy
+pf | Polinèsia Francesa
+nc | Nova Caledònia
+tf | Terres Australs Antàrtiques Franceses
+ax | Illes Åland
+fi | Finlàndia
+fj | Fiji
+et | Etiòpia
+ee | Estònia
+er | Eritrea
+gq | Guinea Equatorial
+sv | El Salvador
+eg | Egipte
+ec | Equador
+do | República Dominicana
+dm | Dominica
+dj | Djibouti
+gl | Groenlàndia
+fo | Illes Fèroe
+dk | Dinamarca
+cz | Txèquia
+cy | Xipre
+cu | Cuba
+hr | Croàcia
+ci | Côte d’Ivoire
+cr | Costa Rica
+cd | Congo - Kinshasa
+cg | Congo - Brazzaville
+km | Comores
+co | Colòmbia
+cn | Xina
+mo | Macau (RAE Xina)
+hk | Hong Kong (RAE Xina)
+cl | Xile
+td | Txad
+cf | República Centreafricana
+cv | Cap Verd
+ca | Canadà
+cm | Camerun
+kh | Cambodja
+mm | Myanmar (Birmània)
+bi | Burundi
+bf | Burkina Faso
+bg | Bulgària
+bn | Brunei
+br | Brasil
+bw | Botswana
+ba | Bòsnia i Hercegovina
+bo | Bolívia
+bt | Bhutan
+bj | Benín
+bz | Belize
+be | Bèlgica
+by | Belarús
+bb | Barbados
+bd | Bangladesh
+bh | Bahrain
+bs | Bahames
+az | Azerbaidjan
+at | Àustria
+au | Austràlia
+hm | Illes Heard i McDonald
+nf | Illa Norfolk
+am | Armènia
+ar | Argentina
+ag | Antigua i Barbuda
+ao | Angola
+ad | Andorra
+dz | Algèria
+al | Albània
+af | Afganistan
+aq | Antàrtida
+sx | Sint Maarten
+tv | Tuvalu

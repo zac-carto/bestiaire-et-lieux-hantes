@@ -33,10 +33,39 @@
    "Acquaviva": "Acquaviva",
    "Montegiardino": "Montegiardino",
    "3 et plus": "3 and more"
+  },
+  "it": {
+   "titre-seuil": "Bestiario <small>e luoghi infestati<br>di San Marino</small>",
+   "titre-carte": "Bestiario <small>e luoghi infestati <span>di San Marino</span></small>",
+   "Tous les départements": "Tutti i castelli",
+   "Choisissez un département": "Scegli un castello",
+   "Aucun département ne correspond.": "Nessun castello corrisponde.",
+   "Département, créature, lieu": "Castello, creatura, luogo",
+   "Départements": "Castelli",
+   "Département": "Castello",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Numero di leggende per castello: creature e luoghi",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "«Castelli»: scegline uno, sugli altri cala la notte.",
+   "Città di San Marino": "Città di San Marino",
+   "Borgo Maggiore": "Borgo Maggiore",
+   "Serravalle": "Serravalle",
+   "Domagnano": "Domagnano",
+   "Faetano": "Faetano",
+   "Fiorentino": "Fiorentino",
+   "Chiesanuova": "Chiesanuova",
+   "Acquaviva": "Acquaviva",
+   "Montegiardino": "Montegiardino",
+   "3 et plus": "3 e più"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "it": {
+   "301, selon la tradition": "301, secondo la tradizione",
+   "Tradition savante": "Tradizione dotta",
+   "Tradition orale": "Tradizione orale",
+   "XIe siècle": "XI secolo",
+   "IVe siècle, selon la légende": "IV secolo, secondo la leggenda"
+  }
  },
  "cris": {
   "sm-marin": [

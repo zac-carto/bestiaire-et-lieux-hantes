@@ -536,12 +536,12 @@ function ouvrir(id, bouger = true) {
   if (!visibles.includes(c)) { toutActiver(); $('#recherche').value = ''; filtrer(); }
   const f = FAMILLES[c.famille];
   const voisines = creatures.filter(x => x !== c).map(x => [distance(c.lngLat, x.lngLat), x]).sort((a, b) => a[0] - b[0]).slice(0, 3);
-  const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? (u.includes('//de.') ? 'Wikipédia (de), «' : u.includes('//en.') ? 'Wikipédia (en), «' : 'Wikipédia, «') + '\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
+  const liens = c.sources.split(' ; ').map(u => `<a href="${txt(u)}" target="_blank" rel="noopener">${u.includes('wikipedia') ? (u.includes('//de.') ? 'Wikipédia (de), «' : u.includes('//en.') ? 'Wikipédia (en), «' : 'Wikipédia, «').replace('é', Langue.code() === 'fr' ? 'é' : 'e') + '\u00a0' + txt(decodeURIComponent(u.split('/wiki/')[1]).replaceAll('_', ' ')) + '\u00a0»' : txt(titre(u))}</a>`).join('<br>');
   $('#fiche').innerHTML = `
     <div class="portrait"><button type="button" id="retour">${T('Retour')}</button><button type="button" id="agrandir">${T('Agrandir')}</button>${credit(c)}</div>
     <div class="corps">
       <h2 class="nom">${txt(c.nom)}</h2>
-      ${c.autres_noms ? `<p class="alias">${txt(c.autres_noms)}</p>` : ''}
+      ${c.autres_noms && sansAccent(c.autres_noms) !== sansAccent(c.nom).replace(/^\W+/, '') && sansAccent(c.autres_noms) !== sansAccent(c.nom) ? `<p class="alias">${txt(c.autres_noms)}</p>` : ''}
       <p class="texte">${txt(c.texte)}</p>
       ${c.survie ? `<p class="survie"><b>${T(estLieu(c) ? 'Si vous y allez' : 'Si vous le croisez')}</b>${txt(c.survie)}</p>` : ''}
       ${c.verite ? `<p class="vrai"><b>${T('Ce qu’on en sait.')}</b> ${txt(c.verite)}</p>` : ''}
@@ -659,9 +659,10 @@ function deplier(oui) {
 }
 addEventListener('hashchange', depuisAdresse);
 filtrer();
+function nommer() { carte.getSource('mers').setData(mers()); carte.getSource('monde-points').setData(nomsPays()); carte.setLayoutProperty('nom-fleuves', 'text-field', nomFleuve()); for (const id of ['nom-eau', 'nom-lacs', 'nom-lieux']) carte.setLayoutProperty('osm-' + id, 'text-field', nomOsm()); }
 addEventListener('langue', () => { // tout ce que la carte écrit, dans la nouvelle langue
   traduireFiches(); compterFamilles();
-  if (pretes) { carte.getSource('mers').setData(mers()); carte.getSource('monde-points').setData(nomsPays()); carte.setLayoutProperty('nom-fleuves', 'text-field', nomFleuve()); for (const id of ['nom-eau', 'nom-lacs', 'nom-lieux']) carte.setLayoutProperty('osm-' + id, 'text-field', nomOsm()); }
+  if (pretes) nommer();
   titrer();
   for (const k of CLES) { FAMILLES[k].fr ??= FAMILLES[k].nom; FAMILLES[k].nom = T(FAMILLES[k].fr); document.querySelector(`.famille[data-cle="${k}"] b`).textContent = FAMILLES[k].nom; }
   for (const [k, g] of Object.entries(SORTES)) document.querySelector(`[data-cle="sorte-${k}"] b`).textContent = T(g.nom);
@@ -785,7 +786,7 @@ carte.on('load', async () => {
   // Le fond détaillé remplace le fond dessiné quand on s'approche
   carte.setPaintProperty('mer', 'background-pattern', ['step', ['zoom'], 'mer', Z_DETAIL, 'terre']);
   reglerMonde(); pretes = true;
-  peindreDeps(); dessiner();
+  nommer(); peindreDeps(); dessiner(); // la langue a pu arriver pendant que la carte se préparait
   carte.on('zoom', auZoom); carte.on('zoomend', () => { if (carte.getZoom() !== zDessine) dessiner(); });
   carte.on('mousemove', 'creatures', e => { carte.getCanvas().style.cursor = 'pointer'; const c = parId.get(e.features[0].properties.id); eclairer(c.zone ? c : parId.get(selection)); });
   carte.on('mousemove', 'paquets', e => { carte.getCanvas().style.cursor = 'pointer'; const l = paquetsVus[e.features[0].properties.k]; if (!l) return; const b = $('#bulle'); b.hidden = false; b.textContent = decompte(l); b.style.transform = `translate(${e.point.x + 16}px,${e.point.y + 18}px)`; });

@@ -1,0 +1,205 @@
+# français | traduction (les noms de pays et de territoires viennent du CLDR)
+auteur | Auteur: Zacharie Bonnin
+Langue | Taal
+Plein écran | Volledig scherm
+Quitter le plein écran | Volledig scherm verlaten
+Passer en plein écran | Naar volledig scherm
+Compris | Begrepen
+Annuler | Annuleren
+Mettez un casque, il y a du son. | Zet een koptelefoon op, er is geluid.
+Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis « Sur l’écran d’accueil » : la carte s’ouvrira en grand. | Je telefoon staat dit niet toe vanaf een webpagina. Tik op Delen en dan op ‘Zet op beginscherm’: de kaart opent dan schermvullend.
+Pour en sortir : retouchez le petit bouton cadre sur la carte. La touche Retour du téléphone, elle, revient à l’action précédente. | Om eruit te gaan: tik nog eens op het kleine kaderknopje op de kaart. De terugtoets van je telefoon gaat naar de vorige stap.
+Pour en sortir : touche Échap, ou le même bouton sur la carte. | Om eruit te gaan: Esc, of dezelfde knop op de kaart.
+Agrandir ou réduire le panneau | Paneel groter of kleiner maken
+Ce que l’on évitait de nommer après la tombée du jour, et les endroits où il valait mieux ne pas s’attarder. | Wat je na zonsondergang liever niet bij naam noemde, en de plekken waar je beter niet bleef hangen.
+Chercher une créature, un lieu ou une commune | Zoek een wezen, een plek of een gemeente
+Créature, lieu ou commune | Wezen, plek of gemeente
+Au hasard | Willekeurig
+Familles | Families
+Tout afficher | Alles tonen
+Déplier les familles | Families uitklappen
+Bestiaire | Bestiarium
+Lieux | Plekken
+Dragons et serpents | Draken en slangen
+Loups et bêtes étranges | Wolven en vreemde beesten
+Chevaux enchantés | Betoverde paarden
+Lutins et petit peuple | Kabouters en klein volk
+Fées et dames des eaux | Feeën en watervrouwen
+Géants et ogres | Reuzen en menseneters
+Revenants et croque-mitaines | Spoken en boemannen
+Figures de roman et d’histoire | Figuren uit romans en geschiedenis
+Châteaux et prisons | Kastelen en gevangenissen
+Abbayes et cimetières | Abdijen en kerkhoven
+Forêts enchantées | Betoverde bossen
+Lacs, fontaines et phares | Meren, bronnen en vuurtorens
+Grottes et rochers du Diable | Grotten en duivelsstenen
+Rues et maisons maudites | Vervloekte straten en huizen
+Créature, là où la légende la place | Wezen, waar de sage het plaatst
+Lieu hanté ou magique | Spookplek of magische plek
+Créature régionale | Regionaal wezen
+: choisissez-la pour éclairer la zone où on la raconte | : kies het om het gebied te verlichten waar het verteld wordt
+Zacharie Bonnin, géomaticien-cartographe, 2026. | Zacharie Bonnin, geo-informaticus en cartograaf, 2026.
+pied | Verhalen naverteld naar Wikipedia en de bronnen op elke pagina, vertaald uit het Frans. Beelden: vrije werken van Wikimedia Commons, bijgesneden, donkerder gemaakt en geanimeerd; auteur en licentie staan op het vergrote beeld. Waar geen vrij beeld van het wezen te vinden was, valt een vergelijkbaar wezen uit een andere traditie in, en dat staat erbij. Ondergrond: OpenFreeMap (OpenStreetMap), Natural Earth. Muziek: eigen compositie. Kreten en geluiden: bewerkt uit vrije opnamen van Wildfire Games (0 A.D.), VoxeLibre en Freesound, <a href="sons/CREDITS.txt">auteurs en licenties</a> (CC BY-SA 4.0). Pictogrammen: game-icons.net (CC BY 3.0). Vlaggen en wapens: Wikimedia Commons en flag-icons, <a href="donnees/drapeaux.txt">lijst</a>.
+Paramètres | Instellingen
+Son | Geluid
+Musique | Muziek
+Bruitages | Geluidseffecten
+activé | aan
+coupé | uit
+Aide | Hulp
+Revoir le tutoriel | Uitleg opnieuw bekijken
+Revenir au menu de départ | Terug naar het startmenu
+Fermer | Sluiten
+Carte | Kaart
+Quiz | Quiz
+Passer | Overslaan
+Touchez un médaillon | Tik op een medaillon
+une créature | een wezen
+un lieu | een plek
+Son histoire s’ouvre, avec son bruit. | Zijn verhaal gaat open, met zijn geluid.
+Triez | Filter
+Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles. | Tik op Bestiarium of Plekken om er maar één te zien. Het pijltje klapt de families uit.
+Cherchez près de chez vous | Zoek dicht bij huis
+Réglez | Stel in
+Paramètres : la langue, la musique et les bruitages. À côté, le plein écran. | Instellingen: taal, muziek en geluidseffecten. Ernaast: volledig scherm.
+{n} créature | {n} wezen
+{n} créatures | {n} wezens
+{n} lieu | {n} plek
+{n} lieux | {n} plekken
+rien, pour l’instant | niets, voorlopig
+Rien de recensé ici. Du moins, personne n’est revenu en parler. | Hier is niets bekend. Er is in elk geval niemand teruggekomen om het te vertellen.
+Rien ne correspond. Essayez une commune ou un département voisin. | Niets gevonden. Probeer een gemeente in de buurt.
+aucune | geen
+Retour | Terug
+Agrandir | Vergroten
+Réduire | Verkleinen
+equivalent | Vervangend beeld: een vergelijkbaar wezen of een vergelijkbare plek uit een andere traditie.
+Si vous y allez | Als je erheen gaat
+Si vous le croisez | Als je het tegenkomt
+Ce qu’on en sait. | Wat we ervan weten.
+Lieu | Plek
+Famille | Familie
+Repère | Tijd
+Position | Ligging
+Source | Bron
+Ce qui rôde à côté | Wat er in de buurt rondwaart
+au même endroit | op dezelfde plek
+à {n} km à vol d’oiseau | {n} km hemelsbreed
+Site précis cité par la légende | Precieze plek uit de sage
+Repère au centre de la commune citée | Aanduiding in het midden van de genoemde gemeente
+Repère indicatif : l’endroit exact n’est pas donné | Globale aanduiding: de precieze plek is niet bekend
+siecle | {a}e eeuw
+siecles | {a}e-{b}e eeuw
+Où êtes-vous ? | Waar ben je?
+Qui vous regarde ? | Wie kijkt je aan?
+Il vous reste {n} doigts sur 10 | Je hebt nog {n} van de 10 vingers
+Il vous reste {n} doigt sur 10 | Je hebt nog {n} van de 10 vingers
+Image à reconnaître | Beeld om te herkennen
+Question {n} sur 10 | Vraag {n} van 10
+Exact. | Goed.
+Raté, un doigt en moins. | Fout, een vinger minder.
+Rejouer | Opnieuw spelen
+Lire la fiche : {n} | Lees de pagina: {n}
+Créature régionale : la zone éclairée montre les départements où on la raconte | Regionaal wezen: het verlichte gebied toont waar het verteld wordt
+Continent et pays | Continent en land
+Changer de pays | Ander land kiezen
+Le monde entier | De hele wereld
+bientôt | binnenkort
+légendes | sagen
+Pas de connexion. Réessayez. | Geen verbinding. Probeer het opnieuw.
+{p} : pas encore de légendes ici. | {p}: hier nog geen sagen.
+Voir tout le pays | Het hele land tonen
+Voyagez | Reis
+Ce bouton change de pays. | Met deze knop kies je een ander land.
+titre-page | Bestiarium en spookplekken
+Entrer | Naar binnen
+Touchez l’écran pour continuer | Tik op het scherm om verder te gaan
+Outre-mer | Overzee
+Installer la carte sur l’écran d’accueil | Zet de kaart op het beginscherm
+Antilles néerlandaises | Caribisch deel van het Koninkrijk
+Alaska, Hawaï et îles | Alaska, Hawaï en eilanden
+Saint-Eustache | Sint Eustatius
+Hawaï | Hawaï
+Îles et territoires d’outre-mer | Eilanden en overzeese gebieden
+Sainte-Hélène, Ascension et Tristan da Cunha | Sint-Helena, Ascension en Tristan da Cunha
+Géorgie du Sud | Zuid-Georgia
+Monstres des mers et des lacs | Zee- en meermonsters
+Vaisseaux fantômes et épaves | Spookschepen en wrakken
+Îles fantômes et terres englouties | Spookeilanden en verdronken land
+Origine | Herkomst
+Eaux internationales | Internationale wateren
+Îles lointaines | Verre eilanden
+Îles Féroé et Groenland | Faeröer en Groenland
+Archipel d’Åland | Ålandseilanden
+Territoire du quiz | Gebied van de quiz
+Préparation des questions… | De vragen worden klaargezet…
+Canaries, Ceuta et Melilla | Canarische Eilanden, Ceuta en Melilla
+Açores et Madère | Azoren en Madeira
+Açores | Azoren
+Madère | Madeira
+Apparitions | Verschijningen
+Europe | Europa
+Afrique | Afrika
+Asie | Azië
+Amérique du Nord | Noord-Amerika
+Amérique du Sud | Zuid-Amerika
+Océanie | Oceanië
+France | Frankrijk
+Allemagne | Duitsland
+Belgique | België
+Suisse | Zwitserland
+Pays-Bas | Nederland
+Andorre | Andorra
+Monaco | Monaco
+Liechtenstein | Liechtenstein
+Guadeloupe | Guadeloupe
+Martinique | Martinique
+Guyane | Frans-Guyana
+La Réunion | Réunion
+Mayotte | Mayotte
+Saint-Pierre-et-Miquelon | Saint-Pierre en Miquelon
+Saint-Barthélemy | Saint-Barthélemy
+Saint-Martin | Saint-Martin
+Terres australes et antarctiques | Franse Gebieden in de zuidelijke Indische Oceaan
+Wallis-et-Futuna | Wallis en Futuna
+Polynésie française | Frans-Polynesië
+Nouvelle-Calédonie | Nieuw-Caledonië
+Canada | Canada
+États-Unis | Verenigde Staten
+Nauru | Nauru
+Aruba | Aruba
+Curaçao | Curaçao
+Porto Rico | Puerto Rico
+Îles Vierges américaines | Amerikaanse Maagdeneilanden
+Guam | Guam
+Îles Mariannes du Nord | Noordelijke Marianen
+Samoa américaines | Amerikaans-Samoa
+Royaume-Uni | Verenigd Koninkrijk
+Irlande | Ierland
+Île de Man | Isle of Man
+Jersey | Jersey
+Guernesey | Guernsey
+Gibraltar | Gibraltar
+Bermudes | Bermuda
+Îles Caïmans | Kaaimaneilanden
+Îles Vierges britanniques | Britse Maagdeneilanden
+Anguilla | Anguilla
+Montserrat | Montserrat
+Îles Turks-et-Caïcos | Turks- en Caicoseilanden
+Îles Malouines | Falklandeilanden
+Îles Pitcairn | Pitcairneilanden
+Suède | Zweden
+Norvège | Noorwegen
+Danemark | Denemarken
+Finlande | Finland
+Islande | IJsland
+Île Bouvet | Bouveteiland
+Îles Féroé | Faeröer
+Groenland | Groenland
+Îles Åland | Åland
+Espagne | Spanje
+Portugal | Portugal
+Italie | Italië
+Saint-Marin | San Marino
+Vatican | Vaticaanstad
+Îles Canaries | Canarische Eilanden

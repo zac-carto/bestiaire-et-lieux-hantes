@@ -1,0 +1,7 @@
+sm-marin|Che cosa dovette fare l’orso che mangiò l’asino di San Marino?|Portare le pietre al suo posto|Scusarsi|Lasciare il paese|Digiunare|Di lui non si parla quasi mai.
+sm-sorcieres|Che cosa pensavano le guardie sentendo le streghe?|Che fosse l’altra torre|Che fosse un orso|Che fosse ora di andare|Che fosse un cardinale|Forse era il vento.
+sm-guaita|Fino a quando si tennero prigionieri nella Guaita?|1970|1300|1739|Ieri|Disegnavano sui muri.
+sm-verissimo|Che cosa capitò a Verissimo quando mirò a Marino?|Non poté più muoversi|Sbagliò mira|L’arco prese fuoco|Diventò un orso|Sua madre regalò il monte.
+=|10|Sei libero|L’ha detto il santo.
+=|5|L’orso porta metà delle tue risposte|Il resto lo porti tu.
+=|0|Non puoi muovere un dito|Chiedi a tua madre di regalare un monte.

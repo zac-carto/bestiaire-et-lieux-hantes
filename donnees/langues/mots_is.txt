@@ -1,0 +1,24 @@
+# mots des dates et des licences : français | traduction
+Début du | Upphaf
+Fin du | Lok
+Vers | Um
+avant J.-C. | f.Kr.
+Avant | Fyrir
+Moyen Âge | Miðaldir
+Tradition orale | Munnmæli
+Tradition locale | Munnmæli á staðnum
+Antiquité | Fornöld
+selon la légende | samkvæmt sögunni
+légende | saga
+tradition | hefð
+Date inconnue | Óþekkt ártal
+sans date | ódagsett
+Domaine public | Í almannaeigu
+Sans restriction connue | Engar þekktar takmarkanir
+Licence Art Libre | Free Art License
+années | árin
+publication | útgáfa
+début du | upphaf
+fin du | lok
+vers | um
+avant | fyrir

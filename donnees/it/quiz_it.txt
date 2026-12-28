@@ -1,0 +1,28 @@
+it-pontsaintmartin|Chi attraversò per primo il ponte di San Martino?|Un cagnolino|Il diavolo|Un vescovo|Un carro di fieno|Il pane l’ha avuto.
+it-orta|Su che cosa attraversò Giulio il lago d’Orta?|Sul mantello|Su un drago|A nuoto|Su una tavola|Remava con il bastone.
+it-tarantasio|Quale azienda trovò il gas dove viveva Tarantasio?|Quella del cane a sei zampe|Una panetteria|Un fabbricante di pianoforti|Le poste|Ecco che cos’era l’odore.
+it-badalisc|Che cosa racconta il Badalisc in piazza?|Quello che la gente ha fatto nell’anno|Il tempo di domani|La sua vita|Una ricetta|In rima. Con i dettagli.
+it-laurin|Che cosa dimenticò Laurino nella maledizione?|La sera|Il Natale|L’ora del tè|Il lunedì|Alle sei tutto diventa rosa.
+it-resia|Che cosa si sente suonare d’inverno al lago di Resia?|Campane tolte nel 1950|Un telefono|Una sveglia|Sonagli da slitta|Non sono state avvertite.
+it-torcello|Chi aspetta sul ponte di Torcello il 24 dicembre?|Un gatto nero|Babbo Natale|Un ufficiale|Un notaio|Il parapetto non c’è.
+it-benandanti|Con che cosa combattono i Benandanti?|Con il finocchio|Con le spade|Con i forconi|Con gli argomenti|Gli stregoni hanno il sorgo.
+it-azzurrina|Perché si chiamava Azzurrina?|I capelli tinti diventarono azzurri|Aveva freddo|Amava il mare|Portava un cappello|La palla si sente ancora.
+it-chimere|Che cosa fu rimesso al contrario sulla Chimera di Arezzo?|La coda|La testa|Una zampa|L’etichetta|Il serpente morde la capra.
+it-galgano|Che cosa piantò Galgano nella roccia?|La spada|Una bandiera|Un chiodo|Un ulivo|Come nel burro.
+it-loupgubbio|Quale patto fece Francesco con il lupo?|La città lo nutre, lui non mangia nessuno|Lui bada alle pecore|Lui si trasferisce al mare|Lui canta la domenica|Gli mise la zampa in mano.
+it-befana|Perché la Befana non seguì i Re Magi?|Aveva da fare le pulizie|Dormiva|Le facevano male i piedi|Pioveva|Se ne pente ancora.
+it-loreto|Come arrivò a Loreto la casa di Nazaret?|Portata dagli angeli|In treno|In scatola di montaggio|A dorso d’asino|Atterrò in mezzo alla strada.
+it-pasquin|Che cosa fa la statua di Pasquino?|Prende in giro il papa|Piange|Dice l’ora|Si gira|Non ha più il naso e dice quello che pensa.
+it-veritabocca|Perché la Bocca della Verità è offesa?|Una donna l’ingannò senza mentire|Ha fame|Ha perso un dente|L’hanno dipinta|Non morde più nessuno.
+it-casteldellovo|Che cosa regge il Castel dell’Ovo?|Un uovo|Un gigante|La regina|L’abitudine|Nessuno l’ha più visto. Si cammina piano.
+it-crocodilenaples|Che cosa faceva il coccodrillo di Castel Nuovo?|Faceva sparire i prigionieri|Sorvegliava la porta|Divertiva la corte|Faceva le uova|Il re lo trovava comodo.
+it-colapesce|Che cosa fa Colapesce in fondo al mare?|Regge la Sicilia|Dorme|Cerca la corona|Alleva tonni|Quando cambia spalla, l’isola trema.
+it-polypheme|Che nome disse Ulisse a Polifemo?|Nessuno|Ercole|Il postino|Ulisse|I vicini tornarono a letto.
+it-mamuthones|Che cosa portano sulla schiena i Mamuthones?|Trenta chili di campanacci|Le ali|Una pecora viva|I figli|Saltano insieme. Nessuno parla.
+it-montprama|Che cosa urtò nel 1974 l’aratro di un contadino sardo?|La testa di un gigante|Un tesoro|Una mina|Un uovo|Aveva cerchi al posto degli occhi.
+=|10|La Bocca della Verità ti rende la mano|Dieci dita. Ha controllato.
+=|8|’O munaciello ti ha lasciato monete in tasca|Non parlarne.
+=|6|Sei a metà tra Scilla e Cariddi|Tutte e due hanno posto per te.
+=|4|Circe ti versa altro vino|Hai una bella codina.
+=|2|Qualcuno ti si è seduto sul petto|Conta i fili della scopa. È a due.
+=|0|Nessuno ti ha aiutato|Si chiamava Ulisse. Ha preso il formaggio.

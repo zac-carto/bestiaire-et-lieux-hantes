@@ -1,0 +1,205 @@
+# français | traduction (les noms de pays et de territoires viennent du CLDR)
+auteur | Upphovsman: Zacharie Bonnin
+Langue | Språk
+Plein écran | Helskärm
+Quitter le plein écran | Lämna helskärm
+Passer en plein écran | Gå till helskärm
+Compris | Jag förstår
+Annuler | Avbryt
+Mettez un casque, il y a du son. | Ta på dig hörlurar, det finns ljud.
+Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis « Sur l’écran d’accueil » : la carte s’ouvrira en grand. | Din telefon tillåter det inte från en webbsida. Tryck på Dela och sedan ”Lägg till på hemskärmen”: då öppnas kartan i full storlek.
+Pour en sortir : retouchez le petit bouton cadre sur la carte. La touche Retour du téléphone, elle, revient à l’action précédente. | För att lämna: tryck igen på den lilla ramknappen på kartan. Telefonens bakåtknapp går till föregående steg.
+Pour en sortir : touche Échap, ou le même bouton sur la carte. | För att lämna: Esc, eller samma knapp på kartan.
+Agrandir ou réduire le panneau | Förstora eller förminska panelen
+Ce que l’on évitait de nommer après la tombée du jour, et les endroits où il valait mieux ne pas s’attarder. | Det man undvek att nämna efter mörkrets inbrott, och platserna där det var bäst att inte dröja sig kvar.
+Chercher une créature, un lieu ou une commune | Sök ett väsen, en plats eller en ort
+Créature, lieu ou commune | Väsen, plats eller ort
+Au hasard | Slumpa
+Familles | Familjer
+Tout afficher | Visa alla
+Déplier les familles | Fäll ut familjerna
+Bestiaire | Bestiarium
+Lieux | Platser
+Dragons et serpents | Drakar och ormar
+Loups et bêtes étranges | Vargar och underliga bestar
+Chevaux enchantés | Förtrollade hästar
+Lutins et petit peuple | Tomtar och småfolk
+Fées et dames des eaux | Feer och vattenfruar
+Géants et ogres | Jättar och troll
+Revenants et croque-mitaines | Gengångare och busar
+Figures de roman et d’histoire | Gestalter ur romaner och historia
+Châteaux et prisons | Slott och fängelser
+Abbayes et cimetières | Kloster och kyrkogårdar
+Forêts enchantées | Förtrollade skogar
+Lacs, fontaines et phares | Sjöar, källor och fyrar
+Grottes et rochers du Diable | Grottor och Djävulens stenar
+Rues et maisons maudites | Förbannade gator och hus
+Créature, là où la légende la place | Väsen, där sägnen placerar det
+Lieu hanté ou magique | Spökplats eller magisk plats
+Créature régionale | Regionalt väsen
+: choisissez-la pour éclairer la zone où on la raconte | : välj det för att lysa upp området där man berättar om det
+Zacharie Bonnin, géomaticien-cartographe, 2026. | Zacharie Bonnin, geomatiker och kartograf, 2026.
+pied | Berättelserna bygger på Wikipedia och källorna på varje sida och är översatta från franska. Bilder: fria verk från Wikimedia Commons, beskurna, mörkade och animerade; upphovsman och licens står på den förstorade bilden. Där ingen fri bild av väsendet hittades visas ett liknande väsen ur en annan tradition, och bildtexten säger det. Bakgrundskarta: OpenFreeMap (OpenStreetMap), Natural Earth. Musik: egen komposition. Läten och ljud: klippta ur fria inspelningar från Wildfire Games (0 A.D.), VoxeLibre och Freesound, <a href="sons/CREDITS.txt">upphovsmän och licenser</a> (CC BY-SA 4.0). Ikoner: game-icons.net (CC BY 3.0). Flaggor och vapen: Wikimedia Commons och flag-icons, <a href="donnees/drapeaux.txt">lista</a>.
+Paramètres | Inställningar
+Son | Ljud
+Musique | Musik
+Bruitages | Ljudeffekter
+activé | på
+coupé | av
+Aide | Hjälp
+Revoir le tutoriel | Se genomgången igen
+Revenir au menu de départ | Tillbaka till startmenyn
+Fermer | Stäng
+Carte | Karta
+Quiz | Quiz
+Passer | Hoppa över
+Touchez un médaillon | Tryck på en medaljong
+une créature | ett väsen
+un lieu | en plats
+Son histoire s’ouvre, avec son bruit. | Dess historia öppnas, med sitt ljud.
+Triez | Sortera
+Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles. | Tryck på Bestiarium eller Platser för att bara se det ena. Den lilla pilen fäller ut familjerna.
+Cherchez près de chez vous | Leta nära hemmet
+Réglez | Ställ in
+Paramètres : la langue, la musique et les bruitages. À côté, le plein écran. | Inställningar: språk, musik och ljudeffekter. Bredvid: helskärm.
+{n} créature | {n} väsen
+{n} créatures | {n} väsen
+{n} lieu | {n} plats
+{n} lieux | {n} platser
+rien, pour l’instant | ingenting, än så länge
+Rien de recensé ici. Du moins, personne n’est revenu en parler. | Inget är känt här. Åtminstone har ingen kommit tillbaka och berättat.
+Rien ne correspond. Essayez une commune ou un département voisin. | Inget passar. Prova en ort i närheten.
+aucune | inga
+Retour | Tillbaka
+Agrandir | Förstora
+Réduire | Förminska
+equivalent | Ersättningsbild: ett liknande väsen eller en liknande plats, ur en annan tradition.
+Si vous y allez | Om du går dit
+Si vous le croisez | Om du möter det
+Ce qu’on en sait. | Vad man vet.
+Lieu | Plats
+Famille | Familj
+Repère | Tid
+Position | Läge
+Source | Källa
+Ce qui rôde à côté | Vad som stryker omkring i närheten
+au même endroit | på samma plats
+à {n} km à vol d’oiseau | {n} km fågelvägen
+Site précis cité par la légende | Exakt plats som sägnen nämner
+Repère au centre de la commune citée | Markering mitt i den nämnda orten
+Repère indicatif : l’endroit exact n’est pas donné | Ungefärlig markering: den exakta platsen anges inte
+siecle | {c}00-talet
+siecles | {c}00–{d}00-talet
+Où êtes-vous ? | Var är du?
+Qui vous regarde ? | Vem tittar på dig?
+Il vous reste {n} doigts sur 10 | Du har {n} av 10 fingrar kvar
+Il vous reste {n} doigt sur 10 | Du har {n} av 10 fingrar kvar
+Image à reconnaître | Bild att känna igen
+Question {n} sur 10 | Fråga {n} av 10
+Exact. | Rätt.
+Raté, un doigt en moins. | Fel, ett finger mindre.
+Rejouer | Spela igen
+Lire la fiche : {n} | Läs sidan: {n}
+Créature régionale : la zone éclairée montre les départements où on la raconte | Regionalt väsen: det upplysta området visar var man berättar om det
+Continent et pays | Världsdel och land
+Changer de pays | Byt land
+Le monde entier | Hela världen
+bientôt | snart
+légendes | sägner
+Pas de connexion. Réessayez. | Ingen anslutning. Försök igen.
+{p} : pas encore de légendes ici. | {p}: inga sägner här ännu.
+Voir tout le pays | Visa hela landet
+Voyagez | Res
+Ce bouton change de pays. | Den här knappen byter land.
+titre-page | Bestiarium och spökplatser
+Entrer | Stig in
+Touchez l’écran pour continuer | Tryck på skärmen för att fortsätta
+Outre-mer | Andra sidan havet
+Installer la carte sur l’écran d’accueil | Lägg kartan på hemskärmen
+Antilles néerlandaises | Karibiska Nederländerna
+Alaska, Hawaï et îles | Alaska, Hawaii och öar
+Saint-Eustache | Sint Eustatius
+Hawaï | Hawaii
+Îles et territoires d’outre-mer | Öar och utomeuropeiska territorier
+Sainte-Hélène, Ascension et Tristan da Cunha | Sankta Helena, Ascension och Tristan da Cunha
+Géorgie du Sud | Sydgeorgien
+Monstres des mers et des lacs | Havs- och sjöodjur
+Vaisseaux fantômes et épaves | Spökskepp och vrak
+Îles fantômes et terres englouties | Spököar och sjunkna land
+Origine | Ursprung
+Eaux internationales | Internationellt vatten
+Îles lointaines | Avlägsna öar
+Îles Féroé et Groenland | Färöarna och Grönland
+Archipel d’Åland | Åland
+Territoire du quiz | Område för quizet
+Préparation des questions… | Frågorna förbereds…
+Canaries, Ceuta et Melilla | Kanarieöarna, Ceuta och Melilla
+Açores et Madère | Azorerna och Madeira
+Açores | Azorerna
+Madère | Madeira
+Apparitions | Uppenbarelser
+Europe | Europa
+Afrique | Afrika
+Asie | Asien
+Amérique du Nord | Nordamerika
+Amérique du Sud | Sydamerika
+Océanie | Oceanien
+France | Frankrike
+Allemagne | Tyskland
+Belgique | Belgien
+Suisse | Schweiz
+Pays-Bas | Nederländerna
+Andorre | Andorra
+Monaco | Monaco
+Liechtenstein | Liechtenstein
+Guadeloupe | Guadeloupe
+Martinique | Martinique
+Guyane | Franska Guyana
+La Réunion | Réunion
+Mayotte | Mayotte
+Saint-Pierre-et-Miquelon | S:t Pierre och Miquelon
+Saint-Barthélemy | S:t Barthélemy
+Saint-Martin | Saint-Martin
+Terres australes et antarctiques | Franska sydterritorierna
+Wallis-et-Futuna | Wallis- och Futunaöarna
+Polynésie française | Franska Polynesien
+Nouvelle-Calédonie | Nya Kaledonien
+Canada | Kanada
+États-Unis | USA
+Nauru | Nauru
+Aruba | Aruba
+Curaçao | Curaçao
+Porto Rico | Puerto Rico
+Îles Vierges américaines | Amerikanska Jungfruöarna
+Guam | Guam
+Îles Mariannes du Nord | Nordmarianerna
+Samoa américaines | Amerikanska Samoa
+Royaume-Uni | Storbritannien
+Irlande | Irland
+Île de Man | Isle of Man
+Jersey | Jersey
+Guernesey | Guernsey
+Gibraltar | Gibraltar
+Bermudes | Bermuda
+Îles Caïmans | Caymanöarna
+Îles Vierges britanniques | Brittiska Jungfruöarna
+Anguilla | Anguilla
+Montserrat | Montserrat
+Îles Turks-et-Caïcos | Turks- och Caicosöarna
+Îles Malouines | Falklandsöarna
+Îles Pitcairn | Pitcairnöarna
+Suède | Sverige
+Norvège | Norge
+Danemark | Danmark
+Finlande | Finland
+Islande | Island
+Île Bouvet | Bouvetön
+Îles Féroé | Färöarna
+Groenland | Grönland
+Îles Åland | Åland
+Espagne | Spanien
+Portugal | Portugal
+Italie | Italien
+Saint-Marin | San Marino
+Vatican | Vatikanstaten
+Îles Canaries | Kanarieöarna

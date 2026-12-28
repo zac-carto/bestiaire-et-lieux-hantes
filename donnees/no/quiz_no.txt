@@ -1,0 +1,21 @@
+no-nisse|Hvor hadde jenta gjemt nissens smør?|I bunnen av fatet|Under kua|I lommen|På loftet|Kua betalte for spøken.
+no-gamleaker|Hva gjør dragen i Gamle Aker enkelte netter?|Flytter til en annen gruve|Ringer med klokkene|Fører regnskap|Snorker på latin|Han går under elven med sakene sine.
+no-dovre|Hva må Dovregubbens svigersønn bære?|En hale|En kilt|Svigermoren|Stylter|Med sløyfe, til pynt.
+no-nokken|Hvordan får man nøkken til å synke?|Ved å si navnet hans|Ved å kile ham|Med en stor stein|Ved å låne ham en båt|Han synker, du flyter.
+no-selma|Hva hogg en kvinne en av Selmas unger i to med?|En spade|En sabel|En åre|En ostekniv|Kommunen satte henne i våpenet. Selma, ikke spaden.
+no-huldra|Hva skjuler huldra bak ryggen?|En kuhale|En kniv|En ryggsekk|En søster|Den faller av i kirkebryllupet.
+no-preikestolen|Når skal Preikestolen falle?|Når sju brødre gifter seg med sju søstre|Ved neste selfie|På kongens fødselsdag|Når et troll nyser|Man følger med på lysningene.
+no-synal|Hvorfor klatret noen opp for å slipe Jomfru Marias synål?|For å utsette verdens ende|For å sy|For pynt|For å selge den i biter|Ni centimeter. Det er litt slingringsmonn.
+no-torghatten|Hva laget hullet i Torghatten?|En pil|En kjempes bor|En mus|En tunnelmaskin|Det var en konges hatt.
+no-septsoeurs|Hva heter fossen overfor De sju søstrene?|Friaren|Svogeren|Notaren|Kranen|Sju avslag. Han tydde til flasken.
+no-draug|Hva har draugen i stedet for hode?|Tang|En lykt|En bøtte|En skarv|Han ror utmerket uten.
+no-moskstraumen|Hva får Moskstraumen til å gå rundt, ifølge eventyret?|En saltkvern|En full hval|En svømmende bjørn|En skje|Derfor er havet salt.
+no-guovssahas|Hva må man ikke gjøre under nordlyset?|Plystre|Spise|Sitte|Telle|Det kommer for å se hvem det er.
+no-gufihtar|Hva gjør du hvis du liker et av gufihtarenes reinsdyr?|Kaster metall over det|Gir det salt|Kaller det Rudolf|Spør om prisen|Det er ditt, og ungene med.
+no-longyearbyen|Hva frarådes på det sterkeste i Longyearbyen?|Å dø|Å plystre|Å le|Å male døren|Ta flyet først.
+=|10|Alle fingrene. Dovregubben gir deg datteren sin.|Hale følger med.
+=|8|Svært bra. Spis grøten din.|Smøret ligger i bunnen.
+=|6|Bøygen har flyttet seg litt|Gå utenom.
+=|4|Nøkken låner deg en båt|Den er halvfull.
+=|2|Nok til å slå tre knuter|Ikke blås på dem.
+=|0|Solen overrasket deg|Du blir et riktig pent fjell.

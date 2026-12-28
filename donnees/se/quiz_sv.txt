@@ -1,0 +1,21 @@
+se-stallo|Vad sålde man till Stallo för att se bättre i mörkret?|En mask av smält bly|Glasögon|En lampa|En morot|Han tackade.
+se-storsjo|Vilket bete var tänkt för Storsjöodjuret?|En griskulting|En fiol|En präst|Lingonsylt|Kungen hade skjutit till en slant för grisen.
+se-gavlebock|Vad händer med Gävlebocken nästan varje år?|Den brinner|Den flyger iväg|Den gifter sig|Den äter granen|Den är av halm. Den tar åt sig.
+se-borgvattnet|Vad får man efter en natt i Borgvattnets prästgård?|Ett diplom|En välsignelse|En tröja|Spökets räkning|De tre damerna slutade aldrig sticka.
+se-harga|Vad fanns under spelmannens stövel i Hårga?|En hov|Ett hål|En fjädrande sula|En skuld|Den är mycket bra att dansa med.
+se-fetmats|Hur fann Fet-Mats fästmö honom efter fyrtiotvå år?|Han hade inte åldrats|Han hade skrivit|Han sjöng|Han hade samma hatt|Det hade hon.
+se-skogsra|Hur känner man igen Skogsrået?|Hon är ihålig baktill|Hon luktar fisk|Hon har tre armar|Hon röker pipa|Man ser det bara när hon går.
+se-lassemaja|Hur kom Lasse-Maja undan länsmännen?|Utklädd till kvinna|Genom att gräva|Genom att springa baklänges|Genom att ge sig|Han visade dem till och med vägen.
+se-silverpilen|Vilka stiger av i Kymlinge, säger man?|Bara de döda|Bara kontrollanter|Turister|Älgar|Det är dåliga förbindelser.
+se-nacken|Vad ska man ge Näcken för att lära sig spela fiol?|Ett fårlår|En fiol|Noter|En handduk|Är köttet magert stannar han vid stämningen.
+se-blenda|Hur besegrade Blenda den danska hären?|Hon bjöd den på middag|I schack|Med en jätte|Hon lät den gå vilse i skogen|Middagen var mycket lyckad.
+se-blakulla|Vad skickar vissa besökare på Blåkulla tillbaka med posten?|Stenar|Kvastar|Biljetten|Svarta katter|Med ett ursäktande brev.
+se-hoburg|Varför tackade Hoburgsgubben nej till dopet?|Tor var bjuden|Han hade inget att ta på sig|Det var för långt|Han tycker inte om barn|Han skickade en fin present.
+se-rosenbom|Vad ska man göra med gubben Rosenboms hatt?|Lyfta på den|Prova den|Borsta den|Köpa den|Det är där pengarna ska in.
+se-finn|Vad ville jätten Finn ha för domkyrkan i Lund?|Solen och månen|Trettio säckar guld|Varannan söndag|En ko|Han är kvar i kryptan.
+=|10|Alla fingrarna. Näcken kan börja lektionen.|Ta med ett fårlår, en torsdagskväll. Ett fett.
+=|8|Mycket bra. Bocken står fortfarande.|I kväll.
+=|6|Vittra har låtit dig gå förbi|Ropa bara innan du slår ut hett vatten.
+=|4|Skogsrået har sett dig framifrån|Ge henne inte ditt namn.
+=|2|Det räcker för att lyfta en hatt|Rosenbom tackar.
+=|0|Stallo tycker att du är mycket smart|Akta dig för komplimangen.

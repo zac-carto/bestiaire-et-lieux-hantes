@@ -42,10 +42,55 @@
    "Île Bouvet": "Bouvet Island",
    "Jan Mayen": "Jan Mayen",
    "3 et plus": "3 and more"
+  },
+  "no": {
+   "titre-seuil": "Bestiarium <small>og hjemsøkte steder<br>i Norge</small>",
+   "titre-carte": "Bestiarium <small>og hjemsøkte steder <span>i Norge</span></small>",
+   "Tous les départements": "Alle fylker",
+   "Choisissez un département": "Velg et fylke",
+   "Aucun département ne correspond.": "Ingen fylker passer.",
+   "Département, créature, lieu": "Fylke, vesen, sted",
+   "Départements": "Fylker",
+   "Département": "Fylke",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Antall sagn per fylke: vesener og steder",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "«Fylker»: velg ett, så faller natten over de andre.",
+   "Østfold": "Østfold",
+   "Akershus": "Akershus",
+   "Oslo": "Oslo",
+   "Innlandet": "Innlandet",
+   "Buskerud": "Buskerud",
+   "Vestfold": "Vestfold",
+   "Telemark": "Telemark",
+   "Agder": "Agder",
+   "Rogaland": "Rogaland",
+   "Vestland": "Vestland",
+   "Møre et Romsdal": "Møre og Romsdal",
+   "Trøndelag": "Trøndelag",
+   "Nordland": "Nordland",
+   "Troms": "Troms",
+   "Finnmark": "Finnmark",
+   "Svalbard": "Svalbard",
+   "Île Bouvet": "Bouvetøya",
+   "Jan Mayen": "Jan Mayen",
+   "3 et plus": "3 og flere"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "no": {
+   "Tradition orale": "Muntlig tradisjon",
+   "XVIIe siècle": "1600-tallet",
+   "XIIe siècle": "1100-tallet",
+   "XIIIe siècle (Eddas)": "1200-tallet (Edda)",
+   "1845 (contes d'Asbjørnsen)": "1845 (Asbjørnsens eventyr)",
+   "XIIIe siècle": "1200-tallet",
+   "XIXe siècle": "1800-tallet",
+   "XVIIIe siècle": "1700-tallet",
+   "Xe siècle": "900-tallet",
+   "Moyen Âge": "Middelalderen",
+   "XIXe siècle (contes d'Asbjørnsen)": "1800-tallet (Asbjørnsens eventyr)",
+   "Tradition samie": "Samisk tradisjon"
+  }
  },
  "cris": {
   "no-fredriksten": [

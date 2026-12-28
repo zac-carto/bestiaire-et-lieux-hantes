@@ -1,0 +1,21 @@
+is-gunnuhver|Hvað var tekið af Gunnu upp í skuldirnar?|Potturinn|Hesturinn|Nafnið|Bandhnykillinn|Hún fékk mjög stóran pott að lokum.
+is-marbendill|Hve oft hló marbendillinn?|Þrisvar|Einu sinni|Aldrei|Sjö sinnum|Bóndanum þótti það ekki fyndið.
+is-snaefell|Hvar kemur maður upp hjá Jules Verne ef maður fer inn um Snæfellsjökul?|Á Ítalíu|Í kjallaranum|Í París|Maður kemur ekki upp|Íslenski leiðsögumaðurinn sagði ekkert um það.
+is-nabrok|Hvað þarf að fá áður en nábrók er gerð?|Skriflegt samþykki vinarins|Málin hans|Svartan tvinna|Spegil|Sannur vinur les áður en hann skrifar undir.
+is-kerling|Hvað vildu tröllin þrjú gera með skóflunum?|Skera stykki af Íslandi|Finna heitt vatn|Grafa prest|Gróðursetja tré|Þau voru næstum búin. Það segja allir.
+is-bildudalur|Hvernig heyrist í skeljaskrímslinu?|Skeljarnar glamra|Það hóstar|Það syngur messu|Það heyrist ekki|Klingur, um nótt, í fjörugrjótinu.
+is-hvitserkur|Af hverju fór tröllið Hvítserkur að heiman?|Klukkan fór í taugarnar á því|Það var þyrst|Til að fá smá sól|Til að kjósa|Sólina fékk það engu að síður.
+is-djakninn|Af hverju segir djákninn á Myrká Garún en ekki Guðrún?|Hann getur ekki sagt Guð|Honum er kalt|Hann fer stúlknavillt|Hann vantar tunguna|Það hefði átt að vekja grun hjá henni.
+is-gryla|Hvað varð um fyrsta mann Grýlu?|Hún át hann|Hann er í vinnunni|Hann flúði til Noregs|Hann varð að kettinum|Henni leiddist hann.
+is-thorgeirsboli|Hvað dregur Þorgeirsboli á eftir sér?|Sína eigin húð|Plóg|Pott|Prest|Hinir draugarnir nota hana sem sleða.
+is-asbyrgi|Hvað gerði Ásbyrgi?|Hófur Sleipnis|Öxi dvergs|Skeið|Hnerri|Bara einn hófur. Hann hefur átta fætur.
+is-lagarfljot|Hvað ákvað nefnd árið 2014 um myndbandið af orminum?|Að það væri ósvikið|Að það væri óskýrt|Að taka það upp aftur|Að segja af sér|Sjö atkvæði gegn sex. Ormurinn sat hjá.
+is-hekla|Hvað sást fara inn í Heklu?|Járnhrafnar|Ferðamenn|Munkar|Kindur|Sálir, sögðu menn. Komnar að hlýja sér.
+is-katla|Hvað gat maður gert í brók Kötlu?|Hlaupið án þess að þreytast|Flogið|Talað við kindur|Verið ósýnilegur|Maður skilar því sem maður fær lánað.
+is-skogafoss|Hvað höfðu þeir upp úr krafsinu sem toguðu í kistu Þrasa?|Hring|Allt gullið|Kvef og regnboga|Þrasa|Hann er á safninu. Kistan ekki.
+=|10|Allir fingurnir. Loftur réttir þér bókina.|Hringdu ekki klukkunni of snemma.
+=|8|Mjög gott. Gjöf í skónum.|Grýla strikaði þig út af listanum, í ár.
+=|6|Álfarnir opna hliðið fyrir þér|Lokaðu því vel.
+=|4|Kartafla|Samt betra en grauturinn hennar Grýlu.
+=|2|Þú heldur í bandið|Eltu ekki hnykilinn.
+=|0|Sólin er að koma upp og enn er eftir að grafa|Margir munu taka mynd af þér.

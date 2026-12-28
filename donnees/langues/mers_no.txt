@@ -1,0 +1,261 @@
+# mers et pays du monde : français (ou code du pays) | traduction
+Océan Atlantique | Atlanterhavet
+Océan Pacifique | Stillehavet
+Océan Indien | Indiahavet
+Océan Arctique | Nordishavet
+Manche | Den engelske kanal
+Mer Méditerranée | Middelhavet
+Mer Adriatique | Adriaterhavet
+Mer Tyrrhénienne | Tyrrenhavet
+Mer Ionienne | Det joniske hav
+Mer du Nord | Nordsjøen
+Mer Baltique | Østersjøen
+Mer Noire | Svartehavet
+Mer Caspienne | Kaspihavet
+Mer Rouge | Rødehavet
+Mer d’Arabie | Arabiahavet
+Golfe du Bengale | Bengalbukta
+Mer de Chine méridionale | Sør-Kina-havet
+Mer du Japon | Japanhavet
+Mer des Caraïbes | Det karibiske hav
+Golfe du Mexique | Mexicogolfen
+Baie d’Hudson | Hudsonbukta
+Mer de Corail | Korallhavet
+Mer de Tasman | Tasmanhavet
+zw | Zimbabwe
+zm | Zambia
+ye | Jemen
+vn | Vietnam
+ve | Venezuela
+va | Vatikanstaten
+vu | Vanuatu
+uz | Usbekistan
+uy | Uruguay
+fm | Mikronesiaføderasjonen
+mh | Marshalløyene
+mp | Nord-Marianene
+vi | De amerikanske jomfruøyene
+gu | Guam
+as | Amerikansk Samoa
+pr | Puerto Rico
+us | USA
+gs | Sør-Georgia og Sør-Sandwichøyene
+io | Det britiske territoriet i Indiahavet
+sh | St. Helena
+pn | Pitcairnøyene
+ai | Anguilla
+fk | Falklandsøyene
+ky | Caymanøyene
+bm | Bermuda
+vg | De britiske jomfruøyene
+tc | Turks- og Caicosøyene
+ms | Montserrat
+je | Jersey
+gg | Guernsey
+im | Man
+gb | Storbritannia
+ae | De forente arabiske emirater
+ua | Ukraina
+ug | Uganda
+tm | Turkmenistan
+tr | Tyrkia
+tn | Tunisia
+tt | Trinidad og Tobago
+to | Tonga
+tg | Togo
+tl | Øst-Timor
+th | Thailand
+tz | Tanzania
+tj | Tadsjikistan
+tw | Taiwan
+sy | Syria
+ch | Sveits
+se | Sverige
+sz | Eswatini
+sr | Surinam
+ss | Sør-Sudan
+sd | Sudan
+lk | Sri Lanka
+es | Spania
+kr | Sør-Korea
+za | Sør-Afrika
+so | Somalia
+sb | Salomonøyene
+sk | Slovakia
+si | Slovenia
+sg | Singapore
+sl | Sierra Leone
+sc | Seychellene
+rs | Serbia
+sn | Senegal
+sa | Saudi-Arabia
+st | São Tomé og Príncipe
+sm | San Marino
+ws | Samoa
+vc | St. Vincent og Grenadinene
+lc | St. Lucia
+kn | Saint Kitts og Nevis
+rw | Rwanda
+ru | Russland
+ro | Romania
+qa | Qatar
+pt | Portugal
+pl | Polen
+ph | Filippinene
+pe | Peru
+py | Paraguay
+pg | Papua Ny-Guinea
+pa | Panama
+pw | Palau
+pk | Pakistan
+om | Oman
+no | Norge
+kp | Nord-Korea
+ng | Nigeria
+ne | Niger
+ni | Nicaragua
+nz | New Zealand
+nu | Niue
+ck | Cookøyene
+nl | Nederland
+aw | Aruba
+cw | Curaçao
+np | Nepal
+nr | Nauru
+na | Namibia
+mz | Mosambik
+ma | Marokko
+eh | Vest-Sahara
+me | Montenegro
+mn | Mongolia
+md | Moldova
+mc | Monaco
+mx | Mexico
+mu | Mauritius
+mr | Mauritania
+mt | Malta
+ml | Mali
+mv | Maldivene
+my | Malaysia
+mw | Malawi
+mg | Madagaskar
+mk | Nord-Makedonia
+lu | Luxemburg
+lt | Litauen
+li | Liechtenstein
+ly | Libya
+lr | Liberia
+ls | Lesotho
+lb | Libanon
+lv | Latvia
+la | Laos
+kg | Kirgisistan
+kw | Kuwait
+xk | Kosovo
+ki | Kiribati
+ke | Kenya
+kz | Kasakhstan
+jo | Jordan
+jp | Japan
+jm | Jamaica
+it | Italia
+il | Israel
+ps | Det palestinske området
+ie | Irland
+iq | Irak
+ir | Iran
+id | Indonesia
+in | India
+is | Island
+hu | Ungarn
+hn | Honduras
+ht | Haiti
+gy | Guyana
+gw | Guinea-Bissau
+gn | Guinea
+gt | Guatemala
+gd | Grenada
+gr | Hellas
+gh | Ghana
+de | Tyskland
+ge | Georgia
+gm | Gambia
+ga | Gabon
+fr | Frankrike
+pm | Saint-Pierre-et-Miquelon
+wf | Wallis og Futuna
+mf | Saint-Martin
+bl | Saint-Barthélemy
+pf | Fransk Polynesia
+nc | Ny-Caledonia
+tf | De franske sørterritorier
+ax | Åland
+fi | Finland
+fj | Fiji
+et | Etiopia
+ee | Estland
+er | Eritrea
+gq | Ekvatorial-Guinea
+sv | El Salvador
+eg | Egypt
+ec | Ecuador
+do | Den dominikanske republikk
+dm | Dominica
+dj | Djibouti
+gl | Grønland
+fo | Færøyene
+dk | Danmark
+cz | Tsjekkia
+cy | Kypros
+cu | Cuba
+hr | Kroatia
+ci | Elfenbenskysten
+cr | Costa Rica
+cd | Kongo
+cg | Kongo-Brazzaville
+km | Komorene
+co | Colombia
+cn | Kina
+mo | Macao SAR Kina
+hk | Hongkong SAR Kina
+cl | Chile
+td | Tsjad
+cf | Den sentralafrikanske republikk
+cv | Kapp Verde
+ca | Canada
+cm | Kamerun
+kh | Kambodsja
+mm | Myanmar (Burma)
+bi | Burundi
+bf | Burkina Faso
+bg | Bulgaria
+bn | Brunei
+br | Brasil
+bw | Botswana
+ba | Bosnia-Hercegovina
+bo | Bolivia
+bt | Bhutan
+bj | Benin
+bz | Belize
+be | Belgia
+by | Belarus
+bb | Barbados
+bd | Bangladesh
+bh | Bahrain
+bs | Bahamas
+az | Aserbajdsjan
+at | Østerrike
+au | Australia
+hm | Heard- og McDonaldøyene
+nf | Norfolkøya
+am | Armenia
+ar | Argentina
+ag | Antigua og Barbuda
+ao | Angola
+ad | Andorra
+dz | Algerie
+al | Albania
+af | Afghanistan
+aq | Antarktis
+sx | Sint Maarten
+tv | Tuvalu

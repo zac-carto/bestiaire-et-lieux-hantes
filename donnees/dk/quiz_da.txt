@@ -1,0 +1,21 @@
+dk-holger|Hvad rækker bonden frem, da Holger Danske vil give hånd?|En jernstang|En handske|En sild|Sin søster|Den gamle fandt den fast.
+dk-sirene|Hvad giver Den lille Havfrue for at få ben?|Sin stemme|Sit hår|En perle|Sit navn|I København tog man også hovedet. To gange.
+dk-gefion|Hvad pløjer Gefion Sverige med?|Sine fire sønner|En drage|En gaffel|Kongen|Forvandlet til okser. De trak godt.
+dk-krollebolle|Hvad hedder i dag som Krølle-Bølle?|En is|En ubåd|En parfume|Et ministerium|Med vanilje, naturligvis.
+dk-dragsholm|Hvorfor kom Den Grå Dame på Dragsholm tilbage?|For at sige tak|For at hævne sig|Efter sine nøgler|Til morgenmaden|Man havde kureret hendes tandpine.
+dk-isefjord|Hvad jog trolden ud af Isefjorden?|Et helgenhoved|En skat|Et tågehorn|En lugt|Måske det forkerte hoved. Sig det ikke til ham.
+dk-grendel|Hvorfor angreb Grendel kongens hal?|Larmen holdt ham vågen|Han ville have opskriften|Han frøs|Han ledte efter sin kat|Vi har alle sådan en nabo. Den ene eller den anden.
+dk-egeskov|Hvad sker der, hvis man flytter trædukken på Egeskov?|Slottet synker|Den græder|Taget åbner sig|Man bliver hertug|Til jul sover familien et andet sted.
+dk-jelling|Hvad er opkaldt efter kong Harald Blåtand?|Bluetooth|En tandpasta|En ost|En planet|Hans initialer er i din telefon.
+dk-molbo|Hvor satte molboerne et mærke for deres sunkne klokke?|På bådens side|På klokken|På naboens kort|På en bølge|Det var lige ovenover, på det tidspunkt.
+dk-voergaard|Hvor hurtigt vender Ingeborg Skeel tilbage til sit slot?|Et hanefjed om året|I galop|En drøm hvert århundrede|På ryggen af bygmesteren|Hun er halvvejs.
+dk-skagen|Hvad tog sognebørnene i Skagen med til gudstjeneste?|Skovle|Paraplyer|Liggestole|Deres seng|Tyve år, hver søndag.
+dk-nykur|Hvad er særligt ved nykurens hove?|De vender bagud|De lyser|Der er seks|De er af træ|Man tror altid, at den er på vej væk.
+dk-sassuma|Hvordan beroliger man Havets Moder?|Man reder hendes hår|Man synger falsk|Med fisk|Med en skriftlig undskyldning|Hun har ingen fingre til at gøre det selv.
+dk-tupilak|Hvordan slipper man fra sin tupilak, når den kommer tilbage?|Tilstår alt offentligt|Løber i ring|Skifter navn|Spiller død|Intet er mere ubehageligt.
+=|10|Alle fingrene. Holger giver dig hånden.|Ræk hellere jernstangen frem.
+=|8|Meget fint. Tag en is.|Krølle-Bølle skylder dig den.
+=|6|Klokken er dernede|Du har sat mærket det rigtige sted på båden.
+=|4|Nykuren ser ud til at gå sin vej|Se på hovene igen.
+=|2|Nok til at holde en skovl|Gudstjenesten er klokken ti.
+=|0|Havets Moder forstår dig|Hun har heller ingen fingre.

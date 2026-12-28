@@ -1,0 +1,261 @@
+# mers et pays du monde : français (ou code du pays) | traduction
+Océan Atlantique | Atlantshaf
+Océan Pacifique | Kyrrahaf
+Océan Indien | Indlandshaf
+Océan Arctique | Norður-Íshaf
+Manche | Ermarsund
+Mer Méditerranée | Miðjarðarhaf
+Mer Adriatique | Adríahaf
+Mer Tyrrhénienne | Tyrrenahaf
+Mer Ionienne | Jónahaf
+Mer du Nord | Norðursjór
+Mer Baltique | Eystrasalt
+Mer Noire | Svartahaf
+Mer Caspienne | Kaspíahaf
+Mer Rouge | Rauðahaf
+Mer d’Arabie | Arabíuhaf
+Golfe du Bengale | Bengalflói
+Mer de Chine méridionale | Suður-Kínahaf
+Mer du Japon | Japanshaf
+Mer des Caraïbes | Karíbahaf
+Golfe du Mexique | Mexíkóflói
+Baie d’Hudson | Hudsonflói
+Mer de Corail | Kóralhaf
+Mer de Tasman | Tasmanhaf
+zw | Simbabve
+zm | Sambía
+ye | Jemen
+vn | Víetnam
+ve | Venesúela
+va | Vatíkanið
+vu | Vanúatú
+uz | Úsbekistan
+uy | Úrúgvæ
+fm | Míkrónesía
+mh | Marshalleyjar
+mp | Norður-Maríanaeyjar
+vi | Bandarísku Jómfrúaeyjar
+gu | Gvam
+as | Bandaríska Samóa
+pr | Púertó Ríkó
+us | Bandaríkin
+gs | Suður-Georgía og Suður-Sandvíkureyjar
+io | Bresku Indlandshafseyjar
+sh | Sankti Helena
+pn | Pitcairn-eyjar
+ai | Angvilla
+fk | Falklandseyjar
+ky | Caymaneyjar
+bm | Bermúdaeyjar
+vg | Bresku Jómfrúaeyjar
+tc | Turks- og Caicoseyjar
+ms | Montserrat
+je | Jersey
+gg | Guernsey
+im | Mön
+gb | Bretland
+ae | Sameinuðu arabísku furstadæmin
+ua | Úkraína
+ug | Úganda
+tm | Túrkmenistan
+tr | Tyrkland
+tn | Túnis
+tt | Trínidad og Tóbagó
+to | Tonga
+tg | Tógó
+tl | Tímor-Leste
+th | Taíland
+tz | Tansanía
+tj | Tadsíkistan
+tw | Taívan
+sy | Sýrland
+ch | Sviss
+se | Svíþjóð
+sz | Esvatíní
+sr | Súrínam
+ss | Suður-Súdan
+sd | Súdan
+lk | Srí Lanka
+es | Spánn
+kr | Suður-Kórea
+za | Suður-Afríka
+so | Sómalía
+sb | Salómonseyjar
+sk | Slóvakía
+si | Slóvenía
+sg | Singapúr
+sl | Síerra Leóne
+sc | Seychelles-eyjar
+rs | Serbía
+sn | Senegal
+sa | Sádi-Arabía
+st | Saó Tóme og Prinsípe
+sm | San Marínó
+ws | Samóa
+vc | Sankti Vinsent og Grenadíneyjar
+lc | Sankti Lúsía
+kn | Sankti Kitts og Nevis
+rw | Rúanda
+ru | Rússland
+ro | Rúmenía
+qa | Katar
+pt | Portúgal
+pl | Pólland
+ph | Filippseyjar
+pe | Perú
+py | Paragvæ
+pg | Papúa Nýja-Gínea
+pa | Panama
+pw | Palá
+pk | Pakistan
+om | Óman
+no | Noregur
+kp | Norður-Kórea
+ng | Nígería
+ne | Níger
+ni | Níkaragva
+nz | Nýja-Sjáland
+nu | Niue
+ck | Cooks-eyjar
+nl | Holland
+aw | Arúba
+cw | Curacao
+np | Nepal
+nr | Nárú
+na | Namibía
+mz | Mósambík
+ma | Marokkó
+eh | Vestur-Sahara
+me | Svartfjallaland
+mn | Mongólía
+md | Moldóva
+mc | Mónakó
+mx | Mexíkó
+mu | Máritíus
+mr | Máritanía
+mt | Malta
+ml | Malí
+mv | Maldíveyjar
+my | Malasía
+mw | Malaví
+mg | Madagaskar
+mk | Norður-Makedónía
+lu | Lúxemborg
+lt | Litháen
+li | Liechtenstein
+ly | Líbía
+lr | Líbería
+ls | Lesótó
+lb | Líbanon
+lv | Lettland
+la | Laos
+kg | Kirgistan
+kw | Kúveit
+xk | Kósóvó
+ki | Kíribatí
+ke | Kenía
+kz | Kasakstan
+jo | Jórdanía
+jp | Japan
+jm | Jamaíka
+it | Ítalía
+il | Ísrael
+ps | Heimastjórnarsvæði Palestínumanna
+ie | Írland
+iq | Írak
+ir | Íran
+id | Indónesía
+in | Indland
+is | Ísland
+hu | Ungverjaland
+hn | Hondúras
+ht | Haítí
+gy | Gvæjana
+gw | Gínea-Bissá
+gn | Gínea
+gt | Gvatemala
+gd | Grenada
+gr | Grikkland
+gh | Gana
+de | Þýskaland
+ge | Georgía
+gm | Gambía
+ga | Gabon
+fr | Frakkland
+pm | Sankti Pierre og Miquelon
+wf | Wallis- og Fútúnaeyjar
+mf | Saint-Martin
+bl | Sankti Bartólómeusareyjar
+pf | Franska Pólýnesía
+nc | Nýja-Kaledónía
+tf | Frönsku suðlægu landsvæðin
+ax | Álandseyjar
+fi | Finnland
+fj | Fídjíeyjar
+et | Eþíópía
+ee | Eistland
+er | Erítrea
+gq | Miðbaugs-Gínea
+sv | El Salvador
+eg | Egyptaland
+ec | Ekvador
+do | Dóminíska lýðveldið
+dm | Dóminíka
+dj | Djíbútí
+gl | Grænland
+fo | Færeyjar
+dk | Danmörk
+cz | Tékkland
+cy | Kýpur
+cu | Kúba
+hr | Króatía
+ci | Fílabeinsströndin
+cr | Kostaríka
+cd | Kongó-Kinshasa
+cg | Kongó-Brazzaville
+km | Kómoreyjar
+co | Kólumbía
+cn | Kína
+mo | sérstjórnarsvæðið Makaó
+hk | sérstjórnarsvæðið Hong Kong
+cl | Síle
+td | Tsjad
+cf | Mið-Afríkulýðveldið
+cv | Grænhöfðaeyjar
+ca | Kanada
+cm | Kamerún
+kh | Kambódía
+mm | Mjanmar (Búrma)
+bi | Búrúndí
+bf | Búrkína Fasó
+bg | Búlgaría
+bn | Brúnei
+br | Brasilía
+bw | Botsvana
+ba | Bosnía og Hersegóvína
+bo | Bólivía
+bt | Bútan
+bj | Benín
+bz | Belís
+be | Belgía
+by | Hvíta-Rússland
+bb | Barbados
+bd | Bangladess
+bh | Barein
+bs | Bahamaeyjar
+az | Aserbaídsjan
+at | Austurríki
+au | Ástralía
+hm | Heard og McDonaldseyjar
+nf | Norfolkeyja
+am | Armenía
+ar | Argentína
+ag | Antígva og Barbúda
+ao | Angóla
+ad | Andorra
+dz | Alsír
+al | Albanía
+af | Afganistan
+aq | Suðurskautslandið
+sx | Sint Maarten
+tv | Túvalú

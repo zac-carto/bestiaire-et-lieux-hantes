@@ -34,10 +34,44 @@
    "1 à 3": "1 to 3",
    "4 à 6": "4 to 6",
    "7 et plus": "7 and more"
+  },
+  "is": {
+   "titre-seuil": "Þjóðsagnaverur <small>og reimleikastaðir<br>Íslands</small>",
+   "titre-carte": "Þjóðsagnaverur <small>og reimleikastaðir <span>Íslands</span></small>",
+   "Tous les départements": "Allir landshlutar",
+   "Choisissez un département": "Veldu landshluta",
+   "Aucun département ne correspond.": "Enginn landshluti passar.",
+   "Département, créature, lieu": "Landshluti, vera, staður",
+   "Départements": "Landshlutar",
+   "Département": "Landshluti",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Fjöldi sagna eftir landshlutum: verur og staðir",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "„Landshlutar“: veldu einn, og nóttin fellur yfir hina.",
+   "Région de Reykjavik": "Höfuðborgarsvæðið",
+   "Suðurnes": "Suðurnes",
+   "Ouest": "Vesturland",
+   "Fjords de l’Ouest": "Vestfirðir",
+   "Nord-Ouest": "Norðurland vestra",
+   "Nord-Est": "Norðurland eystra",
+   "Est": "Austurland",
+   "Sud": "Suðurland",
+   "1 à 3": "1 til 3",
+   "4 à 6": "4 til 6",
+   "7 et plus": "7 eða fleiri"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "is": {
+   "Tradition orale": "Munnmæli",
+   "Vers 1700": "Um 1700",
+   "XVIIe siècle": "17. öld",
+   "XIVe siècle (saga)": "14. öld (saga)",
+   "Xe siècle": "10. öld",
+   "XIXe siècle (contes de Jón Árnason)": "19. öld (þjóðsögur Jóns Árnasonar)",
+   "XVIIIe siècle": "18. öld",
+   "XIVe siècle (Saga de Grettir)": "14. öld (Grettis saga)",
+   "XIIIe siècle": "13. öld"
+  }
  },
  "cris": {
   "is-huldufolk": [

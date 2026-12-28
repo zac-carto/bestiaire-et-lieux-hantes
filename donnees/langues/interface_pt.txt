@@ -1,0 +1,207 @@
+# français | traduction (les noms de pays et de territoires viennent du CLDR)
+auteur | Autor: Zacharie Bonnin
+Langue | Língua
+Plein écran | Ecrã inteiro
+Quitter le plein écran | Sair do ecrã inteiro
+Passer en plein écran | Passar a ecrã inteiro
+Compris | Percebido
+Annuler | Cancelar
+Mettez un casque, il y a du son. | Ponha auscultadores, há som.
+Votre téléphone ne le permet pas depuis une page. Touchez Partager, puis « Sur l’écran d’accueil » : la carte s’ouvrira en grand. | O seu telemóvel não o permite a partir de uma página. Toque em Partilhar e depois em «Adicionar ao ecrã principal»: o mapa abrirá em grande.
+Pour en sortir : retouchez le petit bouton cadre sur la carte. La touche Retour du téléphone, elle, revient à l’action précédente. | Para sair: toque de novo no pequeno botão em moldura no mapa. A tecla Voltar do telemóvel regressa à ação anterior.
+Pour en sortir : touche Échap, ou le même bouton sur la carte. | Para sair: tecla Esc, ou o mesmo botão no mapa.
+Agrandir ou réduire le panneau | Aumentar ou reduzir o painel
+Ce que l’on évitait de nommer après la tombée du jour, et les endroits où il valait mieux ne pas s’attarder. | O que se evitava nomear depois do anoitecer, e os sítios onde mais valia não demorar.
+Chercher une créature, un lieu ou une commune | Procurar uma criatura, um lugar ou um concelho
+Créature, lieu ou commune | Criatura, lugar ou concelho
+Au hasard | Ao acaso
+Familles | Famílias
+Tout afficher | Mostrar tudo
+Déplier les familles | Abrir as famílias
+Bestiaire | Bestiário
+Lieux | Lugares
+Dragons et serpents | Dragões e serpentes
+Loups et bêtes étranges | Lobos e feras estranhas
+Chevaux enchantés | Cavalos encantados
+Lutins et petit peuple | Duendes e gente miúda
+Fées et dames des eaux | Fadas e damas das águas
+Géants et ogres | Gigantes e ogres
+Revenants et croque-mitaines | Almas penadas e papões
+Figures de roman et d’histoire | Figuras de romance e de história
+Châteaux et prisons | Castelos e prisões
+Abbayes et cimetières | Abadias e cemitérios
+Forêts enchantées | Florestas encantadas
+Lacs, fontaines et phares | Lagos, fontes e faróis
+Grottes et rochers du Diable | Grutas e rochedos do Diabo
+Rues et maisons maudites | Ruas e casas malditas
+Créature, là où la légende la place | Criatura, onde a lenda a põe
+Lieu hanté ou magique | Lugar assombrado ou mágico
+Créature régionale | Criatura regional
+: choisissez-la pour éclairer la zone où on la raconte | : escolha-a para iluminar a zona onde se conta
+Zacharie Bonnin, géomaticien-cartographe, 2026. | Zacharie Bonnin, geomático e cartógrafo, 2026.
+pied | Histórias recontadas a partir da Wikipédia e das fontes citadas em cada ficha, traduzidas do francês. Imagens: obras livres do Wikimedia Commons, recortadas, escurecidas e animadas; autor e licença na imagem aumentada. Quando não se encontrou imagem livre da criatura, substitui-a uma criatura semelhante de outra tradição, e a legenda di-lo. Mapa de base: OpenFreeMap (OpenStreetMap), Natural Earth. Música: composição original. Gritos e sons: montados a partir de gravações livres da Wildfire Games (0 A.D.), VoxeLibre e Freesound, <a href="sons/CREDITS.txt">autores e licenças</a> (CC BY-SA 4.0). Ícones: game-icons.net (CC BY 3.0). Bandeiras e brasões: Wikimedia Commons e flag-icons, <a href="donnees/drapeaux.txt">lista</a>.
+Paramètres | Definições
+Son | Som
+Musique | Música
+Bruitages | Efeitos sonoros
+activé | ligado
+coupé | desligado
+Aide | Ajuda
+Revoir le tutoriel | Rever o tutorial
+Revenir au menu de départ | Voltar ao menu inicial
+Fermer | Fechar
+Carte | Mapa
+Quiz | Quiz
+Passer | Saltar
+Touchez un médaillon | Toque num medalhão
+une créature | uma criatura
+un lieu | um lugar
+Son histoire s’ouvre, avec son bruit. | A sua história abre-se, com o seu som.
+Triez | Filtre
+Touchez Bestiaire ou Lieux pour n’en voir qu’un. La petite flèche déplie les familles. | Toque em Bestiário ou Lugares para ver só um. A setinha abre as famílias.
+Cherchez près de chez vous | Procure perto de casa
+Réglez | Ajuste
+Paramètres : la langue, la musique et les bruitages. À côté, le plein écran. | Definições: língua, música e efeitos sonoros. Ao lado, o ecrã inteiro.
+{n} créature | {n} criatura
+{n} créatures | {n} criaturas
+{n} lieu | {n} lugar
+{n} lieux | {n} lugares
+rien, pour l’instant | nada, por agora
+Rien de recensé ici. Du moins, personne n’est revenu en parler. | Nada registado aqui. Pelo menos, ninguém voltou para contar.
+Rien ne correspond. Essayez une commune ou un département voisin. | Nada corresponde. Experimente um concelho vizinho.
+aucune | nenhuma
+Retour | Voltar
+Agrandir | Aumentar
+Réduire | Reduzir
+equivalent | Imagem equivalente: uma criatura ou um lugar parecido, de outra tradição.
+Si vous y allez | Se lá for
+Si vous le croisez | Se o encontrar
+Ce qu’on en sait. | O que se sabe.
+Lieu | Lugar
+Famille | Família
+Repère | Época
+Position | Posição
+Source | Fonte
+Ce qui rôde à côté | O que ronda por perto
+au même endroit | no mesmo sítio
+à {n} km à vol d’oiseau | a {n} km em linha reta
+Site précis cité par la légende | Sítio exato citado pela lenda
+Repère au centre de la commune citée | Marca no centro da localidade citada
+Repère indicatif : l’endroit exact n’est pas donné | Marca indicativa: o sítio exato não é dado
+siecle | Século {A}
+siecles | Séculos {A}-{B}
+Où êtes-vous ? | Onde está?
+Qui vous regarde ? | Quem está a olhar para si?
+Il vous reste {n} doigts sur 10 | Restam-lhe {n} dedos em 10
+Il vous reste {n} doigt sur 10 | Resta-lhe {n} dedo em 10
+Image à reconnaître | Imagem a reconhecer
+Question {n} sur 10 | Pergunta {n} de 10
+Exact. | Certo.
+Raté, un doigt en moins. | Errado, menos um dedo.
+Rejouer | Jogar outra vez
+Lire la fiche : {n} | Ler a ficha: {n}
+Créature régionale : la zone éclairée montre les départements où on la raconte | Criatura regional: a zona iluminada mostra onde se conta
+Continent et pays | Continente e país
+Changer de pays | Mudar de país
+Le monde entier | O mundo inteiro
+bientôt | em breve
+légendes | lendas
+Pas de connexion. Réessayez. | Sem ligação. Tente de novo.
+{p} : pas encore de légendes ici. | {p}: ainda não há lendas aqui.
+Voir tout le pays | Ver o país inteiro
+Voyagez | Viaje
+Ce bouton change de pays. | Este botão muda de país.
+titre-page | Bestiário e lugares assombrados
+Entrer | Entrar
+Touchez l’écran pour continuer | Toque no ecrã para continuar
+Outre-mer | Ultramar
+Installer la carte sur l’écran d’accueil | Instalar o mapa no ecrã principal
+Antilles néerlandaises | Antilhas neerlandesas
+Alaska, Hawaï et îles | Alasca, Havai e ilhas
+Saint-Eustache | Santo Eustáquio
+Alaska | Alasca
+Hawaï | Havai
+Îles et territoires d’outre-mer | Ilhas e territórios ultramarinos
+Sainte-Hélène, Ascension et Tristan da Cunha | Santa Helena, Ascensão e Tristão da Cunha
+Géorgie du Sud | Geórgia do Sul
+Monstres des mers et des lacs | Monstros dos mares e dos lagos
+Vaisseaux fantômes et épaves | Navios fantasmas e naufrágios
+Îles fantômes et terres englouties | Ilhas fantasmas e terras submersas
+Origine | Origem
+Eaux internationales | Águas internacionais
+Îles lointaines | Ilhas distantes
+Îles Féroé et Groenland | Ilhas Féroe e Gronelândia
+Archipel d’Åland | Arquipélago de Åland
+Territoire du quiz | Território do quiz
+Préparation des questions… | A preparar as perguntas…
+Canaries, Ceuta et Melilla | Canárias, Ceuta e Melilha
+Açores et Madère | Açores e Madeira
+Melilla | Melilha
+Açores | Açores
+Madère | Madeira
+Apparitions | Aparições
+Europe | Europa
+Afrique | África
+Asie | Ásia
+Amérique du Nord | América do Norte
+Amérique du Sud | América do Sul
+Océanie | Oceania
+France | França
+Allemagne | Alemanha
+Belgique | Bélgica
+Suisse | Suíça
+Pays-Bas | Países Baixos
+Andorre | Andorra
+Monaco | Mônaco
+Liechtenstein | Liechtenstein
+Guadeloupe | Guadalupe
+Martinique | Martinica
+Guyane | Guiana Francesa
+La Réunion | Reunião
+Mayotte | Mayotte
+Saint-Pierre-et-Miquelon | São Pedro e Miquelão
+Saint-Barthélemy | São Bartolomeu
+Saint-Martin | São Martinho
+Terres australes et antarctiques | Territórios Franceses do Sul
+Wallis-et-Futuna | Wallis e Futuna
+Polynésie française | Polinésia Francesa
+Nouvelle-Calédonie | Nova Caledônia
+Canada | Canadá
+États-Unis | Estados Unidos
+Nauru | Nauru
+Aruba | Aruba
+Curaçao | Curaçao
+Porto Rico | Porto Rico
+Îles Vierges américaines | Ilhas Virgens Americanas
+Guam | Guam
+Îles Mariannes du Nord | Ilhas Marianas do Norte
+Samoa américaines | Samoa Americana
+Royaume-Uni | Reino Unido
+Irlande | Irlanda
+Île de Man | Ilha de Man
+Jersey | Jersey
+Guernesey | Guernsey
+Gibraltar | Gibraltar
+Bermudes | Bermudas
+Îles Caïmans | Ilhas Cayman
+Îles Vierges britanniques | Ilhas Virgens Britânicas
+Anguilla | Anguila
+Montserrat | Montserrat
+Îles Turks-et-Caïcos | Ilhas Turcas e Caicos
+Îles Malouines | Ilhas Malvinas
+Îles Pitcairn | Ilhas Pitcairn
+Suède | Suécia
+Norvège | Noruega
+Danemark | Dinamarca
+Finlande | Finlândia
+Islande | Islândia
+Île Bouvet | Ilha Bouvet
+Îles Féroé | Ilhas Faroé
+Groenland | Groenlândia
+Îles Åland | Ilhas Aland
+Espagne | Espanha
+Portugal | Portugal
+Italie | Itália
+Saint-Marin | San Marino
+Vatican | Cidade do Vaticano
+Îles Canaries | Ilhas Canárias

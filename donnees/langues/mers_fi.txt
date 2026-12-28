@@ -1,0 +1,261 @@
+# mers et pays du monde : français (ou code du pays) | traduction
+Océan Atlantique | Atlantin valtameri
+Océan Pacifique | Tyynimeri
+Océan Indien | Intian valtameri
+Océan Arctique | Pohjoinen jäämeri
+Manche | Englannin kanaali
+Mer Méditerranée | Välimeri
+Mer Adriatique | Adrianmeri
+Mer Tyrrhénienne | Tyrrhenanmeri
+Mer Ionienne | Joonianmeri
+Mer du Nord | Pohjanmeri
+Mer Baltique | Itämeri
+Mer Noire | Mustameri
+Mer Caspienne | Kaspianmeri
+Mer Rouge | Punainenmeri
+Mer d’Arabie | Arabianmeri
+Golfe du Bengale | Bengalinlahti
+Mer de Chine méridionale | Etelä-Kiinan meri
+Mer du Japon | Japaninmeri
+Mer des Caraïbes | Karibianmeri
+Golfe du Mexique | Meksikonlahti
+Baie d’Hudson | Hudsoninlahti
+Mer de Corail | Korallimeri
+Mer de Tasman | Tasmaninmeri
+zw | Zimbabwe
+zm | Sambia
+ye | Jemen
+vn | Vietnam
+ve | Venezuela
+va | Vatikaani
+vu | Vanuatu
+uz | Uzbekistan
+uy | Uruguay
+fm | Mikronesia
+mh | Marshallinsaaret
+mp | Pohjois-Mariaanit
+vi | Yhdysvaltain Neitsytsaaret
+gu | Guam
+as | Amerikan Samoa
+pr | Puerto Rico
+us | Yhdysvallat
+gs | Etelä-Georgia ja Eteläiset Sandwichinsaaret
+io | Brittiläinen Intian valtameren alue
+sh | Saint Helena
+pn | Pitcairn
+ai | Anguilla
+fk | Falklandinsaaret
+ky | Caymansaaret
+bm | Bermuda
+vg | Brittiläiset Neitsytsaaret
+tc | Turks- ja Caicossaaret
+ms | Montserrat
+je | Jersey
+gg | Guernsey
+im | Mansaari
+gb | Iso-Britannia
+ae | Arabiemiirikunnat
+ua | Ukraina
+ug | Uganda
+tm | Turkmenistan
+tr | Turkki
+tn | Tunisia
+tt | Trinidad ja Tobago
+to | Tonga
+tg | Togo
+tl | Itä-Timor
+th | Thaimaa
+tz | Tansania
+tj | Tadžikistan
+tw | Taiwan
+sy | Syyria
+ch | Sveitsi
+se | Ruotsi
+sz | Eswatini
+sr | Suriname
+ss | Etelä-Sudan
+sd | Sudan
+lk | Sri Lanka
+es | Espanja
+kr | Etelä-Korea
+za | Etelä-Afrikka
+so | Somalia
+sb | Salomonsaaret
+sk | Slovakia
+si | Slovenia
+sg | Singapore
+sl | Sierra Leone
+sc | Seychellit
+rs | Serbia
+sn | Senegal
+sa | Saudi-Arabia
+st | São Tomé ja Príncipe
+sm | San Marino
+ws | Samoa
+vc | Saint Vincent ja Grenadiinit
+lc | Saint Lucia
+kn | Saint Kitts ja Nevis
+rw | Ruanda
+ru | Venäjä
+ro | Romania
+qa | Qatar
+pt | Portugali
+pl | Puola
+ph | Filippiinit
+pe | Peru
+py | Paraguay
+pg | Papua-Uusi-Guinea
+pa | Panama
+pw | Palau
+pk | Pakistan
+om | Oman
+no | Norja
+kp | Pohjois-Korea
+ng | Nigeria
+ne | Niger
+ni | Nicaragua
+nz | Uusi-Seelanti
+nu | Niue
+ck | Cookinsaaret
+nl | Alankomaat
+aw | Aruba
+cw | Curaçao
+np | Nepal
+nr | Nauru
+na | Namibia
+mz | Mosambik
+ma | Marokko
+eh | Länsi-Sahara
+me | Montenegro
+mn | Mongolia
+md | Moldova
+mc | Monaco
+mx | Meksiko
+mu | Mauritius
+mr | Mauritania
+mt | Malta
+ml | Mali
+mv | Malediivit
+my | Malesia
+mw | Malawi
+mg | Madagaskar
+mk | Pohjois-Makedonia
+lu | Luxemburg
+lt | Liettua
+li | Liechtenstein
+ly | Libya
+lr | Liberia
+ls | Lesotho
+lb | Libanon
+lv | Latvia
+la | Laos
+kg | Kirgisia
+kw | Kuwait
+xk | Kosovo
+ki | Kiribati
+ke | Kenia
+kz | Kazakstan
+jo | Jordania
+jp | Japani
+jm | Jamaika
+it | Italia
+il | Israel
+ps | Palestiinalaisalue
+ie | Irlanti
+iq | Irak
+ir | Iran
+id | Indonesia
+in | Intia
+is | Islanti
+hu | Unkari
+hn | Honduras
+ht | Haiti
+gy | Guyana
+gw | Guinea-Bissau
+gn | Guinea
+gt | Guatemala
+gd | Grenada
+gr | Kreikka
+gh | Ghana
+de | Saksa
+ge | Georgia
+gm | Gambia
+ga | Gabon
+fr | Ranska
+pm | Saint-Pierre ja Miquelon
+wf | Wallis ja Futuna
+mf | Saint-Martin
+bl | Saint-Barthélemy
+pf | Ranskan Polynesia
+nc | Uusi-Kaledonia
+tf | Ranskan eteläiset ja antarktiset alueet
+ax | Ahvenanmaa
+fi | Suomi
+fj | Fidži
+et | Etiopia
+ee | Viro
+er | Eritrea
+gq | Päiväntasaajan Guinea
+sv | El Salvador
+eg | Egypti
+ec | Ecuador
+do | Dominikaaninen tasavalta
+dm | Dominica
+dj | Djibouti
+gl | Grönlanti
+fo | Färsaaret
+dk | Tanska
+cz | Tšekki
+cy | Kypros
+cu | Kuuba
+hr | Kroatia
+ci | Norsunluurannikko
+cr | Costa Rica
+cd | Kongon demokraattinen tasavalta
+cg | Kongon tasavalta
+km | Komorit
+co | Kolumbia
+cn | Kiina
+mo | Macao – Kiinan erityishallintoalue
+hk | Hongkong – Kiinan erityishallintoalue
+cl | Chile
+td | Tšad
+cf | Keski-Afrikan tasavalta
+cv | Kap Verde
+ca | Kanada
+cm | Kamerun
+kh | Kambodža
+mm | Myanmar (Burma)
+bi | Burundi
+bf | Burkina Faso
+bg | Bulgaria
+bn | Brunei
+br | Brasilia
+bw | Botswana
+ba | Bosnia ja Hertsegovina
+bo | Bolivia
+bt | Bhutan
+bj | Benin
+bz | Belize
+be | Belgia
+by | Valko-Venäjä
+bb | Barbados
+bd | Bangladesh
+bh | Bahrain
+bs | Bahama
+az | Azerbaidžan
+at | Itävalta
+au | Australia
+hm | Heard ja McDonaldinsaaret
+nf | Norfolkinsaari
+am | Armenia
+ar | Argentiina
+ag | Antigua ja Barbuda
+ao | Angola
+ad | Andorra
+dz | Algeria
+al | Albania
+af | Afganistan
+aq | Antarktis
+sx | Sint Maarten
+tv | Tuvalu

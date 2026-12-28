@@ -44,10 +44,53 @@
    "Bonaire": "Bonaire",
    "Saba": "Saba",
    "Saint-Eustache": "Sint Eustatius"
+  },
+  "nl": {
+   "titre-seuil": "Bestiarium <small>en spookplekken<br>van Nederland</small>",
+   "titre-carte": "Bestiarium <small>en spookplekken <span>van Nederland</span></small>",
+   "Tous les départements": "Alle provincies en eilanden",
+   "Choisissez un département": "Kies een provincie",
+   "Aucun département ne correspond.": "Geen provincie gevonden.",
+   "Département, créature, lieu": "Provincie, wezen, plek",
+   "Départements": "Provincies",
+   "Département": "Provincie",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Aantal sagen per provincie: wezens en plekken",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "‘Provincies’: kies er een, en over de andere valt de nacht.",
+   "Groningue": "Groningen",
+   "Frise": "Friesland",
+   "Drenthe": "Drenthe",
+   "Overijssel": "Overijssel",
+   "Flevoland": "Flevoland",
+   "Gueldre": "Gelderland",
+   "Utrecht": "Utrecht",
+   "Hollande-Septentrionale": "Noord-Holland",
+   "Hollande-Méridionale": "Zuid-Holland",
+   "Zélande": "Zeeland",
+   "Brabant-Septentrional": "Noord-Brabant",
+   "Limbourg": "Limburg",
+   "Aruba": "Aruba",
+   "Curaçao": "Curaçao",
+   "Sint Maarten": "Sint Maarten",
+   "Bonaire": "Bonaire",
+   "Saba": "Saba",
+   "Saint-Eustache": "Sint Eustatius",
+   "3 ou 4": "3 of 4",
+   "5 et plus": "5 en meer",
+   "3 et plus": "3 en meer"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "nl": {
+   "XVIIe siècle": "17e eeuw",
+   "XVIe siècle": "16e eeuw",
+   "Tradition orale": "Mondelinge overlevering",
+   "XIIIe siècle": "13e eeuw",
+   "XIIe siècle": "12e eeuw",
+   "Temps de l'esclavage": "Tijd van de slavernij",
+   "1er juillet 1863": "1 juli 1863",
+   "XXe siècle": "20e eeuw"
+  }
  },
  "classes": [
   [

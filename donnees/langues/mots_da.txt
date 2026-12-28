@@ -1,0 +1,24 @@
+# mots des dates et des licences : français | traduction
+Début du | Begyndelsen af
+Fin du | Slutningen af
+Vers | Omkring
+avant J.-C. | f.Kr.
+Avant | Før
+Moyen Âge | Middelalderen
+Tradition orale | Mundtlig overlevering
+Tradition locale | Lokal overlevering
+Antiquité | Oldtiden
+selon la légende | ifølge sagnet
+légende | sagn
+tradition | overlevering
+Date inconnue | Ukendt dato
+sans date | udateret
+Domaine public | Offentligt domæne
+Sans restriction connue | Ingen kendte begrænsninger
+Licence Art Libre | Free Art License
+années | årene
+publication | udgivelse
+début du | begyndelsen af
+fin du | slutningen af
+vers | omkring
+avant | før

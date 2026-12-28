@@ -33,10 +33,37 @@
    "Andorre-la-Vieille": "Andorra la Vella",
    "Sant Julià de Lòria": "Sant Julià de Lòria",
    "Escaldes-Engordany": "Escaldes-Engordany"
+  },
+  "ca": {
+   "titre-seuil": "Bestiari <small>i llocs embruixats<br>d’Andorra</small>",
+   "titre-carte": "Bestiari <small>i llocs embruixats <span>d’Andorra</span></small>",
+   "Tous les départements": "Totes les parròquies",
+   "Choisissez un département": "Trieu una parròquia",
+   "Aucun département ne correspond.": "No hi ha cap parròquia que coincideixi.",
+   "Département, créature, lieu": "Parròquia, criatura, lloc",
+   "Départements": "Parròquies",
+   "Département": "Parròquia",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de llegendes per parròquia: criatures i llocs",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "«Parròquies»: trieu-ne una, i la nit cau sobre les altres.",
+   "Canillo": "Canillo",
+   "Encamp": "Encamp",
+   "Ordino": "Ordino",
+   "La Massana": "La Massana",
+   "Andorre-la-Vieille": "Andorra la Vella",
+   "Sant Julià de Lòria": "Sant Julià de Lòria",
+   "Escaldes-Engordany": "Escaldes-Engordany",
+   "3 ou 4": "3 o 4",
+   "5 et plus": "5 i més",
+   "3 et plus": "3 i més"
   }
  },
  "mots": {
-  "en": {}
+  "en": {},
+  "ca": {
+   "Tradition orale": "Tradició oral",
+   "Moyen Âge": "Edat mitjana",
+   "XVIIIe siècle": "Segle XVIII"
+  }
  },
  "classes": [
   [
