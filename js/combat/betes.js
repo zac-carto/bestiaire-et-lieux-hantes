@@ -189,7 +189,7 @@ const Betes = (() => {
       },
       dos(g, k, p, s) { cheveux(g, s, s.tx - 8, s.ty - 24, 20, 58, [120, 150, 80], [14, 26, 18], 14); } },
 
-    'us-mothman': { nom: 'Mothman', famille: 'bete', force: 4, vitesse: 4, decor: 'pont', lueur: [255, 40, 30], halo: [255, 180, 170], T: 80, C: 46, J: 50, B: 38, A: 40, voute: 8, coups: ['griffe', 'pied', 'griffeBas', 'balayage', 'griffeAir', 'piedAir'], portee: 1.05, pouvoir: 'pique', couleur: [240, 40, 40],
+    'us-mothman': { nom: 'Mothman', famille: 'bete', force: 3, vitesse: 4, decor: 'pont', lueur: [255, 40, 30], halo: [255, 180, 170], T: 80, C: 46, J: 50, B: 38, A: 40, voute: 8, coups: ['griffe', 'pied', 'griffeBas', 'balayage', 'griffeAir', 'piedAir'], portee: 1.05, pouvoir: 'pique', couleur: [240, 40, 40],
       peindre(k) {
         const f = M([66, 60, 62], [14, 12, 16], [178, 166, 158], 'poil', 10), n = M([92, 82, 78], [28, 22, 24], [212, 198, 184], 'poil', 18);
         k.tronc = morceau(-60, -116, 60, 34, g => { peindre(g, [[-13, 12], [-17, -26], [-26, -60], [-20, -86], [0, -95], [19, -86], [26, -60], [16, -26], [12, 12], [0, 18]], f, { sens: 92 }); peindre(g, [[-24, -72], [-18, -92], [0, -99], [20, -92], [27, -72], [12, -56], [0, -52], [-12, -56]], n, { sens: 95 }); });
