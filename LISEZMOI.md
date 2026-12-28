@@ -67,7 +67,7 @@ Sans image, la carte affiche le pictogramme. Ouverte par double-clic, la page mo
 
 ## Paquets et chargement
 
-De loin, les médaillons trop serrés se regroupent en paquets avec leur nombre (`regrouper`, `js/carte.js`) ; ils s'ouvrent quand on zoome ou qu'on les touche. Chaque pays est coupé en trois sortes de fichiers, chargés seulement au besoin : `pays/xx.js`, `pays/xx-regions.js`, `pays/langues/xx-yy.js`. Les visages ne se chargent que pour les créatures visibles.
+De loin, les médaillons trop serrés se regroupent en paquets avec leur nombre (`regrouper`, `js/carte.js`) ; ils s'ouvrent quand on les touche, et disparaissent dès que l'échelle marque 200 km ou moins. Chaque pays est coupé en trois sortes de fichiers, chargés seulement au besoin : `pays/xx.js`, `pays/xx-regions.js`, `pays/langues/xx-yy.js`. Les visages ne se chargent que pour les créatures visibles.
 
 ## Ajouter un pays
 

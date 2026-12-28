@@ -242,9 +242,12 @@ function reglerMonde() {
    De loin, les médaillons qui se marcheraient dessus forment un paquet, avec leur nombre ; il s'ouvre quand on s'approche.
    De près, deux créatures peuvent encore partager un lieu (Metz) ou se toucher : elles s'écartent, et un filet les relie à leur vrai point. */
 // Rayon selon le zoom. Quand un filtre laisse peu de monde, les médaillons grandissent.
-const PALIERS = [[3.6, 13], [4.8, 14.5], [5.6, 16.5], [6.6, 20], [8.6, 32]], FIN_PAQUETS = 9.4; // au-delà de ce zoom, plus de paquets
+const PALIERS = [[3.6, 5.5], [4.2, 7], [4.8, 10.5], [5.6, 14.5], [6.6, 19], [8.6, 32]], PALIERS_PAQUETS = [[3.6, 13], [4.8, 14.5], [5.6, 16.5], [6.6, 20], [8.6, 32]];
+// Les paquets s'arrêtent dès que l'échelle, en bas de la carte, marque 200 km ou moins (elle passe de 300 à 200 quand sa largeur couvre moins de 300 km)
+const ECHELLE = 130, zoomSansPaquets = lat => Math.log2(ECHELLE * 78.2715 * Math.cos(lat * Math.PI / 180) / 300);
+let enPaquets = false;
 const ampleur = () => affichees().length > 130 ? 1 : affichees().length > 60 ? 1.1 : 1.25;
-const paliers = () => PALIERS.map(([z, r]) => [z + recul, Math.min(32, r * ampleur())]);
+const paliers = () => (enPaquets ? PALIERS_PAQUETS : PALIERS).map(([z, r]) => [z + recul, Math.min(32, r * ampleur())]);
 const rayon = z => { const p = paliers(); if (z <= p[0][0]) return p[0][1]; for (let i = 1; i < p.length; i++) if (z < p[i][0]) return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (z - p[i - 1][0]) / (p[i][0] - p[i - 1][0]); return 32; };
 const versPixel = ([lon, lat], ech) => [(lon + 180) / 360 * ech, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * ech];
 const versLngLat = ([x, y], ech) => [x / ech * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y / ech))) * 180 / Math.PI];
@@ -254,7 +257,7 @@ const rayonPaquet = (n, z) => Math.min(30, rayon(z) * 0.62 + 5 + 3.2 * Math.log2
 const plans = new Map(); let planDe = '';
 function regrouper(k) {
   const cle = 'g' + k; if (plans.has(cle)) return plans.get(cle);
-  const z = k / 2, ech = 512 * 2 ** z, liste = affichees(), seuls = depChoisi || z >= FIN_PAQUETS || liste.length < 13, portee = 2.35 * rayon(z), articles = [], pris = new Set();
+  const z = k / 2, ech = 512 * 2 ** z, liste = affichees(), seuls = depChoisi || !enPaquets || liste.length < 13, portee = 2.35 * rayon(z), articles = [], pris = new Set();
   const pts = liste.map(c => ({ c, p: versPixel(lieuDe(c), ech) }));
   if (!seuls) {
     const voisins = pts.map((a, i) => pts.reduce((l, b, j) => { if (a.c.id !== selection && b.c.id !== selection && Math.abs(a.p[0] - b.p[0]) < portee && Math.hypot(a.p[0] - b.p[0], a.p[1] - b.p[1]) < portee) l.push(j); return l; }, []));
@@ -311,6 +314,7 @@ const auZoom = () => { const z = carte.getZoom(); if (z > zMonde - 0.3 && Math.a
 function dessiner() {
   if (!pretes) return;
   zDessine = carte.getZoom();
+  const loin = zDessine <= zoomSansPaquets(carte.getCenter().lat); if (loin !== enPaquets) { enPaquets = loin; plans.clear(); ampleurVue = 0; }
   if (ampleurVue !== ampleur()) { ampleurVue = ampleur(); carte.setLayoutProperty('creatures', 'icon-size', tailleIcone()); }
   const d = placer(carte.getZoom());
   carte.getSource('creatures').setData(d.points);
@@ -323,8 +327,8 @@ function ouvrirPaquet(liste) {
   const b = [[180, 90], [-180, -90]], z = carte.getZoom();
   for (const c of liste) { const [x, y] = lieuDe(c); b[0][0] = Math.min(b[0][0], x); b[0][1] = Math.min(b[0][1], y); b[1][0] = Math.max(b[1][0], x); b[1][1] = Math.max(b[1][1], y); }
   Ambiance.bruit('page');
-  const m = marges(), v = carte.cameraForBounds(b, { padding: { top: m.top + 30, right: m.right + 30, bottom: m.bottom + 30, left: m.left + 30 }, maxZoom: FIN_PAQUETS + 0.2 });
-  carte.easeTo({ center: v?.center || b[0], zoom: Math.max(z + 1.2, Math.min(v?.zoom ?? 9, z + 4)), animate: !calme, duration: 900 });
+  const m = marges(), v = carte.cameraForBounds(b, { padding: { top: m.top + 30, right: m.right + 30, bottom: m.bottom + 30, left: m.left + 30 }, maxZoom: 8 });
+  carte.easeTo({ center: v?.center || b[0], zoom: Math.max(z + 0.6, zoomSansPaquets((b[0][1] + b[1][1]) / 2) + 0.15, Math.min(v?.zoom ?? 8, z + 4)), animate: !calme, duration: 900 });
 }
 
 let zoneVue = '';
@@ -754,7 +758,7 @@ carte.addControl({ // retour au pays entier
   }, onRemove() {},
 }, 'top-right');
 carte.addControl({ onAdd: () => el('<div class="maplibregl-ctrl credit-carte">Crédit : Zacharie Bonnin</div>'), onRemove() {} }, 'bottom-right');
-carte.addControl(new maplibregl.ScaleControl({ maxWidth: 130 }), 'bottom-left');
+carte.addControl(new maplibregl.ScaleControl({ maxWidth: ECHELLE }), 'bottom-left');
 toutLePays = () => carte.fitBounds(Pays.fiche().vue, { padding: marges(), animate: !calme });
 
 /* ---------- Couches des créatures et des lieux ---------- */
