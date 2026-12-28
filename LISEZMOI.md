@@ -128,5 +128,5 @@ Le bouton « Combat », à côté du quiz, ouvre un petit jeu de combat en pixel
 - `js/combat/betes.js` : les bêtes, leur force, leur vitesse, leurs coups et leur pouvoir (`FICHES`), et le passage en pixels.
 - `js/combat/decors.js` : les huit décors.
 - `js/combat/jeu.js` : les règles (`COUPS`, `TIRS`), l'adversaire (`penser`), la caméra (`cadrer`), les commandes et les sons.
-- `sons/combat/` : bruitages et musiques du jeu libre Battle for Wesnoth (`CREDITS.txt`).
+- `sons/combat/` : bruitages et musiques du jeu libre Battle for Wesnoth (`CREDITS.txt`, et le détail dans `origine_des_bruitages.txt`).
 - `css/combat.css` : la présentation. Les textes sont dans `donnees/langues/interface*.txt`.
