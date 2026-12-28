@@ -1,8 +1,9 @@
-/* Le combat : règles, adversaire, commandes, affichage. Chargé par js/combat.js au premier clic sur « Combat ».
-   Soixante pas par seconde. Trois touches : coup rapide, coup fort, pouvoir ; reculer pare. Deux manches gagnées et c'est fini. */
+/* Le combat, en petits personnages de pixels vus de loin : règles, adversaire, commandes, affichage. Chargé par js/combat.js au premier clic sur « Combat ».
+   Soixante pas par seconde. Trois touches : coup rapide, coup fort, pouvoir ; reculer pare. Deux manches gagnées et c'est fini.
+   « Auto » laisse la bête se battre seule et enchaîne les adversaires ; « ×2 » accélère. */
 const JeuCombat = (() => {
   const F = Betes.FICHES, IDS = Object.keys(F), boite = document.querySelector('#combat'), $c = s => boite.querySelector(s);
-  const toile = $c('canvas'), G = toile.getContext('2d', { alpha: false }), borne = (v, a, b) => Math.max(a, Math.min(b, v)), alea = (a, b) => a + Math.random() * (b - a), tactile = () => matchMedia('(pointer: coarse)').matches;
+  const toile = $c('canvas'), G = toile.getContext('2d', { alpha: false, willReadFrequently: false }), borne = (v, a, b) => Math.max(a, Math.min(b, v)), alea = (a, b) => a + Math.random() * (b - a), tactile = () => matchMedia('(pointer: coarse)').matches;
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Poses ---------- */
@@ -40,37 +41,31 @@ const JeuCombat = (() => {
   };
   const TIRS = { lame: { v: 9, y: 78, r: 34, d: 112 }, eau: { v: 9.6, y: 92, r: 30, d: 100 }, cri: { v: 6.4, y: 112, r: 40, d: 96, gros: .55 }, sol: { v: 7.6, y: 14, r: 34, d: 118, chute: 1 }, ancre: { v: 8.6, y: 130, vy: 5.4, p: .24, r: 34, d: 122, chute: 1 } };
 
-  /* ---------- Sons : fabriqués sur place, sans fichier ---------- */
+  /* ---------- Sons : enregistrements et musiques du jeu libre Battle for Wesnoth (sons/combat/CREDITS.txt) ---------- */
   const Son = (() => {
-    let a, bruit, tour, pas = 0;
-    const pret = () => { if (!a) { try { a = new (window.AudioContext || webkitAudioContext)(); } catch { return; } bruit = a.createBuffer(1, a.sampleRate, a.sampleRate); const d = bruit.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; } if (a.state === 'suspended') a.resume(); return a; };
-    const souffle = (t, dur, f0, f1, v, q = 1, type = 'bandpass') => { const s = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain(); s.buffer = bruit; s.loop = true; f.type = type; f.Q.value = q; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t + dur); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + dur); s.connect(f).connect(g).connect(a.destination); s.start(t, Math.random() * .5); s.stop(t + dur); };
-    const grave = (t, dur, f0, f1, v, type = 'sine') => { const o = a.createOscillator(), g = a.createGain(); o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + dur); o.connect(g).connect(a.destination); o.start(t); o.stop(t + dur); };
-    const B = {
-      vent: () => souffle(a.currentTime, .14, 700, 2200, .16, 1.4), ventfort: () => souffle(a.currentTime, .24, 300, 1500, .26, 1.2),
-      coup: () => { const t = a.currentTime; grave(t, .13, 190, 60, .5); souffle(t, .08, 2400, 700, .34); }, fort: () => { const t = a.currentTime; grave(t, .28, 150, 34, .8); souffle(t, .16, 1700, 260, .5, .7); souffle(t + .015, .06, 4200, 2400, .22); },
-      garde: () => { const t = a.currentTime; grave(t, .08, 420, 200, .2, 'triangle'); souffle(t, .07, 1300, 900, .22, 2); }, saut: () => souffle(a.currentTime, .12, 300, 700, .1),
-      chute: () => { const t = a.currentTime; grave(t, .3, 90, 30, .7); souffle(t, .25, 500, 120, .34, .6); }, pouvoir: () => { const t = a.currentTime; grave(t, .5, 60, 240, .28, 'sawtooth'); souffle(t, .5, 300, 3200, .24, 2); },
-      gong: () => { const t = a.currentTime; [98, 147.3, 211, 283, 391].forEach((f, i) => grave(t, 2.4 - i * .3, f, f * .985, .2 / (i + 1), i ? 'sine' : 'triangle')); souffle(t, .5, 1400, 300, .12); },
-    };
-    const jouer = n => { if (!Ambiance.bruits() || !pret()) return; B[n](); };
-    // Les tambours : une mesure de seize temps, plus serrée quand une bête est presque à terre
-    const TAM = '9..5..7.9.5.6.75'; let suite = 0;
-    const battre = vite => { if (!Ambiance.musique() || !a || a.state !== 'running') { suite = 0; return; } const t = a.currentTime; if (suite < t) suite = t + .05; while (suite < t + .2) { const v = +TAM[pas % 16] || 0; if (v) { grave(suite, .26, 62 + v * 5, 36, v / 38); souffle(suite, .04, 900, 300, v / 260); } if (pas % 32 === 0) grave(suite, 3.4, 55, 54, .07, 'sawtooth'); pas++; suite += vite ? .118 : .142; } };
-    return { jouer, battre, pret };
+    const COMMUNS = ['rate1', 'rate2', 'rate3', 'pare', 'choc', 'chute', 'debut', 'piece'], PROPRES = ['mal1', 'mal2', 'mal3', 'ko', 'coup', 'fort', 'pouvoir'], tampons = {}, derniers = {}, cle = id => id.replace(/^..-/, '');
+    let a, sortie, air, titre = '', muet = false; try { muet = localStorage.getItem('combat-muet') === '1'; } catch {}
+    const pret = () => { if (!a) { try { a = new (window.AudioContext || webkitAudioContext)(); } catch { return; } sortie = a.createDynamicsCompressor(); sortie.connect(a.destination); } if (a.state === 'suspended') a.resume(); return a; };
+    const lire = n => { if (!pret() || tampons[n]) return; tampons[n] = 1; fetch(`sons/combat/${n}.mp3`).then(r => r.arrayBuffer()).then(b => a.decodeAudioData(b, d => { tampons[n] = d; })).catch(() => { delete tampons[n]; }); };
+    const charger = (...ids) => { COMMUNS.forEach(lire); ids.forEach(i => PROPRES.forEach(p => lire(`${cle(i)}-${p}`))); };
+    function jouer(n, v = .6) { if (muet || !Ambiance.bruits() || !a || !tampons[n]?.duration || a.currentTime - (derniers[n] ?? -1) < .05) return; derniers[n] = a.currentTime; const s = a.createBufferSource(), g = a.createGain(); s.buffer = tampons[n]; s.playbackRate.value = .94 + Math.random() * .12; g.gain.value = v; s.connect(g).connect(sortie); s.start(); }
+    const de = (c, n, v) => jouer(`${cle(c.id)}-${n}`, v), rate = v => jouer(`rate${1 + Math.floor(Math.random() * 3)}`, v), mal = (c, v) => de(c, `mal${1 + Math.floor(Math.random() * 3)}`, v);
+    function musique(n, boucle = true) { titre = n; if (air) { air.pause(); air = null; } if (!n || muet || !Ambiance.musique()) return; air = new Audio(`sons/combat/${n}.mp3`); air.loop = boucle; air.volume = boucle ? .42 : .6; air.play().catch(() => {}); }
+    const basculer = () => { muet = !muet; try { localStorage.setItem('combat-muet', muet ? '1' : '0'); } catch {} musique(titre, !['victoire', 'defaite'].includes(titre)); return muet; };
+    return { charger, jouer, de, rate, mal, musique, basculer, muet: () => muet, taire: o => { if (air) o ? air.pause() : air.play().catch(() => {}); } };
   })();
 
   /* ---------- Une bête en jeu ---------- */
   const naitre = (id, x, cote) => ({ id, f: F[id], x, y: 0, vx: 0, vy: 0, cote, pv: 1000, pvL: 1000, jauge: 34, etat: 'attente', t: 0, pose: { ...POSES.attente }, coup: null, touche: false, lag: 0, phase: 0, gardeU: 0, invul: 0, combo: 0, eclat: 0, tampon: {}, k: {}, trace: [], ia: { t: 0, k: {}, vu: null, pare: 0 }, manches: 0 });
-  let A, D, tirs = [], grains = [], cam = { x: 0, l: 700 }, secousse = 0, gel = 0, noir = 0, noirDe = null, temps = 0, chrono = 60 * 60, phase = '', sous = '', ts = 0, manche = 1, pause = false, decor = 'margeride', lentement = 0, vue = { l: 700, h: 360, y: 300 };
+  let A, D, tirs = [], grains = [], cam = { x: 0 }, secousse = 0, gel = 0, noir = 0, chiffres = [], temps = 0, chrono = 60 * 60, phase = '', sous = '', ts = 0, manche = 1, pause = false, decor = 'margeride', lentement = 0, vue = { l: 700, h: 360, y: 300 };
   let moi = 'gevaudan', lui = null, niveau = 1, deux = false, reglage = 'moi', battus = new Set(), battusDe = '';
   const etat = (c, e) => { c.etat = e; c.t = 0; }, ausol = c => c.y <= 0, libre = c => c.etat === 'libre' || c.etat === 'saut';
 
   function frapper(c, n) { c.coup = COUPS[n]; c.touche = false; c.trace = []; c.dansSaut = !ausol(c); etat(c, 'coup'); }
   function pouvoir(c) {
     const s = c.jauge >= 100; if (c.jauge < 34 || !ausol(c)) return false;
-    c.jauge -= s ? 100 : 34; c.super = s; c.touche = false; c.trace = []; etat(c, 'pouvoir'); Son.jouer('pouvoir');
-    if (s) { noir = 46; noirDe = c; gel = 40; Ambiance.crier({ id: c.id, famille: c.f.famille }); } return true;
+    c.jauge -= s ? 100 : 34; c.super = s; c.touche = false; c.trace = []; etat(c, 'pouvoir'); Son.de(c, 'pouvoir', s ? .9 : .65);
+    if (s) { noir = 40; gel = 34; } return true;
   }
   const grain = (x, y, vx, vy, vie, r, c, o = {}) => { if (grains.length < 260) grains.push({ x, y, vx, vy, vie, v0: vie, r, c, p: .32, ...o }); };
   const poussiere = (x, n = 8) => { for (let i = 0; i < n; i++) grain(x + alea(-24, 24), alea(0, 8), alea(-2.2, 2.2), alea(.3, 1.8), alea(18, 34), alea(6, 15), '190,180,170', { p: .02, flou: 1 }); };
@@ -79,17 +74,18 @@ const JeuCombat = (() => {
     grain(x, y, 0, 0, pare ? 8 : 11, fort ? 62 : 40, pare ? '170,210,255' : '255,214,150', { eclair: Math.random() * 6 });
     for (let i = 0; i < (pare ? 7 : fort ? 22 : 11); i++) { const a = alea(-1, 1); grain(x, y, dir * alea(1, fort ? 10 : 6) * (pare ? .8 : 1), a * 5 + alea(0, 4), alea(14, 34), alea(1.2, fort ? 4.4 : 3), sang, { trait: pare || i % 3 === 0 }); }
   }
+  const chiffre = (v, d, type) => { if (d >= 1) chiffres.push({ n: String(Math.round(d)), x: v.x + alea(-22, 22), y: v.y + 205, vy: 3.4, t: 0, type }); }; // les dégâts sautent au-dessus de la tête
   // Un coup arrive : parade ou blessure
   function atteindre(a, v, d, o) {
     if (v.invul > 0 || ['chute', 'releve', 'ko', 'victoire'].includes(v.etat)) return false;
     const dir = o.dir || a.cote, x = v.x - dir * 14, y = o.y ?? 120, para = ausol(v) && (libre(v) || v.etat === 'pare') && v.k[v.cote > 0 ? 'g' : 'd'] && v.brise !== 1, fort = d >= 76;
     d *= .62 + a.f.force * .045;
-    if (para) { v.gardeU += d; v.pv = Math.max(1, v.pv - (o.magie ? d * .18 : fort ? d * .08 : 0)); v.vx = dir * (fort ? 7 : 4.4); etat(v, 'pare'); v.duree = fort ? 17 : 11; impact(v, x, y, false, dir, true); gel = Math.max(gel, 4); Son.jouer('garde'); a.jauge = Math.min(100, a.jauge + 3); v.jauge = Math.min(100, v.jauge + 4);
-      if (v.gardeU > 330) { v.gardeU = 0; etat(v, 'touche'); v.duree = 46; v.eclat = 10; secousse = 9; Son.jouer('fort'); } return true; }
+    if (para) { v.gardeU += d; v.pv = Math.max(1, v.pv - (o.magie ? d * .18 : fort ? d * .08 : 0)); v.vx = dir * (fort ? 7 : 4.4); etat(v, 'pare'); v.duree = fort ? 17 : 11; impact(v, x, y, false, dir, true); gel = Math.max(gel, 3); Son.jouer('pare', .5); chiffre(v, d * .1, 0); a.jauge = Math.min(100, a.jauge + 3); v.jauge = Math.min(100, v.jauge + 4);
+      if (v.gardeU > 330) { v.gardeU = 0; etat(v, 'touche'); v.duree = 46; v.eclat = 10; secousse = 6; Son.jouer('choc', .7); } return true; }
     v.combo = v.etat === 'touche' || v.combo && v.etat === 'vole' ? v.combo + 1 : 1; d *= [1, 1, .85, .72, .6, .5, .42][Math.min(6, v.combo)]; a.serie = v.combo; a.serieT = 70;
     v.pv = Math.max(0, v.pv - d); v.eclat = 7; v.coup = null; a.jauge = Math.min(100, a.jauge + d * .13); v.jauge = Math.min(100, v.jauge + d * .1);
-    impact(v, x, y, fort, dir); gel = Math.max(gel, fort ? 9 : 5); secousse = Math.max(secousse, fort ? 9 : 4); Son.jouer(fort ? 'fort' : 'coup'); if (fort && tactile()) navigator.vibrate?.(28);
-    if (v.pv <= 0) { etat(v, 'vole'); v.vx = dir * 7; v.vy = 8.5; v.mort = true; gel = 16; lentement = 70; secousse = 16; Ambiance.crier({ id: v.id, famille: v.f.famille }); return true; }
+    chiffre(v, d, fort ? 2 : 1); impact(v, x, y, fort, dir); gel = Math.max(gel, fort ? 6 : 3); if (fort) secousse = Math.max(secousse, 5); Son.de(a, fort ? 'fort' : 'coup', .6); if (v.pv > 0 && Math.random() < .7) Son.mal(v, .5); if (fort && tactile()) navigator.vibrate?.(28);
+    if (v.pv <= 0) { etat(v, 'vole'); v.vx = dir * 7; v.vy = 8.5; v.mort = true; gel = 12; lentement = 60; secousse = 10; Son.de(v, 'ko', .8); return true; }
     if (o.chute || !ausol(v)) { etat(v, 'vole'); v.vx = dir * (o.chute ? 5 : 4); v.vy = o.chute ? 7 : 5.4; } else { etat(v, 'touche'); v.duree = fort ? 25 : 16; v.bas = v.accroupi; v.vx = dir * (fort ? 8 : 5); }
     return true;
   }
@@ -104,23 +100,23 @@ const JeuCombat = (() => {
       case 'attente': cible = POSES.attente; vite = .12; c.vx *= .8; break;
       case 'libre': {
         if (veut('p') && pouvoir(c)) break;
-        if (veut('l')) { frapper(c, c.f.coups[k.b ? 2 : 0]); Son.jouer('vent'); break; } if (veut('h2')) { frapper(c, c.f.coups[k.b ? 3 : 1]); Son.jouer('ventfort'); break; }
-        if (k.h) { c.vy = 12.6; c.vx = k[av] ? c.cote * (vit + 1.4) : k[ar] ? -c.cote * vit : 0; etat(c, 'saut'); Son.jouer('saut'); poussiere(c.x, 5); break; }
+        if (veut('l')) { frapper(c, c.f.coups[k.b ? 2 : 0]); Son.rate(.3); break; } if (veut('h2')) { frapper(c, c.f.coups[k.b ? 3 : 1]); Son.rate(.45); break; }
+        if (k.h) { c.vy = 12.6; c.vx = k[av] ? c.cote * (vit + 1.4) : k[ar] ? -c.cote * vit : 0; etat(c, 'saut'); Son.rate(.2); poussiere(c.x, 5); break; }
         if (k.b) { cible = POSES.bas; c.vx *= .6; c.accroupi = true; vite = .34; break; }
         const m = k[av] ? 1 : k[ar] ? -.78 : 0; c.vx += (m * vit * c.cote - c.vx) * .3;
         if (m) { c.phase += m * vit * .034; const s = Math.sin(c.phase), q = Math.cos(c.phase); cible = P({ t: 12 + m * 3, cf: 6 + 30 * s, jf: 30 * s - 12 - 26 * Math.max(0, q), cb: 4 - 30 * s, jb: -30 * s - 14 - 26 * Math.max(0, -q), bf: 38 - 9 * s, bb: 10 + 9 * s }); vite = .5; }
         break; }
-      case 'saut': cible = POSES.saut; if (veut('l')) { frapper(c, c.f.coups[4]); Son.jouer('vent'); } else if (veut('h2')) { frapper(c, c.f.coups[5]); Son.jouer('ventfort'); } break;
+      case 'saut': cible = POSES.saut; if (veut('l')) { frapper(c, c.f.coups[4]); Son.rate(.3); } else if (veut('h2')) { frapper(c, c.f.coups[5]); Son.rate(.45); } break;
       case 'coup': { const m = c.coup, actif = c.t > m.e && c.t <= m.e + m.a; c.accroupi = m.A.cf > 70 && !c.dansSaut; c.bouche = c.t > m.e * .6 && m.d > 76;
         cible = c.t <= m.e ? m.A : c.t <= m.e + m.a + m.r * .45 ? m.B : c.accroupi ? POSES.bas : c.dansSaut ? POSES.saut : POSES.garde; vite = c.t <= m.e ? .42 : c.t <= m.e + m.a ? .72 : .26;
         if (!c.dansSaut) c.vx = c.t > m.e * .4 && c.t < m.e + m.a ? c.cote * m.x : c.vx * .7;
-        if (actif && !c.touche) { const l = m.l * (m.g === 'lame' ? 1 : c.f.portee) + largeur, dx = (v.x - c.x) * c.cote; if (dx > -24 && dx < l && c.y + m.h > v.y && c.y + m.b < v.y + haut(v)) c.touche = atteindre(c, v, m.d, { chute: m.chute, y: borne(c.y + (m.b + m.h) / 2, v.y + 24, v.y + 190) }) ? 1 : 0; }
-        if (c.touche && !c.dansSaut && c.t > m.e + 2) { if (veut('p') && pouvoir(c)) break; if (m.d < 60 && c.t > m.e + 3) { if (veut('h2')) { frapper(c, c.f.coups[k.b ? 3 : 1]); Son.jouer('ventfort'); break; } if (veut('l')) { frapper(c, c.f.coups[k.b ? 2 : 0]); Son.jouer('vent'); break; } } }
+        if (actif && !c.touche) { const l = m.l * (m.g === 'lame' ? 1 : c.f.portee) + largeur + 30, dx = (v.x - c.x) * c.cote; if (dx > -24 && dx < l && c.y + m.h > v.y && c.y + m.b < v.y + haut(v)) c.touche = atteindre(c, v, m.d, { chute: m.chute, y: borne(c.y + (m.b + m.h) / 2, v.y + 24, v.y + 190) }) ? 1 : 0; }
+        if (c.touche && !c.dansSaut && c.t > m.e + 2) { if (veut('p') && pouvoir(c)) break; if (m.d < 60 && c.t > m.e + 3) { if (veut('h2')) { frapper(c, c.f.coups[k.b ? 3 : 1]); Son.rate(.45); break; } if (veut('l')) { frapper(c, c.f.coups[k.b ? 2 : 0]); Son.rate(.3); break; } } }
         if (c.t >= m.e + m.a + m.r && !c.dansSaut) etat(c, 'libre'); break; }
       case 'pouvoir': agir(c, v); break;
       case 'pare': cible = k.b ? POSES.parebas : POSES.pare; vite = .5; c.vx *= .82; if (c.t > c.duree) etat(c, 'libre'); break;
       case 'touche': cible = c.bas ? POSES.touchebas : POSES.touche; vite = .5; c.vx *= .85; c.bouche = true; if (c.t > c.duree) { etat(c, 'libre'); c.combo = 0; } break;
-      case 'vole': cible = POSES.chute; vite = .16; c.bouche = true; if (ausol(c) && c.t > 6) { etat(c, c.mort ? 'ko' : 'chute'); Son.jouer('chute'); poussiere(c.x, 14); secousse = Math.max(secousse, 6); } break;
+      case 'vole': cible = POSES.chute; vite = .16; c.bouche = true; if (ausol(c) && c.t > 6) { etat(c, c.mort ? 'ko' : 'chute'); Son.jouer('chute', .45); poussiere(c.x, 14); secousse = Math.max(secousse, 6); } break;
       case 'chute': cible = POSES.chute; vite = .4; c.vx *= .84; if (c.t > 26) etat(c, 'releve'); break;
       case 'releve': cible = POSES.releve; vite = .2; c.combo = 0; c.invul = 12; if (c.t > 18) etat(c, 'libre'); break;
       case 'ko': cible = POSES.chute; vite = .4; c.vx *= .86; break;
@@ -135,26 +131,26 @@ const JeuCombat = (() => {
   function agir(c, v) {
     const p = c.f.pouvoir, s = c.super, m = s ? 2.1 : 1, t = c.t; c.cible = POSES.lanceA; c.vite = .3; c.vx *= .8; c.bouche = t > 8;
     const touche = (l, b, h, d, o) => { const dx = (v.x - c.x) * c.cote; if (!c.touche && dx > -30 && dx < l && c.y + h > v.y && c.y + b < v.y + haut(v)) c.touche = atteindre(c, v, d * m, { magie: 1, y: borne(c.y + (b + h) / 2, v.y + 30, v.y + 170), ...o }); };
-    if (p === 'bond') { c.cible = t < 13 ? POSES.bondA : POSES.bondB; c.vite = .4; if (t === 13) { c.vx = c.cote * (s ? 15 : 12.5); c.vy = 5.6; Son.jouer('ventfort'); poussiere(c.x, 12); } if (t > 13 && t < 34) { c.vx = c.cote * (c.touche ? 3 : s ? 15 : 12.5); touche(100, 10, 170, 128, { chute: 1 }); } if (t > 14 && ausol(c)) { c.vx *= .5; if (t > 44) etat(c, 'libre'); } }
-    else if (p === 'pique') { c.cible = t < 26 ? POSES.piqueA : POSES.piqueB; c.vite = .3; c.plane = t < 26; if (t === 6) { c.vy = 11; Son.jouer('ventfort'); poussiere(c.x, 12); } if (t > 6 && t < 26) { c.vy *= .9; c.invul = 2; } if (t === 26) { const dx = v.x + v.vx * 8 - c.x; c.cote = dx >= 0 ? 1 : -1; c.vy = -10; c.vx = borne(dx / Math.max(1, c.y / 12), -16, 16); Son.jouer('ventfort'); } if (t > 26 && !ausol(c)) { c.vx /= .8; touche(104, -60, 130, 142, { chute: 1 }); } if (t > 28 && ausol(c)) { if (!c.pose1) { c.pose1 = 1; poussiere(c.x, 16); secousse = 8; Son.jouer('chute'); } if (t > (c.touche ? 40 : 48)) { c.pose1 = 0; etat(c, 'libre'); } } }
-    else if (p === 'chaine') { c.cible = t < 12 ? POSES.lanceA : POSES.lanceB; c.vite = t < 12 ? .3 : .6; if (t === 12) { c.chaine = 40; Son.jouer('ventfort'); } if (t > 12 && t < 30 && !c.touche) { c.chaine = Math.min(s ? 560 : 410, c.chaine + 32); touche(c.chaine + 20, 60, 180, 92, {}); if (c.touche && v.etat === 'touche') { v.duree = 28; c.prise = 1; } } if (c.prise && t < 60) { const but = c.x + c.cote * 96; v.x += (but - v.x) * .16; v.vx = 0; c.chaine = Math.abs(v.x - c.x) - 20; } else if (t > 30) c.chaine = Math.max(0, (c.chaine || 0) - 30); if (t > (c.touche ? 44 : 58)) { c.chaine = 0; c.prise = 0; etat(c, 'libre'); } }
+    if (p === 'bond') { c.cible = t < 13 ? POSES.bondA : POSES.bondB; c.vite = .4; if (t === 13) { c.vx = c.cote * (s ? 15 : 12.5); c.vy = 5.6; Son.rate(.45); poussiere(c.x, 12); } if (t > 13 && t < 34) { c.vx = c.cote * (c.touche ? 3 : s ? 15 : 12.5); touche(130, 10, 170, 128, { chute: 1 }); } if (t > 14 && ausol(c)) { c.vx *= .5; if (t > 44) etat(c, 'libre'); } }
+    else if (p === 'pique') { c.cible = t < 26 ? POSES.piqueA : POSES.piqueB; c.vite = .3; c.plane = t < 26; if (t === 6) { c.vy = 11; Son.rate(.45); poussiere(c.x, 12); } if (t > 6 && t < 26) { c.vy *= .9; c.invul = 2; } if (t === 26) { const dx = v.x + v.vx * 8 - c.x; c.cote = dx >= 0 ? 1 : -1; c.vy = -10; c.vx = borne(dx / Math.max(1, c.y / 12), -16, 16); Son.rate(.45); } if (t > 26 && !ausol(c)) { c.vx /= .8; touche(118, -64, 140, 138, { chute: 1 }); } if (t > 28 && ausol(c)) { if (!c.pose1) { c.pose1 = 1; poussiere(c.x, 16); secousse = 8; Son.jouer('chute', .45); } if (t > (c.touche ? 40 : 48)) { c.pose1 = 0; etat(c, 'libre'); } } }
+    else if (p === 'chaine') { c.cible = t < 12 ? POSES.lanceA : POSES.lanceB; c.vite = t < 12 ? .3 : .6; if (t === 12) { c.chaine = 40; Son.rate(.45); } if (t > 12 && t < 30 && !c.touche) { c.chaine = Math.min(s ? 560 : 410, c.chaine + 32); touche(c.chaine + 20, 60, 180, 92, {}); if (c.touche && v.etat === 'touche') { v.duree = 28; c.prise = 1; } } if (c.prise && t < 60) { const but = c.x + c.cote * 128; v.x += (but - v.x) * .16; v.vx = 0; c.chaine = Math.abs(v.x - c.x) - 20; } else if (t > 30) c.chaine = Math.max(0, (c.chaine || 0) - 30); if (t > (c.touche ? 44 : 58)) { c.chaine = 0; c.prise = 0; etat(c, 'libre'); } }
     else { const T0 = 18, z = TIRS[p]; c.cible = t < T0 ? (p === 'cri' ? POSES.criA : p === 'sol' ? POSES.solA : POSES.lanceA) : (p === 'cri' ? POSES.criB : p === 'sol' ? POSES.solB : POSES.lanceB); c.vite = t < T0 ? .24 : .6;
-      if (t === T0) { tirs.push({ n: p, de: c, vers: v, x: c.x + c.cote * 74, y: z.y, vx: c.cote * z.v * (s ? 1.15 : 1), vy: z.vy || 0, p: z.p || 0, r: z.r * (s ? 1.5 : 1), d: z.d * m, chute: z.chute || s, gros: z.gros || 0, t: 0, s }); if (p === 'sol') { secousse = 9; Son.jouer('chute'); poussiere(c.x + c.cote * 70, 14); } else Son.jouer('ventfort'); if (p === 'cri') Ambiance.crier({ id: c.id, famille: c.f.famille }); }
+      if (t === T0) { tirs.push({ n: p, de: c, vers: v, x: c.x + c.cote * 74, y: z.y, vx: c.cote * z.v * (s ? 1.15 : 1), vy: z.vy || 0, p: z.p || 0, r: z.r * (s ? 1.5 : 1), d: z.d * m, chute: z.chute || s, gros: z.gros || 0, t: 0, s }); if (p === 'sol') { secousse = 9; Son.jouer('chute', .45); poussiere(c.x + c.cote * 70, 14); } else Son.rate(.45); }
       if (t > 46) etat(c, 'libre'); }
   }
-  function bougerTirs() { for (const z of tirs) { z.t++; z.x += z.vx; z.y += z.vy; z.vy -= z.p; z.r += z.gros; const v = z.vers; if (z.p && z.y < 10) { z.fin = 1; poussiere(z.x, 12); secousse = Math.max(secousse, 5); Son.jouer('chute'); }
+  function bougerTirs() { for (const z of tirs) { z.t++; z.x += z.vx; z.y += z.vy; z.vy -= z.p; z.r += z.gros; const v = z.vers; if (z.p && z.y < 10) { z.fin = 1; poussiere(z.x, 12); secousse = Math.max(secousse, 5); Son.jouer('chute', .45); }
       if (!z.fin && Math.abs(z.x - v.x) < z.r + largeur - 8 && z.y - z.r * .8 < v.y + haut(v) && z.y + z.r * .8 > v.y + (z.n === 'sol' ? 0 : 6) && !(z.n === 'sol' && v.y > 34)) { if (atteindre(z.de, v, z.d, { magie: 1, chute: z.chute, dir: Math.sign(z.vx), y: borne(z.y, v.y + 20, v.y + 180) })) z.fin = 1; }
-      for (const w of tirs) if (w !== z && w.de !== z.de && !w.fin && !z.fin && Math.abs(w.x - z.x) < w.r + z.r) { if (!w.s || z.s) w.fin = 1; if (!z.s || w.s) z.fin = 1; impact(v, z.x, z.y, true, 1, true); Son.jouer('garde'); }
+      for (const w of tirs) if (w !== z && w.de !== z.de && !w.fin && !z.fin && Math.abs(w.x - z.x) < w.r + z.r) { if (!w.s || z.s) w.fin = 1; if (!z.s || w.s) z.fin = 1; impact(v, z.x, z.y, true, 1, true); Son.jouer('choc', .5); }
       if (Math.abs(z.x) > 760) z.fin = 1; if (z.t % 2 === 0) grain(z.x - Math.sign(z.vx) * 14, z.y + alea(-z.r, z.r) * .7, -z.vx * .1, alea(-.5, 1), 18, alea(2, 5), z.de.f.couleur.join(), { p: 0, flou: 1 }); } tirs = tirs.filter(z => !z.fin); }
 
   /* ---------- L'adversaire ---------- */
-  function penser(c, v) {
-    const i = c.ia, n = borne([.05, .8, 1.7][niveau] + battus.size * .08, 0, 2.3), reflexe = [20, 13, 7][Math.round(Math.min(2, n))], r = Math.random; i.t--; i.pare--;
+  function penser(c, v, force) {
+    const i = c.ia, n = force ?? borne([.05, .8, 1.7][niveau] + battus.size * .08, 0, 2.3), reflexe = [20, 13, 7][Math.round(Math.min(2, n))], r = Math.random; i.t--; i.pare--;
     const av = c.cote > 0 ? 'd' : 'g', ar = c.cote > 0 ? 'g' : 'd', dx = Math.abs(v.x - c.x), menace = (v.etat === 'coup' || v.etat === 'pouvoir') && v.t >= Math.min(reflexe, 12) && dx < 210 ? v.coup : tirs.find(z => z.vers === c && Math.abs(z.x - c.x) < 60 + 9 * (22 - reflexe));
     if (menace && i.vu !== menace) { i.vu = menace; if (r() < .16 + n * .27) { if (menace.r && menace.n && r() < .4) i.saute = 1; else i.pare = 24; } } if (!menace) i.vu = null;
     if (i.pare > 0) { c.k = { [ar]: 1, b: r() < .3 }; return; }
-    if (i.t <= 0) { i.t = alea(10, 34 - n * 8) | 0; const o = r(), pres = 122 * c.f.portee; i.k = {};
-      if (dx > 330) { if (c.jauge >= 34 && o < .25 + n * .14 && !['pique', 'sol'].includes(c.f.pouvoir) | (c.f.pouvoir === 'sol' && dx < 420) && c.f.pouvoir !== 'chaine') i.p = 1; else i.k[av] = 1; }
+    if (i.t <= 0) { i.t = alea(10, 34 - n * 8) | 0; const o = r(), pres = 150 * c.f.portee; i.k = {};
+      if (dx > 330) { if (c.jauge >= 34 && o < .25 + n * .14 && !['pique', 'sol'].includes(c.f.pouvoir) | (['sol', 'pique'].includes(c.f.pouvoir) && dx < 420) && c.f.pouvoir !== 'chaine') i.p = 1; else i.k[av] = 1; }
       else if (dx > pres) { if (c.jauge >= 34 && o < .1 + n * .1) i.p = 1; else if (o < .2 + n * .05) { i.k[av] = 1; i.saute = 1; } else if (o < .86) i.k[av] = 1; else i.k[ar] = 1; }
       else if (o < .2 + n * .17) { i.k.b = r() < .3; r() < .56 ? i.l = 1 : i.h2 = 1; if (n > .8) i.suite = r() < n * .24; } else if (o < .62 + n * .08) i.k[ar] = 1; else i.k = {};
       if (v.etat === 'chute' || v.etat === 'releve') i.k = r() < .5 ? { [ar]: 1 } : {}; }
@@ -165,54 +161,55 @@ const JeuCombat = (() => {
 
   /* ---------- Le déroulé ---------- */
   const dire = (t, c = '') => { const e = $c('.annonce'); e.textContent = t; e.className = 'annonce ' + c; void e.offsetWidth; e.classList.add('la'); };
-  function preparerManche() { for (const [c, x, s] of [[A, -150, 1], [D, 150, -1]]) { const m = c.manches, j = c.jauge; Object.assign(c, naitre(c.id, x, s), { manches: m, jauge: Math.max(34, j) }); } tirs = []; grains = []; chrono = 60 * 60; sous = 'annonce'; ts = 0; lentement = 0; cam.x = 0; dire(T('Manche {n}', { n: manche })); Son.jouer('gong'); hud(true); }
-  function commencer() { Son.pret(); if (battusDe !== moi) { battus = new Set(); battusDe = moi; } if (!lui) lui = tirer(); decor = F[lui].decor; A = naitre(moi, -150, 1); D = naitre(lui, 150, -1); manche = 1; changer('jeu'); preparerManche(); }
+  function preparerManche() { for (const [c, x, s] of [[A, -150, 1], [D, 150, -1]]) { const m = c.manches, j = c.jauge; Object.assign(c, naitre(c.id, x, s), { manches: m, jauge: Math.max(34, j) }); } tirs = []; grains = []; chiffres = []; chrono = 60 * 60; sous = 'annonce'; ts = 0; lentement = 0; cam.x = 0; dire(T('Manche {n}', { n: manche })); Son.jouer('debut', .3); hud(true); }
+  function commencer() { if (battusDe !== moi) { battus = new Set(); battusDe = moi; } if (!lui) lui = tirer(); decor = F[lui].decor; A = naitre(moi, -150, 1); D = naitre(lui, 150, -1); manche = 1; Son.charger(moi, lui); changer('jeu'); Son.musique(IDS.indexOf(lui) % 2 ? 'arene1' : 'arene2'); preparerManche(); }
   const tirer = () => { const r = IDS.filter(i => i !== moi && !battus.has(i)), s = r.length ? r : IDS.filter(i => i !== moi); return s[Math.floor(Math.random() * s.length)]; };
   function finManche(g) { sous = 'ko'; ts = 0; if (g) g.manches++; else { A.manches++; D.manches++; } }
   function regle() { ts++;
     if (sous === 'annonce') { if (ts === 62) dire(T('Combattez\u00a0!'), 'vif'); if (ts === 78) { etat(A, 'libre'); etat(D, 'libre'); sous = 'combat'; } }
     else if (sous === 'combat') { chrono--; if (A.pv <= 0 || D.pv <= 0) { dire('K.-O.', 'vif'); finManche(A.pv > 0 ? A : D.pv > 0 ? D : null); } else if (chrono <= 0) { dire(T('Temps écoulé')); finManche(A.pv === D.pv ? null : A.pv > D.pv ? A : D); } }
+    else if (sous === 'fin' && auto && !deux && ts === 210) { const b = $c('.fin .suite'); if (b) b.click(); }
     else if (sous === 'ko') { if (ts === 95) { const g = A.pv === D.pv ? null : A.pv > D.pv ? A : D; if (g) etat(g, 'victoire'); for (const c of [A, D]) if (c !== g && !c.mort) etat(c, 'attente'); dire(g ? T('{nom} gagne', { nom: nom(g.id) }) : T('Égalité')); hud(true); } if (ts === 230) { const fin = A.manches > 1 || D.manches > 1; if (!fin) { manche++; preparerManche(); } else finir(); } }
   }
   const nom = id => T(F[id].nom);
-  function finir() { sous = 'fin'; const g = A.manches === D.manches ? null : A.manches > D.manches ? A : D, gagne = g === A && !deux; if (gagne) battus.add(lui); const tout = gagne && battus.size === IDS.length - 1, f = $c('.fin'); $c('.annonce').className = 'annonce';
+  function finir() { sous = 'fin'; ts = 0; const g = A.manches === D.manches ? null : A.manches > D.manches ? A : D, gagne = g === A && !deux; if (gagne) battus.add(lui); Son.musique(gagne || deux ? 'victoire' : 'defaite', false); if (gagne) setTimeout(() => Son.jouer('piece', .5), 500); const tout = gagne && battus.size === IDS.length - 1, f = $c('.fin'); $c('.annonce').className = 'annonce';
     f.innerHTML = `<h2>${tout ? T('Tout le bestiaire est à terre') : g ? T('{nom} gagne', { nom: nom(g.id) }) : T('Égalité')}</h2>${deux ? '' : `<p class="rangs">${IDS.filter(i => i !== moi).map(i => `<i class="${battus.has(i) ? 'fait' : ''}"></i>`).join('')}<b>${battus.size} / ${IDS.length - 1}</b></p>`}<button type="button" class="suite" value="${gagne && !tout ? 'suivant' : 'revanche'}">${T(gagne && !tout ? 'Adversaire suivant' : 'Revanche')}</button><button type="button" value="choix">${T('Changer de bête')}</button><button type="button" value="fiche">${T('Voir la fiche')}<small>${nom(lui)}</small></button>`; f.hidden = false; f.querySelector('.suite').focus({ preventScroll: true }); if (tout) battusDe = ''; }
 
-  /* ---------- Le dessin ---------- */
-  const C1 = document.createElement('canvas'), C2 = document.createElement('canvas'), g1 = C1.getContext('2d'), g2 = C2.getContext('2d'); let ech = 1, contour = true, lent = 0;
-  function peindreBete(c, o = 1) {
-    const L = 620, H = 470, W = Math.ceil(L * ech), V = Math.ceil(H * ech); if (C1.width !== W || C1.height !== V) { C1.width = C2.width = W; C1.height = C2.height = V; }
-    g1.setTransform(1, 0, 0, 1, 0, 0); g1.globalCompositeOperation = 'source-over'; g1.clearRect(0, 0, W, V); g1.setTransform(ech * c.cote, 0, 0, ech, W / 2, V - 60 * ech);
-    const fige = c.etat === 'ko' ? .15 : 1; c.h = (c.h || 0) + fige / 60;
-    const q = Betes.dessiner(g1, c.id, c.pose, { t: c.h * 1.15 + (c === D ? 2 : 0), lag: c.lag, vy: borne(c.vy, -8, 8), air: !ausol(c), bouche: c.bouche, aile: ausol(c) ? .06 : Math.sin(temps / 5) * .9 });
-    g1.setTransform(1, 0, 0, 1, 0, 0); g1.globalCompositeOperation = 'source-atop'; const n = g1.createLinearGradient(0, V * .3, 0, V); n.addColorStop(0, 'rgba(5,7,16,.12)'); n.addColorStop(1, 'rgba(4,5,12,.55)'); g1.fillStyle = n; g1.fillRect(0, 0, W, V);
-    if (c.eclat) { g1.fillStyle = `rgba(255,214,170,${c.eclat / 24})`; g1.fillRect(0, 0, W, V); }
-    const x = c.x - L / 2, y = -c.y - H + 60;
-    const om = G.createRadialGradient(0, 0, 0, 0, 0, 1); om.addColorStop(0, 'rgba(0,0,0,.6)'); om.addColorStop(1, 'rgba(0,0,0,0)'); G.save(); G.translate(c.x, 5); const e = 1 - Math.min(.6, c.y / 400); G.scale((c.etat === 'ko' || c.etat === 'chute' ? 130 : 78) * e, 12 * e); G.fillStyle = om; G.beginPath(); G.arc(0, 0, 1, 0, 7); G.fill(); G.restore();
-    G.globalAlpha = o; G.drawImage(C1, x, y, L, H);
-    if (contour) { const d = Math.max(1, 1.7 * ech); g2.globalCompositeOperation = 'source-over'; g2.clearRect(0, 0, W, V); g2.drawImage(C1, 0, 0); g2.globalCompositeOperation = 'source-in'; g2.fillStyle = `rgb(${F[lui || moi].halo})`; g2.fillRect(0, 0, W, V); g2.globalCompositeOperation = 'destination-out'; g2.drawImage(C1, -d, d * 1.1); G.globalAlpha = .5 * o; G.drawImage(C2, x, y, L, H); }
-    G.globalAlpha = 1; const m = z => [c.x + z[0] * c.cote, -c.y + z[1]]; c.main = m(q.poing); return { poing: m(q.poing), pied: m(q.pied), bouche: m(q.bouche), lame: (() => { const a = c.pose.wa * Math.PI / 180, p = q.poing; return m([p[0] + Math.sin(a) * 122, p[1] + Math.cos(a) * 122]); })() };
+  /* ---------- Le dessin : une petite toile, agrandie en gros pixels ---------- */
+  const calque = () => document.createElement('canvas').getContext('2d', { willReadFrequently: true }), K = calque(), C1 = calque(); let ech = .4;
+  const sx = x => Math.round((x - cam.x + vue.l / 2) * ech), sy = y => Math.round((vue.y - y) * ech), monde = g => g.setTransform(ech, 0, 0, ech, (vue.l / 2 - cam.x) * ech, vue.y * ech);
+  function peindreBete(c) {
+    c.h = (c.h || 0) + (c.etat === 'ko' ? .15 : 1) / 60; const s = { t: c.h * 1.15 + (c === D ? 2 : 0), lag: c.lag, vy: borne(c.vy, -8, 8), air: !ausol(c), bouche: c.bouche, aile: ausol(c) ? .06 : Math.sin(temps / 5) * .9 }, g = c.eclat ? C1 : K;
+    if (c.eclat) { C1.setTransform(1, 0, 0, 1, 0, 0); C1.clearRect(0, 0, C1.canvas.width, C1.canvas.height); }
+    monde(g); g.translate(c.x, -c.y); g.scale(c.cote, 1); const q = Betes.dessiner(g, c.id, c.pose, s);
+    if (c.eclat) { C1.setTransform(1, 0, 0, 1, 0, 0); C1.globalCompositeOperation = 'source-atop'; C1.fillStyle = c.eclat > 4 ? 'rgba(255,255,255,.92)' : 'rgba(255,90,60,.5)'; C1.fillRect(0, 0, C1.canvas.width, C1.canvas.height); C1.globalCompositeOperation = 'source-over'; K.setTransform(1, 0, 0, 1, 0, 0); K.drawImage(C1.canvas, 0, 0); }
+    const m = z => [c.x + z[0] * c.cote, -c.y + z[1]], a = c.pose.wa * Math.PI / 180, p = q.poing; return { poing: m(p), pied: m(q.pied), lame: m([p[0] + Math.sin(a) * 118, p[1] + Math.cos(a) * 118]) };
   }
-  function trainee(c, q) { const m = c.coup; if (c.etat === 'coup' && c.t > m.e * .8 && c.t <= m.e + m.a + 3 || c.etat === 'pouvoir' && c.f.pouvoir === 'bond' && c.t > 13) c.trace.push(q[m && c.etat === 'coup' ? m.g : 'poing']); else c.trace.shift(); if (c.trace.length > 8) c.trace.shift(); const t = c.trace; if (t.length < 3) return; G.save(); G.globalCompositeOperation = 'lighter'; G.lineCap = 'round'; for (let i = 1; i < t.length; i++) { const u = i / t.length; for (const [w, a] of [[20, .13], [7, .4]]) { G.strokeStyle = `rgba(${c.f.lueur},${a * u})`; G.lineWidth = w * u; G.beginPath(); G.moveTo(...t[i - 1]); G.lineTo(...t[i]); G.stroke(); } } G.restore(); }
-  function peindreTir(z) { const c = z.de.f.couleur, r = z.r, s = Math.sign(z.vx), t = z.t; G.save(); G.translate(z.x, -z.y); G.scale(s, 1); G.globalCompositeOperation = 'lighter'; const l = G.createRadialGradient(0, 0, 0, 0, 0, r * 2.4); l.addColorStop(0, `rgba(${c},.5)`); l.addColorStop(1, `rgba(${c},0)`); G.fillStyle = l; G.fillRect(-r * 2.4, -r * 2.4, r * 4.8, r * 4.8);
-    if (z.n === 'lame') { for (let i = 0; i < 4; i++) { G.fillStyle = `rgba(${i ? c : [235, 248, 255]},${.85 - i * .2})`; G.save(); G.translate(-i * 13, 0); G.beginPath(); G.arc(-r * .5, 0, r * 1.35, -1.25, 1.25); G.quadraticCurveTo(r * .5, 0, -r * .5 + Math.cos(-1.25) * r * 1.35, Math.sin(-1.25) * r * 1.35); G.fill(); G.restore(); } }
-    if (z.n === 'eau') { G.globalCompositeOperation = 'source-over'; for (let i = 0; i < 26; i++) { const u = i / 26, a = t * .5 + i * 1.3; G.fillStyle = `rgba(${Betes.teinte([20, 110, 130], [220, 255, 250], (i * .618) % 1)},.72)`; G.beginPath(); G.arc(-u * r * 2.6 + Math.cos(a) * 5, Math.sin(a) * r * (1 - u) * .8, r * (.52 - u * .36), 0, 7); G.fill(); } }
-    if (z.n === 'cri') for (let i = 0; i < 5; i++) { G.strokeStyle = `rgba(${c},${.75 - i * .13})`; G.lineWidth = 5 - i * .7; G.beginPath(); G.ellipse(-i * 17 + Math.sin(t * .6 + i) * 3, 0, r * .34, r * (1 - i * .13), 0, -1.7, 1.7); G.stroke(); }
-    if (z.n === 'sol') { G.globalCompositeOperation = 'source-over'; for (let i = 0; i < 7; i++) { const x = r * .8 - i * r * .42, h = r * 2.3 * Math.max(0, Math.sin((i + 1 + (t % 5) / 5) / 8 * Math.PI)); const g = G.createLinearGradient(0, 14 - h, 0, 14); g.addColorStop(0, '#d2b98a'); g.addColorStop(1, '#2b2016'); G.fillStyle = g; G.beginPath(); G.moveTo(x - r * .3, 16); G.lineTo(x + ((i * 7) % 5) * 2 - 2, 16 - h); G.lineTo(x + r * .32, 16); G.fill(); } }
-    if (z.n === 'ancre') { G.globalCompositeOperation = 'source-over'; G.rotate(t * .24); G.scale(r / 34, r / 34); for (const [w, col] of [[11, '#11181c'], [6, '#6e8890']]) { G.strokeStyle = col; G.lineWidth = w; G.lineCap = 'round'; G.beginPath(); G.moveTo(0, -32); G.lineTo(0, 30); G.moveTo(-15, -18); G.lineTo(15, -18); G.moveTo(-29, 8); G.quadraticCurveTo(-22, 32, 0, 32); G.quadraticCurveTo(22, 32, 29, 8); G.stroke(); G.beginPath(); G.arc(0, -39, 7, 0, 7); G.stroke(); } }
-    G.restore(); }
+  const ombre = c => { const l = Math.round((c.etat === 'ko' || c.etat === 'chute' ? 90 : 56) * (1 - Math.min(.5, c.y / 400)) * ech), x = sx(c.x), y = sy(-4); G.fillStyle = 'rgba(8,6,18,.45)'; G.fillRect(x - l, y, 2 * l, 3); G.fillRect(x - l + 3, y - 1, 2 * l - 6, 5); };
+  // Chiffres de 3 sur 5 pixels
+  const CH = ['111101101101111', '010110010010111', '111001111100111', '111001111001111', '101101111001001', '111100111001111', '111100111101111', '111001001001001', '111101111101111', '111101111001111'];
+  function peindreChiffre(z) { const k = z.type === 2 ? 3 : 2, l = z.n.length * 4 * k - k, x0 = sx(z.x) - (l >> 1), y0 = sy(z.y), tr = (dx, dy, c) => { G.fillStyle = c; [...z.n].forEach((n, i) => { for (let p = 0; p < 15; p++) if (CH[+n][p] === '1') G.fillRect(x0 + dx + (i * 4 + p % 3) * k, y0 + dy + (p / 3 | 0) * k, k, k); }); }; for (const [a, b] of [[-1, 0], [1, 0], [0, -1], [0, 1], [1, 1], [-1, 1], [0, 2]]) tr(a, b, '#1a0e1c'); tr(0, 0, ['#a8c8e8', '#fff3d0', '#ffb02e'][z.type]); }
+  function trainee(c, q) { const m = c.coup; if (c.etat === 'coup' && c.t > m.e * .8 && c.t <= m.e + m.a + 3 || c.etat === 'pouvoir' && c.f.pouvoir === 'bond' && c.t > 13) c.trace.push(q[m && c.etat === 'coup' ? m.g : 'poing']); else c.trace.shift(); if (c.trace.length > 8) c.trace.shift(); const t = c.trace; if (t.length < 3) return; monde(G); G.lineCap = 'round'; for (let i = 1; i < t.length; i++) { const u = i / t.length; for (const [w, o] of [[26, `rgba(${c.f.lueur},.55)`], [12, '#fffdf0']]) { G.strokeStyle = o; G.lineWidth = w * u; G.beginPath(); G.moveTo(...t[i - 1]); G.lineTo(...t[i]); G.stroke(); } } G.setTransform(1, 0, 0, 1, 0, 0); }
+  function peindreTir(z) { const c = z.de.f.couleur, r = z.r, s = Math.sign(z.vx), t = z.t; K.save(); K.translate(z.x, -z.y); K.scale(s, 1);
+    if (z.n === 'lame') { for (let i = 0; i < 4; i++) { K.fillStyle = `rgba(${i ? c : [235, 248, 255]},${.85 - i * .2})`; K.save(); K.translate(-i * 13, 0); K.beginPath(); K.arc(-r * .5, 0, r * 1.35, -1.25, 1.25); K.quadraticCurveTo(r * .5, 0, -r * .5 + Math.cos(-1.25) * r * 1.35, Math.sin(-1.25) * r * 1.35); K.fill(); K.restore(); } }
+    if (z.n === 'eau') { for (let i = 0; i < 26; i++) { const u = i / 26, a = t * .5 + i * 1.3; K.fillStyle = `rgba(${Betes.teinte([20, 110, 130], [220, 255, 250], (i * .618) % 1)},.72)`; K.beginPath(); K.arc(-u * r * 2.6 + Math.cos(a) * 5, Math.sin(a) * r * (1 - u) * .8, r * (.52 - u * .36), 0, 7); K.fill(); } }
+    if (z.n === 'cri') for (let i = 0; i < 5; i++) { K.strokeStyle = `rgba(${c},${.75 - i * .13})`; K.lineWidth = 5 - i * .7; K.beginPath(); K.ellipse(-i * 17 + Math.sin(t * .6 + i) * 3, 0, r * .34, r * (1 - i * .13), 0, -1.7, 1.7); K.stroke(); }
+    if (z.n === 'sol') { for (let i = 0; i < 7; i++) { const x = r * .8 - i * r * .42, h = r * 2.3 * Math.max(0, Math.sin((i + 1 + (t % 5) / 5) / 8 * Math.PI)); const g = K.createLinearGradient(0, 14 - h, 0, 14); g.addColorStop(0, '#d2b98a'); g.addColorStop(1, '#2b2016'); K.fillStyle = g; K.beginPath(); K.moveTo(x - r * .3, 16); K.lineTo(x + ((i * 7) % 5) * 2 - 2, 16 - h); K.lineTo(x + r * .32, 16); K.fill(); } }
+    if (z.n === 'ancre') { K.rotate(t * .24); K.scale(r / 34, r / 34); for (const [w, col] of [[11, '#11181c'], [6, '#6e8890']]) { K.strokeStyle = col; K.lineWidth = w; K.lineCap = 'round'; K.beginPath(); K.moveTo(0, -32); K.lineTo(0, 30); K.moveTo(-15, -18); K.lineTo(15, -18); K.moveTo(-29, 8); K.quadraticCurveTo(-22, 32, 0, 32); K.quadraticCurveTo(22, 32, 29, 8); K.stroke(); K.beginPath(); K.arc(0, -39, 7, 0, 7); K.stroke(); } }
+    K.restore(); }
   function peindre() {
-    const L = vue.l, k = toile.width / L, s = secousse && !calme ? secousse * .55 : 0, sx = Math.sin(temps * 2.1) * s, sy = Math.cos(temps * 2.7) * s; ech = Math.min(k, 2.2);
-    G.setTransform(k, 0, 0, k, toile.width / 2 - (cam.x + sx) * k, (vue.y + sy) * k); Decors.dessiner(G, decor, { ...vue, x: cam.x }, temps / 60);
-    if (noir > 0) { G.fillStyle = `rgba(2,2,6,${Math.min(.78, noir / 14)})`; G.fillRect(cam.x - L, -vue.y - 40, 2 * L, vue.h + 80); if (noirDe) { const c = noirDe, r = G.createRadialGradient(c.x, -110, 10, c.x, -110, 260); r.addColorStop(0, `rgba(${c.f.couleur},.55)`); r.addColorStop(1, `rgba(${c.f.couleur},0)`); G.fillStyle = r; G.fillRect(c.x - 270, -380, 540, 420); } }
-    const ordre = ['coup', 'pouvoir', 'victoire'].includes(A.etat) ? [D, A] : [A, D];
-    for (const c of ordre) { const q = peindreBete(c, c.f.flotte ? .93 : 1); if (phase === 'jeu') trainee(c, q); if (c.chaine > 0) { const [x, y] = q.poing, b = c.x + c.cote * (c.chaine + 24); G.save(); for (const [w, col] of [[7, '#15110f'], [3.6, '#a7a39c']]) { G.lineWidth = w; G.strokeStyle = col; G.setLineDash([8, 5]); G.beginPath(); G.moveTo(x, y); G.quadraticCurveTo((x + b) / 2, y + 14 * Math.sin(temps), b, -120); G.stroke(); } G.setLineDash([]); G.strokeStyle = '#d8d3c8'; G.lineWidth = 5; G.lineCap = 'round'; G.beginPath(); G.arc(b - c.cote * 2, -112, 12, c.cote > 0 ? -1.6 : 0, c.cote > 0 ? 3.1 : 4.7); G.stroke(); G.restore(); } }
-    tirs.forEach(peindreTir);
-    for (const p of grains) { const u = p.vie / p.v0; if (p.eclair !== undefined) { G.save(); G.globalCompositeOperation = 'lighter'; G.translate(p.x, -p.y); G.rotate(p.eclair); const r = p.r * (1.25 - u * .5); G.fillStyle = `rgba(${p.c},${u})`; G.beginPath(); for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8, d = i % 2 ? r * .22 : r * (.6 + .4 * ((i * .618) % 1)); G.lineTo(Math.cos(a) * d, Math.sin(a) * d); } G.fill(); G.restore(); } else if (p.flou) { G.fillStyle = `rgba(${p.c},${.16 * u})`; G.beginPath(); G.arc(p.x, -p.y, p.r * (2 - u), 0, 7); G.fill(); } else if (p.trait) { G.strokeStyle = `rgba(${p.c},${u})`; G.lineWidth = p.r * .7; G.beginPath(); G.moveTo(p.x, -p.y); G.lineTo(p.x - p.vx * 2.4, -p.y + p.vy * 2.4); G.stroke(); } else { G.fillStyle = `rgba(${p.c},${Math.min(1, u * 1.6)})`; G.beginPath(); G.arc(p.x, -p.y, p.r, 0, 7); G.fill(); } }
-    Decors.meteo(G, decor, { ...vue, x: cam.x }, temps / 60);
-    const b = G.createLinearGradient(0, -vue.y, 0, -vue.y + vue.h); b.addColorStop(0, 'rgba(3,4,8,.62)'); b.addColorStop(.3, 'rgba(3,4,8,0)'); b.addColorStop(.8, 'rgba(3,4,8,0)'); b.addColorStop(1, 'rgba(3,4,8,.6)'); G.fillStyle = b; G.fillRect(cam.x - L, -vue.y - 30, 2 * L, vue.h + 60);
+    const W = toile.width, H = toile.height, v0 = vue; if (secousse > 0 && !calme) vue = { ...vue, y: vue.y + Math.sin(temps * 2.4) * secousse * .8 };
+    G.setTransform(1, 0, 0, 1, 0, 0); G.imageSmoothingEnabled = false; Decors.dessiner(G, decor, { ...vue, x: cam.x }, ech);
+    if (noir > 0) { G.fillStyle = 'rgba(12,6,30,.66)'; G.fillRect(0, 0, W, H); }
+    ombre(A); ombre(D); K.setTransform(1, 0, 0, 1, 0, 0); K.clearRect(0, 0, W, H);
+    const ordre = ['coup', 'pouvoir', 'victoire'].includes(A.etat) ? [D, A] : [A, D], q = new Map();
+    for (const c of ordre) { q.set(c, peindreBete(c)); if (c.chaine > 0) { monde(K); const [x, y] = q.get(c).poing, b = c.x + c.cote * (c.chaine + 24); K.lineWidth = 7; K.strokeStyle = '#c8c2b4'; K.setLineDash([11, 7]); K.beginPath(); K.moveTo(x, y); K.quadraticCurveTo((x + b) / 2, y + 14 * Math.sin(temps), b, -100); K.stroke(); K.setLineDash([]); K.strokeStyle = '#ece6d6'; K.lineWidth = 8; K.beginPath(); K.arc(b, -94, 13, c.cote > 0 ? -1.6 : 0, c.cote > 0 ? 3.1 : 4.7); K.stroke(); } }
+    monde(K); tirs.forEach(peindreTir); Betes.pixeliser(K, W, H); G.drawImage(K.canvas, 0, 0);
+    if (phase === 'jeu') for (const c of ordre) trainee(c, q.get(c));
+    for (const p of grains) { const u = p.vie / p.v0, x = sx(p.x), y = sy(p.y); if (p.eclair !== undefined) { const r = Math.round(p.r * ech * (1.3 - u * .5)); G.fillStyle = u > .5 ? '#fff' : `rgb(${p.c})`; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4 + p.eclair, l = i % 2 ? r * .6 : r; for (let d = l * (1 - u); d < l; d++) G.fillRect(Math.round(x + Math.cos(a) * d), Math.round(y + Math.sin(a) * d), 2, 2); } } else { const t = Math.max(1, Math.round(p.r * ech * (p.flou ? .5 : 1) * (p.flou ? 1.6 - u : u + .4))); G.fillStyle = `rgba(${p.c},${p.flou ? .6 * u : 1})`; G.fillRect(x - (t >> 1), y - (t >> 1), t, t); } }
+    Decors.meteo(G, decor, { ...vue, x: cam.x }, temps / 60, ech); chiffres.forEach(peindreChiffre); vue = v0;
   }
-  function cadrer(net) { const r = toile.clientWidth / Math.max(1, toile.clientHeight), max = Math.min(1180, 610 * r), min = Math.min(max, Math.max(400, (phase === 'choix' ? 372 : 340) * r)), d = Math.abs(A.x - D.x), but = borne(d + 300, min, max), k = net ? 1 : .08; cam.l += (but - cam.l) * k; const m = 700 - cam.l / 2; cam.x += (borne((A.x + D.x) / 2, -m, m) - cam.x) * (net ? 1 : .14); vue = { l: cam.l, h: cam.l / r }; vue.y = vue.h * (phase === 'choix' ? .9 : .85); ecartMax = max - 130; }
+  function cadrer(net) { ech = toile.height / (phase === 'choix' ? 430 : 760); let l = toile.width / ech; if (l > 1460) { ech *= l / 1460; l = 1460; } vue = { l, h: toile.height / ech }; vue.y = vue.h * .8; ecartMax = Math.min(960, l - 150); const m = Math.max(0, 740 - l / 2); cam.x += (borne((A.x + D.x) / 2, -m, m) - cam.x) * (net ? 1 : .12); } // la caméra ne zoome jamais : elle glisse seulement
   let ecartMax = 900;
   const HUD = {}; function hud(tout) {
     for (const [c, n] of [[A, 'a'], [D, 'd']]) { const e = HUD[n] ??= { b: $c(`.cote-${n}`), v: {} }, ec = (k, val, f) => { if (e.v[k] !== val || tout) { e.v[k] = val; f(val); } }; c.pvL += (c.pv - c.pvL) * (c.etat === 'touche' || c.etat === 'vole' ? 0 : .07);
@@ -221,16 +218,15 @@ const JeuCombat = (() => {
     const s = Math.max(0, Math.ceil(chrono / 60)); if (HUD.s !== s) { HUD.s = s; $c('.chrono').textContent = s; } }
 
   /* ---------- La boucle ---------- */
-  let avant = 0, reste = 0, tourne = false;
-  function pas() { temps++; if (noir > 0) noir--; if (secousse > 0) secousse = Math.max(0, secousse - .7); for (const p of grains) { p.vie--; p.x += p.vx; p.y += p.vy; p.vy -= p.p; if (p.y < 0 && !p.flou) { p.y = 0; p.vx *= .5; p.vy = 0; } } grains = grains.filter(p => p.vie > 0);
-    if (phase === 'jeu') { if (gel > 0) { gel--; return; } if (lentement > 0) { lentement--; if (temps % 3) return; } A.k = clavier(1); if (deux) D.k = clavier(2); else if (sous === 'combat') penser(D, A); else D.k = {}; }
+  let avant = 0, reste = 0, tourne = false, auto = false, rapide = false;
+  function pas() { temps++; if (noir > 0) noir--; if (secousse > 0) secousse = Math.max(0, secousse - .7); for (const z of chiffres) { z.t++; z.y += z.vy; z.vy *= .92; } chiffres = chiffres.filter(z => z.t < 46); for (const p of grains) { p.vie--; p.x += p.vx; p.y += p.vy; p.vy -= p.p; if (p.y < 0 && !p.flou) { p.y = 0; p.vx *= .5; p.vy = 0; } } grains = grains.filter(p => p.vie > 0);
+    if (phase === 'jeu') { if (gel > 0) { gel--; return; } if (lentement > 0) { lentement--; if (temps % 3) return; } if (auto && !deux) { if (sous === 'combat') penser(A, D, 1.15); else A.k = {}; } else A.k = clavier(1); if (deux) D.k = clavier(2); else if (sous === 'combat') penser(D, A); else D.k = {}; }
     avancer(A, D); avancer(D, A); bougerTirs();
-    const d = D.x - A.x, e = 92; if (Math.abs(d) < e && Math.abs(A.y - D.y) < 120 && ![A, D].some(c => ['chute', 'ko', 'vole'].includes(c.etat) || c.etat === 'pouvoir' && c.f.pouvoir === 'bond')) { const p = (e - Math.abs(d)) / 2 * (d >= 0 ? 1 : -1); A.x -= p; D.x += p; }
+    const d = D.x - A.x, e = 124; if (Math.abs(d) < e && Math.abs(A.y - D.y) < 120 && ![A, D].some(c => ['chute', 'ko', 'vole'].includes(c.etat) || c.etat === 'pouvoir' && c.f.pouvoir === 'bond')) { const p = (e - Math.abs(d)) / 2 * (d >= 0 ? 1 : -1); A.x -= p; D.x += p; }
     if (Math.abs(D.x - A.x) > ecartMax) { const s = Math.sign(D.x - A.x), x = (Math.abs(D.x - A.x) - ecartMax) / 2; A.x += s * x; D.x -= s * x; }
     if (phase === 'jeu') regle(); }
-  function boucle(t) { if (!tourne) return; requestAnimationFrame(boucle); const dt = Math.min(100, t - avant); avant = t; if (pause) return; reste += dt; let n = 0; while (reste >= 1000 / 60 && n++ < 5) { reste -= 1000 / 60; pas(); } if (!n) return; if (n > 5) reste = 0; cadrer(); peindre(); if (phase === 'jeu') { hud(); Son.battre(Math.min(A.pv, D.pv) < 250); }
-    lent += ((dt > 24 ? 1 : 0) - lent) * .02; if (lent > .6 && contour) { contour = false; lent = 0; } else if (lent > .6 && qualite > 1) { qualite = 1; lent = 0; taille(); } } // appareil lent : moins de détails plutôt que des saccades
-  let qualite = 2; function taille() { const e = Math.min(devicePixelRatio || 1, qualite), l = Math.round(toile.clientWidth * e), h = Math.round(toile.clientHeight * e); if (l && (toile.width !== l || toile.height !== h)) { toile.width = l; toile.height = h; } if (A) cadrer(true); }
+  function boucle(t) { if (!tourne) return; requestAnimationFrame(boucle); const dt = Math.min(100, t - avant); avant = t; if (pause) return; reste += dt * (rapide && phase === 'jeu' ? 2 : 1); let n = 0; while (reste >= 1000 / 60 && n++ < 8) { reste -= 1000 / 60; pas(); } if (!n) return; if (n > 8) reste = 0; cadrer(); peindre(); if (phase === 'jeu') hud(); }
+  function taille() { const d = devicePixelRatio || 1, h = toile.clientHeight * d, l = toile.clientWidth * d; if (!l) return; const n = Math.max(1, Math.round(h / 250)), H = Math.ceil(h / n), W = Math.ceil(l / n); if (toile.width !== W || toile.height !== H) for (const t of [toile, K.canvas, C1.canvas]) { t.width = W; t.height = H; } if (A) cadrer(true); } // un pixel du jeu vaut un nombre entier de pixels d'écran
   new ResizeObserver(() => { taille(); if (tourne && A) peindre(); }).observe(toile);
 
   /* ---------- Commandes ---------- */
@@ -238,42 +234,44 @@ const JeuCombat = (() => {
   const clavier = j => deux ? { ...tenu[j] } : { g: tenu[1].g || tenu[2].g || doigts.g, d: tenu[1].d || tenu[2].d || doigts.d, h: tenu[1].h || tenu[2].h || doigts.h, b: tenu[1].b || tenu[2].b || doigts.b };
   const presser = (c, k) => { c.tampon[k] = 9; };
   addEventListener('keydown', e => { if (phase !== 'jeu' || e.ctrlKey || e.metaKey || e.altKey) return; // sur toute la page : le bouton cliqué disparaît et le focus avec lui
-    if (e.code === 'Escape' || e.code === 'KeyP') { e.preventDefault(); return sous === 'fin' ? changer('choix') : mettrePause(!pause); } if (pause || sous === 'fin') return; const k = T1[e.code], m = T2[e.code]; if (!k && !m) return; e.preventDefault(); if (e.repeat) return; const j = k ? 1 : 2, n = k || m; if ('gdhb'.includes(n)) tenu[j][n] = 1; else presser(deux && j === 2 ? D : A, n); });
+    if (e.code === 'Escape' || e.code === 'KeyP') { e.preventDefault(); return sous === 'fin' ? $c('.fin [value=choix]').click() : mettrePause(!pause); } if (pause || sous === 'fin') return; const k = T1[e.code], m = T2[e.code]; if (!k && !m) return; e.preventDefault(); if (e.repeat) return; const j = k ? 1 : 2, n = k || m; if ('gdhb'.includes(n)) tenu[j][n] = 1; else presser(deux && j === 2 ? D : A, n); });
   addEventListener('keyup', e => { const k = T1[e.code], m = T2[e.code]; if (k) tenu[1][k] = 0; if (m) tenu[2][m] = 0; }); const lacher = () => { for (const o of [tenu[1], tenu[2], doigts]) for (const k in o) o[k] = 0; };
   const croix = $c('.croix'); let doigt = null; const viser = e => { const r = croix.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5, a = Math.abs(x), b = Math.abs(y), n = { g: x < -.1 && a > b * .42, d: x > .1 && a > b * .42, h: y < -.17 && b > a * .5, b: y > .15 && b > a * .5 }; for (const k in n) { doigts[k] = n[k] ? 1 : 0; croix.classList.toggle('v-' + k, !!n[k]); } }, leve = e => { if (e.pointerId !== doigt) return; doigt = null; for (const k of 'gdhb') { doigts[k] = 0; croix.classList.remove('v-' + k); } };
   croix.addEventListener('pointerdown', e => { e.preventDefault(); doigt = e.pointerId; croix.setPointerCapture(doigt); viser(e); }); croix.addEventListener('pointermove', e => { if (e.pointerId === doigt) viser(e); }); for (const t of ['pointerup', 'pointercancel']) croix.addEventListener(t, leve);
   boite.querySelectorAll('.touches [data-k]').forEach(b => { b.addEventListener('pointerdown', e => { e.preventDefault(); b.classList.add('v'); if (A && !pause) presser(A, b.dataset.k); }); for (const t of ['pointerup', 'pointercancel', 'pointerleave']) b.addEventListener(t, () => b.classList.remove('v')); }); boite.addEventListener('contextmenu', e => { if (phase === 'jeu') e.preventDefault(); });
-  function mettrePause(o) { if (phase !== 'jeu' || sous === 'fin') return; pause = o; $c('.arret').hidden = !o; lacher(); if (o) $c('.arret button').focus({ preventScroll: true }); }
+  function mettrePause(o) { if (phase !== 'jeu' || sous === 'fin') return; pause = o; Son.taire(o); $c('.arret').hidden = !o; lacher(); if (o) $c('.arret button').focus({ preventScroll: true }); }
   document.addEventListener('visibilitychange', () => { if (document.hidden && boite.open) mettrePause(true); });
 
   /* ---------- L'écran de choix ---------- */
-  const vignettes = {}, vignette = id => vignettes[id] ??= (() => { const c = document.createElement('canvas'); c.width = 208; c.height = 180; const g = c.getContext('2d'), [r, v, b] = F[id].couleur, d = g.createLinearGradient(0, 0, 0, 180); d.addColorStop(0, `rgb(${r * .34},${v * .34},${b * .34})`); d.addColorStop(1, '#0a0c10'); g.fillStyle = d; g.fillRect(0, 0, 208, 180); Betes.visage(g, id, 208, 180); return c; })();
+  const vignettes = {}, vignette = id => vignettes[id] ??= (() => { const g = calque(), c = g.canvas, l = c.width = 68, h = c.height = 62, e = { ankou: .29, 'de-krampus': .235, melusine: .28, 'us-mothman': .25, basajaun: .3, 'no-draug': .3 }[id] || .31; g.translate(l * .47, h - 4); g.scale(e * .8, e * .8); Betes.dessiner(g, id, POSES.garde, { t: 1, lag: 0, vy: 0, aile: .05 }); Betes.pixeliser(g, l, h); return c; })();
   const barres = n => `<span class="note">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
   function choisir() {
     const vu = reglage === 'moi' ? moi : lui, touchesClavier = Langue.code() === 'fr' || Langue.code() === 'br' ? ['Z Q S D', 'F G H', 'K L M'] : ['W A S D', 'F G H', 'K L ;'];
     $c('.choix').innerHTML = `<h2>${T('Choisissez votre bête')}</h2><div class="qui"><button type="button" value="moi" aria-pressed="${reglage === 'moi'}"><small>${T(deux ? 'Joueur {n}' : 'Votre bête', { n: 1 })}</small><b>${nom(moi)}</b></button><button type="button" value="lui" aria-pressed="${reglage === 'lui'}"><small>${T(deux ? 'Joueur {n}' : 'Adversaire', { n: 2 })}</small><b>${lui ? nom(lui) : T('Au hasard')}</b></button></div>
-      <div class="grille">${IDS.map(i => `<button type="button" data-b="${i}" aria-label="${nom(i)}" title="${nom(i)}" aria-pressed="${i === vu}"${battusDe === moi && battus.has(i) ? ' class="battu"' : ''}></button>`).join('')}</div>
+      <div class="grille">${IDS.map(i => `<button type="button" data-b="${i}" aria-label="${nom(i)}" title="${nom(i)}" aria-pressed="${i === vu}"${battusDe === moi && battus.has(i) ? ' class="battu"' : ''} style="--c:${F[i].couleur}"></button>`).join('')}</div>
       <div class="notes">${vu ? `<span>${T('Force')} ${barres(F[vu].force)}</span><span>${T('Vitesse')} ${barres(F[vu].vitesse)}</span>` : ''}</div>
       <div class="bas-choix"><div class="niveaux">${['Facile', 'Normal', 'Difficile'].map((n, i) => `<button type="button" data-n="${i}" aria-pressed="${!deux && niveau === i}">${T(n)}</button>`).join('')}${tactile() ? '' : `<button type="button" data-n="deux" aria-pressed="${deux}">${T('2 joueurs')}</button>`}</div><button type="button" class="suite" value="go">${T('Combattre')}</button></div>
-      <p class="aide">${T('Reculez pour parer. Votre pouvoir se recharge en frappant.')}${tactile() ? '' : `<br><b>${deux ? T('Joueur {n}', { n: 1 }) + '\u00a0: ' : ''}${touchesClavier[0]}</b> + <b>${touchesClavier[1]}</b>${deux ? `, <b>${T('Joueur {n}', { n: 2 })}\u00a0:` : ' / <b>'} ← ↑ ↓ →</b> + <b>${touchesClavier[2]}</b> (${T('Coup')}, ${T('Fort')}, ${T('Pouvoir')})`}</p>`;
+      <p class="aide">${T('Reculez pour parer. Votre pouvoir se recharge en frappant.')}${tactile() ? '' : `<br><b>${deux ? T('Joueur {n}', { n: 1 }) + '\u00a0: ' : ''}${touchesClavier[0]}</b> + <b>${touchesClavier[1]}</b>${deux ? `, <b>${T('Joueur {n}', { n: 2 })}\u00a0:` : ' / <b>'} ← ↑ ↓ →</b> + <b>${touchesClavier[2]}</b> (${T('Coup')}, ${T('Fort')}, ${T('Pouvoir')})`}<br><a href="sons/combat/CREDITS.txt" target="_blank" rel="noopener">♪ Battle for Wesnoth</a></p>`;
     boite.querySelectorAll('.grille button').forEach(b => b.append(vignette(b.dataset.b)));
-    const l = lui || IDS.find(i => i !== moi); decor = F[lui || moi].decor; if (!A || A.id !== moi || phase !== 'choix') A = naitre(moi, -118, 1); if (!D || D.id !== l) D = naitre(l, 118, -1); A.x = -118; D.x = 118; A.cote = 1; D.cote = -1; etat(A, 'libre'); etat(D, 'libre'); A.k = {}; D.k = {}; cadrer(true);
+    const l = lui || IDS.find(i => i !== moi); decor = F[lui || moi].decor; if (!A || A.id !== moi || phase !== 'choix') A = naitre(moi, -104, 1); if (!D || D.id !== l) D = naitre(l, 104, -1); A.x = -104; D.x = 104; A.cote = 1; D.cote = -1; etat(A, 'libre'); etat(D, 'libre'); A.k = {}; D.k = {}; cadrer(true);
   }
   $c('.choix').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const f = boite.querySelector(':focus');
     if (b.value === 'go') return commencer(); if (b.value) { reglage = b.value; if (b.value === 'lui' && lui && b.getAttribute('aria-pressed') === 'true') lui = null; Ambiance.bruit('clic'); }
     else if (b.dataset.n) { deux = b.dataset.n === 'deux'; if (!deux) niveau = +b.dataset.n; Ambiance.bruit('clic'); }
-    else { const i = b.dataset.b; if (reglage === 'moi') { moi = i; if (lui === i && !deux) lui = null; } else lui = i; Ambiance.crier({ id: i, famille: F[i].famille }); }
+    else { const i = b.dataset.b; if (reglage === 'moi') { moi = i; if (lui === i && !deux) lui = null; } else lui = i; Son.charger(i); Son.de({ id: i }, 'pouvoir', .5); }
     const s = $c('.choix').scrollTop; choisir(); $c('.choix').scrollTop = s; if (b.dataset.b) { (reglage === 'moi' ? A : D).tampon.l = 9; $c(`[data-b="${b.dataset.b}"]`)?.focus({ preventScroll: true }); } });
-  $c('.fin').addEventListener('click', async e => { const v = e.target.closest('button')?.value; if (!v) return; if (v === 'choix') { lui = null; return changer('choix'); } if (v === 'fiche') { const id = lui; boite.close(); if (!parId.has(id)) await changerPays(Pays.paysDe(id)).catch(() => {}); if (parId.has(id)) ouvrir(id); return; } if (v === 'suivant') lui = tirer(); commencer(); });
-  $c('.arret').addEventListener('click', e => { const v = e.target.closest('button')?.value; if (v === 'go') mettrePause(false); if (v === 'choix') changer('choix'); }); $c('.pause').onclick = () => mettrePause(!pause);
+  $c('.fin').addEventListener('click', async e => { const v = e.target.closest('button')?.value; if (!v) return; if (v === 'choix') { lui = null; changer('choix'); return Son.musique('accueil'); } if (v === 'fiche') { const id = lui; boite.close(); if (!parId.has(id)) await changerPays(Pays.paysDe(id)).catch(() => {}); if (parId.has(id)) ouvrir(id); return; } if (v === 'suivant') lui = tirer(); commencer(); });
+  $c('.arret').addEventListener('click', e => { const v = e.target.closest('button')?.value; if (v === 'go') mettrePause(false); if (v === 'choix') { changer('choix'); Son.musique('accueil'); } }); $c('.pause').onclick = () => mettrePause(!pause);
 
-  function changer(p) { phase = p; pause = false; lacher(); boite.dataset.phase = p; $c('.fin').hidden = $c('.arret').hidden = true; $c('.annonce').className = 'annonce'; gel = noir = secousse = lentement = 0; tirs = []; grains = []; if (p === 'choix') { A = D = null; choisir(); } taille(); }
-  function ouvrirJeu() { document.body.classList.add('en-combat'); Ambiance.attenuer(true); changer('choix'); if (!tourne) { tourne = true; avant = performance.now(); requestAnimationFrame(boucle); } }
+  function changer(p) { phase = p; pause = false; lacher(); boite.dataset.phase = p; $c('.fin').hidden = $c('.arret').hidden = true; $c('.annonce').className = 'annonce'; gel = noir = secousse = lentement = 0; tirs = []; grains = []; if (p === 'choix') { A = D = null; choisir(); } taille(); boutons(); }
+  function boutons() { const a = $c('.auto'), v = $c('.rapide'), s = $c('.son-combat'); a.hidden = deux; a.setAttribute('aria-pressed', auto); v.setAttribute('aria-pressed', rapide); s.classList.toggle('coupe', Son.muet()); }
+  $c('.auto').onclick = e => { auto = !auto; A.k = {}; A.ia.pare = 0; boutons(); e.currentTarget.blur(); }; $c('.rapide').onclick = e => { rapide = !rapide; boutons(); e.currentTarget.blur(); }; $c('.son-combat').onclick = e => { Son.basculer(); boutons(); e.currentTarget.blur(); };
+  function ouvrirJeu() { document.body.classList.add('en-combat'); Ambiance.suspendre(true); Son.charger(moi); changer('choix'); Son.musique('accueil'); if (!tourne) { tourne = true; avant = performance.now(); requestAnimationFrame(boucle); } }
   boite.addEventListener('cancel', e => { if (phase === 'jeu') e.preventDefault(); });
-  boite.addEventListener('close', () => { tourne = false; phase = ''; lacher(); document.body.classList.remove('en-combat'); Ambiance.attenuer(false); Ambiance.taire(); });
+  boite.addEventListener('close', () => { tourne = false; phase = ''; lacher(); document.body.classList.remove('en-combat'); Son.musique(''); Ambiance.suspendre(false); });
   addEventListener('langue', () => { if (phase === 'choix') choisir(); });
   // Pour régler l'équilibre : deux bêtes jouées par la machine, sans dessin (console : JeuCombat.simuler('ankou', 'melusine'))
   function simuler(a, b, n = 20, na = 1, nb = 1) { const r = { a: 0, b: 0, duree: 0 }, garde = [phase, niveau]; for (let i = 0; i < n; i++) { A = naitre(a, -150, 1); D = naitre(b, 150, -1); etat(A, 'libre'); etat(D, 'libre'); tirs = []; phase = 'essai'; let t = 0; while (t++ < 3600 && A.pv > 0 && D.pv > 0) { niveau = na; penser(A, D); niveau = nb; penser(D, A); pas(); } r.duree += t / 60 / n; if (A.pv > D.pv) r.a++; else if (D.pv > A.pv) r.b++; } [phase, niveau] = garde; return r; }
   const image = n => { pause = true; while (n-- > 0) pas(); cadrer(true); peindre(); hud(); }; // avance de n pas et dessine, jeu arrêté (contrôle des dessins)
-  return { image, simuler, ouvrir: ouvrirJeu, changer, phase: () => phase, essai: () => ({ A, D, cam, vue, tirs, sous, contour, qualite }), regler: o => { if (o.moi) moi = o.moi; if (o.lui) lui = o.lui; if (o.niveau !== undefined) niveau = o.niveau; }, commencer };
+  return { image, simuler, ouvrir: ouvrirJeu, changer, phase: () => phase, essai: () => ({ A, D, cam, vue, tirs, sous, ech }), regler: o => { if (o.moi) moi = o.moi; if (o.lui) lui = o.lui; if (o.niveau !== undefined) niveau = o.niveau; }, commencer };
 })();

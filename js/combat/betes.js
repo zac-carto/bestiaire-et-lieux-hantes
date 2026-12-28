@@ -1,9 +1,10 @@
-/* Les bêtes du combat : dessinées à l'ouverture du jeu, sans aucune image à télécharger.
+/* Les bêtes du combat : petits personnages trapus à grosse tête, dessinés à l'ouverture du jeu, sans image à télécharger,
+   puis passés en pixels (`pixeliser`) : couleurs franches, contour sombre.
    Chaque bête est un squelette articulé (tronc, tête, bras, jambes) habillé de morceaux peints une fois pour toutes
    (pelage, écailles, drap, os), plus ce qui flotte : queue, cheveux, cape, ailes. Unité : une bête debout mesure environ 230.
    Angles en degrés : 0 vers le bas, 90 devant, 180 vers le haut. La bête regarde à droite. */
 const Betes = (() => {
-  const R = 2, rad = a => a * Math.PI / 180, mix = (a, b, k) => a + (b - a) * k;
+  const R = 1.4, rad = a => a * Math.PI / 180, mix = (a, b, k) => a + (b - a) * k;
   let graine = 7; const h = () => { graine = (graine * 16807) % 2147483647; return graine / 2147483647; }, al = (a, b) => a + (b - a) * h();
   const teinte = (a, b, k) => a.map((v, i) => Math.round(mix(v, b[i], Math.max(0, Math.min(1, k))))), css = (c, o = 1) => `rgba(${c[0]},${c[1]},${c[2]},${o})`;
 
@@ -22,27 +23,26 @@ const Betes = (() => {
   function peindre(g, pts, m, o = {}) {
     const q = o.brut ? pts : courbe(pts), xs = q.map(p => p[0]), ys = q.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), L = m.L || 9, sens = rad(o.sens ?? 90);
     let aire = 0; q.forEach((p, i) => { const r = q[(i + 1) % q.length]; aire += p[0] * r[1] - r[0] * p[1]; }); const tour = Math.sign(aire) || 1; aire = Math.abs(aire / 2);
-    const lum = (x, y) => 0.5 * (x - x0) / (x1 - x0 || 1) + 0.5 * (1 - (y - y0) / (y1 - y0 || 1));
-    const chemin = new Path2D(); q.forEach((p, i) => i ? chemin.lineTo(...p) : chemin.moveTo(...p)); chemin.closePath();
-    const bord = (n, lo, dir) => { for (let i = 0; i < q.length; i++) { const p = q[i], r = q[(i + 1) % q.length], dx = r[0] - p[0], dy = r[1] - p[1], d = Math.hypot(dx, dy) || 1; for (let k = 0; k < Math.max(1, d * n); k++) { const t = h(), nx = dy / d * tour, ny = -dx / d * tour, a = Math.atan2(ny * 0.75 + Math.sin(sens) * dir, nx * 0.75 + Math.cos(sens) * dir) + al(-0.35, 0.35); poil(g, p[0] + dx * t - nx * 2, p[1] + dy * t - ny * 2, a, al(0.5, 1.15) * lo, al(0.7, 1.5), css(teinte(m.s, m.l, lum(p[0], p[1]) * 0.85 + al(-0.25, 0.1)))); } } };
-    if (m.t === 'poil' && !o.net) bord(m.d || 0.9, L, 1);
-    if (m.t === 'plume') bord(0.35, L * 1.2, 1.3);
-    g.save(); g.fillStyle = css(m.c); g.fill(chemin); g.clip(chemin);
-    const gr = g.createLinearGradient(x1, y0, x0, y1); gr.addColorStop(0, css(m.l, 0.75)); gr.addColorStop(0.42, css(m.c, 0.2)); gr.addColorStop(1, css(m.s, 0.95)); g.fillStyle = gr; g.fillRect(x0, y0, x1 - x0, y1 - y0);
-    const dedans = n => { const r = []; for (let i = 0; i < n; i++) r.push([al(x0, x1), al(y0, y1)]); return r; };
-    if (m.t === 'poil' || m.t === 'plume') for (const [x, y] of dedans(aire / (m.t === 'plume' ? 16 : 7)).sort((a, b) => a[1] - b[1])) poil(g, x, y, sens + al(-0.45, 0.45), al(0.5, 1.1) * L, m.t === 'plume' ? al(1.5, 2.8) : al(0.4, 1.1), css(teinte(m.s, m.l, lum(x, y) + al(-0.4, 0.3)), 0.8));
-    if (m.t === 'ecaille') { const e = m.e || 5; for (let y = y0 - e, k = 0; y < y1 + e; y += e * 0.62, k++) for (let x = x0 - e + (k % 2) * e / 2; x < x1 + e; x += e) { const c = lum(x, y) + al(-0.14, 0.14); g.fillStyle = css(teinte(m.s, m.l, c)); g.beginPath(); g.arc(x, y, e * 0.62, 0, 7); g.fill(); g.strokeStyle = css(m.s, 0.75); g.lineWidth = 0.7; g.stroke(); g.fillStyle = css(m.l, 0.35 * c); g.beginPath(); g.arc(x + e * 0.15, y - e * 0.12, e * 0.2, 0, 7); g.fill(); } }
-    if (m.t === 'drap') for (const [x, y] of dedans(aire / 55)) { g.strokeStyle = css(h() < 0.55 ? m.s : m.l, al(0.12, 0.45)); g.lineWidth = al(0.6, 2.6); const l = al(14, 46), a = sens + al(-0.14, 0.14); g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(a) * l / 2 + al(-3, 3), y + Math.sin(a) * l / 2, x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); }
-    if (m.t === 'peau' || m.t === 'os') { for (const [x, y] of dedans(aire / 26)) { const r = al(1, 5); g.fillStyle = css(h() < 0.6 ? m.s : m.l, al(0.04, 0.16)); g.beginPath(); g.ellipse(x, y, r, r * al(0.3, 0.9), al(0, 3), 0, 7); g.fill(); } for (const [x, y] of dedans(aire / 170)) { g.strokeStyle = css(m.s, al(0.2, 0.5)); g.lineWidth = al(0.4, 1); g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + al(-5, 5), y + al(-3, 5), x + al(-8, 8), y + al(2, 10)); g.stroke(); } }
-    g.lineWidth = 4; g.strokeStyle = css(m.s, 0.24); g.stroke(chemin); g.restore();
+    const lum = (x, y) => 0.5 * (x - x0) / (x1 - x0 || 1) + 0.5 * (1 - (y - y0) / (y1 - y0 || 1)), W = x1 - x0, H = y1 - y0;
+    const chemin = (dx = 0, dy = 0) => { const c = new Path2D(); q.forEach((p, i) => i ? c.lineTo(p[0] + dx, p[1] + dy) : c.moveTo(p[0] + dx, p[1] + dy)); c.closePath(); return c; }, forme = chemin(), vif = teinte(m.c, m.l, 0.12), ombre = teinte(m.c, m.s, 0.62), clair = teinte(m.c, m.l, 0.62);
+    if (m.t === 'poil' && !o.net) for (let i = 0; i < q.length; i += 2) { const p = q[i], n = q[(i + 1) % q.length], dx = n[0] - p[0], dy = n[1] - p[1], d = Math.hypot(dx, dy) || 1, nx = dy / d * tour, ny = -dx / d * tour, l = lum(p[0], p[1]); poil(g, p[0] - nx * 4, p[1] - ny * 4, Math.atan2(ny + Math.sin(sens) * 0.9, nx + Math.cos(sens) * 0.9) + al(-0.2, 0.2), 6 + L * al(0.5, 0.95), 3.4, css(l > 0.62 ? clair : l > 0.36 ? vif : ombre)); }
+    g.save(); g.fillStyle = css(vif); g.fill(forme); g.clip(forme);
+    const hors = (dx, dy, c) => { const k = new Path2D(); k.rect(x0 - 40, y0 - 40, W + 80, H + 80); k.addPath(chemin(dx, dy)); g.fillStyle = css(c); g.fill(k, 'evenodd'); };
+    hors(Math.min(9, W * 0.2), -Math.min(11, H * 0.16), ombre); hors(-Math.min(5, W * 0.12), Math.min(6, H * 0.1), clair);
+    const touffes = (n, f) => { for (let i = 0; i < n; i++) f(al(x0, x1), al(y0, y1)); };
+    if (m.t === 'poil' || m.t === 'plume') touffes(aire / 330, (x, y) => poil(g, x, y, sens + al(-0.3, 0.3), al(0.7, 1.1) * L + 3, 2.6, css(lum(x, y) + al(-0.3, 0.3) > 0.55 ? clair : ombre)));
+    if (m.t === 'ecaille') { const e = (m.e || 5) * 2.1; for (let y = y0, k = 0; y < y1 + e; y += e * 0.7, k++) for (let x = x0 + (k % 2) * e / 2; x < x1 + e; x += e) { g.strokeStyle = css(lum(x, y) > 0.5 ? ombre : m.s, 0.8); g.lineWidth = 1.8; g.beginPath(); g.arc(x, y, e * 0.5, 0.2, 2.9); g.stroke(); } }
+    if (m.t === 'drap') touffes(aire / 620, (x, y) => { g.strokeStyle = css(ombre); g.lineWidth = 2.6; const l = al(16, 34); g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(sens) * l, y + Math.sin(sens) * l); g.stroke(); });
+    g.restore();
   }
   const morceau = (x0, y0, x1, y1, f) => { const c = document.createElement('canvas'); c.width = Math.ceil((x1 - x0) * R); c.height = Math.ceil((y1 - y0) * R); const g = c.getContext('2d'); g.scale(R, R); g.translate(-x0, -y0); f(g); return { c, x0, y0, l: x1 - x0, h: y1 - y0 }; };
   const assombrir = m => { const c = document.createElement('canvas'); c.width = m.c.width; c.height = m.c.height; const g = c.getContext('2d'); g.drawImage(m.c, 0, 0); g.globalCompositeOperation = 'source-atop'; g.fillStyle = 'rgba(4,5,10,.5)'; g.fillRect(0, 0, c.width, c.height); return { ...m, c }; };
   // Un membre : longueur, puis largeurs [position 0-1, arrière, avant]
   const membre = (L, pro, m, plus, sens = 90) => morceau(-46, -26, 62, L + 52, g => { peindre(g, [...pro.map(([t, a]) => [-a, t * L]), ...[...pro].reverse().map(([t, , b]) => [b, t * L])], m, { sens }); plus?.(g, L); });
-  const griffes = (g, x, y, n, l, a0, a1, c = [206, 196, 170], w = 2.2) => { for (let i = 0; i < n; i++) { const a = rad(mix(a0, a1, n > 1 ? i / (n - 1) : 0)), px = x + i * 3.6 - n * 1.6; g.fillStyle = css(teinte([60, 48, 36], c, 0.45 + 0.55 * i / n)); g.beginPath(); g.moveTo(px - w, y); g.quadraticCurveTo(px + Math.cos(a) * l * 0.6 + w, y + Math.sin(a) * l * 0.5, px + Math.cos(a) * l, y + Math.sin(a) * l); g.quadraticCurveTo(px + Math.cos(a) * l * 0.3 - w, y + Math.sin(a) * l * 0.7, px + w, y); g.fill(); } };
-  const oeil = (g, x, y, r, c, a = 0.25) => { const d = g.createRadialGradient(x, y, 0, x, y, r * 4.5); d.addColorStop(0, css(c, 0.75)); d.addColorStop(1, css(c, 0)); g.fillStyle = d; g.fillRect(x - r * 5, y - r * 5, r * 10, r * 10); g.fillStyle = css(teinte(c, [255, 250, 225], 0.55)); g.beginPath(); g.ellipse(x, y, r * 1.45, r * 0.75, a, 0, 7); g.fill(); };
-  const dents = (g, p, l, bas, c = '#e2d8bd') => { g.fillStyle = c; p.forEach(([x, y, k = 1]) => { g.beginPath(); g.moveTo(x - 1.7, y); g.lineTo(x + 1.7, y); g.lineTo(x + 0.6, y + (bas ? -1 : 1) * l * k); g.fill(); }); };
+  const cerner = m => { const f = (s, c) => { const t = document.createElement('canvas'); t.width = s.width; t.height = s.height; c(t.getContext('2d'), t); return t; }, n = f(m.c, (g, t) => { g.drawImage(m.c, 0, 0); g.globalCompositeOperation = 'source-in'; g.fillStyle = 'rgba(14,8,18,.8)'; g.fillRect(0, 0, t.width, t.height); }); return { ...m, c: f(m.c, g => { for (const [x, y] of [[-3, 0], [3, 0], [0, 3], [0, -3]]) g.drawImage(n, x, y); g.drawImage(m.c, 0, 0); }) }; }; // un liseré sombre détache les bras du corps
+  const griffes = (g, x, y, n, l, a0, a1, c = [236, 228, 204], w = 2.2) => { for (let i = 0; i < Math.min(3, n); i++) { const N = Math.min(3, n), a = rad(mix(a0, a1, i / (N - 1))), px = x + i * 5 - N * 2.2; w = 3.2; g.fillStyle = css(c); g.beginPath(); g.moveTo(px - w, y); g.quadraticCurveTo(px + Math.cos(a) * l * 0.6 + w, y + Math.sin(a) * l * 0.5, px + Math.cos(a) * l, y + Math.sin(a) * l); g.quadraticCurveTo(px + Math.cos(a) * l * 0.3 - w, y + Math.sin(a) * l * 0.7, px + w, y); g.fill(); } };
+  const oeil = (g, x, y, r, c) => { g.fillStyle = '#0d0a10'; g.beginPath(); g.ellipse(x, y, r * 2.5, r * 2, 0, 0, 7); g.fill(); g.fillStyle = css(c); g.beginPath(); g.ellipse(x + r * 0.2, y, r * 1.9, r * 1.45, 0, 0, 7); g.fill(); g.fillStyle = '#fffbe6'; g.beginPath(); g.arc(x + r * 0.7, y - r * 0.4, r * 0.75, 0, 7); g.fill(); };
+  const dents = (g, p, l, bas, c = '#e2d8bd') => { g.fillStyle = c; p.forEach(([x, y, k = 1]) => { g.beginPath(); g.moveTo(x - 2.4, y); g.lineTo(x + 2.4, y); g.lineTo(x, y + (bas ? -1 : 1) * (l + 2) * k); g.fill(); }); };
   const main = (g, L, m, r = 8, o = {}) => { peindre(g, [[-r, L - 4], [-r * 0.9, L + r * 0.9], [r * 0.2, L + r * 1.6], [r * 1.05, L + r * 0.9], [r * 0.9, L - 3]], m, o); g.strokeStyle = css(m.s, 0.8); g.lineWidth = 1.1; for (let i = 0; i < 3; i++) { const x = -r * 0.4 + i * r * 0.45; g.beginPath(); g.moveTo(x, L + r * 0.7); g.lineTo(x + 0.8, L + r * 1.5); g.stroke(); } };
   const sabot = m => morceau(-22, -12, 34, 18, g => { peindre(g, [[-10, -9], [-9, 2], [-7, 9, 1], [17, 9, 1], [11, -2], [7, -10]], m, { net: 1 }); g.strokeStyle = 'rgba(0,0,0,.8)'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(9, -3); g.lineTo(6, 9); g.stroke(); });
   const patte = (m, l = 26, gr = 1) => morceau(-24, -16, 56, 20, g => { peindre(g, [[-10, -9], [-12, 4], [-8, 9, 1], [l, 9, 1], [l + 3, 4], [l * 0.6, -3], [8, -10]], m, { sens: 20 }); if (gr) griffes(g, l - 1, 4, 3, 9, 5, 35); });
@@ -95,7 +95,7 @@ const Betes = (() => {
       dos(g, k, p, s) { cape(g, s, [s.nx - 6, s.ny + 4], [s.hx - 18, s.hy], 62, [18, 19, 28], [74, 82, 108], 0.95); cheveux(g, s, s.tx - 6, s.ty - 24, 16, 46, [220, 220, 214], [120, 120, 124], 9); },
       devant(g, k, p, s) { robe(g, s, 58, [22, 23, 33], [92, 100, 126]); } },
 
-    basajaun: { nom: 'Le Basajaun', famille: 'geant', force: 5, vitesse: 1, decor: 'pyrenees', lueur: [255, 226, 120], halo: [255, 232, 180], T: 88, C: 46, J: 44, B: 46, A: 48, voute: 10, ech: 1.1, coups: ['poing', 'marteau', 'poingBas', 'balayage', 'griffeAir', 'marteauAir'], portee: 1.12, pouvoir: 'sol', couleur: [215, 165, 70],
+    basajaun: { nom: 'Le Basajaun', famille: 'geant', force: 5, vitesse: 1, decor: 'pyrenees', lueur: [255, 226, 120], halo: [255, 232, 180], T: 88, C: 46, J: 44, B: 46, A: 48, voute: 10, ech: 1.1, coups: ['poing', 'marteau', 'poingBas', 'balayage', 'griffeAir', 'marteauAir'], portee: 1.02, pouvoir: 'sol', couleur: [215, 165, 70],
       peindre(k) {
         const f = M([112, 78, 42], [30, 18, 10], [206, 158, 94], 'poil', 15), c = M([150, 112, 62], [52, 32, 18], [232, 190, 124], 'poil', 22), p = M([150, 104, 78], [66, 36, 28], [220, 170, 134], 'peau');
         k.tronc = morceau(-78, -126, 78, 40, g => { peindre(g, [[-24, 12], [-31, -26], [-41, -64], [-30, -94], [-4, -104], [26, -96], [42, -66], [35, -28], [25, 12], [0, 22]], f, { sens: 92 }); peindre(g, [[-22, 2], [24, 2], [28, 16], [10, 26], [-12, 26], [-25, 15]], M([84, 56, 40], [30, 18, 12], [150, 110, 80], 'poil', 10)); });
@@ -189,7 +189,7 @@ const Betes = (() => {
       },
       dos(g, k, p, s) { cheveux(g, s, s.tx - 8, s.ty - 24, 20, 58, [120, 150, 80], [14, 26, 18], 14); } },
 
-    'us-mothman': { nom: 'Mothman', famille: 'bete', force: 3, vitesse: 4, decor: 'pont', lueur: [255, 40, 30], halo: [255, 180, 170], T: 80, C: 46, J: 50, B: 38, A: 40, voute: 8, coups: ['griffe', 'pied', 'griffeBas', 'balayage', 'griffeAir', 'piedAir'], portee: 1.05, pouvoir: 'pique', couleur: [240, 40, 40],
+    'us-mothman': { nom: 'Mothman', famille: 'bete', force: 4, vitesse: 4, decor: 'pont', lueur: [255, 40, 30], halo: [255, 180, 170], T: 80, C: 46, J: 50, B: 38, A: 40, voute: 8, coups: ['griffe', 'pied', 'griffeBas', 'balayage', 'griffeAir', 'piedAir'], portee: 1.05, pouvoir: 'pique', couleur: [240, 40, 40],
       peindre(k) {
         const f = M([66, 60, 62], [14, 12, 16], [178, 166, 158], 'poil', 10), n = M([92, 82, 78], [28, 22, 24], [212, 198, 184], 'poil', 18);
         k.tronc = morceau(-60, -116, 60, 34, g => { peindre(g, [[-13, 12], [-17, -26], [-26, -60], [-20, -86], [0, -95], [19, -86], [26, -60], [16, -26], [12, 12], [0, 18]], f, { sens: 92 }); peindre(g, [[-24, -72], [-18, -92], [0, -99], [20, -92], [27, -72], [12, -56], [0, -52], [-12, -56]], n, { sens: 95 }); });
@@ -210,12 +210,11 @@ const Betes = (() => {
   /* ---------- Ce qui flotte ---------- */
   function tampon(g, m, x, y, e, a) { g.save(); g.translate(x, y); g.rotate(a); g.scale(e, e); g.drawImage(m.c, m.x0, m.y0, m.l, m.h); g.restore(); }
   function cheveux(g, s, x, y, n, L, clair, fonce, large) {
-    g.lineCap = 'round'; for (let i = 0; i < n; i++) { const u = i / n, v = (i * 0.618) % 1, l = L * (0.6 + 0.5 * v), o = Math.sin(s.t * 2.6 + i * 1.7) * 5, x0 = x - large * 0.4 + u * large, y0 = y + v * 12, ex = x0 - 14 - l * 0.22 - s.lag * l * 0.55 + o, ey = y0 + l * (1 - Math.min(0.75, Math.abs(s.lag) * 0.5)) - s.vy * 2; g.strokeStyle = css(teinte(fonce, clair, (v * 3.7) % 1), 0.9); g.lineWidth = 1.2 + 2.4 * ((i * 0.37) % 1); g.beginPath(); g.moveTo(x0, y0); g.bezierCurveTo(x0 - 16, y0 + l * 0.2, x0 - 8 - s.lag * l * 0.2, y0 + l * 0.55, ex, ey); g.stroke(); } }
+    g.lineCap = 'round'; n = Math.min(11, n); L *= 0.9; large *= 1.5; for (let i = 0; i < n; i++) { const u = i / n, v = (i * 0.618) % 1, l = L * (0.6 + 0.5 * v), o = Math.sin(s.t * 2.6 + i * 1.7) * 5, x0 = x - large * 0.4 + u * large, y0 = y + v * 12, ex = x0 - 14 - l * 0.22 - s.lag * l * 0.55 + o, ey = y0 + l * (1 - Math.min(0.75, Math.abs(s.lag) * 0.5)) - s.vy * 2; g.strokeStyle = css(teinte(fonce, clair, [0.35, 0.75, 1][i % 3])); g.lineWidth = 6; g.beginPath(); g.moveTo(x0, y0); g.bezierCurveTo(x0 - 16, y0 + l * 0.2, x0 - 8 - s.lag * l * 0.2, y0 + l * 0.55, ex, ey); g.stroke(); } }
   function etoffe(g, s, haut, bas, sombre, clair) { // haut : de l'arrière vers l'avant ; bas : idem, déchiré
     const xs = [...haut, ...bas].map(p => p[0]), ys = [...haut, ...bas].map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-    const gr = g.createLinearGradient(x1, y0, x0, y1); gr.addColorStop(0, css(clair)); gr.addColorStop(0.35, css(teinte(sombre, clair, 0.35))); gr.addColorStop(1, css(sombre));
-    g.fillStyle = gr; g.beginPath(); haut.forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); for (let i = bas.length - 1; i >= 0; i--) { const p = bas[i], d = 5 + 9 * ((i * 0.618) % 1); g.lineTo(p[0], p[1] - (i % 2 ? d : 0)); } g.closePath(); g.fill();
-    for (let i = 1; i < bas.length - 1; i++) { const u = i / (bas.length - 1), a = haut[0], b = haut[haut.length - 1], hx = mix(a[0], b[0], u), hy = mix(a[1], b[1], u); g.strokeStyle = css(i % 3 ? sombre : clair, i % 3 ? 0.7 : 0.3); g.lineWidth = 1 + (i % 4) * 0.8; g.beginPath(); g.moveTo(hx, hy + 8); g.quadraticCurveTo(mix(hx, bas[i][0], 0.4), mix(hy, bas[i][1], 0.55), bas[i][0], bas[i][1] - 11); g.stroke(); } }
+    g.fillStyle = css(teinte(sombre, clair, 0.4)); g.beginPath(); haut.forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); for (let i = bas.length - 1; i >= 0; i--) { const p = bas[i], d = 5 + 9 * ((i * 0.618) % 1); g.lineTo(p[0], p[1] - (i % 2 ? d : 0)); } g.closePath(); g.fill();
+    for (let i = 1; i < bas.length - 1; i += 2) { const u = i / (bas.length - 1), a = haut[0], b = haut[haut.length - 1], hx = mix(a[0], b[0], u), hy = mix(a[1], b[1], u); g.strokeStyle = css(i % 4 === 1 ? sombre : clair, 0.8); g.lineWidth = 3; g.beginPath(); g.moveTo(hx, hy + 8); g.quadraticCurveTo(mix(hx, bas[i][0], 0.4), mix(hy, bas[i][1], 0.55), bas[i][0], bas[i][1] - 11); g.stroke(); } }
   function cape(g, s, h1, h2, L, sombre, clair) { const n = 11, bas = []; for (let i = 0; i < n; i++) { const u = i / (n - 1); bas.push([h2[0] - 40 + u * 44 - s.lag * 46 + Math.sin(s.t * 3 + u * 5) * 5, h2[1] + L - Math.abs(s.lag) * 26 * (1 - u) - s.vy * 3 + Math.sin(s.t * 2.4 + u * 7) * 3]); } etoffe(g, s, [[h1[0] - 16, h1[1] + 14], [h1[0] - 6, h1[1]], [h1[0] + 12, h1[1] + 6]], bas, sombre, clair); }
   function robe(g, s, L, sombre, clair, spectre) { const n = spectre ? 15 : 13, bas = []; for (let i = 0; i < n; i++) { const u = i / (n - 1); bas.push([s.hx - 30 + u * 56 - s.lag * (spectre ? 40 : 18) + Math.sin(s.t * 3 + u * 6) * (spectre ? 7 : 2.5), s.hy + L + (spectre ? Math.sin(s.t * 2 + u * 9) * 8 - 10 : 0) - s.vy * 2]); }
     if (!spectre) { etoffe(g, s, [[s.hx - 17, s.hy - 6], [s.hx + 17, s.hy - 6]], bas, sombre, clair); return; }
@@ -230,11 +229,12 @@ const Betes = (() => {
 
   /* ---------- Assembler ---------- */
   const faites = {};
-  function preparer(id) { if (faites[id]) return faites[id]; graine = 7 + id.length * 101; const f = FICHES[id], k = {}; f.peindre(k); for (const n of ['bras', 'avant', 'cuisse', 'tibia', 'pied']) if (k[n]) k[n + 'D'] = assombrir(k[n]); return faites[id] = k; }
-  const pose = (g, m, x, y, a) => { g.save(); g.translate(x, y); g.rotate(-rad(a)); g.drawImage(m.c, m.x0, m.y0, m.l, m.h); g.restore(); };
+  function preparer(id) { if (faites[id]) return faites[id]; graine = 7 + id.length * 101; const f = FICHES[id], k = {}; f.peindre(k); for (const n of ['bras', 'avant', 'cuisse', 'tibia', 'pied']) if (k[n]) k[n + 'D'] = assombrir(k[n]); for (const n of ['bras', 'avant']) k[n] = cerner(k[n]); return faites[id] = k; }
+  const pose = (g, m, x, y, a, sx = 1, sy = 1) => { g.save(); g.translate(x, y); g.rotate(-rad(a)); g.scale(sx, sy); g.drawImage(m.c, m.x0, m.y0, m.l, m.h); g.restore(); };
   // p : pose (angles), s : { t temps, lag traîne, vy, bouche, aile } ; origine aux pieds. Rend les points utiles : poing, bouche, pied
+  const TETES = { gevaudan: 1.42, ankou: 1.42, basajaun: 1.34, melusine: 1.62, 'de-krampus': 1.3, 'ie-banshee': 1.62, 'no-draug': 1.42, 'us-mothman': 1.5 }, kT = 0.72, kJ = 0.6, kB = 0.76, GROS = 1.16;
   function dessiner(g, id, p, s) {
-    const f = FICHES[id], k = preparer(id), e = f.ech || 1, pt = (x, y, a, l) => [x + Math.sin(rad(a)) * l, y + Math.cos(rad(a)) * l];
+    const f0 = FICHES[id], f = { ...f0, T: f0.T * kT, C: f0.C * kJ, J: f0.J * kJ, B: f0.B * kB, A: f0.A * kB }, k = preparer(id), e = (f.ech || 1) * GROS, kt = TETES[id], pt = (x, y, a, l) => [x + Math.sin(rad(a)) * l, y + Math.cos(rad(a)) * l];
     g.save(); g.scale(e, e);
     const gf = pt(0, 0, p.cf, f.C), pf = pt(...gf, p.jf, f.J), gb = pt(0, 0, p.cb, f.C), pb = pt(...gb, p.jb, f.J), bas = Math.max(pf[1], pb[1]) + 9;
     const hx = 0, hy = -bas - (f.flotte ? 6 + Math.sin(s.t * 2.2) * 4 : 0) + Math.sin(s.t * 3.1) * 1.2, tr = p.t + f.voute, [nx, ny] = [hx + Math.sin(rad(tr)) * f.T, hy - Math.cos(rad(tr)) * f.T], te = tr * 0.35 + p.n;
@@ -243,17 +243,22 @@ const Betes = (() => {
     if (p.rot) { g.translate(0, -30 * Math.abs(p.rot) / 90); g.rotate(rad(p.rot)); g.translate(0, 0); }
     const cb = pt(...bb, p.bb, f.B), cf = pt(...bf, p.bf, f.B), mb = pt(...cb, p.ab, f.A), mf = pt(...cf, p.af, f.A);
     f.dos?.(g, k, p, o);
-    pose(g, k.avantD, ...cb, p.ab); pose(g, k.brasD, ...bb, p.bb);
+    pose(g, k.avantD, ...cb, p.ab, 1.1, kB); pose(g, k.brasD, ...bb, p.bb, 1, kB);
     if (f.jambes) f.jambes(g, k, p, o);
-    else for (const [c, t, pi, x, a, b, ge, pd] of [[k.cuisseD, k.tibiaD, k.piedD, 5, p.cb, p.jb, gb, pb], [k.cuisse, k.tibia, k.pied, -3, p.cf, p.jf, gf, pf]]) { const plat = s.air || b > 45 ? b * 0.9 : 0; pose(g, pi, hx + x + pd[0], hy + pd[1], plat); pose(g, t, hx + x + ge[0], hy + ge[1], b); pose(g, c, hx + x, hy, a); }
-    pose(g, k.tronc, hx, hy, -tr); if (f.devant) f.devant(g, k, p, o);
-    pose(g, s.bouche ? k.teteO : k.tete, nx, ny + 2, -te);
-    if (k.arme) pose(g, k.arme, ...pt(...mf, p.af, 6), (p.wa ?? 172) - 180);
-    pose(g, k.bras, ...bf, p.bf); pose(g, k.avant, ...cf, p.af);
+    else for (const [c, t, pi, x, a, b, ge, pd] of [[k.cuisseD, k.tibiaD, k.piedD, 5, p.cb, p.jb, gb, pb], [k.cuisse, k.tibia, k.pied, -3, p.cf, p.jf, gf, pf]]) { const plat = s.air || b > 45 ? b * 0.9 : 0; pose(g, pi, hx + x + pd[0], hy + pd[1], plat); pose(g, t, hx + x + ge[0], hy + ge[1], b, 1, kJ); pose(g, c, hx + x, hy, a, 1, kJ); }
+    pose(g, k.tronc, hx, hy, -tr, 1, kT); if (f.devant) f.devant(g, k, p, o);
+    pose(g, s.bouche ? k.teteO : k.tete, nx, ny + 6, -te, kt, kt);
+    if (k.arme) pose(g, k.arme, ...pt(...mf, p.af, 5), (p.wa ?? 172) - 180, 1.25, 0.86);
+    pose(g, k.bras, ...bf, p.bf, 1, kB); pose(g, k.avant, ...cf, p.af, 1.1, kB);
     g.restore(); const z = q => [q[0] * e, q[1] * e];
-    return { poing: z(mf), pied: z([hx + pf[0], hy + pf[1]]), bouche: z([nx + 30, ny - 14]), centre: z([mix(hx, nx, .5), mix(hy, ny, .5)]) };
+    return { poing: z(mf), pied: z([hx + pf[0], hy + pf[1]]), bouche: z([nx + 30, ny - 14]), haut: z([nx, ny - 60 * kt]), centre: z([mix(hx, nx, .5), mix(hy, ny, .5)]) };
   }
-  // Un visage, pour la grille de choix
-  function visage(g, id, l, h2) { const k = preparer(id), f = FICHES[id], m = k.tete, r = { ankou: .92, 'de-krampus': .84, 'ie-banshee': 1.1, melusine: 1.05, 'us-mothman': .98 }[id] || .95; g.save(); g.translate(l * 0.47, h2 * 0.8); g.scale(h2 / 88 * r, h2 / 88 * r); const s = { t: 1, lag: 0, vy: 0, hx: 0, hy: 80, nx: 0, ny: 0, tx: 0, ty: 0, tr: 0, sol: 180 }; if (['basajaun', 'melusine', 'ie-banshee', 'no-draug', 'ankou'].includes(id)) f.dos(g, { ...k, aile: morceau(0, 0, 1, 1, () => {}) }, {}, s); pose(g, k.tronc, 0, f.T, -f.voute * .4); g.drawImage(m.c, m.x0, m.y0, m.l, m.h); g.restore(); }
-  return { FICHES, preparer, dessiner, visage, teinte, css };
+  /* Passage en pixels : bords nets, couleurs regroupées, contour sombre d'un pixel */
+  function pixeliser(g, l, h2, contour = true) {
+    const im = g.getImageData(0, 0, l, h2), d = im.data, n = l * h2, plein = new Uint8Array(n);
+    for (let i = 0, j = 0; i < n; i++, j += 4) { if (d[j + 3] > 118) { plein[i] = 1; d[j + 3] = 255; d[j] = Math.min(255, Math.round(d[j] * 1.1 / 26) * 26); d[j + 1] = Math.min(255, Math.round(d[j + 1] * 1.1 / 26) * 26); d[j + 2] = Math.min(255, Math.round(d[j + 2] * 1.1 / 26) * 26); } else d[j + 3] = 0; }
+    if (contour) for (let y = 0, i = 0, j = 0; y < h2; y++) for (let x = 0; x < l; x++, i++, j += 4) if (!plein[i] && (x && plein[i - 1] || x < l - 1 && plein[i + 1] || y && plein[i - l] || y < h2 - 1 && plein[i + l])) { d[j] = 20; d[j + 1] = 13; d[j + 2] = 26; d[j + 3] = 255; }
+    g.putImageData(im, 0, 0);
+  }
+  return { FICHES, preparer, dessiner, pixeliser, teinte, css };
 })();

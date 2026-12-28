@@ -11,7 +11,7 @@ const Ambiance = (() => {
   const lecteurs = [0, 1].map(() => { const a = new Audio(); a.preload = 'none'; a.src = 'sons/angoisse.mp3'; a.volume = VOLUME; return a; });
   const effets = Object.fromEntries(['juste', 'faux', 'clic', 'page', 'departement', 'fermer', 'famille'].map(n => { const a = new Audio(); a.preload = 'none'; a.src = `sons/${n}.mp3`; return [n, a]; }));
   lecteurs[0].volume = 0.5; const reglable = lecteurs[0].volume === 0.5; lecteurs[0].volume = VOLUME; // sur iPhone, une page ne peut pas régler le volume
-  let bas = false, minuterie;
+  let bas = false, minuterie, retenu = false; // retenu : le combat a ses propres musiques
   let actuel = 0, joue = false, muet = lire('sans-musique'), sansBruits = lire('sans-bruitages'), enCours = false;
   // Note de musique, tête de loup ; barrées quand le son est coupé
   const NOTE = '<path d="M9 18V5l11-2v13" fill="none"/><ellipse cx="6.3" cy="18" rx="2.9" ry="2.3" fill="currentColor"/><ellipse cx="17.3" cy="16" rx="2.9" ry="2.3" fill="currentColor"/>';
@@ -30,7 +30,7 @@ const Ambiance = (() => {
   }));
   const GESTES = ['pointerdown', 'pointerup', 'click', 'keydown'];
   async function lancer() {
-    if (joue || enCours || muet || (bas && !reglable)) return;
+    if (joue || enCours || muet || retenu || (bas && !reglable)) return;
     enCours = true;
     try { await lecteurs[actuel].play(); joue = true; GESTES.forEach(g => removeEventListener(g, lancer, true)); if (muet) couper(); } catch {}
     enCours = false;
@@ -63,6 +63,7 @@ const Ambiance = (() => {
     if (!reglable) { if (bas) couper(); else lancer(); return; } // iPhone : la musique se tait le temps du questionnaire
     cri.pause(); fondre();
   }
+  const suspendre = o => { retenu = o; cri.pause(); if (o) couper(); else lancer(); };
   const taire = () => { cri.pause(); };
   function effet(nom) { if (sansBruits) return; const a = effets[nom]; a.currentTime = 0; a.play().catch(() => {}); }
   let tour = Math.floor(Math.random() * 2);
@@ -79,5 +80,5 @@ const Ambiance = (() => {
   // La carte d'abord : les sons ne se chargent qu'une fois qu'elle est dessinée
   const ensuite = () => { if (!document.body.dataset.pret) return setTimeout(ensuite, 300); lancer(); Object.values(effets).forEach(e => { e.preload = 'auto'; e.load(); }); };
   ensuite();
-  return { attenuer, effet, bruit: effet, crier, taire, surgir, bruits: () => !sansBruits, musique: () => !muet };
+  return { suspendre, attenuer, effet, bruit: effet, crier, taire, surgir, bruits: () => !sansBruits, musique: () => !muet };
 })();

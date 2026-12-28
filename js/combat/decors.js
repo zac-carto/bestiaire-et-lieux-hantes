@@ -1,8 +1,11 @@
-/* Les décors du combat : peints à l'ouverture, en trois plans qui glissent l'un sur l'autre (ciel, lointain, sol).
+/* Les décors du combat : peints à l'ouverture, en trois plans qui glissent l'un sur l'autre (ciel, lointain, sol), puis passés en pixels.
    Le monde va de -700 à 700 ; le sol est à 0, le ciel monte à -640, l'avant du sol descend à 190. */
 const Decors = (() => {
   const X = 760, H = 660, B = 190; let gr = 3; const h = () => { gr = (gr * 16807) % 2147483647; return gr / 2147483647; }, al = (a, b) => a + (b - a) * h();
-  const toile = (e, f) => { const c = document.createElement('canvas'); c.width = 2 * X * e; c.height = (H + B) * e; const g = c.getContext('2d'); g.scale(e, e); g.translate(X, H); f(g); return c; };
+  const toile = (e, f) => { const c = document.createElement('canvas'); c.width = Math.round(2 * X * E); c.height = Math.round((H + B) * E); const g = c.getContext('2d', { willReadFrequently: true }); g.scale(E, E); g.translate(X, H); f(g); return tramer(c, g); };
+  let E = .4; const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+  function tramer(c, g) { // en pixels : peu de couleurs, plus franches, tramées comme sur les vieilles consoles
+    const l = c.width, im = g.getImageData(0, 0, l, c.height), d = im.data; for (let i = 0, j = 0; j < d.length; i++, j += 4) { const s = (BAYER[(i % l & 3) + ((i / l | 0) & 3) * 4] + .5) / 16; if (d[j + 3] <= s * 250) { d[j + 3] = 0; continue; } d[j + 3] = 255; const m = (d[j] + d[j + 1] + d[j + 2]) / 3; for (let k = 0; k < 3; k++) d[j + k] = Math.min(255, Math.floor((m + (d[j + k] - m) * 1.3) * 1.35 / 24 + 6 / 24 + s * .8) * 24); } g.putImageData(im, 0, 0); return c; }
   const deg = (g, y0, y1, ...c) => { const d = g.createLinearGradient(0, y0, 0, y1); c.forEach((x, i) => d.addColorStop(i / (c.length - 1), x)); return d; };
   const lueur = (g, x, y, r, c) => { const d = g.createRadialGradient(x, y, 0, x, y, r); d.addColorStop(0, c); d.addColorStop(1, 'transparent'); g.fillStyle = d; g.fillRect(x - r, y - r, 2 * r, 2 * r); };
   function ciel(g, c, lune, o = {}) {
@@ -57,17 +60,15 @@ const Decors = (() => {
       toile(1.4, g => { sol(g, '#40302e', '#0a0607', 'rgba(255,190,150,.1)', 800); for (let x = -X; x < X; x += 130) { g.fillStyle = 'rgba(230,190,110,.3)'; g.beginPath(); g.moveTo(x, 62); g.lineTo(x + 70, 62); g.lineTo(x + 74, 72); g.lineTo(x - 2, 72); g.fill(); } })] },
   };
   const faits = {};
-  function preparer(n) { if (faits[n]) return faits[n]; const cles = Object.keys(faits); if (cles.length > 1) delete faits[cles[0]]; gr = 3 + Object.keys(D).indexOf(n) * 977; return faits[n] = { plans: D[n].peindre(), temps: D[n].temps, brume: D[n].brume }; } // deux décors au plus en mémoire
-  // vue : { x centre, l largeur, h hauteur, y sol à l'écran en unités depuis le haut }
-  function dessiner(g, n, v, t) { const d = preparer(n); d.plans.forEach((c, i) => { const k = [.22, .55, 1][i]; g.drawImage(c, -X + v.x * (1 - k), -H, 2 * X, H + B); if (i === 1) for (let j = 0; j < 5; j++) { const x = ((j * 370 + t * (9 + j * 3)) % 1900) - 950 + v.x * .3; g.save(); g.translate(x, -30 - j * 7); g.scale(1, .16); const r = 260, b = g.createRadialGradient(0, 0, 0, 0, 0, r); b.addColorStop(0, `rgba(${d.brume},.17)`); b.addColorStop(1, `rgba(${d.brume},0)`); g.fillStyle = b; g.fillRect(-r, -r, 2 * r, 2 * r); g.restore(); } }); return d; }
-  // Ce qui tombe ou flotte devant
-  function meteo(g, n, v, t) {
-    const m = D[n].temps, x0 = v.x - v.l / 2 - 20, L = v.l + 40, y0 = -v.y - 10, Hh = v.h + 20, N = { neige: 90, pluie: 110, cendre: 34, feuille: 16, luciole: 26, goutte: 22 }[m];
-    for (let i = 0; i < N; i++) { const a = (i * .618034) % 1, b = (i * .754877) % 1, c = (i * .569840) % 1, vy = { neige: 60, pluie: 900, cendre: -28, feuille: 46, luciole: 4, goutte: 14 }[m] * (.6 + .7 * c), vx = { neige: -26, pluie: -190, cendre: 16, feuille: -60, luciole: 8, goutte: 5 }[m] * (.6 + .6 * b), mod = (q, r) => ((q % r) + r) % r, x = x0 + mod(a * L + vx * t - x0 + Math.sin(t * 1.4 + i) * (m === 'pluie' ? 0 : 14), L), y = y0 + mod(b * Hh + vy * t, Hh);
-      if (m === 'neige') { g.fillStyle = `rgba(238,244,255,${.35 + .5 * c})`; g.beginPath(); g.arc(x, y, .8 + 2 * c, 0, 7); g.fill(); }
-      else if (m === 'pluie') { g.strokeStyle = `rgba(200,225,215,${.12 + .2 * c})`; g.lineWidth = 1; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 4, y + 19); g.stroke(); }
-      else if (m === 'feuille') { g.save(); g.translate(x, y); g.rotate(t * 2 + i); g.fillStyle = `rgba(${70 + 50 * c},${50 + 20 * b},40,.85)`; g.beginPath(); g.ellipse(0, 0, 4.5, 2 * Math.abs(Math.sin(t * 3 + i)) + .4, 0, 0, 7); g.fill(); g.restore(); }
-      else { const o = .5 + .5 * Math.sin(t * (1.5 + 2 * c) + i * 3), col = { cendre: '255,150,80', luciole: '226,255,130', goutte: '190,255,240' }[m]; g.fillStyle = `rgba(${col},${.14 * o})`; g.beginPath(); g.arc(x, y, 5, 0, 7); g.fill(); g.fillStyle = `rgba(${col},${.8 * o})`; g.beginPath(); g.arc(x, y, .7 + c, 0, 7); g.fill(); } }
+  function preparer(n, e) { const cle = n + e.toFixed(3); if (faits[cle]) return faits[cle]; const cles = Object.keys(faits); if (cles.length > 2) delete faits[cles[0]]; E = e; gr = 3 + Object.keys(D).indexOf(n) * 977; return faits[cle] = D[n].peindre(); } // trois décors au plus en mémoire
+  // v : { x centre, l largeur, h hauteur, y sol depuis le haut }, en unités du monde ; e : pixels par unité
+  function dessiner(g, n, v, e) { preparer(n, e).forEach((c, i) => g.drawImage(c, Math.round((-X + v.x * (1 - [.22, .55, 1][i]) - v.x + v.l / 2) * e), Math.round((v.y - H) * e))); }
+  // Ce qui tombe ou flotte devant, en pixels
+  function meteo(g, n, v, t, e) {
+    const m = D[n].temps, L = v.l * e, Hh = v.h * e, N = { neige: 70, pluie: 70, cendre: 26, feuille: 14, luciole: 20, goutte: 16 }[m], mod = (q, r) => ((q % r) + r) % r;
+    for (let i = 0; i < N; i++) { const a = (i * .618034) % 1, b = (i * .754877) % 1, c = (i * .56984) % 1, vy = { neige: 60, pluie: 800, cendre: -28, feuille: 46, luciole: 4, goutte: 14 }[m] * (.6 + .7 * c) * e, vx = { neige: -26, pluie: -170, cendre: 16, feuille: -60, luciole: 8, goutte: 5 }[m] * (.6 + .6 * b) * e, x = Math.round(mod(a * L + vx * t - v.x * e + (m === 'pluie' ? 0 : Math.sin(t * 1.4 + i) * 5), L)), y = Math.round(mod(b * Hh + vy * t, Hh)), o = Math.sin(t * (1.5 + 2 * c) + i * 3);
+      if (m === 'neige') { g.fillStyle = c > .6 ? '#fff' : '#c3cdea'; g.fillRect(x, y, c > .75 ? 2 : 1, c > .75 ? 2 : 1); } else if (m === 'pluie') { g.fillStyle = 'rgba(190,225,220,.45)'; g.fillRect(x, y, 1, 5); g.fillRect(x - 1, y + 5, 1, 3); }
+      else if (m === 'feuille') { g.fillStyle = c > .5 ? '#b8622c' : '#7a4a2a'; const h2 = Math.sin(t * 4 + i) > 0; g.fillRect(x, y, h2 ? 3 : 2, h2 ? 1 : 2); } else if (o > -.2) { g.fillStyle = { cendre: '#ff9a4a', luciole: '#e4ff7a', goutte: '#b8fff0' }[m]; g.fillRect(x, y, o > .5 ? 2 : 1, o > .5 ? 2 : 1); } }
   }
   return { preparer, dessiner, meteo, noms: Object.keys(D) };
 })();

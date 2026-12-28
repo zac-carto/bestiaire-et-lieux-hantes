@@ -123,9 +123,10 @@ Les fiches de créatures montrent toujours une créature ou un personnage, jamai
 
 ## Le combat de bêtes
 
-Le bouton « Combat », à côté du quiz, ouvre un petit jeu de combat : huit bêtes de la carte, seul contre la machine (trois niveaux) ou à deux sur le même clavier. Il ne se charge qu'au premier clic et n'utilise aucune image : tout est dessiné par la page.
+Le bouton « Combat », à côté du quiz, ouvre un petit jeu de combat en pixels, façon idle game : huit bêtes de la carte, seul contre la machine (trois niveaux) ou à deux sur le même clavier. « Auto » laisse la bête se battre seule et enchaîne les adversaires, « ×2 » accélère. Il ne se charge qu'au premier clic et n'utilise aucune image : tout est dessiné par la page puis passé en pixels.
 
-- `js/combat/betes.js` : les bêtes, leur force, leur vitesse, leurs coups et leur pouvoir (`FICHES`).
+- `js/combat/betes.js` : les bêtes, leur force, leur vitesse, leurs coups et leur pouvoir (`FICHES`), et le passage en pixels.
 - `js/combat/decors.js` : les huit décors.
-- `js/combat/jeu.js` : les règles (`COUPS`, `TIRS`), l'adversaire (`penser`), les commandes et les sons.
+- `js/combat/jeu.js` : les règles (`COUPS`, `TIRS`), l'adversaire (`penser`), la caméra (`cadrer`), les commandes et les sons.
+- `sons/combat/` : bruitages et musiques du jeu libre Battle for Wesnoth (`CREDITS.txt`).
 - `css/combat.css` : la présentation. Les textes sont dans `donnees/langues/interface*.txt`.

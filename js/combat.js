@@ -1,5 +1,5 @@
 /* Le bouton « Combat », à côté du quiz. Le jeu (js/combat/ et css/combat.css, sans aucune image) ne se charge qu'au premier clic.
-   js/combat/betes.js : les huit bêtes dessinées ; js/combat/decors.js : les décors ; js/combat/jeu.js : règles, adversaire, commandes. */
+   js/combat/betes.js : les huit bêtes dessinées ; js/combat/decors.js : les décors ; js/combat/jeu.js : règles, adversaire, commandes ; sons/combat/ : bruitages et musiques. */
 const Combat = (() => {
   const boite = document.querySelector('#combat'), bouton = document.querySelector('#ouvrir-combat'), version = document.currentScript.src.split('?')[1] || '';
   let pret;
@@ -15,7 +15,7 @@ const Combat = (() => {
   }
   const phase = () => boite.open ? JeuCombat.phase() === 'jeu' ? 'jeu' : 'choix' : '';
   function aller(p) { // demandé par la touche Retour
-    if (!p) { if (boite.open) boite.close(); } else if (!boite.open) ouvrir(); else if (p === 'choix' && phase() === 'jeu') JeuCombat.changer('choix'); }
+    if (!p) { if (boite.open) boite.close(); } else if (!boite.open) ouvrir(); else if (p === 'choix' && phase() === 'jeu') boite.querySelector('.arret [value=choix]').click(); }
   bouton.onclick = () => { Ambiance.bruit('clic'); ouvrir(); };
   boite.querySelector('.fermer-combat').onclick = () => boite.close();
   return { phase, aller };
