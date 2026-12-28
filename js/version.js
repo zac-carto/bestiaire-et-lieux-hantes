@@ -27,6 +27,20 @@ const Version = (() => {
   appliquer();
   for (const m of [doigt, etroit]) m.addEventListener('change', appliquer);
 
+  // Le téléphone garde parfois l'ancienne page, surtout depuis le raccourci de l'écran d'accueil : on demande au site
+  // quelle est la dernière version, et on recharge s'il y en a une plus récente (une seule fois par version)
+  const ici = document.currentScript.src.split('?v=')[1];
+  async function rafraichir() {
+    try {
+      const page = await (await fetch(location.pathname, { cache: 'reload' })).text(), la = page.match(/version\.js\?v=(\d+)/)?.[1];
+      if (!la || +la <= +ici || sessionStorage.getItem('maj') === la || document.querySelector('dialog[open]')) return;
+      sessionStorage.setItem('maj', la); location.reload();
+    } catch { /* hors ligne : on garde la page */ }
+  }
+  let parti = 0;
+  document.addEventListener('visibilitychange', () => { if (document.hidden) parti = Date.now(); else if (Date.now() - parti > 60000) rafraichir(); });
+  rafraichir();
+
   document.addEventListener('DOMContentLoaded', () => {
     derriere().forEach(e => { e.inert = true; });
     seuil().querySelector('.portes button').onclick = entrer;

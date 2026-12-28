@@ -246,6 +246,11 @@ const PALIERS = [[3.6, 5.5], [4.2, 7], [4.8, 10.5], [5.6, 14.5], [6.6, 19], [8.6
 // Les paquets s'arrêtent dès que l'échelle, en bas de la carte, marque 200 km ou moins (elle passe de 300 à 200 quand sa largeur couvre moins de 300 km)
 const ECHELLE = 130, zoomSansPaquets = lat => Math.log2(ECHELLE * 78.2715 * Math.cos(lat * Math.PI / 180) / 300);
 let enPaquets = false;
+// Mesure faite au même endroit et de la même façon que l'échelle affichée, pour ne jamais la contredire
+function auLoin() {
+  const e = carte.getContainer(), x = e.clientWidth / 2, y = e.clientHeight / 2;
+  return carte.unproject([x - ECHELLE / 2, y]).distanceTo(carte.unproject([x + ECHELLE / 2, y])) >= 300000;
+}
 const ampleur = () => affichees().length > 130 ? 1 : affichees().length > 60 ? 1.1 : 1.25;
 const paliers = () => (enPaquets ? PALIERS_PAQUETS : PALIERS).map(([z, r]) => [z + recul, Math.min(32, r * ampleur())]);
 const rayon = z => { const p = paliers(); if (z <= p[0][0]) return p[0][1]; for (let i = 1; i < p.length; i++) if (z < p[i][0]) return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (z - p[i - 1][0]) / (p[i][0] - p[i - 1][0]); return 32; };
@@ -310,11 +315,11 @@ function placer(z) {
 const tailleIcone = () => ['interpolate', ['linear'], ['zoom'], ...paliers().flatMap(([z, r]) => [z, r / 32])];
 let ampleurVue = 0, zDessine = -9;
 // Pendant un zoom, on ne redessine que tous les cinquièmes de niveau (tiers sur un téléphone), puis une dernière fois à l'arrivée
-const auZoom = () => { const z = carte.getZoom(); if (z > zMonde - 0.3 && Math.abs(z - zDessine) >= (mobile() ? 0.34 : 0.2)) dessiner(); };
+const auZoom = () => { const z = carte.getZoom(); if (z > zMonde - 0.3 && (Math.abs(z - zDessine) >= (mobile() ? 0.34 : 0.2) || auLoin() !== enPaquets)) dessiner(); };
 function dessiner() {
   if (!pretes) return;
   zDessine = carte.getZoom();
-  const loin = zDessine <= zoomSansPaquets(carte.getCenter().lat); if (loin !== enPaquets) { enPaquets = loin; plans.clear(); ampleurVue = 0; }
+  const loin = auLoin(); if (loin !== enPaquets) { enPaquets = loin; plans.clear(); ampleurVue = 0; }
   if (ampleurVue !== ampleur()) { ampleurVue = ampleur(); carte.setLayoutProperty('creatures', 'icon-size', tailleIcone()); }
   const d = placer(carte.getZoom());
   carte.getSource('creatures').setData(d.points);
@@ -791,7 +796,7 @@ carte.on('load', async () => {
   carte.setPaintProperty('mer', 'background-pattern', ['step', ['zoom'], 'mer', Z_DETAIL, 'terre']);
   reglerMonde(); pretes = true;
   nommer(); peindreDeps(); dessiner(); // la langue a pu arriver pendant que la carte se préparait
-  carte.on('zoom', auZoom); carte.on('zoomend', () => { if (carte.getZoom() !== zDessine) dessiner(); });
+  carte.on('zoom', auZoom); carte.on('moveend', () => { if (carte.getZoom() !== zDessine || auLoin() !== enPaquets) dessiner(); });
   carte.on('mousemove', 'creatures', e => { carte.getCanvas().style.cursor = 'pointer'; const c = parId.get(e.features[0].properties.id); eclairer(c.zone ? c : parId.get(selection)); });
   carte.on('mousemove', 'paquets', e => { carte.getCanvas().style.cursor = 'pointer'; const l = paquetsVus[e.features[0].properties.k]; if (!l) return; const b = $('#bulle'); b.hidden = false; b.textContent = decompte(l); b.style.transform = `translate(${e.point.x + 16}px,${e.point.y + 18}px)`; });
   carte.on('mouseleave', 'paquets', () => { carte.getCanvas().style.cursor = ''; $('#bulle').hidden = true; });
