@@ -260,3 +260,4 @@ Le Krampus | Krampus | El Krampus | Der Krampus | Krampus | 坎普斯
 La Banshee | The Banshee | La Banshee | Die Banshee | Ar Banshee | 报丧女妖
 Le Draug | The Draug | El Draug | Der Draug | An Draug | 海尸德劳格
 Mothman | Mothman | Mothman | Mothman | Mothman | 天蛾人
+Sauter | Jump | Saltar | Springen | Lammat | 跳跃

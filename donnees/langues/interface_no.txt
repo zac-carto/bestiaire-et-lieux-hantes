@@ -240,3 +240,4 @@ Le Krampus | Krampus
 La Banshee | Banshee
 Le Draug | Draugen
 Mothman | Mothman
+Sauter | Hopp

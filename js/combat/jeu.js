@@ -101,7 +101,7 @@ const JeuCombat = (() => {
       case 'libre': {
         if (veut('p') && pouvoir(c)) break;
         if (veut('l')) { frapper(c, c.f.coups[k.b ? 2 : 0]); Son.rate(.3); break; } if (veut('h2')) { frapper(c, c.f.coups[k.b ? 3 : 1]); Son.rate(.45); break; }
-        if (k.h) { c.vy = 12.6; c.vx = k[av] ? c.cote * (vit + 1.4) : k[ar] ? -c.cote * vit : 0; etat(c, 'saut'); Son.rate(.2); poussiere(c.x, 5); break; }
+        if (k.h || veut('saut')) { c.vy = 12.6; c.vx = k[av] ? c.cote * (vit + 1.4) : k[ar] ? -c.cote * vit : 0; etat(c, 'saut'); Son.rate(.2); poussiere(c.x, 5); break; }
         if (k.b) { cible = POSES.bas; c.vx *= .6; c.accroupi = true; vite = .34; break; }
         const m = k[av] ? 1 : k[ar] ? -.78 : 0; c.vx += (m * vit * c.cote - c.vx) * .3;
         if (m) { c.phase += m * vit * .034; const s = Math.sin(c.phase), q = Math.cos(c.phase); cible = P({ t: 12 + m * 3, cf: 6 + 30 * s, jf: 30 * s - 12 - 26 * Math.max(0, q), cb: 4 - 30 * s, jb: -30 * s - 14 - 26 * Math.max(0, -q), bf: 38 - 9 * s, bb: 10 + 9 * s }); vite = .5; }
@@ -161,7 +161,7 @@ const JeuCombat = (() => {
 
   /* ---------- Le déroulé ---------- */
   const dire = (t, c = '') => { const e = $c('.annonce'); e.textContent = t; e.className = 'annonce ' + c; void e.offsetWidth; e.classList.add('la'); };
-  function preparerManche() { for (const [c, x, s] of [[A, -150, 1], [D, 150, -1]]) { const m = c.manches, j = c.jauge; Object.assign(c, naitre(c.id, x, s), { manches: m, jauge: Math.max(34, j) }); } tirs = []; grains = []; chiffres = []; chrono = 60 * 60; sous = 'annonce'; ts = 0; lentement = 0; cam.x = 0; dire(T('Manche {n}', { n: manche })); Son.jouer('debut', .3); hud(true); }
+  function preparerManche() { for (const [c, x, s] of [[A, -150, 1], [D, 150, -1]]) { const m = c.manches, j = c.jauge, i = c.id; for (const n in c) delete c[n]; Object.assign(c, naitre(i, x, s), { manches: m, jauge: Math.max(34, j) }); } tirs = []; grains = []; chiffres = []; chrono = 60 * 60; sous = 'annonce'; ts = 0; lentement = 0; cam.x = 0; dire(T('Manche {n}', { n: manche })); Son.jouer('debut', .3); hud(true); }
   function commencer() { if (battusDe !== moi) { battus = new Set(); battusDe = moi; } if (!lui) lui = tirer(); decor = F[lui].decor; A = naitre(moi, -150, 1); D = naitre(lui, 150, -1); manche = 1; Son.charger(moi, lui); changer('jeu'); Son.musique(IDS.indexOf(lui) % 2 ? 'arene1' : 'arene2'); preparerManche(); }
   const tirer = () => { const r = IDS.filter(i => i !== moi && !battus.has(i)), s = r.length ? r : IDS.filter(i => i !== moi); return s[Math.floor(Math.random() * s.length)]; };
   function finManche(g) { sous = 'ko'; ts = 0; if (g) g.manches++; else { A.manches++; D.manches++; } }
@@ -236,8 +236,11 @@ const JeuCombat = (() => {
   addEventListener('keydown', e => { if (phase !== 'jeu' || e.ctrlKey || e.metaKey || e.altKey) return; // sur toute la page : le bouton cliqué disparaît et le focus avec lui
     if (e.code === 'Escape' || e.code === 'KeyP') { e.preventDefault(); return sous === 'fin' ? $c('.fin [value=choix]').click() : mettrePause(!pause); } if (pause || sous === 'fin') return; const k = T1[e.code], m = T2[e.code]; if (!k && !m) return; e.preventDefault(); if (e.repeat) return; const j = k ? 1 : 2, n = k || m; if ('gdhb'.includes(n)) tenu[j][n] = 1; else presser(deux && j === 2 ? D : A, n); });
   addEventListener('keyup', e => { const k = T1[e.code], m = T2[e.code]; if (k) tenu[1][k] = 0; if (m) tenu[2][m] = 0; }); const lacher = () => { for (const o of [tenu[1], tenu[2], doigts]) for (const k in o) o[k] = 0; };
-  const croix = $c('.croix'); let doigt = null; const viser = e => { const r = croix.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5, a = Math.abs(x), b = Math.abs(y), n = { g: x < -.1 && a > b * .42, d: x > .1 && a > b * .42, h: y < -.17 && b > a * .5, b: y > .15 && b > a * .5 }; for (const k in n) { doigts[k] = n[k] ? 1 : 0; croix.classList.toggle('v-' + k, !!n[k]); } }, leve = e => { if (e.pointerId !== doigt) return; doigt = null; for (const k of 'gdhb') { doigts[k] = 0; croix.classList.remove('v-' + k); } };
-  croix.addEventListener('pointerdown', e => { e.preventDefault(); doigt = e.pointerId; croix.setPointerCapture(doigt); viser(e); }); croix.addEventListener('pointermove', e => { if (e.pointerId === doigt) viser(e); }); for (const t of ['pointerup', 'pointercancel']) croix.addEventListener(t, leve);
+  // La manette : le bouton suit le doigt, même hors du cercle ; à droite et à gauche on marche, en bas on s'accroupit. Le saut a son bouton.
+  const manette = $c('.manette'), pommeau = manette.firstElementChild; let doigt = null;
+  const viser = e => { const r = manette.getBoundingClientRect(), R = r.width / 2, x = (e.clientX - r.left) / R - 1, y = (e.clientY - r.top) / R - 1, d = Math.hypot(x, y) || 1, m = Math.min(1, d) / d; pommeau.style.transform = `translate(${x * m * R * .62}px,${y * m * R * .62}px)`; doigts.b = y > .42 && Math.abs(x) < y * 1.1 ? 1 : 0; doigts.g = x < -.2 && !doigts.b ? 1 : 0; doigts.d = x > .2 && !doigts.b ? 1 : 0; };
+  const leve = e => { if (e.pointerId !== doigt) return; doigt = null; doigts.g = doigts.d = doigts.b = 0; pommeau.style.transform = ''; manette.classList.remove('v'); };
+  manette.addEventListener('pointerdown', e => { e.preventDefault(); doigt = e.pointerId; manette.setPointerCapture(doigt); manette.classList.add('v'); viser(e); }); manette.addEventListener('pointermove', e => { if (e.pointerId === doigt) viser(e); }); for (const t of ['pointerup', 'pointercancel']) manette.addEventListener(t, leve);
   boite.querySelectorAll('.touches [data-k]').forEach(b => { b.addEventListener('pointerdown', e => { e.preventDefault(); b.classList.add('v'); if (A && !pause) presser(A, b.dataset.k); }); for (const t of ['pointerup', 'pointercancel', 'pointerleave']) b.addEventListener(t, () => b.classList.remove('v')); }); boite.addEventListener('contextmenu', e => { if (phase === 'jeu') e.preventDefault(); });
   function mettrePause(o) { if (phase !== 'jeu' || sous === 'fin') return; pause = o; Son.taire(o); $c('.arret').hidden = !o; lacher(); if (o) $c('.arret button').focus({ preventScroll: true }); }
   document.addEventListener('visibilitychange', () => { if (document.hidden && boite.open) mettrePause(true); });

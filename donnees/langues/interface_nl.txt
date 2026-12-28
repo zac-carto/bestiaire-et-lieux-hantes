@@ -240,3 +240,4 @@ Le Krampus | De Krampus
 La Banshee | De Banshee
 Le Draug | De Draug
 Mothman | Mothman
+Sauter | Springen

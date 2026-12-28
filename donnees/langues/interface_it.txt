@@ -240,3 +240,4 @@ Le Krampus | Il Krampus
 La Banshee | La Banshee
 Le Draug | Il Draug
 Mothman | Mothman
+Sauter | Salta
