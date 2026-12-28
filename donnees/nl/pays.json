@@ -78,8 +78,9 @@
  ],
  "cris": {
   "nl-hollandais": [
-   "noyade",
-   "spectre3"
+   "navire2",
+   "navire3",
+   "navire4"
   ],
   "nl-bokkenrijders": [
    "chevre2",
@@ -102,12 +103,14 @@
    "chat2"
   ],
   "nl-lutine": [
-   "bourdon",
-   "noyade"
+   "navire1",
+   "navire2",
+   "navire3"
   ],
   "nl-saeftinghe": [
-   "bourdon",
-   "noyade"
+   "ile2",
+   "ile3",
+   "ile1"
   ],
   "nl-solsegat": [
    "bourdon",
@@ -132,6 +135,11 @@
   "nl-quadirikiri": [
    "eau2",
    "fee_mer1"
+  ],
+  "nl-batavia": [
+   "navire3",
+   "navire4",
+   "navire1"
   ]
  }
 }

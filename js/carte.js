@@ -37,11 +37,11 @@ let creatures, parId, FR, CADRAGES, FONDS, zones, deps, listeDeps, CLASSES;
 // Tous les visages d'un pays tiennent dans une seule image, la planche : un fichier au lieu de deux cents
 const Planche = (() => {
   // Une planche par pays ; un continent en ouvre plusieurs. Une planche déjà chargée est gardée.
-  let rangs, images; const vues = new Map();
+  let rangs; const vues = new Map();
   const lire = d => { if (!vues.has(d.fichier)) { const im = new Image(); im.decoding = 'async'; im.src = d.fichier; vues.set(d.fichier, (im.decode ? im.decode() : new Promise(ok => { im.onload = ok; })).then(() => im, () => { vues.delete(d.fichier); return null; })); } return vues.get(d.fichier).then(im => [d, im]); };
   return {
-    ouvrir(l) { rangs = new Map(l.flatMap(d => d.ordre.map((id, i) => [id, [d, i]]))); images = Promise.all(l.map(lire)).then(x => new Map(x)); },
-    prete: () => images, // une image par planche
+    ouvrir(l) { rangs = new Map(l.flatMap(d => d.ordre.map((id, i) => [id, [d, i]]))); },
+    prete: ids => Promise.all([...new Set(ids.filter(i => rangs.has(i)).map(i => rangs.get(i)[0]))].map(lire)).then(x => new Map(x)), // les planches où sont ces visages
     a: id => rangs.has(id),
     ou: id => { const [p, n] = rangs.get(id); return [p, n % p.colonnes * p.cote, Math.floor(n / p.colonnes) * p.cote, p.cote]; },
     style(id, l) { const [p, n] = rangs.get(id); return `background-image:url(${p.fichier});background-size:${p.colonnes * l}px auto;background-position:${-(n % p.colonnes) * l}px ${-Math.floor(n / p.colonnes) * l}px`; },
@@ -223,7 +223,7 @@ const nomOsm = () => ['coalesce', ['get', 'name:' + Langue.code()], ['get', 'nam
 const nomFleuve = () => Langue.code() === 'fr' ? ['get', 'nom'] : ['coalesce', ['get', 'nom_en'], ['get', 'nom']];
 // Sous ce zoom, on ne voit plus un pays mais le monde : les médaillons s'effacent, les noms des pays prennent leur place
 let zMonde = 3.4, recul = 0; // recul : les très grands pays se regardent de plus loin, tous les seuils de zoom reculent d'autant
-const COUCHES_PAYS = ['lueurs', 'filets', 'ancres', 'noms', 'creatures'];
+const COUCHES_PAYS = ['lueurs', 'filets', 'ancres', 'noms', 'creatures', 'paquets'];
 function reglerMonde() {
   const c = carte.cameraForBounds(Pays.fiche().vue, { padding: marges() });
   const large = Pays.code() === 'xw', z = c?.zoom ?? 4.4, r = Math.max(large ? -3.7 : -2.6, Math.min(0, z - 4)); zMonde = large ? 0 : Math.max(0.9, Math.min(7, z - 0.75)); // les eaux internationales occupent toute la planète
@@ -238,50 +238,71 @@ function reglerMonde() {
   carte.setFilter('monde-nom-ici', ['all', DEDANS(), ['!', ['has', 'om']]]); carte.setLayerZoomRange('monde-nom-ici', 0, zMonde); carte.setLayerZoomRange('monde-noms', large ? 3 : 0, Z_DETAIL);
 }
 
-/* ---------- Écartement des médaillons ----------
-   Deux créatures peuvent partager un lieu (Metz) ou se toucher à petite échelle.
-   Les médaillons s'écartent alors, et un filet les relie à leur vrai point. */
+/* ---------- Paquets et écartement des médaillons ----------
+   De loin, les médaillons qui se marcheraient dessus forment un paquet, avec leur nombre ; il s'ouvre quand on s'approche.
+   De près, deux créatures peuvent encore partager un lieu (Metz) ou se toucher : elles s'écartent, et un filet les relie à leur vrai point. */
 // Rayon selon le zoom. Quand un filtre laisse peu de monde, les médaillons grandissent.
-const PALIERS = [[3.6, 5.5], [4.2, 7], [4.8, 10.5], [5.6, 14.5], [6.6, 19], [8.6, 32]];
-const ampleur = () => affichees().length > 130 ? 1 : affichees().length > 60 ? 1.18 : 1.35;
+const PALIERS = [[3.6, 13], [4.8, 14.5], [5.6, 16.5], [6.6, 20], [8.6, 32]], FIN_PAQUETS = 9.4; // au-delà de ce zoom, plus de paquets
+const ampleur = () => affichees().length > 130 ? 1 : affichees().length > 60 ? 1.1 : 1.25;
 const paliers = () => PALIERS.map(([z, r]) => [z + recul, Math.min(32, r * ampleur())]);
 const rayon = z => { const p = paliers(); if (z <= p[0][0]) return p[0][1]; for (let i = 1; i < p.length; i++) if (z < p[i][0]) return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (z - p[i - 1][0]) / (p[i][0] - p[i - 1][0]); return 32; };
 const versPixel = ([lon, lat], ech) => [(lon + 180) / 360 * ech, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * ech];
 const versLngLat = ([x, y], ech) => [x / ech * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y / ech))) * 180 / Math.PI];
+const rayonPaquet = (n, z) => Math.min(30, rayon(z) * 0.62 + 5 + 3.2 * Math.log2(n));
 
+// Les regroupements valent pour un demi-niveau de zoom ; la créature ouverte et les fiches d'un département choisi restent seules
+const plans = new Map(); let planDe = '';
+function regrouper(k) {
+  const cle = 'g' + k; if (plans.has(cle)) return plans.get(cle);
+  const z = k / 2, ech = 512 * 2 ** z, liste = affichees(), seuls = depChoisi || z >= FIN_PAQUETS || liste.length < 13, portee = 2.35 * rayon(z), articles = [], pris = new Set();
+  const pts = liste.map(c => ({ c, p: versPixel(lieuDe(c), ech) }));
+  if (!seuls) {
+    const voisins = pts.map((a, i) => pts.reduce((l, b, j) => { if (a.c.id !== selection && b.c.id !== selection && Math.abs(a.p[0] - b.p[0]) < portee && Math.hypot(a.p[0] - b.p[0], a.p[1] - b.p[1]) < portee) l.push(j); return l; }, []));
+    for (const i of [...pts.keys()].sort((a, b) => voisins[b].length - voisins[a].length)) { // les endroits les plus chargés d'abord
+      if (pris.has(i)) continue;
+      const l = voisins[i].filter(j => !pris.has(j)); if (l.length < 3) continue;
+      l.forEach(j => pris.add(j));
+      const m = [0, 1].map(d => l.reduce((s, j) => s + pts[j].p[d], 0) / l.length);
+      articles.push({ liste: l.map(j => pts[j].c), ll: versLngLat(m, ech), r: z => rayonPaquet(l.length, z) });
+    }
+  }
+  pts.forEach(({ c }, i) => { if (!pris.has(i)) articles.push({ c, ll: lieuDe(c), r: rayon }); });
+  plans.set(cle, articles); return articles;
+}
 // Les écarts sont calculés une fois pour chaque quart de zoom, puis gardés : entre deux, on fait la moyenne. Un filtre les efface.
-const plans = new Map();
-function plan(pas) {
-  if (plans.has(pas)) return plans.get(pas);
-  const z = pas / 4, ech = 512 * 2 ** z, mini = 2 * rayon(z) + 2, mini2 = mini * mini, liste = affichees(), n = liste.length;
+function plan(pas, k) {
+  const cle = pas + '/' + k; if (plans.has(cle)) return plans.get(cle);
+  const z = pas / 4, ech = 512 * 2 ** z, liste = regrouper(k), n = liste.length, R = liste.map(a => a.r(z) + 1), large = 4.4 * Math.max(...R, 1);
   const ax = new Float64Array(n), ay = new Float64Array(n), x = new Float64Array(n), y = new Float64Array(n);
-  liste.forEach((c, i) => { const a = versPixel(lieuDe(c), ech); ax[i] = a[0]; ay[i] = a[1]; x[i] = a[0] + 0.01 * Math.cos(i * 2.4); y[i] = a[1] + 0.01 * Math.sin(i * 2.4); });
-  let paires = []; const portee = (mini * 2.2) ** 2;
-  for (let k = 0; k < 160; k++) {
-    if (k % 20 === 0) { paires = []; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const dx = x[j] - x[i], dy = y[j] - y[i]; if (dx * dx + dy * dy < portee) paires.push(i, j); } if (!paires.length) break; }
-    if (k < 120) for (let i = 0; i < n; i++) { x[i] += (ax[i] - x[i]) * 0.06; y[i] += (ay[i] - y[i]) * 0.06; }
+  liste.forEach((c, i) => { const a = versPixel(c.ll, ech); ax[i] = a[0]; ay[i] = a[1]; x[i] = a[0] + 0.01 * Math.cos(i * 2.4); y[i] = a[1] + 0.01 * Math.sin(i * 2.4); });
+  let paires = []; const portee = large ** 2;
+  for (let t = 0; t < 160; t++) {
+    if (t % 20 === 0) { paires = []; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const dx = x[j] - x[i], dy = y[j] - y[i]; if (dx * dx + dy * dy < portee) paires.push(i, j); } if (!paires.length) break; }
+    if (t < 120) for (let i = 0; i < n; i++) { x[i] += (ax[i] - x[i]) * 0.06; y[i] += (ay[i] - y[i]) * 0.06; }
     for (let q = 0; q < paires.length; q += 2) {
-      const i = paires[q], j = paires[q + 1], dx = x[j] - x[i], dy = y[j] - y[i], d2 = dx * dx + dy * dy;
-      if (d2 >= mini2) continue;
+      const i = paires[q], j = paires[q + 1], dx = x[j] - x[i], dy = y[j] - y[i], d2 = dx * dx + dy * dy, mini = R[i] + R[j];
+      if (d2 >= mini * mini) continue;
       const d = Math.sqrt(d2) || 0.001, e = (mini - d) / 2 / d;
       x[i] -= dx * e; y[i] -= dy * e; x[j] += dx * e; y[j] += dy * e;
     }
   }
   const p = { x: x.map((v, i) => v - ax[i]), y: y.map((v, i) => v - ay[i]) };
-  plans.set(pas, p); return p;
+  plans.set(cle, p); return p;
 }
+let paquetsVus = [];
 function placer(z) {
-  const ech = 512 * 2 ** z, bas = Math.floor(z * 4), f = z * 4 - bas, A = plan(bas), B = f > 0.001 ? plan(bas + 1) : A;
-  const pts = affichees().map((c, i) => { const a = versPixel(lieuDe(c), ech); return { c, a, p: [a[0] + A.x[i] * (1 - f) + B.x[i] * f, a[1] + A.y[i] * (1 - f) + B.y[i] * f] }; });
-  const points = [], filets = [];
-  for (const { c, a, p } of pts) {
-    const deplace = Math.hypot(p[0] - a[0], p[1] - a[1]) > rayon(z) * 0.55;
-    const pos = versLngLat(p, ech);
-    points.push({ type: 'Feature', properties: { id: c.id, nom: c.nom, image: c.id, choisi: c.id === selection, couleur: FAMILLES[c.famille].couleur }, geometry: { type: 'Point', coordinates: pos } });
-    if (deplace) filets.push({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [lieuDe(c), pos] } },
-                             { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: lieuDe(c) } });
-  }
-  return { points: { type: 'FeatureCollection', features: points }, filets: { type: 'FeatureCollection', features: filets } };
+  if (planDe !== (selection || '')) { planDe = selection || ''; plans.clear(); }
+  const ech = 512 * 2 ** z, k = Math.floor(z * 2), bas = Math.floor(z * 4), f = z * 4 - bas, A = plan(bas, k), B = f > 0.001 ? plan(bas + 1, k) : A;
+  const points = [], filets = [], paquets = [], manquent = []; paquetsVus = [];
+  regrouper(k).forEach((o, i) => {
+    const a = versPixel(o.ll, ech), p = [a[0] + A.x[i] * (1 - f) + B.x[i] * f, a[1] + A.y[i] * (1 - f) + B.y[i] * f], pos = versLngLat(p, ech), c = o.c;
+    if (o.liste) { paquets.push({ type: 'Feature', properties: { k: paquetsVus.push(o.liste) - 1, n: String(o.liste.length), t: rayonPaquet(o.liste.length, z) / 32 }, geometry: { type: 'Point', coordinates: pos } }); return; }
+    if (!carte.hasImage(c.id)) manquent.push(c);
+    else points.push({ type: 'Feature', properties: { id: c.id, nom: c.nom, image: c.id, choisi: c.id === selection && carte.hasImage(c.id + '-choisi'), couleur: FAMILLES[c.famille].couleur }, geometry: { type: 'Point', coordinates: pos } });
+    if (Math.hypot(p[0] - a[0], p[1] - a[1]) > rayon(z) * 0.55) filets.push({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [o.ll, pos] } },
+                             { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: o.ll } });
+  });
+  return { points: collection(points), filets: collection(filets), paquets: collection(paquets), manquent };
 }
 const tailleIcone = () => ['interpolate', ['linear'], ['zoom'], ...paliers().flatMap(([z, r]) => [z, r / 32])];
 let ampleurVue = 0, zDessine = -9;
@@ -294,6 +315,16 @@ function dessiner() {
   const d = placer(carte.getZoom());
   carte.getSource('creatures').setData(d.points);
   carte.getSource('filets').setData(d.filets);
+  carte.getSource('paquets').setData(d.paquets);
+  if (d.manquent.length) poserImages(d.manquent); // les visages arrivent quand on en a besoin
+}
+// Un paquet touché s'ouvre : on s'approche jusqu'à ce que ses créatures se séparent
+function ouvrirPaquet(liste) {
+  const b = [[180, 90], [-180, -90]], z = carte.getZoom();
+  for (const c of liste) { const [x, y] = lieuDe(c); b[0][0] = Math.min(b[0][0], x); b[0][1] = Math.min(b[0][1], y); b[1][0] = Math.max(b[1][0], x); b[1][1] = Math.max(b[1][1], y); }
+  Ambiance.bruit('page');
+  const m = marges(), v = carte.cameraForBounds(b, { padding: { top: m.top + 30, right: m.right + 30, bottom: m.bottom + 30, left: m.left + 30 }, maxZoom: FIN_PAQUETS + 0.2 });
+  carte.easeTo({ center: v?.center || b[0], zoom: Math.max(z + 1.2, Math.min(v?.zoom ?? 9, z + 4)), animate: !calme, duration: 900 });
 }
 
 let zoneVue = '';
@@ -647,12 +678,18 @@ titrer();
 
 /* ---------- Changer de pays ---------- */
 // Une image par médaillon ; la version « choisie » n'est dessinée que pour la créature qu'on ouvre
-async function poserImages() {
-  const planche = await Planche.prete();
-  let n = 0;
-  for (const c of creatures) if (!carte.hasImage(c.id)) { carte.addImage(c.id, jeton(c, false, planche), { pixelRatio: 2 }); if (++n % 40 === 0) await new Promise(r => setTimeout(r)); }
+const enAttente = new Set(); let suite = 0;
+async function poserImages(liste) {
+  const l = liste.filter(c => !enAttente.has(c.id)); if (!l.length) return; l.forEach(c => enAttente.add(c.id));
+  const planche = await Planche.prete(l.map(c => c.id)); let n = 0;
+  for (const c of l) { enAttente.delete(c.id); if (!carte.hasImage(c.id)) carte.addImage(c.id, jeton(c, false, planche), { pixelRatio: 2 }); if (++n % 40 === 0) await new Promise(r => setTimeout(r)); }
+  if (!suite) suite = requestAnimationFrame(() => { suite = 0; dessiner(); });
 }
-async function poserChoisi(c) { if (!pretes || carte.hasImage(c.id + '-choisi')) return; const p = await Planche.prete(); if (!carte.hasImage(c.id + '-choisi')) carte.addImage(c.id + '-choisi', jeton(c, true, p), { pixelRatio: 2 }); }
+function imagePaquet() { // une pile de médaillons vue de face : disque sombre, deux anneaux de braise
+  const cv = document.createElement('canvas'); cv.width = cv.height = 128; const g = cv.getContext('2d'), rond = (r, c, l) => { g.beginPath(); g.arc(64, 64, r, 0, 2 * Math.PI); if (l) { g.strokeStyle = c; g.lineWidth = l; g.stroke(); } else { g.fillStyle = c; g.fill(); } };
+  rond(62, NUIT); rond(58, '#8a3a1c', 4); rond(49, '#3a1a10'); rond(49, '#e2602c', 6); return g.getImageData(0, 0, 128, 128);
+}
+async function poserChoisi(c) { if (!pretes || carte.hasImage(c.id + '-choisi')) return; const p = await Planche.prete([c.id]); if (!carte.hasImage(c.id + '-choisi')) carte.addImage(c.id + '-choisi', jeton(c, true, p), { pixelRatio: 2 }); }
 let minuterieMot;
 function dire(texte) { const m = $('#mot'); m.textContent = texte; m.hidden = false; clearTimeout(minuterieMot); minuterieMot = setTimeout(() => { m.hidden = true; }, 3200); }
 const leMonde = () => { if (selection) fermer(); if (fond === 'deps') changerFond('creatures'); deplier(false); carte.fitBounds([[-125, -42], [155, 70]], { padding: { ...marges(), left: 20, right: 20 }, animate: !calme, duration: 1600 }); };
@@ -666,7 +703,7 @@ const voirOutreMer = async c => { // un territoire d'outre-mer, depuis le volet
 async function changerPays(code, vue) {
   if (code === Pays.code() || enVoyage) return;
   enVoyage = true; $('#scene').classList.add('en-voyage');
-  try { await Pays.charger(code); } catch (e) { enVoyage = false; $('#scene').classList.remove('en-voyage'); throw e; }
+  try { await Pays.charger(code, Langue.voulue()); } catch (e) { enVoyage = false; $('#scene').classList.remove('en-voyage'); throw e; }
   if (selection) fermer(false);
   eclairer(null); survolerDep(''); depChoisi = null; fond = 'creatures'; toutActiver(); $('#recherche').value = ''; ampleurVue = 0;
   document.body.classList.remove('deps', 'dans-dep'); deplier(false);
@@ -674,7 +711,6 @@ async function changerPays(code, vue) {
   const prete = pretes; pretes = false; // rien ne se dessine tant que tout n'est pas en place
   Pays.fixer(code); lirePays();
   if (prete) {
-    await poserImages();
     for (const [s, d] of Object.entries({ raccord: FONDS.raccord, pays: FONDS.pays, lacs: FONDS.lacs || VIDE, frontieres: FONDS.frontieres, fleuves: FONDS.cours_eau_ne, zones: FONDS.zones, deps: FONDS.departements, 'deps-noms': VIDE, 'fleuves-noms': FONDS.cours_eau_etiquettes })) carte.getSource(s).setData(d);
     for (const { id } of carte.getStyle().layers) if (/^monde(-trait)?$|^cote-monde/.test(id)) carte.setFilter(id, autres());
     carte.setLayoutProperty('nom-fleuves', 'visibility', 'visible'); reglerMonde(); pretes = true;
@@ -728,10 +764,10 @@ carte.on('load', async () => {
   carte.addImage('terre', { width: 8, height: 8, data: new Uint8Array(256).map((_, i) => [0x20, 0x27, 0x25, 255][i % 4]) });
   titrer();
   carte.on('styleimagemissing', e => Drapeau.poser(carte, e.id));
-  await poserImages();
+  carte.addImage('paquet', imagePaquet(), { pixelRatio: 2 });
   const vide = { type: 'FeatureCollection', features: [] };
   carte.addSource('filets', { type: 'geojson', data: vide });
-  carte.addSource('creatures', { type: 'geojson', data: vide });
+  carte.addSource('creatures', { type: 'geojson', data: vide }); carte.addSource('paquets', { type: 'geojson', data: vide });
   carte.addLayer({ id: 'filets', type: 'line', source: 'filets', paint: { 'line-color': '#b9b4a4', 'line-width': 1 } });
   carte.addLayer({ id: 'ancres', type: 'circle', source: 'filets', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 2.6, 'circle-color': OS } });
   carte.addLayer({ id: 'lueurs', type: 'circle', source: 'creatures', paint: { 'circle-color': ['case', ['get', 'choisi'], '#e2602c', ['get', 'couleur']], 'circle-blur': 1, 'circle-opacity': ['case', ['get', 'choisi'], 0.75, 0.3], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4.2, 12, 4.8, 19, 6.6, 36, 8.6, 62] } });
@@ -743,18 +779,24 @@ carte.on('load', async () => {
   carte.addLayer({ id: 'creatures', type: 'symbol', source: 'creatures', layout: {
     'icon-image': ['case', ['get', 'choisi'], ['concat', ['get', 'image'], '-choisi'], ['get', 'image']],
     'icon-size': tailleIcone(), 'icon-allow-overlap': true, 'icon-padding': 0, 'symbol-sort-key': ['case', ['get', 'choisi'], 1, 0] } });
+  carte.addLayer({ id: 'paquets', type: 'symbol', source: 'paquets', layout: {
+    'icon-image': 'paquet', 'icon-size': ['get', 't'], 'icon-allow-overlap': true, 'icon-ignore-placement': false, 'text-allow-overlap': true,
+    'text-field': ['get', 'n'], 'text-font': ['Carte Bold'], 'text-size': ['interpolate', ['linear'], ['get', 't'], 0.45, 14, 0.95, 24], 'text-offset': [0, 0.04] }, paint: { 'text-color': '#ffe3c8', 'text-halo-color': 'rgba(7,9,12,.8)', 'text-halo-width': 1.2 } });
   // Le fond détaillé remplace le fond dessiné quand on s'approche
   carte.setPaintProperty('mer', 'background-pattern', ['step', ['zoom'], 'mer', Z_DETAIL, 'terre']);
   reglerMonde(); pretes = true;
   peindreDeps(); dessiner();
   carte.on('zoom', auZoom); carte.on('zoomend', () => { if (carte.getZoom() !== zDessine) dessiner(); });
   carte.on('mousemove', 'creatures', e => { carte.getCanvas().style.cursor = 'pointer'; const c = parId.get(e.features[0].properties.id); eclairer(c.zone ? c : parId.get(selection)); });
+  carte.on('mousemove', 'paquets', e => { carte.getCanvas().style.cursor = 'pointer'; const l = paquetsVus[e.features[0].properties.k]; if (!l) return; const b = $('#bulle'); b.hidden = false; b.textContent = decompte(l); b.style.transform = `translate(${e.point.x + 16}px,${e.point.y + 18}px)`; });
+  carte.on('mouseleave', 'paquets', () => { carte.getCanvas().style.cursor = ''; $('#bulle').hidden = true; });
   carte.on('mouseleave', 'creatures', () => { carte.getCanvas().style.cursor = ''; eclairer(parId.get(selection)); });
   carte.on('click', e => {
     const m = mobile() ? 20 : 4; // un doigt est moins précis qu'une souris : on prend le médaillon le plus proche
     const ecart = f => { const p = carte.project(f.geometry.coordinates); return Math.hypot(p.x - e.point.x, p.y - e.point.y); };
-    const trouve = carte.queryRenderedFeatures([[e.point.x - m, e.point.y - m], [e.point.x + m, e.point.y + m]], { layers: ['creatures', 'noms'] });
+    const trouve = carte.queryRenderedFeatures([[e.point.x - m, e.point.y - m], [e.point.x + m, e.point.y + m]], { layers: ['creatures', 'noms', 'paquets'] });
     const f = mobile() ? trouve.sort((a, b) => ecart(a) - ecart(b))[0] : trouve[0];
+    if (f?.layer.id === 'paquets') { $('#bulle').hidden = true; const l = paquetsVus[f.properties.k]; return l && ouvrirPaquet(l); }
     if (f) return ouvrir(f.properties.id);
     if (fond === 'deps') {
       const d = carte.queryRenderedFeatures(e.point, { layers: ['dep-fond'] })[0]?.properties.code;

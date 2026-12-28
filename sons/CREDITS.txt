@@ -1,6 +1,7 @@
 CRÉDITS DES CRIS (dossier sons/cris)
 
 Les cris sont des montages : prises ralenties ou accélérées, superposées, filtrées et réverbérées par composer_cris.py. Ils sont diffusés sous licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+Les sons de la mer (serpents de mer, bêtes des lacs, baleines, tentacules, navires, îles) et le cri de l'apparition surprise viennent de composer_mer.py : voix, bulles, cloches, cornes et mouettes sont fabriquées par le script, avec quelques prises de vagues, d'éclaboussures, de vent et de bois de la liste Freesound ci-dessous.
 Sifflements, sonnette du crotale, hurlements de loup, voix des fées, cors, chaînes et sabots sont fabriqués par le script.
 
 WILDFIRE GAMES, JEU 0 A.D. (CC BY-SA 3.0)

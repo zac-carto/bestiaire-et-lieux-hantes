@@ -73,16 +73,17 @@
    "geant4"
   ],
   "no-mjosorm": [
-   "dragon_eau1",
-   "eau3"
+   "lac3",
+   "lac1",
+   "lac2"
   ],
   "no-peergynt": [
    "serpent1",
    "serpent3"
   ],
   "no-nokken": [
-   "dragon_eau1",
-   "eau2"
+   "ondin2",
+   "ondin1"
   ],
   "no-fridheim": [
    "ville1",
@@ -93,8 +94,9 @@
    "spectre1"
   ],
   "no-selma": [
-   "dragon_eau1",
-   "eau3"
+   "lac3",
+   "lac1",
+   "lac2"
   ],
   "no-heddal": [
    "geant1",
@@ -153,8 +155,9 @@
    "geant4"
   ],
   "no-runde": [
-   "noyade",
-   "spectre3"
+   "navire4",
+   "navire1",
+   "navire2"
   ],
   "no-septsoeurs": [
    "fee_mer1",
@@ -181,8 +184,8 @@
    "spectre3"
   ],
   "no-utrost": [
-   "eau3",
-   "eau1"
+   "ile2",
+   "ile1"
   ],
   "no-gufihtar": [
    "lutin1",
@@ -221,8 +224,8 @@
    "spectre4"
   ],
   "no-bouvet": [
-   "noyade",
-   "spectre3"
+   "ile2",
+   "banquise"
   ],
   "no-janmayen": [
    "spectre2",

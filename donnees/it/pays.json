@@ -121,8 +121,9 @@
    "ville2"
   ],
   "it-poveglia": [
-   "eau3",
-   "eau1"
+   "ile1",
+   "ile2",
+   "ile3"
   ],
   "it-cadario": [
    "chateau2",
@@ -305,8 +306,9 @@
    "ville3"
   ],
   "it-scylla": [
-   "dragon_eau1",
-   "eau3"
+   "serpent_mer2",
+   "serpent_mer3",
+   "serpent_mer1"
   ],
   "it-morgana": [
    "fee1",
@@ -317,12 +319,12 @@
    "eau2"
   ],
   "it-charybde": [
-   "eau3",
-   "noyade"
+   "kraken2",
+   "ile3"
   ],
   "it-colapesce": [
-   "dragon_eau1",
-   "eau2"
+   "ondin2",
+   "ondin1"
   ],
   "it-polypheme": [
    "geant2",

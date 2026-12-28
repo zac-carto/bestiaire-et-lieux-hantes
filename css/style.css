@@ -153,9 +153,17 @@ dt{color:var(--cendre)}dd{margin:0}
 #reglages h3{margin:18px 0 8px;font:500 16px/1 "Alegreya Sans",sans-serif;color:var(--cendre)}
 #commandes #fermer-reglages{position:absolute;top:12px;right:12px}
 #commandes #reglages button{height:44px}
-#son,#bruitages{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
-#son i,#bruitages i{margin-left:auto;font-style:normal;font-weight:500;color:var(--cendre)}
-#bruitages,#menu-depart{margin-top:6px}
+#son,#bruitages,#apparitions{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
+#son i,#bruitages i,#apparitions i{margin-left:auto;font-style:normal;font-weight:500;color:var(--cendre)}
+#bruitages,#apparitions,#menu-depart{margin-top:6px}#apparitions[hidden]{display:none}
+#scene{overflow:hidden}
+.apparition{position:absolute;z-index:3;pointer-events:none;animation:surgir 1.45s linear both}
+.apparition canvas,.apparition img{position:absolute;inset:0;width:100%;height:100%}
+.apparition canvas{inset:-25%;width:150%;height:150%;animation:sang 1.45s ease-out both}
+.apparition img{animation:bete 1.45s cubic-bezier(.1,.9,.2,1) both}
+@keyframes surgir{0%{opacity:0}5%{opacity:1}45%{opacity:1}100%{opacity:0}}
+@keyframes sang{0%{transform:scale(.25)}12%{transform:scale(1)}100%{transform:scale(1.28)}}
+@keyframes bete{0%{transform:scale(.35)}9%{transform:scale(1.12)}14%{transform:scale(1.06) rotate(-2deg)}20%{transform:scale(1.13) rotate(2deg)}28%{transform:scale(1.1)}45%{transform:scale(1.16);opacity:1}75%,100%{transform:scale(1.3);opacity:0}}
 #aide,#menu-depart{display:block;width:100%;text-align:left}
 
 /* Commandes : paramètres, plein écran, fond de carte, quiz */
@@ -265,7 +273,7 @@ html:not(.tel) body{min-width:860px}
 .tel #commandes{gap:5px;flex-wrap:wrap;right:58px}.tel #commandes .monde{order:2}.tel #commandes .monde .volet{max-height:calc(100dvh - 130px)}.tel:has(#commandes .monde.ouvert) #commandes{z-index:8}.tel .lecture #commandes .monde{display:none}.tel #commandes #fond button,.tel #commandes #ouvrir-quiz{padding:0 9px;font-size:15px}
 .tel #parametres,.tel #plein-ecran{width:44px}
 .tel .lecture #commandes #ouvrir-quiz{display:none}
-.tel #bulle-plein,.tel #reglages{top:52px}.tel #reglages{max-height:calc(100dvh - 70px)}.tel:has(#reglages:not([hidden])) #commandes{z-index:8}.tel #bulle-plein button{margin-bottom:6px}
+.tel #bulle-plein,.tel #reglages{top:52px}.tel #reglages{max-height:calc(100dvh - 70px)}.tel:has(#reglages:not([hidden])) #commandes{z-index:8}.tel #reglages{z-index:7}.tel #bulle-plein button{margin-bottom:6px}
 .tel .lecture .credit-carte{display:none}
 .tel .dans-dep header{display:none}
 .tel #titre-dep:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0}
@@ -308,7 +316,7 @@ html:not(.tel) body{min-width:860px}
 .tel .famille svg{width:26px;height:26px}
 .tel .famille span{color:var(--cendre)}
 .tel .cle{margin-top:16px}
-.tel .item{min-height:68px}.tel #liste li{content-visibility:auto;contain-intrinsic-size:auto 68px}
+.tel .item{min-height:68px}#liste li{content-visibility:auto;contain-intrinsic-size:auto 68px}
 
 .tel .corps{padding:0 18px calc(28px + env(safe-area-inset-bottom,0px))}
 .tel .nom{font-size:50px}

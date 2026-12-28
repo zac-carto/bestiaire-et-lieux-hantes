@@ -89,84 +89,87 @@
  },
  "cris": {
   "xw-kraken": [
-   "dragon_eau1",
-   "eau2"
+   "kraken1",
+   "kraken2"
   ],
   "xw-midgard": [
-   "dragon_eau1",
-   "eau3"
+   "serpent_mer2",
+   "serpent_mer3",
+   "serpent_mer1"
   ],
   "xw-hafgufa": [
-   "ogre2",
-   "baveux2"
+   "baleine2",
+   "baleine1"
   ],
   "xw-aspidochelone": [
-   "dragon_eau1",
-   "eau2"
+   "baleine2",
+   "baleine1"
   ],
   "xw-jasconius": [
-   "dragon_eau1",
-   "eau3"
+   "baleine1",
+   "baleine2"
   ],
   "xw-leviathan": [
-   "dragon_eau2",
-   "eau1"
+   "serpent_mer2",
+   "serpent_mer3",
+   "serpent_mer1"
   ],
   "xw-daedalus": [
-   "dragon_eau1",
-   "eau3"
+   "serpent_mer2",
+   "serpent_mer3",
+   "serpent_mer1"
   ],
   "xw-essex": [
-   "eau3",
-   "noyade"
+   "baleine2",
+   "baleine1"
   ],
   "xw-umibozu": [
-   "spectre1",
-   "spectre3"
+   "ondin2",
+   "ondin1"
   ],
   "xw-funayurei": [
    "noyade",
    "spectre3"
   ],
   "xw-ningen": [
-   "spectre2",
-   "spectre4"
+   "ondin1",
+   "ondin2"
   ],
   "xw-bloop": [
-   "dragon_eau1",
-   "eau2"
+   "baleine1",
+   "baleine2"
   ],
   "xw-baleine52": [
-   "fee_mer1",
-   "fee_mer2"
+   "baleine1",
+   "baleine_seule"
   ],
   "xw-timingila": [
-   "ogre2",
-   "baveux2"
+   "baleine2",
+   "baleine1"
   ],
   "xw-sindbad": [
-   "eau3",
-   "noyade"
+   "baleine1",
+   "baleine2"
   ],
   "xw-roc": [
    "corbeau1",
    "corbeau2"
   ],
   "xw-poulpe": [
-   "dragon_eau1",
-   "eau2"
+   "kraken1",
+   "kraken2"
   ],
   "xw-wheke": [
-   "dragon_eau1",
-   "eau2"
+   "kraken1",
+   "kraken2"
   ],
   "xw-davyjones": [
    "diable",
    "spectre4"
   ],
   "xw-megalodon": [
-   "dragon_eau1",
-   "eau3"
+   "serpent_mer2",
+   "kraken2"
   ],
   "xw-ligne": [
    "spectre4",
@@ -197,72 +200,84 @@
    "noyade"
   ],
   "xw-ellenaustin": [
-   "noyade",
-   "spectre3"
+   "navire3",
+   "navire4",
+   "navire1"
   ],
   "xw-ourangmedan": [
-   "noyade",
-   "spectre3"
+   "navire1",
+   "navire2",
+   "navire3"
   ],
   "xw-jenny": [
-   "noyade",
-   "spectre3"
+   "navire4",
+   "navire1",
+   "navire2"
   ],
   "xw-kobenhavn": [
-   "noyade",
-   "spectre3"
+   "navire3",
+   "navire4",
+   "navire1"
   ],
   "xw-catrineta": [
-   "noyade",
-   "spectre3"
+   "navire1",
+   "navire2",
+   "navire3"
   ],
   "xw-frisland": [
-   "eau3",
-   "eau1"
+   "ile3",
+   "ile1",
+   "ile2"
   ],
   "xw-antillia": [
-   "eau3",
-   "eau1"
+   "ile3",
+   "ile1",
+   "ile2"
   ],
   "xw-crocker": [
-   "eau3",
-   "eau1"
+   "ile2",
+   "banquise"
   ],
   "xw-thule": [
-   "eau3",
-   "eau1"
+   "ile2",
+   "banquise"
   ],
   "xw-sannikov": [
-   "eau3",
-   "eau1"
+   "banquise",
+   "ile2"
   ],
   "xw-saxemberg": [
-   "eau3",
-   "eau1"
+   "ile3",
+   "ile1",
+   "ile2"
   ],
   "xw-atlantide": [
-   "eau3",
-   "eau1"
+   "ile1",
+   "ile2",
+   "ile3"
   ],
   "xw-mu": [
-   "eau3",
-   "eau1"
+   "ile3",
+   "ile1",
+   "ile2"
   ],
   "xw-lemurie": [
-   "eau3",
-   "eau1"
+   "ile2",
+   "ile3",
+   "ile1"
   ],
   "xw-tabor": [
-   "eau3",
-   "eau1"
+   "ile3",
+   "ile1",
+   "ile2"
   ],
   "xw-pointnemo": [
    "eau3",
    "noyade"
   ],
   "xw-titanic": [
-   "noyade",
-   "spectre3"
+   "navire4",
+   "banquise"
   ],
   "xw-merdiable": [
    "eau3",
@@ -277,8 +292,8 @@
    "fee2"
   ],
   "xw-rupesnigra": [
-   "eau3",
-   "eau1"
+   "banquise",
+   "ile2"
   ]
  },
  "classes": [

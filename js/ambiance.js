@@ -65,6 +65,8 @@ const Ambiance = (() => {
   }
   const taire = () => { cri.pause(); };
   function effet(nom) { if (sansBruits) return; const a = effets[nom]; a.currentTime = 0; a.play().catch(() => {}); }
+  let tour = Math.floor(Math.random() * 2);
+  const surgir = () => { if (sansBruits) return; const a = new Audio(`sons/apparition${1 + tour++ % 2}.mp3`); a.play().catch(() => {}); }; // js/apparition.js
   GESTES.forEach(g => addEventListener(g, lancer, true));
   bouton.onclick = () => { muet = !muet; garder('sans-musique', muet); if (muet) couper(); else lancer(); afficher(); };
   boutonBruits.onclick = () => { sansBruits = !sansBruits; garder('sans-bruitages', sansBruits); if (sansBruits) cri.pause(); afficher(); effet('famille'); };
@@ -77,5 +79,5 @@ const Ambiance = (() => {
   // La carte d'abord : les sons ne se chargent qu'une fois qu'elle est dessinée
   const ensuite = () => { if (!document.body.dataset.pret) return setTimeout(ensuite, 300); lancer(); Object.values(effets).forEach(e => { e.preload = 'auto'; e.load(); }); };
   ensuite();
-  return { attenuer, effet, bruit: effet, crier, taire };
+  return { attenuer, effet, bruit: effet, crier, taire, surgir };
 })();

@@ -246,8 +246,8 @@
    "spectre2"
   ],
   "gb-canvey": [
-   "baveux1",
-   "dragon_eau2"
+   "ondin1",
+   "ondin2"
   ],
   "gb-berkeley": [
    "spectre4",
@@ -294,8 +294,9 @@
    "ville3"
   ],
   "gb-lovibond": [
-   "eau3",
-   "noyade"
+   "navire4",
+   "navire1",
+   "navire2"
   ],
   "gb-pendle": [
    "spectre4",
@@ -518,8 +519,9 @@
    "spectre3"
   ],
   "gb-nessie": [
-   "dragon_eau1",
-   "eau3"
+   "lac1",
+   "lac2",
+   "lac3"
   ],
   "gb-brahan": [
    "spectre4",
@@ -582,8 +584,9 @@
    "dragon_eau2"
   ],
   "gb-stoorworm": [
-   "dragon_eau1",
-   "eau3"
+   "serpent_mer1",
+   "serpent_mer2",
+   "serpent_mer3"
   ],
   "gb-dwarfie": [
    "lutin1",
@@ -686,8 +689,9 @@
    "geant4"
   ],
   "gb-teggie": [
-   "dragon_eau1",
-   "eau3"
+   "lac3",
+   "lac1",
+   "lac2"
   ],
   "gb-blodeuwedd": [
    "fee1",
@@ -710,8 +714,9 @@
    "pierre1"
   ],
   "gb-cantre": [
-   "eau3",
-   "noyade"
+   "ile1",
+   "ile2",
+   "ile3"
   ],
   "gb-twm": [
    "lutin1",
@@ -818,8 +823,8 @@
    "fauve2"
   ],
   "gb-bermudes": [
-   "eau3",
-   "noyade"
+   "ile3",
+   "navire2"
   ],
   "gb-duppy": [
    "spectre1",

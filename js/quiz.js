@@ -82,6 +82,7 @@ const Quiz = (() => {
     ['ganipote', 'Que fait la Ganipote quand elle vous attrape ?', 'Elle monte sur votre dos et pèse de plus en plus', ['Elle vous rase la tête', 'Elle vous vole vos chaussures', 'Elle vous récite les vêpres'], 'On finit étouffé, à cent mètres de chez soi.'],
     ['raimbaud', 'Comment Raimbaud est-il redevenu un homme ?', 'Un bûcheron lui a coupé un pied', ['Il a mangé une hostie', 'Une bergère l’a embrassé', 'Il a payé ses impôts'], 'Il a même remercié le bûcheron.'],
     ['mallet', 'Que jeter devant le Cheval Mallet pour lui échapper ?', 'Six pièces marquées d’une croix', ['Un sac d’avoine', 'Une botte de poireaux', 'Son propre chapeau'], 'Une médaille de saint Benoît marche aussi. Ne montez pas en selle, de toute façon.'],
+    ['soufflaculs', 'Avec quoi les moines de Saint-Claude chassaient-ils le diable de la ville ?', 'Un soufflet de cheminée', ['De l’eau bénite', 'Une cloche', 'Une lettre recommandée'], 'Ils le cherchaient surtout sous les jupes. Le diable n’a pas porté plainte.'],
     ['gauvin', 'Où une femme de Chamblay a-t-elle croisé le Cheval Gauvin ?', 'Au cimetière', ['Au marché', 'Dans son lit', 'À la foire aux chevaux'], 'Le voir annonce une mort. Le monter en provoque une.'],
     ['korrigan', 'Que devient l’or des korrigans le lendemain ?', 'Des feuilles mortes ou du crin', ['Du plomb', 'Des galettes de sarrasin', 'Des pièces d’un euro'], 'Et si on vous invite à danser, vous avez mieux à faire.'],
     ['fradet', 'Pourquoi les chevaux du fermier vendéen sont-ils épuisés au matin ?', 'Le farfadet les a montés toute la nuit', ['Ils ont rêvé du Gévaudan', 'Ils sont somnambules', 'On leur a servi du café'], 'Déménager ne sert à rien : il est déjà sur la charrette.'],
@@ -146,12 +147,12 @@ const Quiz = (() => {
   function lireLot() {
     lot = new Map();
     for (const p of membres) for (const { properties: f } of DONNEES[p].creatures.features) {
-      const t = Langue.fiche(f.id) || [], region = p === 'fr' ? f.departement : DONNEES[p].ui?.[Langue.code()]?.[f.departement] ?? T(f.departement);
+      const t = Langue.fiche(f.id) || [], region = p === 'fr' ? f.departement : DONNEES[p].ui?.[Langue.code()]?.[f.departement] ?? (Langue.code() === 'fr' ? null : DONNEES[p].ui?.en?.[f.departement]) ?? T(f.departement);
       lot.set(f.id, { id: f.id, pays: p, famille: f.famille, equivalent: f.equivalent, nom: t[0] || f.nom, lieu: t[4] || f.lieu, region: membres.length > 1 && p !== 'xw' ? `${region}, ${T(Pays.LISTE[p].nom)}` : region });
     }
   }
   // La France a ses questions ici et dans langues/xx.js ; les autres pays dans leur fichier
-  const propre = p => p === 'fr' ? { questions: LANGUES[Langue.code()]?.quiz || Q, verdicts: LANGUES[Langue.code()]?.verdicts || VERDICTS } : DONNEES[p].quiz[Langue.code()] || DONNEES[p].quiz.en;
+  const propre = p => p === 'fr' ? { questions: Langue.code() === 'fr' ? Q : (LANGUES[Langue.code()]?.quiz || LANGUES.en.quiz), verdicts: Langue.code() === 'fr' ? VERDICTS : (LANGUES[Langue.code()]?.verdicts || LANGUES.en.verdicts) } : DONNEES[p].quiz[Langue.code()] || DONNEES[p].quiz.en;
   function questions() { // une question de chaque pays à tour de rôle
     const l = membres.map(p => melanger(propre(p).questions)), t = [];
     for (let i = 0; l.some(x => i < x.length); i++) for (const x of l) if (x[i]) t.push(x[i]);
@@ -204,11 +205,12 @@ const Quiz = (() => {
   let langueJouee, attente = false, repondu = false, essai = 0;
   async function commencer() {
     const n = ++essai; langueJouee = Langue.code(); Ambiance.bruit('page'); serie = []; rang = 0; doigts = 10; attente = false; membres = choisirMembres();
-    if (membres.some(p => !DONNEES[p])) {
+    const pasEn = Langue.code() !== 'fr' && membres.includes('fr') && !LANGUES[Langue.code()]?.quiz; // la France n'est pas traduite dans toutes les langues : l'anglais la remplace
+    {
       const annoncer = (t, bouton = '') => { $$('.feuille').className = 'feuille en-jeu'; $$('.feuille').innerHTML = `${entete(t)}${bouton}`; };
-      annoncer(T('Préparation des questions…'));
-      try { await Promise.all(membres.map(Pays.charger)); } catch {
-        if (n === essai) { annoncer(T('Pas de connexion. Réessayez.'), `<div class="reponses"><button type="button" class="continuer">${T('Rejouer')}</button></div>`); $$('.continuer').onclick = commencer; }
+      const long = setTimeout(() => annoncer(T('Préparation des questions…')), 120);
+      try { await Promise.all([pasEn && Langue.charger('en'), ...membres.map(p => Pays.charger(p, Langue.code(), true))]); clearTimeout(long); } catch {
+        clearTimeout(long); if (n === essai) { annoncer(T('Pas de connexion. Réessayez.'), `<div class="reponses"><button type="button" class="continuer">${T('Rejouer')}</button></div>`); $$('.continuer').onclick = commencer; }
         return;
       }
       if (n !== essai) return; // un autre territoire a été choisi entre-temps

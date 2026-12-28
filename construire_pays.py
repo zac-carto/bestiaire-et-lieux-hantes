@@ -34,7 +34,7 @@ with open(src / 'creatures.csv', encoding='utf-8-sig', newline='') as f:
 ids = {f['properties']['id'] for f in fiches}
 if len(ids) != len(fiches): erreurs.append('identifiant en double')
 # Un fichier par langue ; l'allemand (ou une autre) est facultatif. La langue doit aussi figurer dans LISTE, js/pays.js.
-FICHIERS = {'en': 'anglais.txt', 'de': 'allemand.txt', 'es': 'espagnol.txt', 'br': 'breton.txt', 'zh': 'chinois.txt'}
+FICHIERS = {'en': 'anglais.txt', 'de': 'allemand.txt', 'es': 'espagnol.txt', 'it': 'italien.txt', 'pt': 'portugais.txt', 'nl': 'neerlandais.txt', 'ca': 'catalan.txt', 'sv': 'suedois.txt', 'no': 'norvegien.txt', 'da': 'danois.txt', 'fi': 'finnois.txt', 'is': 'islandais.txt'}
 textes = {}
 for langue, nom_fichier in FICHIERS.items():
     if langue != 'en' and not (src / nom_fichier).exists(): continue
@@ -61,10 +61,16 @@ fonds = {n: lire(n + '.geojson') for n in ('pays', 'raccord', 'cours_eau_ne', 'c
 fonds['frontieres'] = lire('frontieres_ne.geojson'); fonds['zones'] = {'type': 'FeatureCollection', 'features': list(zones.values())}
 css = (ici / 'js' / 'carte.js').read_text('utf8')
 utiles = set(re.findall(r"icone: '([\w-]+)'", css))
+# Trois sortes de fichiers, pour ne charger que l'utile : pays/xx.js (fiches en français, fonds), pays/xx-regions.js (les régions,
+# inutiles quand on regarde tout un continent) et pays/langues/xx-yy.js (les textes d'une langue).
+regions_ = fonds.pop('departements'); ui, mots = reglages.pop('ui', {}), reglages.pop('mots', {})
 d = {'creatures': collection, 'icones': {k: toutes[k] for k in sorted(utiles)}, 'fonds': fonds, 'planche': planche, 'relief': lire('relief.json'), 'cadrages': cadrages,
-     'fiches': textes, 'quiz': quiz, **reglages}
-(ici / 'pays').mkdir(exist_ok=True)
-(ici / 'pays' / f'{code}.js').write_text(f'// Fichier généré par construire_pays.py : ne pas modifier à la main.\nDONNEES.{code} = ' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';\n', 'utf8')
+     'fiches': {}, 'quiz': {'fr': quiz['fr']}, 'ui': {'fr': ui.get('fr', {})}, 'mots': {'fr': mots.get('fr', {})}, **reglages}
+(ici / 'pays' / 'langues').mkdir(exist_ok=True, parents=True); entete = '// Fichier généré par construire_pays.py : ne pas modifier à la main.\n'; J = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
+(ici / 'pays' / f'{code}.js').write_text(f'{entete}DONNEES.{code} = {J(d)};\n', 'utf8')
+(ici / 'pays' / f'{code}-regions.js').write_text(f'{entete}DONNEES.{code}.fonds.departements = {J(regions_)};\n', 'utf8')
+for lg in textes:
+    (ici / 'pays' / 'langues' / f'{code}-{lg}.js').write_text(f"{entete}Pays.textes('{code}', '{lg}', {J(dict(fiches=textes[lg], quiz=quiz[lg], ui=ui.get(lg, {}), mots=mots.get(lg, {})))});\n", 'utf8')
 lieux = sum(f['properties']['famille'] in ('chateau', 'sacre', 'foret', 'eau', 'pierre', 'ville', 'navire', 'ile') for f in fiches)
 s = (ici / 'js' / 'pays.js').read_text('utf8') # les comptes affichés dans le choix du pays
 s = re.sub(rf"(\n    {code}: \{{.*?creatures: )\d+(, lieux: )\d+", rf'\g<1>{len(fiches) - lieux}\g<2>{lieux}', s)

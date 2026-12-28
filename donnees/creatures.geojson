@@ -3873,12 +3873,12 @@
     "survie": "Remplir les cruches à la Toussaint. Refuser le cierge.",
     "verite": "Les processions de morts, squadra d'arroza ou mumma, sont une croyance ancienne de l'île, proche de la Santa Compaña de Galice. Le conte d'Ignaziu est une version moderne : il descend chez les morts pour rendre le bras.",
     "sources": "https://www.pozzodiborgo.com/journal/legendes-corses",
-    "oeuvre": "Le Catenacciu, procession corse",
-    "artiste": "photo Tiresa",
-    "annee": "XXIe siècle",
+    "oeuvre": "A Santa Compaña",
+    "artiste": "Camilo Díaz Baliño",
+    "annee": "1919",
     "licence": "Domaine public",
-    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Catenacciu5.JPG",
-    "equivalent": "la procession des pénitents de Sartène",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_Santa_Compa%C3%B1a._Camilo_D%C3%ADaz_Bali%C3%B1o._1919.jpg",
+    "equivalent": "la Santa Compaña, procession des morts de Galice",
     "zone": "2A,2B"
    },
    "geometry": {
@@ -8782,6 +8782,42 @@
     "coordinates": [
      -176.236,
      -13.303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "soufflaculs",
+    "nom": "Les Soufflaculs",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "duality-mask",
+    "lieu": "Rues de Saint-Claude, Haut-Jura",
+    "commune": "Saint-Claude",
+    "code_insee": "39478",
+    "departement": "Jura",
+    "code_dep": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "precision": "commune",
+    "attestation": "Moyen Âge, selon la légende",
+    "texte": "Au début, c'étaient des moines. Le mercredi des Cendres, ceux de l'abbaye de Saint-Claude parcouraient la ville avec un soufflet de cheminée, pour en chasser le diable. Ils le cherchaient partout. Surtout sous les jupes. Les moines sont partis, le soufflet est resté. Une fois l'an, la ville se remplit de silhouettes en chemise de nuit blanche, bonnet de coton, loup sur les yeux. Elles avancent en file, à petits pas, et soufflent sur tout ce qui passe. Le soir, elles brûlent un roi.",
+    "survie": "Mettre une chemise blanche. Dans la foule, ils ne soufflent pas sur les leurs.",
+    "verite": "Le carnaval de Saint-Claude a toujours lieu, au printemps. La fête des soufflets était répandue autrefois dans le Midi ; il n'en reste guère que Saint-Claude et Nontron, en Dordogne. Le roi brûlé est un mannequin : c'est l'hiver qu'on met au feu.",
+    "sources": "https://festivalenfrance.com/festival/carnaval-de-saint-claude ; https://www.jura-tourism.com/agenda/les-soufflaculs-carnaval-de-saint-claude/ ; https://en.wikipedia.org/wiki/Soufflaculs_of_Nontron",
+    "oeuvre": "Deux Soufflaculs masqués",
+    "artiste": "photo Etiennekd",
+    "annee": "2009",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Soufflaculs_2009.jpg",
+    "equivalent": "les Soufflaculs de Nontron, en Dordogne",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8636,
+     46.3872
     ]
    }
   }

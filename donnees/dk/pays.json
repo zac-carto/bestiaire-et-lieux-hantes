@@ -64,8 +64,8 @@
    "lutin4"
   ],
   "dk-isefjord": [
-   "dragon_eau1",
-   "eau2"
+   "ondin1",
+   "ondin2"
   ],
   "dk-klintekonge": [
    "geant2",
@@ -152,12 +152,13 @@
    "spectre1"
   ],
   "dk-egede": [
-   "dragon_eau1",
-   "eau3"
+   "serpent_mer3",
+   "serpent_mer1",
+   "serpent_mer2"
   ],
   "dk-narval": [
-   "dragon_eau1",
-   "eau2"
+   "baleine1",
+   "baleine2"
   ],
   "dk-capyork": [
    "pierre2",

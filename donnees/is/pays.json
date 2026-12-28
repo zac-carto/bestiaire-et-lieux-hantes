@@ -57,8 +57,8 @@
    "spectre4"
   ],
   "is-marbendill": [
-   "baveux1",
-   "dragon_eau2"
+   "ondin1",
+   "ondin2"
   ],
   "is-bardur": [
    "geant1",
@@ -73,8 +73,8 @@
    "pierre1"
   ],
   "is-raudhofdi": [
-   "dragon_eau1",
-   "eau2"
+   "baleine1",
+   "baleine2"
   ],
   "is-nabrok": [
    "pierre3",
@@ -85,8 +85,8 @@
    "geant4"
   ],
   "is-bildudalur": [
-   "dragon_eau1",
-   "eau2"
+   "ondin1",
+   "ondin2"
   ],
   "is-hvitserkur": [
    "geant2",
@@ -121,8 +121,9 @@
    "cheval3"
   ],
   "is-lagarfljot": [
-   "dragon_eau1",
-   "eau3"
+   "lac1",
+   "lac2",
+   "lac3"
   ],
   "is-alfaborg": [
    "lutin1",

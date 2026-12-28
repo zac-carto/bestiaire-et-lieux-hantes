@@ -11,19 +11,20 @@ const CRIS = {
   geant: ['geant1', 'geant2', 'geant3', 'geant4'],
   spectre: ['spectre1', 'spectre2', 'spectre3', 'spectre4'],
   figure: ['spectre4', 'spectre2'],
-  marin: ['dragon_eau1', 'dragon_eau2', 'eau3'],
+  marin: ['lac1', 'serpent_mer1', 'lac3', 'serpent_mer3'], // la mer a ses propres sons (composer_mer.py)
   // lieux (composer_lieux.py)
   chateau: ['chateau1', 'chateau2', 'chateau3'], sacre: ['sacre1', 'sacre2', 'sacre3'], foret: ['foret1', 'foret2', 'foret3'],
   eau: ['eau1', 'eau2', 'eau3'], pierre: ['pierre1', 'pierre2', 'pierre3'], ville: ['ville1', 'ville2', 'ville3'],
-  navire: ['noyade', 'eau3', 'spectre3'], ile: ['eau3', 'eau1', 'fee_mer1'],
+  navire: ['navire1', 'navire2', 'navire3', 'navire4'], ile: ['ile1', 'ile2', 'ile3'],
 };
 const loups = ['loup2', 'loup1', 'loup3'], eaux = ['dragon_eau1', 'dragon_eau2', 'dragon3'], mer = ['fee_mer1', 'fee_mer2', 'fee3'];
 const CRIS_PROPRES = {
   // serpents
-  vouivre: CRIS.serpent, vivre: CRIS.serpent, isabit: CRIS.serpent, batz: CRIS.serpent, dard: CRIS.serpent, arassas: CRIS.serpent,
+  vouivre: CRIS.serpent, vivre: CRIS.serpent, isabit: CRIS.serpent, dard: CRIS.serpent, arassas: CRIS.serpent,
   basilic: ['basilic', 'serpent1', 'serpent4'], herensuge: ['serpent3', 'dragon4', 'dragon2'], coulobre: ['serpent3', 'dragon3', 'dragon1'], graoully: ['dragon2', 'serpent3', 'dragon4'],
+  batz: ['serpent_mer2', 'serpent_mer3', 'serpent_mer1'], ro: ['serpent_mer3', 'serpent_mer1', 'serpent_mer2'], kerguelen: ['ile2', 'banquise'],
   // dragons des fleuves, souffles
-  drac: eaux, gargouille: eaux, grandgoule: eaux, machecroute: eaux, ro: eaux, mahwot: eaux, comminges: eaux, tarasque: ['dragon1', 'dragon_eau1', 'dragon4'],
+  drac: eaux, gargouille: eaux, grandgoule: eaux, machecroute: eaux, mahwot: eaux, comminges: eaux, tarasque: ['dragon1', 'dragon_eau1', 'dragon4'],
   lebraude: ['dragon_feu', 'dragon3'],
   // bêtes
   gevaudan: ['loup1', 'loup3', 'loup2'], vosges: loups, ganipote: loups, voirloup: loups, raimbaud: loups, leberou: loups, lupins: loups,
@@ -43,6 +44,7 @@ const CRIS_PROPRES = {
   valory: ['chasse2', 'spectre3'], spectrepont: ['sacre3', 'dragon_feu'], chauchevieille: ['spectre2', 'spectre1'], ramponneau: ['ville1', 'fouet'], mans: ['cheval3', 'spectre1'],
   // figures
   quasimodo: ['bourdon', 'geant3'], fantomeopera: ['orgue', 'spectre4'], belphegor: ['louvre', 'spectre2'], gillesderais: ['chateau1', 'chateau3'], carcas: ['bourdon', 'singe1'], robertdiable: ['diable', 'loup3'],
+  soufflaculs: ['soufflet', 'lutin4'],
   // nouvelles bêtes et créatures
   loupsparis: loups, chaingy: loups, benais: loups, garoubeauce: loups, picarde: loups, veyreau: loups, cevennes: ['loup3', 'loup1'], lyonnais: ['fauve1', 'loup3'], auxerrois: ['fauve2', 'loup1'], noth: ['chat2', 'fauve2'],
   boeufslaon: ['taureau1', 'taureau2'], warabouc: ['chevre2', 'diable'], chevredor: ['chevre1', 'chevre2'], corbinien: ['fauve2', 'fauve1'], vivariu: ['singe1', 'fauve1'], chameau: ['baveux1', 'ane2'], poulain: ['cheval1', 'cheval3'],
