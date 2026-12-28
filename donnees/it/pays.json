@@ -1,0 +1,406 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>d’Italie</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>d’Italie</span></small>",
+   "Tous les départements": "Toutes les régions",
+   "Choisissez un département": "Choisissez une région",
+   "Aucun département ne correspond.": "Aucune région ne correspond.",
+   "Département, créature, lieu": "Région, créature, lieu",
+   "Départements": "Régions",
+   "Département": "Région",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par région : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Régions » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Italy</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Italy</span></small>",
+   "Tous les départements": "All regions",
+   "Choisissez un département": "Choose a region",
+   "Aucun département ne correspond.": "No region matches.",
+   "Département, créature, lieu": "Region, creature, place",
+   "Départements": "Regions",
+   "Département": "Region",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per region: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Regions”: pick one, and night falls on the others.",
+   "Vallée d’Aoste": "Aosta Valley",
+   "Piémont": "Piedmont",
+   "Ligurie": "Liguria",
+   "Lombardie": "Lombardy",
+   "Trentin-Haut-Adige": "Trentino-South Tyrol",
+   "Vénétie": "Veneto",
+   "Frioul-Vénétie Julienne": "Friuli-Venezia Giulia",
+   "Émilie-Romagne": "Emilia-Romagna",
+   "Toscane": "Tuscany",
+   "Ombrie": "Umbria",
+   "Marches": "Marche",
+   "Latium": "Lazio",
+   "Abruzzes": "Abruzzo",
+   "Molise": "Molise",
+   "Campanie": "Campania",
+   "Pouilles": "Apulia",
+   "Basilicate": "Basilicata",
+   "Calabre": "Calabria",
+   "Sicile": "Sicily",
+   "Sardaigne": "Sardinia",
+   "1 à 3": "1 to 3",
+   "4 à 6": "4 to 6",
+   "7 et plus": "7 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "it-pontsaintmartin": [
+   "pierre2",
+   "pierre1"
+  ],
+  "it-masca": [
+   "spectre4",
+   "chat2"
+  ],
+  "it-orta": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "it-sacra": [
+   "sacre1",
+   "sacre2"
+  ],
+  "it-turin": [
+   "ville1",
+   "ville3"
+  ],
+  "it-triora": [
+   "spectre4",
+   "chat2"
+  ],
+  "it-basilicgenes": [
+   "dragon1",
+   "dragon4"
+  ],
+  "it-tarantasio": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "it-badalisc": [
+   "serpent2",
+   "dragon4"
+  ],
+  "it-homosalvadego": [
+   "singe1",
+   "foret1"
+  ],
+  "it-villadevecchi": [
+   "spectre1",
+   "spectre2"
+  ],
+  "it-crocodilegrazie": [
+   "fauve1",
+   "fauve2"
+  ],
+  "it-laurin": [
+   "lutin1",
+   "lutin4"
+  ],
+  "it-resia": [
+   "noyade",
+   "spectre3"
+  ],
+  "it-carezza": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "it-anguane": [
+   "chevre1",
+   "chevre2"
+  ],
+  "it-massariol": [
+   "lutin1",
+   "ville2"
+  ],
+  "it-poveglia": [
+   "eau3",
+   "eau1"
+  ],
+  "it-cadario": [
+   "chateau2",
+   "chateau1"
+  ],
+  "it-torcello": [
+   "fauve2",
+   "fauve1"
+  ],
+  "it-orcolat": [
+   "ogre1",
+   "ogre2"
+  ],
+  "it-benandanti": [
+   "cheval3",
+   "chasse1"
+  ],
+  "it-cividale": [
+   "pierre2",
+   "pierre1"
+  ],
+  "it-azzurrina": [
+   "spectre1",
+   "spectre2"
+  ],
+  "it-mazapegul": [
+   "lutin4",
+   "lutin3"
+  ],
+  "it-borda": [
+   "noyade",
+   "spectre3"
+  ],
+  "it-dragobologna": [
+   "dragon1",
+   "dragon4"
+  ],
+  "it-chimere": [
+   "fauve1",
+   "fauve2"
+  ],
+  "it-linchetto": [
+   "lutin1",
+   "lutin4"
+  ],
+  "it-lucidamansi": [
+   "cheval3",
+   "chasse1"
+  ],
+  "it-mozzano": [
+   "pierre2",
+   "pierre1"
+  ],
+  "it-galgano": [
+   "sacre1",
+   "sacre2"
+  ],
+  "it-loupgubbio": [
+   "loup3",
+   "loup2"
+  ],
+  "it-thyrus": [
+   "dragon1",
+   "dragon4"
+  ],
+  "it-sibylle": [
+   "fee1",
+   "fee3"
+  ],
+  "it-pilate": [
+   "eau3",
+   "noyade"
+  ],
+  "it-befana": [
+   "spectre4",
+   "spectre2"
+  ],
+  "it-loreto": [
+   "sacre1",
+   "sacre2"
+  ],
+  "it-louve": [
+   "fauve1",
+   "fauve2"
+  ],
+  "it-circe": [
+   "ogre2",
+   "baveux2"
+  ],
+  "it-pasquin": [
+   "lutin1",
+   "ville2"
+  ],
+  "it-beatricecenci": [
+   "hachoir",
+   "spectre4"
+  ],
+  "it-veritabocca": [
+   "ogre2",
+   "baveux2"
+  ],
+  "it-bomarzo": [
+   "ogre1",
+   "ogre2"
+  ],
+  "it-olimpia": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "it-maja": [
+   "geant1",
+   "geant3"
+  ],
+  "it-cocullo": [
+   "serpent1",
+   "serpent3"
+  ],
+  "it-pantafa": [
+   "spectre1",
+   "spectre2"
+  ],
+  "it-cervo": [
+   "fauve1",
+   "fauve2"
+  ],
+  "it-munaciello": [
+   "spectre1",
+   "spectre3"
+  ],
+  "it-janara": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "it-partenope": [
+   "fee_mer1",
+   "fee_mer2"
+  ],
+  "it-casteldellovo": [
+   "chateau1",
+   "chateau3"
+  ],
+  "it-averne": [
+   "eau1",
+   "eau2"
+  ],
+  "it-crocodilenaples": [
+   "fauve1",
+   "fauve2"
+  ],
+  "it-sansevero": [
+   "spectre1",
+   "spectre3"
+  ],
+  "it-fontanelle": [
+   "sacre3",
+   "spectre1"
+  ],
+  "it-tarentule": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "it-laurieddhu": [
+   "lutin2",
+   "pierre1"
+  ],
+  "it-casteldelmonte": [
+   "chateau2",
+   "chateau1"
+  ],
+  "it-pizzomunno": [
+   "geant1",
+   "geant3"
+  ],
+  "it-monachicchio": [
+   "lutin1",
+   "lutin4"
+  ],
+  "it-craco": [
+   "ville1",
+   "ville3"
+  ],
+  "it-scylla": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "it-morgana": [
+   "fee1",
+   "fee3"
+  ],
+  "it-alaric": [
+   "eau1",
+   "eau2"
+  ],
+  "it-charybde": [
+   "eau3",
+   "noyade"
+  ],
+  "it-colapesce": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "it-polypheme": [
+   "geant2",
+   "geant4"
+  ],
+  "it-encelade": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "it-biddrina": [
+   "dragon1",
+   "dragon4"
+  ],
+  "it-liotru": [
+   "fauve1",
+   "fauve2"
+  ],
+  "it-carini": [
+   "spectre2",
+   "spectre4"
+  ],
+  "it-palagonia": [
+   "lutin3",
+   "lutin1"
+  ],
+  "it-capucins": [
+   "ankou",
+   "spectre3"
+  ],
+  "it-marabecca": [
+   "eau2",
+   "noyade"
+  ],
+  "it-janas": [
+   "sacre1",
+   "sacre2"
+  ],
+  "it-mamuthones": [
+   "diable",
+   "spectre4"
+  ],
+  "it-erchitu": [
+   "taureau1",
+   "taureau2"
+  ],
+  "it-accabadora": [
+   "cheval3",
+   "chasse1"
+  ],
+  "it-montprama": [
+   "geant1",
+   "geant3"
+  ],
+  "it-golgo": [
+   "eau1",
+   "eau2"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1 à 3"
+  ],
+  [
+   4,
+   "#a5482a",
+   "4 à 6"
+  ],
+  [
+   7,
+   "#e2602c",
+   "7 et plus"
+  ]
+ ]
+}

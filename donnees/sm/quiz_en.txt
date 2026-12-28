@@ -1,0 +1,7 @@
+sm-marin|What did the bear that ate Saint Marinus's donkey have to do?|Carry the stones instead|Apologise|Leave the country|Fast|He is hardly ever mentioned.
+sm-sorcieres|What did the guards think when they heard the witches?|That it was the other tower|That it was a bear|That it was time to go|That it was a cardinal|It may have been the wind.
+sm-guaita|Until when were prisoners kept in Guaita?|1970|1300|1739|Yesterday|They drew on the walls.
+sm-verissimo|What happened to Verissimo when he aimed at Marinus?|He could not move|He missed|The bow caught fire|He turned into a bear|His mother gave away the mountain.
+=|10|You are free|The saint said so.
+=|5|The bear is carrying half your answers|You carry the rest.
+=|0|You cannot lift a finger|Ask your mother to give away a mountain.

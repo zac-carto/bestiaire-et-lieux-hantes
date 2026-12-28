@@ -1,0 +1,8 @@
+va-hanno|Avec quoi a-t-on soigné l'éléphant du pape ?|Un purgatif à l'or|Du vin chaud|Des prières seulement|Des oranges|On l'a retrouvé en refaisant le chauffage.
+va-dragongregoire|Que se passa-t-il le jour où Grégoire XIII fut fait pape ?|On tua un dragon près de sa ville|Il neigea|On perdit la clé|On sauta dix jours|Il en avait un sur ses armes. C'était gênant.
+va-laocoon|Quel morceau de Laocoon a-t-on retrouvé en 1906 ?|Son bras|Son nez|Un serpent|Le cheval|Il était plié. On l'avait refait tendu.
+va-obelisque|Qu'a crié le marin quand les cordes ont fumé ?|De l'eau sur les cordes !|Au feu !|Lâchez tout !|Vive le pape !|C'était interdit de parler. On l'a remercié.
+va-chronoviseur|Que montrait la photo prise avec le chronoviseur ?|Une statue vendue en boutique|Cicéron|Un moine|Rien|À l'envers.
+=|10|Vous étiez infaillible|Cela ne durera pas. Profitez-en.
+=|5|Fumée grise|On ne sait pas quoi en penser, sur la place.
+=|0|Vous avez parlé pendant l'obélisque|Et ce n'était pas pour les cordes.

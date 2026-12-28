@@ -1,6 +1,6 @@
 """Prépare les fonds d'un pays (contour, régions, voisins, fleuves, lacs), ou de l'outre-mer français.
-Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, gb, ie, se, no, dk, fi, is, ou fr pour l'outre-mer). Demande shapely.
-Sources : Natural Earth 1:10 000 000 (régions : adm1.json) ; Andorre, Liechtenstein, Monaco et Nauru, trop petits pour lui : OpenStreetMap (osm.json, ODbL) ;
+Usage : python preparer_fonds.py DOSSIER_SOURCES xx     (xx : be, ch, nl, ad, mc, li, ca, us, nr, gb, ie, se, no, dk, fi, is, es, pt, it, sm, va, ou fr pour l'outre-mer). Demande shapely.
+Sources : Natural Earth 1:10 000 000 (régions : adm1.json) ; Andorre, Liechtenstein, Monaco, Nauru, Saint-Marin et le Vatican, trop petits pour lui : OpenStreetMap (osm.json, ODbL) ;
 départements d'outre-mer : france-geojson. Pour un nouveau pays, ajouter un bloc à REGLAGES : cadre, régions (code, nom français, nom local), fleuves."""
 import json, math, os, pathlib, sys
 import shapely
@@ -331,6 +331,76 @@ NV|Nord-Ouest|Northwest|5
 NE|Nord-Est|Northeast|6
 AL|Est|East|7
 SL|Sud|South|8""")),
+ 'es': dict(iso='ESP', nom='Espagne', vue=(-9.4, 35.9, 4.4, 43.9), tol=.006, mini=.0008, lac=.004, trait=.7, regions=R("""GA|Galice|Galicia|C LU OR PO
+AS|Asturies|Asturias|O
+CB|Cantabrie|Cantabria|S
+PV|Pays basque|Basque Country|BI SS VI
+NC|Navarre|Navarre|NA
+RI|La Rioja|La Rioja|LO
+AR|Aragon|Aragon|HU TE Z
+CT|Catalogne|Catalonia|B GI L T
+CL|Castille-et-León|Castile and León|AV BU LE P SA SG SO VA ZA
+MD|Madrid|Madrid|M
+CM|Castille-La Manche|Castilla–La Mancha|AB CR CU GU TO
+EX|Estrémadure|Extremadura|BA CC
+VC|Communauté valencienne|Valencian Community|A CS V
+MC|Murcie|Murcia|MU
+AN|Andalousie|Andalusia|AL CA CO GR H J MA SE
+IB|Îles Baléares|Balearic Islands|PM"""), ailleurs=R("""ICA|Îles Canaries|Canary Islands|ES-GC ES-TF
+CEU|Ceuta|Ceuta|ES-CE
+MEL|Melilla|Melilla|ES-ML""")),
+ 'pt': dict(iso='PRT', nom='Portugal', vue=(-9.6, 36.9, -6.1, 42.2), tol=.004, mini=.0004, lac=.004, trait=.5, regions=R("""VI|Viana do Castelo|Viana do Castelo|16
+BR|Braga|Braga|03
+VR|Vila Real|Vila Real|17
+BA|Bragance|Bragança|04
+PO|Porto|Porto|13
+AV|Aveiro|Aveiro|01
+VS|Viseu|Viseu|18
+GU|Guarda|Guarda|09
+CO|Coimbra|Coimbra|06
+CB|Castelo Branco|Castelo Branco|05
+LE|Leiria|Leiria|10
+SA|Santarém|Santarém|14
+LI|Lisbonne|Lisbon|11
+PG|Portalegre|Portalegre|12
+SE|Setúbal|Setúbal|15
+EV|Évora|Évora|07
+BE|Beja|Beja|02
+FA|Faro (Algarve)|Faro (Algarve)|08"""), ailleurs=R("""ACO|Açores|Azores|PT-20
+MAD|Madère|Madeira|PT-30""")),
+ 'it': dict(iso='ITA', nom='Italie', vue=(6.6, 35.4, 18.6, 47.1), tol=.006, mini=.0006, lac=.004, trait=.6, regions=R("""VA|Vallée d’Aoste|Aosta Valley|AO
+PI|Piémont|Piedmont|VB CN TO AT VC NO AL BI
+LG|Ligurie|Liguria|IM SP GE SV
+LM|Lombardie|Lombardy|VA CO SO BG BS CR MN MI LC MB LO PV
+TA|Trentin-Haut-Adige|Trentino-South Tyrol|BZ TN
+VE|Vénétie|Veneto|BL VE PD RO VI VR TV
+FV|Frioul-Vénétie Julienne|Friuli-Venezia Giulia|UD GO TS PN
+ER|Émilie-Romagne|Emilia-Romagna|RN FE RA FC PC PR RE MO BO
+TO|Toscane|Tuscany|GR LI PI LU MS SI AR FI PT PO
+OM|Ombrie|Umbria|TR PG
+MA|Marches|Marche|PU AN MC FM AP
+LA|Latium|Lazio|LT RM VT RI FR
+AB|Abruzzes|Abruzzo|TE PE CH AQ
+MO|Molise|Molise|CB IS
+CA|Campanie|Campania|SA NA CE BN AV
+PU|Pouilles|Apulia|FG BT BA BR LE TA
+BA|Basilicate|Basilicata|MT PZ
+CL|Calabre|Calabria|CS KR CZ RC VV
+SI|Sicile|Sicily|TP ME PA AG CL RG SR CT EN
+SA|Sardaigne|Sardinia|CI SS NU OT OR VS CA OG""")),
+ 'sm': dict(iso='SMR', nom='Saint-Marin', osm=1, vue=(12.40, 43.89, 12.52, 43.995), regions=R("""SM|Città di San Marino|Città di San Marino|Città di San Marino
+BM|Borgo Maggiore|Borgo Maggiore|Borgo Maggiore
+SE|Serravalle|Serravalle|Serravalle
+DO|Domagnano|Domagnano|Domagnano
+FA|Faetano|Faetano|Faetano
+FI|Fiorentino|Fiorentino|Fiorentino
+CH|Chiesanuova|Chiesanuova|Chiesanuova
+AC|Acquaviva|Acquaviva|Acquaviva
+MO|Montegiardino|Montegiardino|Montegiardino""")),
+ 'va': dict(iso='VAT', nom='Vatican', osm=1, vue=(12.445, 41.899, 12.459, 41.908), regions=R("""PL|Place Saint-Pierre|Saint Peter’s Square|PL
+BA|Basilique Saint-Pierre|Saint Peter’s Basilica|BA
+MU|Palais et musées|Palace and Museums|MU
+JA|Jardins du Vatican|Vatican Gardens|JA""")),
  'nr': dict(iso='NRU', nom='Nauru', osm=1, vue=(166.9, -0.56, 166.965, -0.5), regions=R('\n'.join(f'{c}|{n}|{n}|{n}' for c, n in zip('AI AB AN AR BA BO BU DE EW IJ ME NI UA YA'.split(), 'Aiwo Anabar Anetan Anibare Baitsi Boe Buada Denigomodu Ewa Ijuw Meneng Nibok Uaboe Yaren'.split())))),
 }
 FLEUVES = [ # noms dans Natural Earth, français, anglais, rang (petit = large)
@@ -339,7 +409,9 @@ FLEUVES = [ # noms dans Natural Earth, français, anglais, rang (petit = large)
  (('Mississippi',), 'Mississippi', 'Mississippi', 4), (('Missouri',), 'Missouri', 'Missouri', 5), (('Ohio',), 'Ohio', 'Ohio', 5), (('Colorado',), 'Colorado', 'Colorado', 5), (('Rio Grande',), 'Rio Grande', 'Rio Grande', 5), (('Columbia',), 'Columbia', 'Columbia', 5), (('Arkansas',), 'Arkansas', 'Arkansas', 6), (('Snake',), 'Snake', 'Snake', 6), (('Red',), 'Rivière Rouge', 'Red River', 6), (('Tennessee',), 'Tennessee', 'Tennessee', 7), (('Hudson',), 'Hudson', 'Hudson', 7), (('Platte',), 'Platte', 'Platte', 7),
  (('Thames',), 'Tamise', 'Thames', 6), (('Severn',), 'Severn', 'Severn', 6), (('Trent',), 'Trent', 'Trent', 7), (('Great Ouse', 'Ouse'), 'Ouse', 'Ouse', 8), (('Tay',), 'Tay', 'Tay', 7), (('Clyde',), 'Clyde', 'Clyde', 8), (('Tweed',), 'Tweed', 'Tweed', 8), (('Wye',), 'Wye', 'Wye', 8), (('Mersey',), 'Mersey', 'Mersey', 8), (('Tyne',), 'Tyne', 'Tyne', 8), (('Spey',), 'Spey', 'Spey', 8), (('Shannon',), 'Shannon', 'Shannon', 6), (('Barrow',), 'Barrow', 'Barrow', 8), (('Blackwater',), 'Blackwater', 'Blackwater', 8), (('Lee',), 'Lee', 'Lee', 9), (('Bann',), 'Bann', 'Bann', 8), (('Boyne',), 'Boyne', 'Boyne', 8), (('Suir',), 'Suir', 'Suir', 8),
  (('Göta älv', 'Gta lv', 'Göta'), 'Göta älv', 'Göta älv', 7), (('Dalälven', 'Dalalven', 'Österdalälven'), 'Dalälven', 'Dalälven', 6), (('Klarälven', 'Klaralven', 'Klarälven/Trysilelva', 'Klarlven'), 'Klarälven', 'Klarälven', 7), (('Ångermanälven', 'Angermanalven', 'Ångermanalven', 'ngermanlven'), 'Ångermanälven', 'Ångermanälven', 6), (('Indalsälven', 'Indalsalven'), 'Indalsälven', 'Indalsälven', 7), (('Umeälven', 'Umealven', 'Umea'), 'Umeälven', 'Umeälven', 6), (('Luleälven', 'Lulealven', 'Lule lv', 'Lule älv'), 'Luleälven', 'Luleälven', 6), (('Torneälven', 'Tornealven', 'Torne', 'Tornionjoki', 'Muonio', 'Muonioälven'), 'Torne', 'Torne', 6), (('Glomma', 'Glåma'), 'Glomma', 'Glomma', 6), (('Lågen', 'Gudbrandsdalslågen'), 'Lågen', 'Lågen', 7), (('Tana', 'Tenojoki'), 'Tana', 'Tana', 7), (('Kemijoki', 'Kemi'), 'Kemijoki', 'Kemijoki', 6), (('Oulujoki', 'Oulu'), 'Oulujoki', 'Oulujoki', 7), (('Kokemäenjoki', 'Kokemaen', 'Kokemenjoki'), 'Kokemäenjoki', 'Kokemäenjoki', 8), (('Gudenå', 'Guden'), 'Gudenå', 'Gudenå', 8), (('Þjórsá', 'Thjórsá', 'Pjórsá', 'Þjorsá'), 'Þjórsá', 'Þjórsá', 7), (('Jökulsá á Fjöllum', 'Jokulsa a Fjollum', 'Jökulsá'), 'Jökulsá á Fjöllum', 'Jökulsá á Fjöllum', 7),
- (('Yukon',), 'Yukon', 'Yukon', 4), (('Mackenzie',), 'Mackenzie', 'Mackenzie', 4), (('St. Lawrence', 'Saint Lawrence'), 'Saint-Laurent', 'St. Lawrence', 4), (('Fraser',), 'Fraser', 'Fraser', 6), (('Saskatchewan', 'South Saskatchewan', 'North Saskatchewan'), 'Saskatchewan', 'Saskatchewan', 6), (('Nelson',), 'Nelson', 'Nelson', 6), (('Peace',), 'Rivière de la Paix', 'Peace', 6), (('Slave',), 'Rivière des Esclaves', 'Slave', 6), (('Churchill',), 'Churchill', 'Churchill', 6), (('Ottawa',), 'Outaouais', 'Ottawa', 6)]
+ (('Yukon',), 'Yukon', 'Yukon', 4), (('Mackenzie',), 'Mackenzie', 'Mackenzie', 4), (('St. Lawrence', 'Saint Lawrence'), 'Saint-Laurent', 'St. Lawrence', 4), (('Fraser',), 'Fraser', 'Fraser', 6), (('Saskatchewan', 'South Saskatchewan', 'North Saskatchewan'), 'Saskatchewan', 'Saskatchewan', 6), (('Nelson',), 'Nelson', 'Nelson', 6), (('Peace',), 'Rivière de la Paix', 'Peace', 6), (('Slave',), 'Rivière des Esclaves', 'Slave', 6), (('Churchill',), 'Churchill', 'Churchill', 6), (('Ottawa',), 'Outaouais', 'Ottawa', 6),
+ (('Tajo', 'Tejo', 'Tagus'), 'Tage', 'Tagus', 5), (('Ebro',), 'Èbre', 'Ebro', 5), (('Duero', 'Douro'), 'Douro', 'Douro', 5), (('Guadalquivir',), 'Guadalquivir', 'Guadalquivir', 5), (('Guadiana',), 'Guadiana', 'Guadiana', 5), (('Júcar', 'Jucar'), 'Júcar', 'Júcar', 7), (('Segura',), 'Segura', 'Segura', 7), (('Miño', 'Minho', 'Mino'), 'Minho', 'Minho', 7), (('Mondego',), 'Mondego', 'Mondego', 7), (('Sado',), 'Sado', 'Sado', 8), (('Genil',), 'Genil', 'Genil', 8), (('Sil',), 'Sil', 'Sil', 9), (('Esla',), 'Esla', 'Esla', 8), (('Segre',), 'Sègre', 'Segre', 8), (('Turia',), 'Turia', 'Turia', 8), (('Zêzere', 'Zezere'), 'Zêzere', 'Zêzere', 8),
+ (('Po',), 'Pô', 'Po', 4), (('Tevere', 'Tiber'), 'Tibre', 'Tiber', 5), (('Arno',), 'Arno', 'Arno', 6), (('Adige', 'Etsch'), 'Adige', 'Adige', 6), (('Piave',), 'Piave', 'Piave', 7), (('Tagliamento',), 'Tagliamento', 'Tagliamento', 8), (('Adda',), 'Adda', 'Adda', 7), (('Tanaro',), 'Tanaro', 'Tanaro', 7), (('Volturno',), 'Volturno', 'Volturno', 7), (('Ofanto',), 'Ofanto', 'Ofanto', 8), (('Oglio',), 'Oglio', 'Oglio', 8), (('Mincio',), 'Mincio', 'Mincio', 8), (('Reno',), 'Reno', 'Reno', 8)]
 arr = lambda g, n: json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), n))
 lit = lambda n: [f for f in json.load(open(f'{S}/{n}.json'))['features'] if f['geometry']]
 polys = lambda g: MultiPolygon([p for p in getattr(g, 'geoms', [g]) if p.geom_type == 'Polygon'])
@@ -395,7 +467,7 @@ else:
     if code in ('gb', 'ie'): print('codes sans région', [k for k in pre if k not in pris and k not in londres])
     G = [MultiPolygon([shapely.transform(p, lambda q: q - [360, 0]) if code == 'us' and p.centroid.x > 0 else p for p in g.geoms]) for g in G] # les Aléoutiennes passent la ligne de changement de date
 if code == 'no': G = [MultiPolygon([p for p in g.geoms if p.centroid.x > 0]) for g in G] # Jan Mayen est rattachée au Nordland, bien plus loin
-G = [polys(shapely.make_valid(g)) for g in shapely.coverage_simplify([g for g in G], {'mc': 1e-5, 'nr': 5e-5}.get(code, 2e-4) if petit else P.get('tol', .002))]
+G = [polys(shapely.make_valid(g)) for g in shapely.coverage_simplify([g for g in G], {'mc': 1e-5, 'va': 5e-6, 'sm': 5e-5, 'nr': 5e-5}.get(code, 2e-4) if petit else P.get('tol', .002))]
 regions = []
 for (c, (fr, en, *_)), g in zip(P['regions'].items(), G):
     g = MultiPolygon([p for p in g.geoms if p.area > (1e-9 if petit else P.get('mini', 1e-5)) or p.area == max(q.area for q in g.geoms)]); p = centre(g)
@@ -403,7 +475,7 @@ for (c, (fr, en, *_)), g in zip(P['regions'].items(), G):
 # Les îles lointaines du pays : dessinées avec le reste, marquées « om » (elles ne comptent pas dans le cadre du pays)
 loin = []
 for c, (fr, en, src) in P.get('ailleurs', {}).items():
-    g = adm(src[:2] if '-' in src else src); g = g[src] if '-' in src else unary_union(list(g.values())); g = MultiPolygon([p for p in g.geoms if p.centroid.x < 0]) if c == 'JM' else g; g = polys(shapely.make_valid(polys(g).simplify(.03 if c == 'GL' else .01 if c == 'SV' else .002))); g = MultiPolygon([p for p in g.geoms if p.area > (.01 if c == 'GL' else .002 if c == 'SV' else 0)]); p = centre(g)
+    g = adm(src[:2] if '-' in src else src); g = unary_union([g[k] for k in src.split()]) if '-' in src else unary_union(list(g.values())); g = MultiPolygon([p for p in g.geoms if p.centroid.x < 0]) if c == 'JM' else g; g = polys(shapely.make_valid(polys(g).simplify(.03 if c == 'GL' else .01 if c == 'SV' else .002))); g = MultiPolygon([p for p in g.geoms if p.area > (.01 if c == 'GL' else .002 if c == 'SV' else 0)]); p = centre(g)
     loin.append((g, {'code': c, 'nom': fr, 'nom_en': en, 'x': round(p.x, 3), 'y': round(p.y, 3), 'om': 1})); print(c, [round(v, 2) for v in g.bounds])
 e = jeu / 20; gros = 'tol' in P; J = dict(join_style='mitre') if gros else {}; pays = polys(unary_union([g.buffer(e, **J) for g, _ in regions]).buffer(-e, **J))
 pays = MultiPolygon([Polygon(p.exterior, [i for i in p.interiors if Polygon(i).area > (1e-6 if petit else .002)]) for p in pays.geoms]); dec = 5 if petit else 3 if gros else 4

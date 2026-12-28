@@ -1,0 +1,26 @@
+es-santacompana|Que faut-il faire si l'on croise la Santa Compaña ?|Tracer un cercle et y entrer|Prendre le cierge qu'on vous tend|Applaudir|Demander l'heure|Et garder les mains occupées.
+es-romasanta|Qu'a répondu Romasanta au juge qui voulait le voir en loup ?|Que c'était fini depuis une semaine|Qu'il fallait la pleine lune|Qu'il était enrhumé|Qu'il fallait payer|On n'a pas insisté.
+es-teixido|Qui va à San Andrés de Teixido sous forme de lézard ?|Ceux qui n'y sont pas allés vivants|Les évêques|Les touristes pressés|Les maçons|On regarde où l'on marche.
+es-trasgu|Comment se débarrasse-t-on d'un trasgu ?|En lui demandant de ramasser du millet|En déménageant|En criant|En cachant la vaisselle|Il a un trou dans la main. Il part vexé.
+es-ojancanu|Que faut-il arracher à l'Ojáncanu ?|Un poil blanc de sa barbe|Une dent|Sa ceinture|Un aveu|Il n'y en a qu'un. Cherchez bien.
+es-lierganes|Quel mot disait l'Homme-poisson ?|Liérganes|Merci|Poisson|Au secours|On l'a ramené. Il n'a rien ajouté.
+es-mari|De quoi vit Mari, la dame d'Anboto ?|De ce que les gens nient|De fromage|De l'air du temps|De ses rentes|Déclarez tous vos moutons.
+es-gallina|Qu'ont fait les volailles rôties du juge ?|Elles se sont levées et ont chanté|Elles ont refroidi|Elles ont témoigné par écrit|Elles ont pondu|Il n'a pas fini son assiette.
+es-trasmoz|Pourquoi parlait-on de sorcières au château de Trasmoz ?|Pour couvrir le bruit de la fausse monnaie|Pour attirer les touristes|À cause d'un chat|Parce qu'il faisait froid|Le village est toujours excommunié.
+es-duendezaragoza|Qu'a dit la voix du fourneau à l'architecte ?|La largeur du conduit, au centimètre|Bonjour|Son poids|De revenir lundi|C'était exact.
+es-santjordi|Que s'offrent les Catalans le 23 avril ?|Des roses et des livres|Des moutons|Des écailles|Des excuses|Le dragon a sauvé la librairie.
+es-cuevasalamanca|Qu'a perdu le marquis de Villena en quittant le cours du diable ?|Son ombre|Son chapeau|Son diplôme|Ses cheveux|Cela se remarque l'été.
+es-colacho|Par-dessus quoi saute le Colacho ?|Des bébés|Des tonneaux|Le maire|Un ruisseau|Ils regardent passer deux chaussures.
+es-aqueducsegovie|Combien de pierres manquaient au diable à Ségovie, à l'aube ?|Une seule|Treize|Aucune|Cent sept|On a mis une Vierge dans le trou.
+es-ratonperez|Où habite Ratoncito Pérez ?|Dans une boîte de biscuits|Au palais royal|Dans une dent|Au Prado|Rue Arenal, avec sa famille.
+es-hombrepalo|Que faisait l'Homme de bois de Tolède ?|Il allait chercher à manger et saluait|Il gardait la porte|Il jouait de l'orgue|Il coupait du bois|Son inventeur est mort pauvre.
+es-jarramplas|Que lance-t-on au Jarramplas ?|Des navets|Des fleurs|Des tomates|Des regards|Vingt tonnes. Il est volontaire.
+es-lagartojaen|Que contenait le dernier sac donné au Lézard de Jaén ?|De la poudre|Du pain|Du sel|Un mouton|Mâchez.
+es-xoroi|Qu'est-ce qui a trahi Xoroi dans sa grotte ?|Des pas dans la neige|De la fumée|Un perroquet|Ses oreilles|Il n'en avait pas, d'oreilles.
+es-garoe|Que faisait l'arbre Garoé ?|Il donnait de l'eau|Il parlait|Il marchait|Il donnait l'heure|Une amoureuse a dit où il était.
+=|10|Vous avez vos dix doigts et votre ombre|Le diable de Salamanque vous rend votre dossier.
+=|8|Très bien. Vous entendez les cloches du lac.|Ou vous le dites. C'est pareil.
+=|6|Il vous manque une pierre|On mettra une Vierge dans le trou.
+=|4|Vous avez chargé un moulin|Il avait commencé.
+=|2|Le Coco est sur le toit|Il vous écoute répondre. Il a l'air triste.
+=|0|On vous tend la croix et le chaudron|Rendez-vous à minuit. Prenez un gilet.

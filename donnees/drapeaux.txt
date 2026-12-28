@@ -402,3 +402,71 @@ se-W | Dalarna vapen.svg
 se-X | Gävleborg län vapen.svg
 se-Y | Västernorrland län vapen.svg
 se-Z | Jämtland län vapen.svg
+es-AN | Flag of Andalucía.svg
+es-AR | Flag of Aragon.svg
+es-AS | Flag of Asturias (gala).svg
+es-CB | Flag of Cantabria (Official).svg
+es-CEU | Flag of Ceuta.svg
+es-CL | Flag of Castile and León.svg
+es-CM | Flag of Castile-La Mancha.svg
+es-CT | Flag of Catalonia.svg
+es-EX | Flag of Extremadura, Spain (with coat of arms).svg
+es-GA | Flag of Galicia.svg
+es-IB | Flag of the Balearic Islands.svg
+es-ICA | Flag of the Canary Islands.svg
+es-MC | Flag of the Region of Murcia.svg
+es-MD | Flag of the Community of Madrid.svg
+es-MEL | Flag of Melilla.svg
+es-NC | Bandera de Navarra.svg
+es-PV | Flag of the Basque Country.svg
+es-RI | Flag of La Rioja (with coat of arms).svg
+es-VC | Flag of the Land of Valencia (official).svg
+it-AB | Flag of Abruzzo.svg
+it-BA | Flag of Basilicata.svg
+it-CA | Flag of Campania.svg
+it-CL | Flag of Calabria.svg
+it-ER | Flag of Emilia-Romagna (de facto).svg
+it-FV | Flag of Friuli-Venezia Giulia.svg
+it-LA | Flag of Lazio.svg
+it-LG | Flag of Liguria.svg
+it-LM | Flag of Lombardy.svg
+it-MA | Flag of Marche.svg
+it-MO | Flag of Molise.svg
+it-OM | Flag of Umbria.svg
+it-PI | Flag of Piedmont.svg
+it-PU | Flag of Apulia.svg
+it-SA | Flag of Sardinia, Italy.svg
+it-SI | Flag of Sicily (revised).svg
+it-TA | Flag of Trentino-South Tyrol.svg
+it-TO | Flag of Tuscany.svg
+it-VA | Flag of Valle d'Aosta.svg
+it-VE | Flag of Veneto.svg
+pt-ACO | Flag of the Azores.svg
+pt-AV | AVR.png
+pt-BA | Brasão de Bragança.png
+pt-BE | BJA.png
+pt-BR | Brasão de Braga.png
+pt-CB | Castelo Branco COA.svg
+pt-CO | Coat of arms of Coimbra.svg
+pt-EV | COA of Évora municipality (Portugal).png
+pt-FA | Faroarms.svg
+pt-GU | GRD.png
+pt-LE | Escudo de Leiria.svg
+pt-LI | Coat of Arms of Lisbon.svg
+pt-MAD | Flag of Madeira.svg
+pt-PG | PTG.png
+pt-PO | Porto COA.svg
+pt-SA | STR.png
+pt-SE | Coat of arms of Setúbal.svg
+pt-VI | COA of Viana do Castelo.svg
+pt-VR | Vila Real brasão.gif
+pt-VS | COA of Viseu.svg
+sm-AC | Acquaviva (RSM)-Stemma.svg
+sm-BM | Borgo Maggiore (RSM)-Stemma.svg
+sm-CH | Chiesanuova (RSM)-Stemma.svg
+sm-DO | Domagnano (RSM)-Stemma.svg
+sm-FA | Faetano (RSM)-Stemma.svg
+sm-FI | Fiorentino (RSM)-Stemma.svg
+sm-MO | Montegiardino (RSM)-Stemma.svg
+sm-SE | Serravalle (RSM)-Stemma.svg
+sm-SM | Coat of arms of the city of San Marino.svg

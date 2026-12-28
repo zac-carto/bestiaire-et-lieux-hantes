@@ -1,0 +1,28 @@
+it-pontsaintmartin|Who was first across Saint Martin's bridge?|A little dog|The devil|A bishop|A cart of hay|It got the bread.
+it-orta|What did Julius cross Lake Orta on?|His cloak|A dragon|He swam|A plank|He rowed with his staff.
+it-tarantasio|Which company found gas where Tarantasio lived?|The one with the six-legged dog|A bakery|A piano maker|The post office|So that was the smell.
+it-badalisc|What does the Badalisc tell on the square?|What people did during the year|Tomorrow's weather|Its life story|A recipe|In verse. With details.
+it-laurin|What did Laurin forget in his curse?|The evening|Christmas|Tea time|Mondays|At six o'clock everything turns pink.
+it-resia|What is heard ringing at Lake Resia in winter?|Bells removed in 1950|A telephone|An alarm clock|Sleigh bells|They have not been told.
+it-torcello|Who waits on the Torcello bridge on 24 December?|A black cat|Father Christmas|An officer|A solicitor|There is no parapet.
+it-benandanti|What do the Benandanti fight with?|Fennel|Swords|Pitchforks|Arguments|The witches have sorghum.
+it-azzurrina|Why was she called Azzurrina?|Her dyed hair turned blue|She was cold|She loved the sea|She wore a hat|You can still hear the ball.
+it-chimere|What was put back the wrong way on the Chimera of Arezzo?|The tail|The head|A leg|The label|The snake bites the goat.
+it-galgano|What did Galgano stick into the rock?|His sword|A flag|A nail|An olive tree|Like butter.
+it-loupgubbio|What deal did Francis make with the wolf?|The town feeds him, he eats nobody|He minds the sheep|He moves to the coast|He sings on Sundays|He put his paw in his hand.
+it-befana|Why did the Befana not follow the Three Kings?|She had cleaning to do|She was asleep|Her feet hurt|It was raining|She still regrets it.
+it-loreto|How did the house of Nazareth reach Loreto?|Carried by angels|By train|As a kit|On a donkey|It landed in the middle of the road.
+it-pasquin|What does the statue of Pasquino do?|Makes fun of the pope|Weeps|Tells the time|Turns round|He has no nose left and says what he thinks.
+it-veritabocca|Why is the Mouth of Truth offended?|A woman fooled it without lying|It is hungry|It lost a tooth|It was painted|It no longer bites anyone.
+it-casteldellovo|What holds up the Castel dell'Ovo?|An egg|A giant|The queen|Habit|Nobody has seen it since. People tread softly.
+it-crocodilenaples|What did the crocodile of Castel Nuovo do?|Made prisoners disappear|Guarded the gate|Amused the court|Laid eggs|The king found it convenient.
+it-colapesce|What is Colapesce doing at the bottom of the sea?|Holding up Sicily|Sleeping|Looking for the crown|Raising tuna|When he changes shoulders, the island shakes.
+it-polypheme|What name did Ulysses give Polyphemus?|Nobody|Hercules|The postman|Ulysses|The neighbours went back to bed.
+it-mamuthones|What do the Mamuthones carry on their backs?|Over sixty pounds of bells|Wings|A live sheep|Their children|They jump together. Nobody speaks.
+it-montprama|What did a Sardinian farmer's plough hit in 1974?|A giant's head|Treasure|A mine|An egg|It had circles for eyes.
+=|10|The Mouth of Truth gives you your hand back|Ten fingers. It checked.
+=|8|The munaciello has left coins in your pocket|Do not mention it.
+=|6|You are halfway between Scylla and Charybdis|They can both fit you in.
+=|4|Circe pours you more wine|You have a nice little tail.
+=|2|Someone is sitting on your chest|She is counting the bristles. She is up to two.
+=|0|Nobody helped you|His name was Ulysses. He took the cheese.

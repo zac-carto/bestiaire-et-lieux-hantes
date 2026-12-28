@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sm-marin",
+    "nom": "L'Ours de saint Marin",
+    "autres_noms": "L'orso di San Marino",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Mont Titano",
+    "commune": "Mont Titano",
+    "code_insee": "",
+    "departement": "Città di San Marino",
+    "code_dep": "SM",
+    "region": "Saint-Marin",
+    "precision": "site",
+    "attestation": "301, selon la tradition",
+    "texte": "Marin taillait des pierres. Il est monté sur la montagne pour qu'on le laisse tranquille. Un ours a mangé son âne. Marin a regardé l'ours, et l'ours a porté les pierres à la place de l'âne, jusqu'à la fin. En mourant, Marin a dit : je vous laisse libres. Le pays a dix-sept siècles. On ne parle presque jamais de l'ours, qui a fait le gros du travail.",
+    "survie": "Ne pas manger l'âne d'un saint.",
+    "verite": "Marin, tailleur de pierre venu de Rab, en Dalmatie. La plus vieille république du monde fait partir ses années de 301.",
+    "sources": "https://it.wikipedia.org/wiki/San_Marino_(santo)",
+    "oeuvre": "Ours, gravure sur bois",
+    "artiste": "photo Wikimedia Commons",
+    "annee": "XVIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bear_art_detail%2C_from-_A_bear_playing_with_soil_near_a_tree_trunk._Woodcut._Wellcome_V0021326EL_%28cropped%29.jpg",
+    "equivalent": "un ours de bestiaire",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.447,
+     43.9365
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sm-titans",
+    "nom": "Les Titans du mont Titano",
+    "autres_noms": "I Titani",
+    "famille": "geant",
+    "icone": "stone-pile",
+    "lieu": "Mont Titano",
+    "commune": "Mont Titano",
+    "code_insee": "",
+    "departement": "Città di San Marino",
+    "code_dep": "SM",
+    "region": "Saint-Marin",
+    "precision": "site",
+    "attestation": "Tradition savante",
+    "texte": "Les géants voulaient monter chez Jupiter. Ils ont mis des montagnes les unes sur les autres, et ils avaient bien avancé. Jupiter a tout fait tomber. Il en reste une, seule, au milieu de la plaine, sept cent trente-neuf mètres. Les géants sont dessous. Au-dessus il y a un pays entier, avec des timbres. Personne en bas ne reçoit de courrier.",
+    "survie": "Marcher légèrement.",
+    "verite": "Une étymologie de lettrés pour un bloc de calcaire isolé. Le Titano est inscrit à l'Unesco depuis 2008.",
+    "sources": "https://it.wikipedia.org/wiki/Monte_Titano",
+    "oeuvre": "La Chute des Titans",
+    "artiste": "Cornelis van Haarlem",
+    "annee": "1588-1590",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cornelis_Cornelisz._van_Haarlem_-_The_Fall_of_the_Titans_-_Google_Art_Project.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.452,
+     43.932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sm-sorcieres",
+    "nom": "Le Passage des sorcières",
+    "autres_noms": "Passo delle Streghe",
+    "famille": "pierre",
+    "icone": "witch-face",
+    "lieu": "Entre la Guaita et la Cesta",
+    "commune": "Entre la Guaita et la Cesta",
+    "code_insee": "",
+    "departement": "Città di San Marino",
+    "code_dep": "SM",
+    "region": "Saint-Marin",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un sentier sur la crête, entre deux tours, avec le vide d'un côté. Les sorcières s'y retrouvaient la nuit. Le vent y crie d'une façon personnelle. Les gardes des deux tours les entendaient et chacun croyait que c'étaient ceux de l'autre tour. Aujourd'hui on y prend des photos. Sur certaines, on est très décoiffé.",
+    "survie": "Tenir son chapeau.",
+    "verite": "C'est le plus beau point de vue sur la première tour. Le chemin fut aménagé au XXe siècle.",
+    "sources": "https://it.wikipedia.org/wiki/Torri_di_San_Marino",
+    "oeuvre": "Le Passage des sorcières",
+    "artiste": "photo trolvag",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Guaita_Fortress%2C_Passo_delle_Streghe%2C_Citt%C3%A0_di_San_Marino%2C_San_Marino_-_panoramio.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4502,
+     43.9341
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sm-guaita",
+    "nom": "La Guaita",
+    "autres_noms": "Prima Torre, Rocca",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Première tour de Saint-Marin",
+    "commune": "Première tour de Saint-Marin",
+    "code_insee": "",
+    "departement": "Città di San Marino",
+    "code_dep": "SM",
+    "region": "Saint-Marin",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "On y a mis des prisonniers jusqu'en 1970. Ils ont dessiné sur les murs des soldats, des dames et des dates. En 1739, un cardinal est entré avec des soldats pour prendre le pays. Le jour du serment, dans l'église, les habitants ont juré autre chose, chacun à sa façon. Le pape a trouvé cela très embarrassant et il a rendu le pays. La tour salue encore, au canon.",
+    "survie": "Prêter serment à mi-voix.",
+    "verite": "L'occupation du cardinal Alberoni dura d'octobre 1739 à février 1740. La fin se fête à la sainte Agathe.",
+    "sources": "https://it.wikipedia.org/wiki/Prima_Torre",
+    "oeuvre": "La Guaita",
+    "artiste": "photo Diego Delso",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Torre_Guaita%2C_San_Marino%2C_2022-09-20%2C_DD_34-36_HDR.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4497,
+     43.9358
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sm-verissimo",
+    "nom": "Verissimo l'immobile",
+    "autres_noms": "Verissimo e Felicissima",
+    "famille": "figure",
+    "icone": "giant",
+    "lieu": "Au pied du Titano, côté Acquaviva",
+    "commune": "côté Acquaviva",
+    "code_insee": "",
+    "departement": "Acquaviva",
+    "code_dep": "AC",
+    "region": "Saint-Marin",
+    "precision": "indicatif",
+    "attestation": "IVe siècle, selon la légende",
+    "texte": "La montagne appartenait à une veuve, Felicissima. Son fils Verissimo est monté avec un arc pour chasser l'ermite. Il a tendu la corde, et il n'a plus pu bouger. Rien, pas un doigt. Sa mère a demandé à Marin ce qu'il voulait. Un peu de terre pour ma tombe, a-t-il dit. Elle a donné la montagne entière. Verissimo a pu se gratter.",
+    "survie": "Baisser l'arc.",
+    "verite": "Récit des Vies du saint, écrites au haut Moyen Âge. C'est l'acte de naissance légendaire de la république.",
+    "sources": "https://it.wikipedia.org/wiki/Storia_di_San_Marino",
+    "oeuvre": "Saint Marin relève la République",
+    "artiste": "Pompeo Batoni, photo Stefano Bolognini",
+    "annee": "1740",
+    "licence": "Attribution",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pompeo_batoni_san_marino_risolleva_la_repubblica_by_stefano_bolognini.JPG",
+    "equivalent": "saint Marin",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.418,
+     43.946
+    ]
+   }
+  }
+ ]
+}

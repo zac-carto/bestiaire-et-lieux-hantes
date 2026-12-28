@@ -1,0 +1,85 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>de Saint-Marin</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>de Saint-Marin</span></small>",
+   "Tous les départements": "Tous les castelli",
+   "Choisissez un département": "Choisissez un castello",
+   "Aucun département ne correspond.": "Aucun castello ne correspond.",
+   "Département, créature, lieu": "Castello, créature, lieu",
+   "Départements": "Castelli",
+   "Département": "Castello",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par castello : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Castelli » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of San Marino</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of San Marino</span></small>",
+   "Tous les départements": "All castelli",
+   "Choisissez un département": "Choose a castello",
+   "Aucun département ne correspond.": "No castello matches.",
+   "Département, créature, lieu": "Castello, creature, place",
+   "Départements": "Castelli",
+   "Département": "Castello",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per castello: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Castelli”: pick one, and night falls on the others.",
+   "Città di San Marino": "Città di San Marino",
+   "Borgo Maggiore": "Borgo Maggiore",
+   "Serravalle": "Serravalle",
+   "Domagnano": "Domagnano",
+   "Faetano": "Faetano",
+   "Fiorentino": "Fiorentino",
+   "Chiesanuova": "Chiesanuova",
+   "Acquaviva": "Acquaviva",
+   "Montegiardino": "Montegiardino",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "sm-marin": [
+   "fauve1",
+   "foret2"
+  ],
+  "sm-titans": [
+   "geant2",
+   "geant4"
+  ],
+  "sm-sorcieres": [
+   "spectre4",
+   "chat2"
+  ],
+  "sm-guaita": [
+   "chateau1",
+   "chateau3"
+  ],
+  "sm-verissimo": [
+   "geant1",
+   "geant3"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

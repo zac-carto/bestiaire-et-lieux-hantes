@@ -1,0 +1,1409 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-cocamoncao",
+    "nom": "La Coca de Monção",
+    "autres_noms": "Santa Coca",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Monção",
+    "commune": "Monção",
+    "code_insee": "",
+    "departement": "Viana do Castelo",
+    "code_dep": "VI",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Fête-Dieu",
+    "texte": "Un dragon vert sur roulettes entre dans l'arène. Saint Georges arrive à cheval. S'il lui coupe une oreille ou la langue, la récolte sera bonne. S'il tombe de cheval, elle sera mauvaise. Il y a des hommes dans le dragon, et ils poussent fort. Certaines années, le pain a été cher.",
+    "survie": "Parier sur le cheval.",
+    "verite": "Combat joué chaque année à la Fête-Dieu. La Coca a sa cousine en face, en Galice, à Redondela.",
+    "sources": "https://pt.wikipedia.org/wiki/Festa_da_Coca_em_Mon%C3%A7%C3%A3o",
+    "oeuvre": "La Coca, Monção",
+    "artiste": "photo Olivier",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tarasque_in_Tarascon_02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4803,
+     42.0786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-lethes",
+    "nom": "Le Fleuve de l'oubli",
+    "autres_noms": "Rio Lima, le Léthé",
+    "famille": "eau",
+    "icone": "stone-bridge",
+    "lieu": "Ponte de Lima",
+    "commune": "Ponte de Lima",
+    "code_insee": "",
+    "departement": "Viana do Castelo",
+    "code_dep": "VI",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "138 av. J.-C.",
+    "texte": "Les légions sont arrivées au bord et n'ont plus bougé. C'était le Léthé, le fleuve des enfers : qui le traverse oublie tout. Le général a pris l'enseigne et il est passé seul. De l'autre rive, il a appelé ses soldats par leur nom, un par un. Alors ils ont traversé. Aujourd'hui, les soldats sont en métal, au bord de l'eau. Ils n'ont toujours pas décidé.",
+    "survie": "Écrire son nom dans sa poche.",
+    "verite": "Decimus Junius Brutus mena bien cette campagne. Des statues rejouent la scène à Ponte de Lima.",
+    "sources": "https://pt.wikipedia.org/wiki/Rio_Lima",
+    "oeuvre": "Les Légions au bord du Lima",
+    "artiste": "photo José Carlos Casimiro",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/jcrcasimiro/14026398904",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.585,
+     41.769
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-barcelos",
+    "nom": "Le Coq de Barcelos",
+    "autres_noms": "Galo de Barcelos",
+    "famille": "bete",
+    "icone": "rooster",
+    "lieu": "Barcelos",
+    "commune": "Barcelos",
+    "code_insee": "",
+    "departement": "Braga",
+    "code_dep": "BR",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "XVIe siècle",
+    "texte": "Un pèlerin allait être pendu pour vol. Il a montré le coq rôti sur la table du juge : si je suis innocent, il chantera. On a ri, et personne n'y a touché, par prudence. Au moment de la corde, le coq s'est levé et il a chanté. Le juge a couru. Le nœud était mal fait, heureusement. Le coq est devenu le symbole d'un pays entier.",
+    "survie": "Manger du poisson.",
+    "verite": "Une croix de pierre du musée de Barcelos raconte le miracle. C'est le même qu'à Santo Domingo de la Calzada, en Espagne.",
+    "sources": "https://fr.wikipedia.org/wiki/Coq_de_Barcelos",
+    "oeuvre": "Le Coq de Barcelos",
+    "artiste": "photo Joseolgon",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Galo_de_Barcelos_%282%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6215,
+     41.529
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-farricoco",
+    "nom": "Les Farricocos",
+    "autres_noms": "Farricocos",
+    "famille": "figure",
+    "icone": "hooded-figure",
+    "lieu": "Braga",
+    "commune": "Braga",
+    "code_insee": "",
+    "departement": "Braga",
+    "code_dep": "BR",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Semaine sainte",
+    "texte": "Pieds nus, robe noire, cagoule avec deux trous. Ils marchent la nuit en agitant des crécelles et des pots de feu. Autrefois ils entraient en ville pour crier aux fenêtres les péchés de chacun, avec le nom. C'étaient des pénitents, et ils savaient beaucoup de choses. Maintenant ils ne disent plus rien. Les gens d'un certain âge restent quand même loin des fenêtres.",
+    "survie": "Fermer les volets. Vivre honnêtement.",
+    "verite": "Ils ouvrent la procession de l'Ecce Homo, le Jeudi saint.",
+    "sources": "https://fr.wikipedia.org/wiki/Semaine_sainte_%C3%A0_Braga",
+    "oeuvre": "Un farricoco, Braga",
+    "artiste": "photo Joseolgon",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Good_Friday_Funeral_Procession_2014_01.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.427,
+     41.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-misarela",
+    "nom": "Le Pont de Misarela",
+    "autres_noms": "Ponte do Diabo",
+    "famille": "pierre",
+    "icone": "stone-bridge",
+    "lieu": "Ruivães, sur le Rabagão",
+    "commune": "sur le Rabagão",
+    "code_insee": "",
+    "departement": "Braga",
+    "code_dep": "BR",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "Un bandit en fuite a demandé un pont au diable. Le pont est apparu, puis il a disparu derrière lui, avec les gendarmes devant. Le bandit s'est repenti et un curé a béni l'eau. Le pont est resté. Les femmes qui perdaient leurs enfants y dormaient. Le premier passant de l'aube devenait parrain. Il y a eu beaucoup de Gervais.",
+    "survie": "Passer tôt si l'on aime les baptêmes.",
+    "verite": "Les enfants s'appelaient Gervásio ou Senhorinha. En 1809, l'armée de Soult en retraite franchit ce pont sous le feu.",
+    "sources": "https://pt.wikipedia.org/wiki/Ponte_da_Mizarela",
+    "oeuvre": "Le Pont de Misarela",
+    "artiste": "photo Vitor Oliveira",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ponte_da_Mizarela_-_Portugal_%286187046562%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.02,
+     41.693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-montalegre",
+    "nom": "Le Château aux sorcières de Montalegre",
+    "autres_noms": "Noite das Bruxas",
+    "famille": "chateau",
+    "icone": "witch-face",
+    "lieu": "Montalegre",
+    "commune": "Montalegre",
+    "code_insee": "",
+    "departement": "Vila Real",
+    "code_dep": "VR",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "2002",
+    "texte": "Chaque vendredi 13, des milliers de sorcières montent au château. Un prêtre, le père Fontes, a longtemps récité la conjuration au-dessus d'un chaudron d'eau-de-vie en flammes. Ensuite on boit. Dans le village d'à côté, il organise un congrès avec des guérisseurs et des médecins, à la même table. Personne n'a jamais été changé en crapaud. Certains, le samedi, se posent la question.",
+    "survie": "Venir à pied. Repartir à pied.",
+    "verite": "Le congrès de médecine populaire de Vilar de Perdizes existe depuis 1983.",
+    "sources": "https://pt.wikipedia.org/wiki/Montalegre",
+    "oeuvre": "Château de Montalegre, la nuit",
+    "artiste": "photo Vitor Oliveira",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/vitor107/12946278003",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.792,
+     41.825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-trasgopt",
+    "nom": "Les Trasgos",
+    "autres_noms": "Trasgo, zanganito",
+    "famille": "lutin",
+    "icone": "goblin-head",
+    "lieu": "Trás-os-Montes, repère vers Vila Pouca",
+    "commune": "repère vers Vila Pouca",
+    "code_insee": "",
+    "departement": "Vila Real",
+    "code_dep": "VR",
+    "region": "Portugal",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Petits, bonnet rouge, des pouvoirs qu'ils n'expliquent pas. Ils cassent la vaisselle, déplacent les affaires et rient dans le grenier. Ce sont des enfants morts sans baptême, revenus jouer. Une fois qu'on le sait, on range les assiettes soi-même et on ne crie plus. Ils ne deviennent pas plus sages. On s'attache.",
+    "survie": "Leur laisser une assiette à casser.",
+    "verite": "Cousins du trasgu des Asturies, connus dans le nord-est du Portugal.",
+    "sources": "https://pt.wikipedia.org/wiki/Trasgo",
+    "oeuvre": "Duende, modèle",
+    "artiste": "photo René Mayorga",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Duende_model.jpg",
+    "equivalent": "un duende espagnol",
+    "zone": "VR,BA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.45,
+     41.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-caretos",
+    "nom": "Les Caretos de Podence",
+    "autres_noms": "Caretos",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Podence, Macedo de Cavaleiros",
+    "commune": "Macedo de Cavaleiros",
+    "code_insee": "",
+    "departement": "Bragance",
+    "code_dep": "BA",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Carnaval",
+    "texte": "Masque de fer-blanc, nez pointu, franges de laine rouge, jaune et verte, des sonnailles à la ceinture. Trois jours par an, ils ont le droit de tout. Ils courent après les femmes et les secouent pour faire sonner les cloches. Le mardi, c'est fini, et ils rentrent dîner. On ne sait jamais qui c'était. On a des idées.",
+    "survie": "Courir. Pas trop vite.",
+    "verite": "Carnaval inscrit au patrimoine de l'Unesco en 2019. Les petits garçons qui les suivent s'appellent les facanitos.",
+    "sources": "https://pt.wikipedia.org/wiki/Caretos_de_Podence",
+    "oeuvre": "Careto de Podence",
+    "artiste": "photo Manuel Garcia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Carnaval_de_Podence_2011_01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.92,
+     41.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-olharapo",
+    "nom": "Les Olharapos",
+    "autres_noms": "Olharapos",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Trás-os-Montes, repère vers Mogadouro",
+    "commune": "repère vers Mogadouro",
+    "code_insee": "",
+    "departement": "Bragance",
+    "code_dep": "BA",
+    "region": "Portugal",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Des géants avec un œil au milieu du front, ou trois, ou un derrière la tête, on n'a pas pu bien compter. Ils mangent les gens. Ils sont très bêtes. Ils habitent au bout du monde, c'est-à-dire un peu après Vimioso. Leurs femmes, les olharapas, ont inventé la recette. On les bat en leur demandant de regarder ailleurs.",
+    "survie": "Leur jeter du sable. Beaucoup de sable.",
+    "verite": "Cousins des Cyclopes dans les contes du nord-est du Portugal et de la Galice voisine, où l'on parle d'olláparos.",
+    "sources": "https://pt.wikipedia.org/wiki/Olharapo",
+    "oeuvre": "Le Polype difforme",
+    "artiste": "Odilon Redon",
+    "annee": "1883",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Odilon_Redon%2C_Le_Polype_difforme_flottait_sur_les_rivages%2C_sorte_de_cyclope_souriant_et_hideux_%28Thedeformed_polyp_floated_on_the_shores%2C_a_sort_of_smiling_and_hideous_Cyclops%2C_1883%2C_NGA_40258.jpg",
+    "equivalent": "un cyclope d’Odilon Redon",
+    "zone": "VR,BA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.45,
+     41.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-alminhas",
+    "nom": "Les Petites Âmes du pont",
+    "autres_noms": "Alminhas da Ponte",
+    "famille": "eau",
+    "icone": "candle-flame",
+    "lieu": "Cais da Ribeira, Porto",
+    "commune": "Porto",
+    "code_insee": "",
+    "departement": "Porto",
+    "code_dep": "PO",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "29 mars 1809",
+    "texte": "Les soldats de Napoléon arrivaient. Toute la ville a couru vers le pont, qui était fait de barques. Il s'est ouvert au milieu. Ceux de derrière poussaient, ils ne voyaient pas. Il y a eu des milliers de morts. Au bord du quai, une plaque de bronze montre la scène, avec des bougies devant. Le fleuve passe. On allume une bougie pour quelqu'un qu'on ne connaît pas.",
+    "survie": "Allumer une bougie.",
+    "verite": "Le relief est du sculpteur Teixeira Lopes père (1897). On parle de quatre mille noyés, sans compte certain.",
+    "sources": "https://pt.wikipedia.org/wiki/Ponte_das_Barcas",
+    "oeuvre": "Alminhas da Ponte",
+    "artiste": "José Joaquim Teixeira Lopes, photo Vitor Oliveira",
+    "annee": "1897",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Alminhas_da_Ponte_-_Porto_-_Portugal_%2853283088343%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.611,
+     41.1406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-pedrocem",
+    "nom": "La Tour de Pedro Cem",
+    "autres_noms": "Torre de Pedro-Sem",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Porto",
+    "commune": "Porto",
+    "code_insee": "",
+    "departement": "Porto",
+    "code_dep": "PO",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Légende du XVIIIe siècle",
+    "texte": "Riche, usurier, il est monté sur sa tour voir rentrer ses navires chargés d'épices. Maintenant, a-t-il dit, même Dieu ne peut plus me rendre pauvre. L'orage est arrivé tout de suite. Les navires ont coulé, la foudre a pris la tour. Il a fini mendiant : une pièce pour Pedro Cem, qui a tout eu et n'a plus rien. Dieu n'a pas commenté.",
+    "survie": "Ne pas finir cette phrase.",
+    "verite": "Tour du XIVe siècle. En portugais, le nom joue sur « cent » et « sans ».",
+    "sources": "https://pt.wikipedia.org/wiki/Torre_de_Pedro-Sem",
+    "oeuvre": "La Tour de Pedro Cem",
+    "artiste": "photo Roque Gameiro",
+    "annee": "1899",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Torre_de_Pedro_Sem%2C_no_Porto_-_Hist%C3%B3ria_de_Portugal%2C_popular_e_ilustrada.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.625,
+     41.1492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-bucaco",
+    "nom": "La Forêt de Buçaco",
+    "autres_noms": "Mata do Buçaco",
+    "famille": "foret",
+    "icone": "evil-tree",
+    "lieu": "Luso, Mealhada",
+    "commune": "Mealhada",
+    "code_insee": "",
+    "departement": "Aveiro",
+    "code_dep": "AV",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "1643 (bulle du pape)",
+    "texte": "Les carmes voulaient la paix. Un pape a interdit la forêt aux femmes. Un autre a excommunié d'avance quiconque couperait un arbre. Les moines vivaient dans des ermitages et se parlaient avec une cloche. Les moines sont partis, les arbres sont restés. Ils sont sept cents espèces et ils ont grandi tranquillement. Une forêt défendue par l'enfer, cela marche très bien.",
+    "survie": "Ne pas ramasser une branche. On ne sait jamais.",
+    "verite": "Les bulles de 1622 et 1643 sont gravées aux portes du parc. Wellington dormit au couvent avant la bataille de 1810.",
+    "sources": "https://pt.wikipedia.org/wiki/Serra_do_Bu%C3%A7aco",
+    "oeuvre": "Forêt de Buçaco, la porte",
+    "artiste": "photo Nmmacedo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mata_Nacional_do_Bu%C3%A7aco.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.365,
+     40.376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-papao",
+    "nom": "Le Papão",
+    "autres_noms": "Bicho-papão",
+    "famille": "figure",
+    "icone": "gluttony",
+    "lieu": "Tout le Portugal, repère à Viseu",
+    "commune": "repère à Viseu",
+    "code_insee": "",
+    "departement": "Viseu",
+    "code_dep": "VS",
+    "region": "Portugal",
+    "precision": "indicatif",
+    "attestation": "XVIe siècle",
+    "texte": "Va-t'en, Papão, de dessus ce toit, laisse dormir l'enfant. On le chante tous les soirs. Il est donc sur le toit tous les soirs. Il écoute la chanson, il est chassé, il revient le lendemain. Il mange les enfants, en principe. Il doit surtout aimer la musique.",
+    "survie": "Chanter. Pas trop bien.",
+    "verite": "Croquemitaine portugais, présent dans les berceuses. Gil Vicente en parlait déjà.",
+    "sources": "https://pt.wikipedia.org/wiki/Bicho-pap%C3%A3o",
+    "oeuvre": "L’Ogre du Petit Poucet",
+    "artiste": "Gustave Doré",
+    "annee": "1862",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Poucet8.JPG",
+    "equivalent": "l’ogre du Petit Poucet",
+    "zone": "VI,BR,VR,BA,PO,AV,VS,GU,CO,CB,LE,SA,LI,PG,SE,EV,BE,FA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.91,
+     40.66
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-damapecabra",
+    "nom": "La Dame au pied de chèvre",
+    "autres_noms": "A Dama Pé-de-Cabra",
+    "famille": "fee",
+    "icone": "goat",
+    "lieu": "Château de Marialva, Mêda",
+    "commune": "Mêda",
+    "code_insee": "",
+    "departement": "Guarda",
+    "code_dep": "GU",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "XIVe siècle (livre des lignages)",
+    "texte": "Elle chantait sur un rocher. Le seigneur l'a voulue pour femme. D'accord, a-t-elle dit, mais ne fais jamais le signe de croix. Il a oublié un soir, à table, à cause de deux chiens qui se battaient. Elle s'est envolée par la fenêtre, avec leur fille. Il avait déjà remarqué le pied. Il s'était dit que tout le monde a ses défauts.",
+    "survie": "Regarder les chaussures.",
+    "verite": "Conte du Livro de Linhagens, repris par Alexandre Herculano. À Marialva, on montre la tour où une autre dame cachait ses pieds de chèvre.",
+    "sources": "https://pt.wikipedia.org/wiki/Lenda_da_Dama_P%C3%A9-de-Cabra",
+    "oeuvre": "Satyresse, Newstead Abbey",
+    "artiste": "photo Alan Murray-Rust",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Newstead_Abbey_Gardens_%E2%80%93_statue_of_a_female_satyr_-_geograph.org.uk_-_6269269.jpg",
+    "equivalent": "une satyresse aux pieds de chèvre",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.232,
+     40.914
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-lagoaescura",
+    "nom": "La Lagune obscure",
+    "autres_noms": "Lagoa Escura",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Serra da Estrela",
+    "commune": "Serra da Estrela",
+    "code_insee": "",
+    "departement": "Guarda",
+    "code_dep": "GU",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "À quinze cents mètres d'altitude, on y a trouvé des morceaux de bateaux. Elle communique avec la mer. Quand il y a tempête au large, elle s'agite. On a envoyé un nageur mesurer le fond, avec une corde. La corde est revenue. En 1881, une expédition savante est venue vérifier. Elle n'a trouvé ni épave ni océan. Les bergers ont hoché la tête poliment.",
+    "survie": "Écouter la météo marine.",
+    "verite": "Lac glaciaire du plus haut massif du Portugal continental. L'expédition de 1881 fut celle de la Société de géographie de Lisbonne.",
+    "sources": "https://pt.wikipedia.org/wiki/Serra_da_Estrela",
+    "oeuvre": "Lagune de la Serra da Estrela",
+    "artiste": "photo Pedro Silva",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lagoa_Comprida%2C_Serra_da_Estrela_%2832339620197%29.jpg",
+    "equivalent": "la Lagoa Comprida, voisine",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.645,
+     40.363
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-inesdecastro",
+    "nom": "Inês, la reine morte",
+    "autres_noms": "Inês de Castro",
+    "famille": "spectre",
+    "icone": "spectre",
+    "lieu": "Quinta das Lágrimas, Coimbra",
+    "commune": "Coimbra",
+    "code_insee": "",
+    "departement": "Coimbra",
+    "code_dep": "CO",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "1355",
+    "texte": "Le roi l'a fait tuer, parce que son fils l'aimait trop. Le fils est devenu roi. Il a fait arracher le cœur à deux des assassins, puis il a sorti Inês de sa tombe, l'a assise sur le trône, et toute la cour a dû lui baiser la main. Elle portait la couronne très droite. À la fontaine, il y a des algues rouges. C'est du sang, ou des algues.",
+    "survie": "Baiser la main. Ne pas serrer.",
+    "verite": "Pierre Ier affirma l'avoir épousée. Le couronnement du cadavre est une légende du XVIe siècle. Leurs tombeaux se font face à Alcobaça.",
+    "sources": "https://fr.wikipedia.org/wiki/In%C3%A9s_de_Castro",
+    "oeuvre": "Le Couronnement d’Inês de Castro",
+    "artiste": "Pierre-Charles Comte",
+    "annee": "1849",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Le_Couronnement_d%27In%C3%A8s_de_Castro_en_1361_-_Pierre-Charles_Comte_-_MBA_Lyon_2014_%28cropped%29.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.432,
+     40.198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-monsanto",
+    "nom": "Monsanto",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Idanha-a-Nova",
+    "commune": "Idanha-a-Nova",
+    "code_insee": "",
+    "departement": "Castelo Branco",
+    "code_dep": "CB",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Moyen Âge",
+    "texte": "Les maisons sont sous les rochers. Les rochers font deux cents tonnes. Pendant un siège de sept ans, il ne restait qu'un veau et un sac de blé. On a fait manger le blé au veau et on l'a jeté par-dessus les murs. L'ennemi a cru que tout allait bien là-haut, et il est parti. Chaque année on jette des cruches de fleurs. Le veau n'est plus d'accord.",
+    "survie": "Ne pas claquer la porte.",
+    "verite": "La fête des croix, début mai, rappelle le siège. Le même tour se raconte à Carcassonne, avec un cochon.",
+    "sources": "https://pt.wikipedia.org/wiki/Monsanto_(Idanha-a-Nova)",
+    "oeuvre": "Monsanto, maison sous le rocher",
+    "artiste": "photo Rafael Tello",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:DSC07247-Monsanto_%28Idanha-a-Nova%29-Portugal.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.114,
+     40.039
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-marafona",
+    "nom": "La Marafona",
+    "autres_noms": "Marafona",
+    "famille": "lutin",
+    "icone": "clothesline",
+    "lieu": "Monsanto, Idanha-a-Nova",
+    "commune": "Idanha-a-Nova",
+    "code_insee": "",
+    "departement": "Castelo Branco",
+    "code_dep": "CB",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Une poupée sur une croix de bois, en robe de fête, sans visage. Elle n'a pas de bouche, pas d'yeux, pas d'oreilles. On la met sous le lit des jeunes mariés, et elle ne voit rien, n'entend rien, ne raconte rien. Elle éloigne aussi la foudre. C'est la meilleure des invitées.",
+    "survie": "La mettre au grenier les soirs d'orage.",
+    "verite": "Faite pour la fête des croix. On y voit le souvenir d'une déesse de la fécondité, Maia.",
+    "sources": "https://pt.wikipedia.org/wiki/Marafona",
+    "oeuvre": "Marafonas",
+    "artiste": "photo Maragato1976",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Aldeia_Velha_de_Monsanto_III.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.09,
+     40.015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-nazare",
+    "nom": "Le Cheval de Nazaré",
+    "autres_noms": "Dom Fuas Roupinho",
+    "famille": "cheval",
+    "icone": "horseshoe",
+    "lieu": "Le Sítio, Nazaré",
+    "commune": "Nazaré",
+    "code_insee": "",
+    "departement": "Leiria",
+    "code_dep": "LE",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "14 septembre 1182",
+    "texte": "Dom Fuas chassait un cerf dans le brouillard. Le cerf était le diable. Il a sauté de la falaise. Le cheval suivait. Dom Fuas a crié le nom de la Vierge, et le cheval s'est arrêté, deux pattes sur la roche, deux pattes en l'air. On montre encore la trace du sabot. Du cerf, on n'a pas de nouvelles. En bas, il y a les plus grosses vagues du monde.",
+    "survie": "Chasser par beau temps.",
+    "verite": "La petite chapelle de la Memória marque l'endroit. L'histoire n'apparaît qu'autour de 1600.",
+    "sources": "https://pt.wikipedia.org/wiki/Lenda_da_Nazar%C3%A9",
+    "oeuvre": "Légende de Nazaré",
+    "artiste": "photo André Luís",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Legend_of_Nazar%C3%A9_%285669344542%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.076,
+     39.605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-almourol",
+    "nom": "Le Château d'Almourol",
+    "autres_noms": "Castelo de Almourol",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Vila Nova da Barquinha",
+    "commune": "Vila Nova da Barquinha",
+    "code_insee": "",
+    "departement": "Santarém",
+    "code_dep": "SA",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "1171",
+    "texte": "Un château templier sur une île du Tage, sans personne. Dom Ramiro a tué une mère et sa fille maures pour une cruche d'eau. Le petit frère a grandi au château. Il a empoisonné la femme de Ramiro, puis il est tombé amoureux de sa fille, et ils ont disparu ensemble. À la Saint-Jean, on les voit sur la tour, enlacés. Ramiro est à leurs pieds. Il demande toujours pardon.",
+    "survie": "Prendre la barque. Avoir sa propre cruche.",
+    "verite": "Reconstruit par les Templiers de Gualdim Pais en 1171. On y accède en bateau.",
+    "sources": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d'Almourol",
+    "oeuvre": "Château d’Almourol",
+    "artiste": "photo Vitor Oliveira",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/vitor107/52911776658",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.384,
+     39.462
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-ofiussa",
+    "nom": "La Reine d'Ofiussa",
+    "autres_noms": "A rainha das serpentes",
+    "famille": "dragon",
+    "icone": "snake-spiral",
+    "lieu": "Lisbonne",
+    "commune": "Lisbonne",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Antiquité ; XVIe siècle",
+    "texte": "Son royaume était plein de serpents, et elle en était un à partir de la taille. Ulysse est passé. Il a promis de rester, il a fondé une ville, et une nuit il est parti. Elle a couru derrière lui jusqu'à la mer en se tordant. Les sept collines de Lisbonne, c'est la trace. On y monte à pied, ou en tramway. Il n'a pas écrit.",
+    "survie": "Dire au revoir correctement.",
+    "verite": "Les Grecs appelaient cette côte Ophiussa, terre des serpents. Le nom de Lisbonne, Olisipo, fit croire à Ulysse.",
+    "sources": "https://pt.wikipedia.org/wiki/Ofi%C3%BAssa",
+    "oeuvre": "Échidna, parc de Bomarzo",
+    "artiste": "photo Gabriele Delhey",
+    "annee": "XVIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Echidna_-_parco_dei_mostri.jpg",
+    "equivalent": "Échidna, femme-serpent de Bomarzo",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.133,
+     38.714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-corbeaux",
+    "nom": "Les Corbeaux de saint Vincent",
+    "autres_noms": "Os corvos de São Vicente",
+    "famille": "bete",
+    "icone": "raven",
+    "lieu": "Cathédrale de Lisbonne",
+    "commune": "Cathédrale de Lisbonne",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "1173",
+    "texte": "Vincent était mort depuis huit siècles, à un bout du Portugal. Deux corbeaux gardaient son corps. Quand le roi l'a fait venir à Lisbonne en bateau, ils sont montés aussi, un devant, un derrière. Leurs descendants ont habité la cathédrale jusqu'au siècle dernier. Ils sont sur les armes de la ville, et sur les réverbères. C'était leur seul voyage en mer.",
+    "survie": "Leur laisser une place à bord.",
+    "verite": "Le bateau aux deux corbeaux est l'emblème de Lisbonne depuis le Moyen Âge.",
+    "sources": "https://pt.wikipedia.org/wiki/Vicente_de_Sarago%C3%A7a",
+    "oeuvre": "Le Corbeau",
+    "artiste": "John James Audubon",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:101_Raven.jpg",
+    "equivalent": "un grand corbeau",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.129,
+     38.71
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-sebastiao",
+    "nom": "Le Roi Sébastien, celui qui reviendra",
+    "autres_noms": "O Desejado, o Encoberto",
+    "famille": "spectre",
+    "icone": "visored-helm",
+    "lieu": "Belém, Lisbonne",
+    "commune": "Lisbonne",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "4 août 1578",
+    "texte": "Il avait vingt-quatre ans, il est parti se battre au Maroc, et personne ne l'a vu mourir. Il reviendra un matin de brouillard, sur un cheval blanc. Quatre hommes ont dit que c'était eux. Le quatrième parlait mal portugais. Il y a beaucoup de matins de brouillard à Lisbonne. On regarde, sans en avoir l'air.",
+    "survie": "Laisser la porte entrouverte.",
+    "verite": "Tué à Alcácer-Quibir. Un corps repose aux Jerónimos, sous une inscription qui dit prudemment : si la rumeur est vraie.",
+    "sources": "https://fr.wikipedia.org/wiki/S%C3%A9bastianisme",
+    "oeuvre": "Sébastien Ier de Portugal",
+    "artiste": "Cristóvão de Morais",
+    "annee": "1571",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A3o_de_Portugal%2C_c._1571-1574_-_Crist%C3%B3v%C3%A3o_de_Morais_%28Google_Art_Project%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.206,
+     38.693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-triton",
+    "nom": "Le Triton de Colares",
+    "autres_noms": "O Tritão",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Colares, Sintra",
+    "commune": "Sintra",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Ier siècle (Pline l'Ancien)",
+    "texte": "Les gens de Lisbonne ont envoyé des ambassadeurs à l'empereur Tibère. Ils avaient une nouvelle : un triton jouait de la conque dans une grotte, et il avait bien la tête qu'on lui connaît. L'empereur a pris note. Quinze siècles plus tard, un savant du roi confirmait qu'on en voyait encore, et qu'ils aimaient le poisson. Un autre surveille une fenêtre du palais de Pena, l'air contrarié.",
+    "survie": "Applaudir.",
+    "verite": "Pline rapporte l'ambassade. Damião de Góis reparle des hommes marins de Colares au XVIe siècle.",
+    "sources": "https://pt.wikipedia.org/wiki/Azenhas_do_Mar",
+    "oeuvre": "Le Triton, palais de Pena",
+    "artiste": "photo Cornelius Kibelka",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/j-cornelius/391987986",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.472,
+     38.823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-mafra",
+    "nom": "Les Rats géants de Mafra",
+    "autres_noms": "As ratazanas de Mafra",
+    "famille": "chateau",
+    "icone": "flame-claws",
+    "lieu": "Palais de Mafra",
+    "commune": "Palais de Mafra",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "Mille deux cents pièces, et dessous, des tunnels que personne n'a fini de compter. Il y a là des rats aveugles, énormes, qui mangent les soldats de garde. On ne les laisse pas sortir : si on ouvrait, ils mangeraient la ville. On leur descend des vivres. En haut, dans la bibliothèque, vivent des chauves-souris qui mangent les insectes des livres. Elles, on les présente aux visiteurs.",
+    "survie": "Rester à l'étage.",
+    "verite": "Les rats sont une légende de caserne. Les chauves-souris sont vraies, et protègent trente-six mille volumes.",
+    "sources": "https://fr.wikipedia.org/wiki/Palais_national_de_Mafra",
+    "oeuvre": "Palais de Mafra",
+    "artiste": "photo Husond",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mafra_Convento.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.326,
+     38.937
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-regaleira",
+    "nom": "Le Puits de la Regaleira",
+    "autres_noms": "Poço Iniciático",
+    "famille": "chateau",
+    "icone": "well",
+    "lieu": "Sintra",
+    "commune": "Sintra",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "1904-1910",
+    "texte": "Un millionnaire a fait creuser une tour à l'envers. On descend neuf paliers dans le noir, comme chez Dante, et en bas il y a une croix de templier. Puis des tunnels, et une sortie sur un lac avec des pierres qu'il faut choisir. Il n'y a jamais eu d'eau. Il n'a jamais expliqué. Il collectionnait aussi les papillons.",
+    "survie": "Descendre à gauche. Tenir la rampe.",
+    "verite": "António Carvalho Monteiro, enrichi au Brésil, bâtit le domaine avec l'architecte et décorateur italien Luigi Manini.",
+    "sources": "https://fr.wikipedia.org/wiki/Palais_de_la_Regaleira",
+    "oeuvre": "Le Puits initiatique",
+    "artiste": "photo Hugo Ferreira",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Quinta_da_Regaleira_-_Po%C3%A7o_Inici%C3%A1tico_%285%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.396,
+     38.7963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-beausejour",
+    "nom": "Le Palais Beau-Séjour",
+    "autres_noms": "Palácio do Beau-Séjour",
+    "famille": "ville",
+    "icone": "ghost",
+    "lieu": "Benfica, Lisbonne",
+    "commune": "Lisbonne",
+    "code_insee": "",
+    "departement": "Lisbonne",
+    "code_dep": "LI",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Le baron de Glória y a habité, et il n'est pas vraiment parti. Dans le jardin, on entend des clochettes. Dans la maison, les boîtes de thé changent de place et les dossiers aussi. C'est embêtant, parce que c'est le bureau d'études d'histoire de la ville. Les historiens ont fait des recherches sur lui. Il a déplacé les fiches.",
+    "survie": "Ranger son thé.",
+    "verite": "Le palais abrite le Cabinet d'études de Lisbonne. Les employés racontent volontiers l'affaire.",
+    "sources": "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_do_Beau-S%C3%A9jour",
+    "oeuvre": "Le Palais Beau-Séjour",
+    "artiste": "photo Vitor Oliveira",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Beau-S%C3%A9jour_-_Lisboa_-_Portugal_%2851693036433%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.177,
+     38.746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-lobisomem",
+    "nom": "Le Lobisomem",
+    "autres_noms": "Lobisomem",
+    "famille": "bete",
+    "icone": "werewolf",
+    "lieu": "Tout le Portugal, repère à Portalegre",
+    "commune": "repère à Portalegre",
+    "code_insee": "",
+    "departement": "Portalegre",
+    "code_dep": "PG",
+    "region": "Portugal",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Le septième garçon d'une famille, s'il n'a pas été baptisé par l'aîné, se lève le mardi et le vendredi. Il se roule là où un âne s'est roulé. Il devient l'animal qui était passé : souvent un loup, parfois l'âne. Il doit courir sept villages avant l'aube. Il rentre, il se couche, il va travailler. On remarque surtout qu'il est fatigué.",
+    "survie": "Lui piquer le doigt. Une goutte suffit.",
+    "verite": "Loup-garou portugais, passé au Brésil. Une petite blessure le libère, mais il ne faut pas toucher son sang.",
+    "sources": "https://pt.wikipedia.org/wiki/Lobisomem",
+    "oeuvre": "Loup-garou, sermon de Geiler de Kaysersberg",
+    "artiste": "photo Johannes Geiler von Kaysersberg",
+    "annee": "1516",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kaysersberg_Emeis_Werwolf.jpg",
+    "equivalent": "un loup-garou alsacien",
+    "zone": "VI,BR,VR,BA,PO,AV,VS,GU,CO,CB,LE,SA,LI,PG,SE,EV,BE,FA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.43,
+     39.29
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-espichel",
+    "nom": "La Mule du cap Espichel",
+    "autres_noms": "Pedra da Mua",
+    "famille": "pierre",
+    "icone": "donkey",
+    "lieu": "Sesimbra",
+    "commune": "Sesimbra",
+    "code_insee": "",
+    "departement": "Setúbal",
+    "code_dep": "SE",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "La Vierge est sortie de la mer sur une mule géante, qui a grimpé la falaise tout droit. On voit encore les pas dans la roche. Des milliers de gens sont venus à genoux. On a construit une église, des logements, un opéra. Puis un savant a regardé les pas : c'étaient des dinosaures. La mule marchait en troupeau, il y a cent quarante-cinq millions d'années.",
+    "survie": "Regarder où marche la mule.",
+    "verite": "Des empreintes de sauropodes du Jurassique supérieur. Une chapelle garde des carreaux où l'on voit la Vierge et sa mule.",
+    "sources": "https://fr.wikipedia.org/wiki/Cap_Espichel",
+    "oeuvre": "Les Pas de la Pedra da Mua",
+    "artiste": "photo Vitor Oliveira",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/vitor107/50956808651",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.213,
+     38.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-capeladosossos",
+    "nom": "La Chapelle des os",
+    "autres_noms": "Capela dos Ossos",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Évora",
+    "commune": "Évora",
+    "code_insee": "",
+    "departement": "Évora",
+    "code_dep": "EV",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Sur la porte, il est écrit : nous, les os qui sommes ici, nous attendons les vôtres. Cinq mille personnes tiennent les murs. Les franciscains trouvaient que la ville s'amusait trop, et les cimetières étaient pleins. À côté, il y a une boutique et une très belle collection de crèches. Les os sont patients. Ils ont dit ce qu'ils avaient à dire.",
+    "survie": "Lire. Sortir. Déjeuner.",
+    "verite": "Trois moines la bâtirent avec les morts de plus de quarante cimetières. Deux corps desséchés y sont aussi.",
+    "sources": "https://fr.wikipedia.org/wiki/Capela_dos_Ossos",
+    "oeuvre": "La Chapelle des os",
+    "artiste": "photo F Delventhal",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/krossbow/50841380697",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.909,
+     38.569
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-geraldo",
+    "nom": "Geraldo sans Peur",
+    "autres_noms": "Geraldo Geraldes, o Sem Pavor",
+    "famille": "figure",
+    "icone": "croc-sword",
+    "lieu": "Évora",
+    "commune": "Évora",
+    "code_insee": "",
+    "departement": "Évora",
+    "code_dep": "EV",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "1165",
+    "texte": "Hors-la-loi, il voulait se faire pardonner. Il a grimpé seul à la tour de guet, en plantant des lances dans le mur. Il a coupé la tête du garde et celle de sa fille, et il est rentré avec les deux. Puis il a pris la ville. Le roi a pardonné tout de suite. Les deux têtes sont sur le blason d'Évora, dessous son cheval. Elles ont l'air de trouver qu'il exagère.",
+    "survie": "Fermer la fenêtre, même au troisième étage.",
+    "verite": "Geraldo prit bien plusieurs villes de nuit par surprise. L'échelle de lances vient des chroniques.",
+    "sources": "https://pt.wikipedia.org/wiki/Geraldo_sem_Pavor",
+    "oeuvre": "Geraldo sans Peur prend Évora",
+    "artiste": "Alfredo Roque Gameiro",
+    "annee": "1899",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tomada_de_%C3%89vora%2C_Geraldo-Sem-Pavor_assaltando_a_torre_da_Atalaia_-_Hist%C3%B3ria_de_Portugal%2C_popular_e_ilustrada.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9075,
+     38.5715
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-saluquia",
+    "nom": "La Mauresque Salúquia",
+    "autres_noms": "Moura Salúquia",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Château de Moura",
+    "commune": "Château de Moura",
+    "code_insee": "",
+    "departement": "Beja",
+    "code_dep": "BE",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "Elle attendait son fiancé en haut de la tour, le jour des noces. Des cavaliers sont arrivés en habits maures. Elle a fait ouvrir la porte. C'étaient des chrétiens, dans les habits de son fiancé. Elle a pris les clés de la ville et elle a sauté. La ville s'appelle Moura, et on la voit sur le blason, couchée au pied de la tour. Elle tient encore les clés, dit-on.",
+    "survie": "Demander un mot de passe.",
+    "verite": "Récit étiologique : le nom de Moura est sans doute plus ancien. La tour de Salúquia existe toujours.",
+    "sources": "https://pt.wikipedia.org/wiki/Moura",
+    "oeuvre": "Femme en costume mauresque",
+    "artiste": "Frédéric Bazille",
+    "annee": "1869",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%27Woman_in_Moorish_Costume%27_by_Bazille%2C_Norton_Simon_Museum.JPG",
+    "equivalent": "une femme en costume mauresque",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.45,
+     38.144
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-cobrabeja",
+    "nom": "Le Serpent de Beja",
+    "autres_noms": "A cobra de Beja",
+    "famille": "dragon",
+    "icone": "sea-dragon",
+    "lieu": "Beja",
+    "commune": "Beja",
+    "code_insee": "",
+    "departement": "Beja",
+    "code_dep": "BE",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Avant la ville, il y avait une clairière, des cabanes, et un serpent énorme qui mangeait tout. On a empoisonné un taureau et on l'a laissé dans le bois. Le serpent l'a avalé, puis il a cherché un endroit pour se coucher. On l'a trouvé mort, près des restes du taureau. Le taureau est sur le blason. Il n'avait pas été prévenu.",
+    "survie": "Se méfier d'un repas gratuit.",
+    "verite": "Le blason de Beja porte bien une tête de taureau. La ville est la Pax Julia des Romains.",
+    "sources": "https://pt.wikipedia.org/wiki/Beja",
+    "oeuvre": "Hercule et Achéloos",
+    "artiste": "photo Rijksmuseum",
+    "annee": "XVIIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hercules_in_gevecht_met_Achelo%C3%BCs_Magno_taurum_domat_luc_tamine_%28titel_op_object%29_Herculische_thema%27s_%28serietitel%29%2C_RP-P-1882-A-6110.jpg",
+    "equivalent": "Achéloos, tour à tour serpent et taureau",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.865,
+     38.015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-moura",
+    "nom": "Les Mouras enchantées",
+    "autres_noms": "Mouras encantadas",
+    "famille": "fee",
+    "icone": "well",
+    "lieu": "Tout le Portugal, repère à Loulé",
+    "commune": "repère à Loulé",
+    "code_insee": "",
+    "departement": "Faro (Algarve)",
+    "code_dep": "FA",
+    "region": "Portugal",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elles peignent leurs longs cheveux au bord des puits, avec un peigne d'or. Leur père les a enchantées en partant, pour garder le trésor, et il n'est jamais revenu. Elles promettent tout. Il faut du pain, du lait, et ne pas raconter. L'homme raconte toujours. Alors l'or devient du charbon, et elles reprennent le peigne.",
+    "survie": "Se taire. Même à sa femme.",
+    "verite": "Presque chaque ruine du Portugal a la sienne. À Loulé, c'est Cássima, près d'une fontaine aujourd'hui en ville.",
+    "sources": "https://pt.wikipedia.org/wiki/Moura_encantada",
+    "oeuvre": "Mauresque",
+    "artiste": "Dario Villares Barbosa",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dario_Villares_Barbosa_-_Moorish_Woman_-_Google_Art_Project.jpg",
+    "equivalent": "une Mauresque",
+    "zone": "VI,BR,VR,BA,PO,AV,VS,GU,CO,CB,LE,SA,LI,PG,SE,EV,BE,FA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.02,
+     37.138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-sagres",
+    "nom": "Le Cap sacré de Sagres",
+    "autres_noms": "Promontorium Sacrum",
+    "famille": "sacre",
+    "icone": "big-wave",
+    "lieu": "Sagres, Vila do Bispo",
+    "commune": "Vila do Bispo",
+    "code_insee": "",
+    "departement": "Faro (Algarve)",
+    "code_dep": "FA",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Antiquité (Strabon)",
+    "texte": "Le monde finissait là. Les dieux y passaient la nuit, et les hommes n'avaient pas le droit de rester après le coucher du soleil. Le soleil était cent fois plus gros et faisait un bruit de fer rouge en entrant dans l'eau. Henri le Navigateur s'y est installé quand même, et il a envoyé des bateaux voir. Les dieux ont dû trouver une autre adresse.",
+    "survie": "Partir avant la nuit. Écouter l'eau siffler.",
+    "verite": "Strabon rapporte ces croyances sans y croire. L'« école de Sagres » du prince Henri est elle aussi en grande partie légendaire.",
+    "sources": "https://pt.wikipedia.org/wiki/Fortaleza_de_Sagres",
+    "oeuvre": "Pointe de Sagres",
+    "artiste": "photo Vanbasten 23",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sagres_Point.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.949,
+     36.995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-setecidades",
+    "nom": "Le Lac des Sept Cités",
+    "autres_noms": "Lagoa das Sete Cidades",
+    "famille": "eau",
+    "icone": "drowning",
+    "lieu": "São Miguel",
+    "commune": "São Miguel",
+    "code_insee": "",
+    "departement": "Açores",
+    "code_dep": "ACO",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Une princesse aux yeux bleus, un berger aux yeux verts. Le roi a dit non. Ils se sont vus une dernière fois et ils ont tant pleuré que cela a fait deux lacs, un bleu, un vert. Un pont passe entre les deux. Les savants parlent de profondeur et d'algues. L'évêque aux sept cités, lui, cherche toujours la sienne.",
+    "survie": "Apporter un mouchoir. Un seul.",
+    "verite": "Un même lac de cratère, coupé par un pont. Son nom vient de l'île fantôme des Sept Cités, cherchée au XVe siècle.",
+    "sources": "https://pt.wikipedia.org/wiki/Lagoa_das_Sete_Cidades",
+    "oeuvre": "Lac des Sept Cités",
+    "artiste": "photo JopkeB",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lagoa_das_Sete_Cidades_seen_from_Miradouro_da_Vista_do_Rei_2011.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -25.793,
+     37.86
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-botelho",
+    "nom": "La Marmite de Pedro Botelho",
+    "autres_noms": "Caldeira de Pêro Botelho",
+    "famille": "sacre",
+    "icone": "cave-entrance",
+    "lieu": "Furnas, São Miguel",
+    "commune": "São Miguel",
+    "code_insee": "",
+    "departement": "Açores",
+    "code_dep": "ACO",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un trou qui crache de la boue bouillante et qui gronde. Pedro Botelho s'est penché pour voir, et il est tombé. Depuis il appelle. Quand on crie son nom, cela bout plus fort. En portugais, la marmite de Pedro Botelho, c'est l'enfer. À cent mètres, on enterre des pot-au-feu dans la terre chaude et on les ressort à midi. C'est très bon.",
+    "survie": "Ne pas crier. Déjeuner.",
+    "verite": "Le bruit vient de la vapeur du volcan. Le ragoût enterré, le cozido, cuit six heures au bord du lac voisin.",
+    "sources": "https://pt.wikipedia.org/wiki/Furnas_(Povoa%C3%A7%C3%A3o)",
+    "oeuvre": "La Marmite de Pedro Botelho",
+    "artiste": "photo Regina Hart",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Caldeiras_das_Furnas_EP1040566_%2844084241134%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -25.304,
+     37.773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-machim",
+    "nom": "Machim et Ana de Arfet",
+    "autres_noms": "Lenda de Machim",
+    "famille": "figure",
+    "icone": "caravel",
+    "lieu": "Machico",
+    "commune": "Machico",
+    "code_insee": "",
+    "departement": "Madère",
+    "code_dep": "MAD",
+    "region": "Portugal",
+    "precision": "commune",
+    "attestation": "XVIe siècle",
+    "texte": "Robert et Anne se sont enfuis d'Angleterre pour la France. Le vent n'était pas d'accord. Après treize jours, ils ont vu une île pleine d'arbres, sans personne. Le bateau est reparti sans eux pendant la nuit. Elle est morte de chagrin, lui cinq jours après. On a planté une croix en bois de cèdre. Quand les Portugais ont découvert l'île, la croix était déjà là.",
+    "survie": "Regarder la météo avant de fuir.",
+    "verite": "Récit connu dès le XVIe siècle, sans preuve. La ville de Machico tirerait de lui son nom.",
+    "sources": "https://pt.wikipedia.org/wiki/Lenda_de_Machim",
+    "oeuvre": "Tristan et Iseut en mer",
+    "artiste": "photo Évrard d'Espinques",
+    "annee": "vers 1470",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tristan-Isolde-boot-schaakspel-miniatuur-1470.jpg",
+    "equivalent": "Tristan et Iseut, autres amants en mer",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.7667,
+     32.7183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pt-cavalum",
+    "nom": "Le Cavalum",
+    "autres_noms": "O Cavalum",
+    "famille": "cheval",
+    "icone": "horse-head",
+    "lieu": "Grottes du Cavalum, Machico",
+    "commune": "Machico",
+    "code_insee": "",
+    "departement": "Madère",
+    "code_dep": "MAD",
+    "region": "Portugal",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un cheval avec des ailes de chauve-souris et du feu dans le nez. Il a demandé à Dieu la permission de détruire Machico. Dieu a dit : essaie. Il a appelé le vent et la pluie, il a emporté la croix de l'église jusqu'à la mer. Un bateau l'a repêchée. Dieu s'est fâché, le soleil est revenu, et le cheval est enfermé dans la grotte. Quand il y a de l'orage, il proteste.",
+    "survie": "Ne pas lui ouvrir. Il demande gentiment.",
+    "verite": "Des crues ont ravagé Machico, dont celle de 1803. Le Christ des Miracles, emporté puis repêché, y est toujours fêté.",
+    "sources": "https://pt.wikipedia.org/wiki/Furnas_do_Cavalum",
+    "oeuvre": "Abigor, Dictionnaire infernal",
+    "artiste": "Louis Le Breton",
+    "annee": "1863",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Abigor_%28DI%29.png",
+    "equivalent": "Abigor sur son cheval ailé",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.7841,
+     32.7323
+    ]
+   }
+  }
+ ]
+}

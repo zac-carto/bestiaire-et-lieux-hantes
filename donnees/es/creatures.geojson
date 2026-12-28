@@ -1,0 +1,2705 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-santacompana",
+    "nom": "La Santa Compaña",
+    "autres_noms": "A Santa Compaña;Estantiga",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Galice, repère au centre",
+    "commune": "repère au centre",
+    "code_insee": "",
+    "departement": "Galice",
+    "code_dep": "GA",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Deux rangées de morts en capuche, à minuit, pieds nus, un cierge à la main. Devant marche un vivant, avec la croix et le chaudron. Le matin, il ne se souvient de rien. Il maigrit. Pour être libre, il doit donner la croix à un autre passant. On sent la cire avant de les voir. C'est poli de leur part.",
+    "survie": "Tracer un cercle, y entrer, ne rien prendre dans les mains.",
+    "verite": "Procession des âmes connue dans toute la Galice, et sous d'autres noms dans les Asturies et au Portugal.",
+    "sources": "https://es.wikipedia.org/wiki/Santa_Compa%C3%B1a",
+    "oeuvre": "La Güestia",
+    "artiste": "Eduardo Valdés-Hevia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_G%C3%BCestia_%28La_Santa_Compa%C3%B1a%29_by_Eduardo_Vald%C3%A9s-Hevia.jpg",
+    "equivalent": "",
+    "zone": "GA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0,
+     42.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-cocaredondela",
+    "nom": "La Coca de Redondela",
+    "autres_noms": "A Coca",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Redondela, Pontevedra",
+    "commune": "Pontevedra",
+    "code_insee": "",
+    "departement": "Galice",
+    "code_dep": "GA",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Fête-Dieu, depuis le XVIe siècle",
+    "texte": "Elle sortait de la ria pour manger les jeunes filles. Vingt-quatre jeunes gens du village l'ont tuée à l'épée, puis ils ont dansé. On danse encore, chaque Fête-Dieu, avec les mêmes épées. La bête est là aussi, sur roulettes. Elle regarde la danse. Elle n'a rien dit depuis quatre siècles.",
+    "survie": "Apprendre à danser.",
+    "verite": "Le dragon défile à la Fête-Dieu, avec la danse des épées et celle des petites filles portées sur les épaules.",
+    "sources": "https://es.wikipedia.org/wiki/Redondela",
+    "oeuvre": "La Coca, Redondela",
+    "artiste": "photo Xosema",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Redondela_-_Festa_da_Coca_2010_-_02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6096,
+     42.2834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-romasanta",
+    "nom": "Romasanta, le loup-garou d'Allariz",
+    "autres_noms": "O lobishome",
+    "famille": "figure",
+    "icone": "werewolf",
+    "lieu": "Allariz, Ourense",
+    "commune": "Ourense",
+    "code_insee": "",
+    "departement": "Galice",
+    "code_dep": "GA",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "1853 (procès)",
+    "texte": "Colporteur, il guidait les voyageurs dans la montagne et vendait ensuite leurs habits. Au tribunal, il a tout avoué. Il a dit que ce n'était pas lui, c'était le loup : une malédiction, sept enfants dans la famille. Le juge a demandé qu'il se transforme. Il a répondu que c'était fini depuis la semaine précédente. La reine l'a gracié, pour la science.",
+    "survie": "Voyager avec quelqu'un d'autre.",
+    "verite": "Condamné à mort en 1853, il vit sa peine commuée par Isabelle II. C'est le seul procès de loup-garou en Espagne.",
+    "sources": "https://es.wikipedia.org/wiki/Manuel_Blanco_Romasanta",
+    "oeuvre": "Romance de Manuel Blanco Romasanta",
+    "artiste": "imprimerie José María Marés, Madrid",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Prego_de_cordel_sobre_Manuel_Blanco_Romasanta%2C_Imp._de_Jos%C3%A9_Mar%C3%ADa_Mar%C3%A9s%2C_Madrid%2C_1853.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8003,
+     42.1903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-meiga",
+    "nom": "Les Meigas",
+    "autres_noms": "As meigas",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Galice, repère sur la Costa da Morte",
+    "commune": "repère sur la Costa da Morte",
+    "code_insee": "",
+    "departement": "Galice",
+    "code_dep": "GA",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Demandez à un Galicien s'il croit aux sorcières. Il dira non. Il ajoutera qu'elles existent. Certaines sucent le sang des enfants, d'autres guérissent les vaches, et d'autres encore voient passer votre enterrement une semaine à l'avance. Elles ne disent pas toujours lequel de vous elles ont vu.",
+    "survie": "De l'ail, un cierge, et bonjour quand même.",
+    "verite": "Le dicton galicien est célèbre : on n'y croit pas, mais il y en a. On distingue les meigas, qui nuisent, et les guérisseuses.",
+    "sources": "https://es.wikipedia.org/wiki/Meiga",
+    "oeuvre": "Linda maestra !, Los Caprichos",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Linda_maestra.jpg",
+    "equivalent": "",
+    "zone": "GA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0,
+     43.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-torrehercule",
+    "nom": "La Tour d'Hercule",
+    "autres_noms": "Torre de Hércules",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "La Corogne",
+    "commune": "La Corogne",
+    "code_insee": "",
+    "departement": "Galice",
+    "code_dep": "GA",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "IIe siècle (phare romain)",
+    "texte": "Hercule s'est battu trois jours et trois nuits contre Géryon, qui avait trois corps et prenait beaucoup de place. Il l'a décapité, il a enterré la tête ici, et il a construit une tour dessus. C'est un phare. Il fonctionne encore. Les marins le remercient sans savoir qu'il y a quelqu'un dessous.",
+    "survie": "Monter. Ne pas creuser.",
+    "verite": "Phare romain, sans doute du temps de Trajan, rhabillé au XVIIIe siècle et toujours allumé. Le crâne figure sur les armes de la ville.",
+    "sources": "https://fr.wikipedia.org/wiki/Tour_d'Hercule",
+    "oeuvre": "La Tour d’Hercule",
+    "artiste": "photo Fernando",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules_2023.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4065,
+     43.386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-teixido",
+    "nom": "Saint-André de Teixido",
+    "autres_noms": "San Andrés de Teixido",
+    "famille": "sacre",
+    "icone": "candle-flame",
+    "lieu": "Cedeira, La Corogne",
+    "commune": "La Corogne",
+    "code_insee": "",
+    "departement": "Galice",
+    "code_dep": "GA",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Il faut y aller une fois. Celui qui n'y va pas vivant ira mort, changé en lézard, en crapaud ou en serpent. Sur le chemin, on regarde donc où l'on met les pieds. On ajoute une pierre aux tas du bord de la route : au Jugement, elles témoigneront. Les pierres ont très bonne mémoire.",
+    "survie": "N'écraser personne.",
+    "verite": "Pèlerinage au bout des falaises de la serra da Capelada. Les tas de pierres s'appellent des milladoiros.",
+    "sources": "https://es.wikipedia.org/wiki/San_Andr%C3%A9s_de_Teixido",
+    "oeuvre": "Sanctuaire de Saint-André de Teixido",
+    "artiste": "photo Juan José Hernández Rodríguez",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Santuario_de_San_Andr%C3%A9s_de_Teixido.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9826,
+     43.7092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-cuelebre",
+    "nom": "Le Cuélebre",
+    "autres_noms": "El cuélebre",
+    "famille": "dragon",
+    "icone": "wyvern",
+    "lieu": "Asturies, repère dans les Picos de Europa",
+    "commune": "repère dans les Picos de Europa",
+    "code_insee": "",
+    "departement": "Asturies",
+    "code_dep": "AS",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un serpent avec des ailes, gardien de trésors et d'une demoiselle. Il ne meurt pas de vieillesse, il s'épaissit. Ses écailles deviennent si lourdes qu'il doit partir en mer, au fond, où il dort sur l'or. À Oviedo, il mangeait les moines un par un. Le cuisinier lui a servi un pain plein d'épingles. On n'a jamais retrouvé la recette.",
+    "survie": "Viser la gorge. Ou cuisiner.",
+    "verite": "On le raconte dans les Asturies et en Cantabrie. L'histoire du pain se passe au couvent de Saint-Dominique d'Oviedo.",
+    "sources": "https://es.wikipedia.org/wiki/Cu%C3%A9lebre",
+    "oeuvre": "Cuélebre",
+    "artiste": "Eduardo Valdés-Hevia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cu%C3%A9lebre_by_Eduardo_Vald%C3%A9s-Hevia.jpg",
+    "equivalent": "",
+    "zone": "AS,CB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.0,
+     43.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-nuberu",
+    "nom": "Le Nuberu",
+    "autres_noms": "Nubeiru, Reñubeiru",
+    "famille": "geant",
+    "icone": "outback-hat",
+    "lieu": "Asturies, repère vers Tineo",
+    "commune": "repère vers Tineo",
+    "code_insee": "",
+    "departement": "Asturies",
+    "code_dep": "AS",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un vieil homme en peaux, très laid, avec un grand chapeau. Il conduit les nuages. Il habite en Égypte, avec sa femme et ses enfants. Un jour il est tombé de sa nuée, et un paysan l'a logé pour la nuit. Des années après, ce paysan s'est perdu en Égypte. Le Nuberu l'a ramené à temps : sa femme se remariait le lendemain.",
+    "survie": "Le loger. On ne sait jamais où l'on ira.",
+    "verite": "Maître des orages dans les Asturies. On sonnait les cloches pour envoyer sa grêle chez le voisin.",
+    "sources": "https://es.wikipedia.org/wiki/Nuberu_(mitolog%C3%ADa)",
+    "oeuvre": "Nubeiro",
+    "artiste": "Dende",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nubeiro.jpg",
+    "equivalent": "",
+    "zone": "AS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4,
+     43.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-xana",
+    "nom": "Les Xanas",
+    "autres_noms": "Xana",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Asturies, repère vers Oviedo",
+    "commune": "repère vers Oviedo",
+    "code_insee": "",
+    "departement": "Asturies",
+    "code_dep": "AS",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elles peignent leurs cheveux près des sources, à l'aube, et elles ont du linge très blanc. Elles n'ont pas de lait. Elles échangent donc leur bébé contre le vôtre, le temps de l'allaiter. Pour savoir, on met des coquilles d'œufs devant le feu. Un vrai bébé ne dit rien. L'autre dit qu'il a cent ans et qu'il n'a jamais vu autant de casseroles.",
+    "survie": "Compter les cheveux. Compter les bébés.",
+    "verite": "Fées des eaux des Asturies. L'épreuve des coquilles d'œufs se retrouve dans toute l'Europe.",
+    "sources": "https://es.wikipedia.org/wiki/Xana",
+    "oeuvre": "A Naiad",
+    "artiste": "John William Waterhouse",
+    "annee": "1893",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_A_Naiad_or_Hylas_with_a_Nymph%2C_1893.jpg",
+    "equivalent": "une naïade",
+    "zone": "AS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.85,
+     43.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-trasgu",
+    "nom": "Le Trasgu",
+    "autres_noms": "Trasgo",
+    "famille": "lutin",
+    "icone": "goblin-head",
+    "lieu": "Asturies, repère vers Gijón",
+    "commune": "repère vers Gijón",
+    "code_insee": "",
+    "departement": "Asturies",
+    "code_dep": "AS",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Petit, bonnet rouge, un trou dans la main gauche. Si on le traite bien, il fait la vaisselle. Sinon il la casse. Une famille excédée a déménagé en pleine nuit. Il a couru derrière la charrette avec une lampe : vous aviez oublié ça. Pour le chasser, demandez-lui de ramasser du millet. Les grains passent par le trou. Il s'en va vexé.",
+    "survie": "Avoir du millet à la maison.",
+    "verite": "Lutin domestique des Asturies. On lui demande aussi un panier d'eau de mer, ou de blanchir une peau noire de mouton.",
+    "sources": "https://es.wikipedia.org/wiki/Trasgu",
+    "oeuvre": "Le Kobold, Nymphs, Nixies and Naiads",
+    "artiste": "William A. McCullough",
+    "annee": "1895",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Evans_%281895%29-Nymphs-p033-kobold.jpg",
+    "equivalent": "le kobold, son cousin allemand",
+    "zone": "AS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.66,
+     43.36
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-busgosu",
+    "nom": "Le Busgosu",
+    "autres_noms": "Busgosu, Musgosu",
+    "famille": "geant",
+    "icone": "goat",
+    "lieu": "Asturies, repère dans la forêt de Muniellos",
+    "commune": "repère dans la forêt de Muniellos",
+    "code_insee": "",
+    "departement": "Asturies",
+    "code_dep": "AS",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Moitié homme, moitié bouc, couvert de mousse. Il garde la forêt, il répare les cabanes des bergers après l'orage, et il ramène les gens perdus. Il n'aime pas les bûcherons. Il est peut-être le dernier de son espèce, et il a l'air de le savoir. Selon d'autres, il emporte les jeunes filles. Les autres étaient bûcherons.",
+    "survie": "Ne pas avoir de hache.",
+    "verite": "Gardien des bois, tantôt doux tantôt inquiétant selon les conteurs. Muniellos est la plus grande chênaie d'Espagne.",
+    "sources": "https://es.wikipedia.org/wiki/Busgosu",
+    "oeuvre": "Busgosu, bois sculpté",
+    "artiste": "photo Aidutxi",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Busgosu.jpg",
+    "equivalent": "",
+    "zone": "AS,CB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.6,
+     43.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-ojancanu",
+    "nom": "L'Ojáncanu",
+    "autres_noms": "Ojáncano",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Cantabrie, repère vers Cabuérniga",
+    "commune": "repère vers Cabuérniga",
+    "code_insee": "",
+    "departement": "Cantabrie",
+    "code_dep": "CB",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un œil, dix doigts à chaque main, deux rangées de dents. Il arrache les arbres et il se bat avec les ours. Dans sa barbe rousse, il a un poil blanc. Un seul. Si on l'arrache, il meurt. Il faut donc s'approcher, chercher, et tirer. Sa femme est pire, et elle n'a pas de poil blanc.",
+    "survie": "Une pince à épiler, et du courage.",
+    "verite": "Géant borgne des montagnes cantabres, opposé aux bonnes anjanas. Sa femme s'appelle l'Ojáncana.",
+    "sources": "https://es.wikipedia.org/wiki/Oj%C3%A1ncanu",
+    "oeuvre": "Ojáncanu",
+    "artiste": "Errazking",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ojanco.jpg",
+    "equivalent": "",
+    "zone": "CB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.25,
+     43.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-anjana",
+    "nom": "Les Anjanas",
+    "autres_noms": "Anjana",
+    "famille": "fee",
+    "icone": "pointy-hat",
+    "lieu": "Cantabrie, repère vers la Saja",
+    "commune": "repère vers la Saja",
+    "code_insee": "",
+    "departement": "Cantabrie",
+    "code_dep": "CB",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Hautes d'une quinzaine de centimètres, une cape bleue, une couronne de fleurs, un bâton. Elles aident les pauvres, les amoureux et les bêtes blessées. Une vieille femme demande à manger à votre porte : c'est peut-être elle. À qui donne, elle rend beaucoup. À qui refuse, elle rend aussi. Des lutins, parfois.",
+    "survie": "Ouvrir. Donner du pain.",
+    "verite": "Bonnes fées de Cantabrie. La nuit du 6 janvier, tous les quatre ans, elles porteraient des cadeaux aux enfants pauvres.",
+    "sources": "https://es.wikipedia.org/wiki/Anjana",
+    "oeuvre": "La Fée du lys",
+    "artiste": "Luis Ricardo Falero",
+    "annee": "1888",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Falero_Luis_Ricardo_Lily_Fairy_1888.jpg",
+    "equivalent": "une fée",
+    "zone": "CB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.05,
+     43.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-lierganes",
+    "nom": "L'Homme-poisson de Liérganes",
+    "autres_noms": "Francisco de la Vega",
+    "famille": "marin",
+    "icone": "fish-monster",
+    "lieu": "Liérganes",
+    "commune": "Liérganes",
+    "code_insee": "",
+    "departement": "Cantabrie",
+    "code_dep": "CB",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "1674-1679 ; Feijoo, XVIIIe siècle",
+    "texte": "Francisco nageait très bien. La veille de la Saint-Jean 1674, il a nagé, et il n'est pas revenu. Cinq ans après, des pêcheurs de Cadix ont pris dans leurs filets un homme avec des écailles. Il a dit un seul mot : Liérganes. On l'a ramené chez sa mère. Il mangeait, il marchait pieds nus, il ne disait rien. Neuf ans plus tard, il est retourné nager.",
+    "survie": "Lui tendre une serviette.",
+    "verite": "Le père Feijoo raconta l'histoire et y crut. Une statue le montre assis au bord du Miera.",
+    "sources": "https://es.wikipedia.org/wiki/Hombre_pez_de_Li%C3%A9rganes",
+    "oeuvre": "L’Homme-poisson, Liérganes",
+    "artiste": "photo Javier Anievas Cortines",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:El_hombre_pez_de_Li%C3%A9rganes%2C_Javier_Anievas_Cortines.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7417,
+     43.3444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-trenti",
+    "nom": "Le Trenti",
+    "autres_noms": "Trenti",
+    "famille": "lutin",
+    "icone": "burning-tree",
+    "lieu": "Cantabrie, repère vers San Vicente",
+    "commune": "repère vers San Vicente",
+    "code_insee": "",
+    "departement": "Cantabrie",
+    "code_dep": "CB",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il est fait de feuilles, de racines et de mousse, avec des yeux verts. Il se cache dans la haie et il tire la jupe des filles, ou il leur pince les mollets. C'est tout son programme. Il ne boit jamais d'eau, elle l'empoisonne. L'hiver, il dort sous un arbre. L'été aussi.",
+    "survie": "Porter un pantalon.",
+    "verite": "Petit lutin des bois cantabres, moqueur mais plutôt bon : on dit qu'il aide aussi les vaches égarées.",
+    "sources": "https://es.wikipedia.org/wiki/Trenti",
+    "oeuvre": "Homme vert, sculpture d’église",
+    "artiste": "photo J.Hannan-Briggs",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Green_Man_Carving_on_Font%2C_Stow_Minster_-_geograph.org.uk_-_3098116.jpg",
+    "equivalent": "l’homme vert des églises anglaises",
+    "zone": "CB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.4,
+     43.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-mari",
+    "nom": "Mari, la dame d'Anboto",
+    "autres_noms": "Anbotoko Mari",
+    "famille": "fee",
+    "icone": "dragon-breath",
+    "lieu": "Mont Anboto, Biscaye",
+    "commune": "Biscaye",
+    "code_insee": "",
+    "departement": "Pays basque",
+    "code_dep": "PV",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Elle habite la grotte, en haut. Elle peigne ses cheveux d'or au soleil. Tous les sept ans elle change de montagne, et elle traverse le ciel comme une faucille de feu. Elle vit de ce qu'on nie : si vous avez dix moutons et que vous en déclarez huit, elle prend les deux autres. C'est la déesse la mieux informée d'Europe.",
+    "survie": "Dire vrai. Sortir de la grotte comme on y est entré, sans tourner le dos.",
+    "verite": "Grande figure de la mythologie basque, maîtresse du temps qu'il fait. Son compagnon est le serpent Sugaar.",
+    "sources": "https://fr.wikipedia.org/wiki/Mari_(mythologie_basque)",
+    "oeuvre": "La Fée Morgane",
+    "artiste": "Frederick Sandys",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sandys%2C_Frederick_-_Morgan_le_Fay.JPG",
+    "equivalent": "la fée Morgane",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.6567,
+     43.0872
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-olentzero",
+    "nom": "L'Olentzero",
+    "autres_noms": "Olentzaro",
+    "famille": "figure",
+    "icone": "gluttonous-smile",
+    "lieu": "Pays basque, repère vers Oiartzun",
+    "commune": "repère vers Oiartzun",
+    "code_insee": "",
+    "departement": "Pays basque",
+    "code_dep": "PV",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "Un charbonnier très gros, très sale, qui descend de la montagne à Noël. Autrefois il menaçait de descendre par la cheminée avec une faucille si l'on ne dormait pas. Il aimait le vin et mangeait dix cochons. On l'a lavé, on lui a donné un sac de jouets, et maintenant il embrasse les enfants. Il a encore l'air surpris.",
+    "survie": "Dormir. Laisser du vin.",
+    "verite": "On dit qu'il est le dernier des géants jentilak, qui comprit l'arrivée du Christ en voyant un nuage brillant.",
+    "sources": "https://fr.wikipedia.org/wiki/Olentzero",
+    "oeuvre": "Olentzero",
+    "artiste": "photo Josu Goñi Etxabe",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Olentzero_Hendaia_2006.JPG",
+    "equivalent": "",
+    "zone": "PV,NC"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.98,
+     43.29
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-gaueko",
+    "nom": "Gaueko",
+    "autres_noms": "Gaueko, « celui de la nuit »",
+    "famille": "bete",
+    "icone": "hound",
+    "lieu": "Pays basque, repère en Alava",
+    "commune": "repère en Alava",
+    "code_insee": "",
+    "departement": "Pays basque",
+    "code_dep": "PV",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale (Barandiaran)",
+    "texte": "Le jour est à celui du jour, la nuit est à celui de la nuit. C'est lui, et c'est écrit nulle part. Vous pouvez être dehors si vous travaillez. Si vous êtes dehors pour vous vanter de ne pas avoir peur, il vient. C'est un chien noir, ou un bœuf, ou un coup de vent. Une fileuse a parié qu'elle irait à la fontaine. Seule la cruche est revenue.",
+    "survie": "Rentrer. Ne pas parier.",
+    "verite": "Génie basque de la nuit, noté par l'ethnologue José Miguel de Barandiaran.",
+    "sources": "https://es.wikipedia.org/wiki/Gaueko",
+    "oeuvre": "Can do Urco",
+    "artiste": "Eduardo Valdés-Hevia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Can_do_Urco_by_Eduardo_Vald%C3%A9s-Hevia.jpg",
+    "equivalent": "le Can do Urco, chien noir de Galice",
+    "zone": "PV,NC"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.5,
+     42.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-zugarramurdi",
+    "nom": "La Grotte de Zugarramurdi",
+    "autres_noms": "Sorginen Leizea",
+    "famille": "sacre",
+    "icone": "witch-face",
+    "lieu": "Zugarramurdi",
+    "commune": "Zugarramurdi",
+    "code_insee": "",
+    "departement": "Navarre",
+    "code_dep": "NC",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1610 (procès de Logroño)",
+    "texte": "Une rivière traverse la grotte. On l'appelle le ruisseau de l'enfer. L'Inquisition a su que les sorcières y dansaient avec un bouc : une jeune femme l'avait raconté, puis tout le monde a raconté. En 1610, onze personnes ont été condamnées au feu. Un inquisiteur est revenu vérifier. Il a écrit qu'il n'y avait pas eu de sorcières avant qu'on en parle.",
+    "survie": "Se taire. Pour les voisins.",
+    "verite": "L'inquisiteur Salazar conclut en effet à l'absence de preuves. Cinq des onze étaient déjà morts en prison et furent brûlés en effigie.",
+    "sources": "https://fr.wikipedia.org/wiki/Zugarramurdi",
+    "oeuvre": "La Grotte des sorcières, Zugarramurdi",
+    "artiste": "photo Alberto-g-rovi",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cuevas_de_Zugarramurdi_%281%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.5444,
+     43.2664
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-mielotxin",
+    "nom": "Miel Otxin, le géant de Lantz",
+    "autres_noms": "Miel Otxin",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Lantz",
+    "commune": "Lantz",
+    "code_insee": "",
+    "departement": "Navarre",
+    "code_dep": "NC",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Carnaval",
+    "texte": "Trois mètres, un chapeau pointu, le ventre plein de foin. C'était un bandit. On l'a attrapé, et on l'attrape encore chaque année. Le lundi on le promène dans le village. Le mardi on le juge, on lui tire dessus, on le brûle, et on danse autour. Il garde les bras ouverts pendant tout ce temps, comme pour demander ce qu'il a fait.",
+    "survie": "Danser avec les autres.",
+    "verite": "Autour de lui trottent le Ziripot, énorme sac de foin, et le Zaldiko, homme-cheval qui le fait tomber.",
+    "sources": "https://es.wikipedia.org/wiki/Carnaval_de_Lanz",
+    "oeuvre": "Miel Otxin, carnaval de Lantz",
+    "artiste": "photo Maite IRIZAR",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lantz_Inauteriak_2017_by_Maite_Irizar_Dantzan_webgunean_20.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.6167,
+     43.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-gallina",
+    "nom": "Le Coq et la poule de Santo Domingo",
+    "autres_noms": "El gallo y la gallina",
+    "famille": "bete",
+    "icone": "rooster",
+    "lieu": "Santo Domingo de la Calzada",
+    "commune": "Santo Domingo de la Calzada",
+    "code_insee": "",
+    "departement": "La Rioja",
+    "code_dep": "RI",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "Un jeune pèlerin a dit non à une servante. Elle a caché de l'argenterie dans son sac, et on l'a pendu. Ses parents le trouvent vivant au bout de la corde. Ils courent chez le juge, qui dîne : votre fils est aussi vivant que ces volailles rôties. Le coq et la poule se sont levés et ont chanté. Le juge n'a pas fini son assiette.",
+    "survie": "Fouiller son sac avant de partir.",
+    "verite": "Un coq et une poule blancs vivent toujours dans la cathédrale, dans un poulailler gothique, et on les relève régulièrement.",
+    "sources": "https://es.wikipedia.org/wiki/Leyendas_del_Camino_de_Santiago",
+    "oeuvre": "Le Coq et la poule de la cathédrale",
+    "artiste": "photo Zarateman",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0 ES",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_de_la_Calzada_-_Catedral%2C_gallinero_2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.9536,
+     42.4411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-clavijo",
+    "nom": "Le Cavalier blanc de Clavijo",
+    "autres_noms": "Santiago de Clavijo",
+    "famille": "cheval",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Clavijo",
+    "commune": "Clavijo",
+    "code_insee": "",
+    "departement": "La Rioja",
+    "code_dep": "RI",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "844, selon la légende",
+    "texte": "Le roi Ramire avait perdu la journée. La nuit, l'apôtre Jacques lui est apparu en rêve et lui a dit qu'il viendrait. Il est venu, sur un cheval blanc, avec une épée. L'apôtre était pêcheur et il était mort depuis huit siècles. Personne n'a posé de question. On cherche encore les traces du cheval dans la colline.",
+    "survie": "Rêver avant une bataille.",
+    "verite": "La bataille n'a sans doute jamais eu lieu : le récit apparaît au XIIe siècle, avec un faux qui créait un impôt pour Compostelle.",
+    "sources": "https://es.wikipedia.org/wiki/Batalla_de_Clavijo",
+    "oeuvre": "Saint Jacques à Clavijo",
+    "artiste": "Francisco Camilo",
+    "annee": "1649",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:El_Ap%C3%B3stol_Santiago_a_caballo_o_Santiago_Matamoros%2C_de_Francisco_Camilo_%28Museo_del_Prado%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.4267,
+     42.3478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-belchite",
+    "nom": "Belchite, la ville morte",
+    "autres_noms": "Pueblo Viejo de Belchite",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Belchite",
+    "commune": "Belchite",
+    "code_insee": "",
+    "departement": "Aragon",
+    "code_dep": "AR",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1937",
+    "texte": "En 1937, on s'est battu ici deux semaines, maison par maison. Ensuite on a construit un autre village à côté, et on a laissé celui-ci. Sur la porte de l'église, quelqu'un a écrit que les garçons n'y chantent plus la jota. La nuit, on enregistre des voix, des avions, un enfant. Le jour, il n'y a que le vent, et il fait la même chose.",
+    "survie": "Y aller avec le guide. Baisser la voix.",
+    "verite": "Les ruines furent gardées par Franco comme mémorial. On ne les visite qu'en groupe, et l'on n'enregistre des « voix » que depuis 1986.",
+    "sources": "https://fr.wikipedia.org/wiki/Belchite",
+    "oeuvre": "Belchite, le vieux village",
+    "artiste": "photo Diego Delso",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pueblo_viejo_de_Belchite%2C_Zaragoza%2C_Espa%C3%B1a%2C_2017-01-04%2C_DD_109-111_HDR.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7497,
+     41.3035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-trasmoz",
+    "nom": "Trasmoz, le village maudit",
+    "autres_noms": "Trasmoz",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Trasmoz",
+    "commune": "Trasmoz",
+    "code_insee": "",
+    "departement": "Aragon",
+    "code_dep": "AR",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1255 et 1511",
+    "texte": "On frappait de la fausse monnaie au château. Pour couvrir le bruit, on a dit que des sorcières remuaient leurs chaînes dans les chaudrons. L'abbé voisin a excommunié tout le village. Plus tard, pour une histoire d'eau, on l'a maudit aussi, avec un voile noir et un psaume. Seul le pape peut lever ça. Personne ne l'a demandé. Chaque été, on élit la sorcière de l'année.",
+    "survie": "Se présenter à l'élection.",
+    "verite": "Le poète Bécquer raconta les sorcières de Trasmoz en 1864. Le village compte une centaine d'habitants.",
+    "sources": "https://es.wikipedia.org/wiki/Trasmoz",
+    "oeuvre": "Château de Trasmoz",
+    "artiste": "photo Juanje 2712",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Trasmoz_-_Castillo_-_DSC_8776.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.7233,
+     41.825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-duendezaragoza",
+    "nom": "Le Lutin de Saragosse",
+    "autres_noms": "El Duende de la hornilla",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Rue Gascón de Gotor, Saragosse",
+    "commune": "Saragosse",
+    "code_insee": "",
+    "departement": "Aragon",
+    "code_dep": "AR",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1934",
+    "texte": "Une voix sortait du fourneau de la cuisine. Elle répondait aux questions. Un architecte est venu mesurer le conduit. Elle a dit : ne vous donnez pas la peine, il fait quinze centimètres. C'était exact. La police a coupé l'électricité, le téléphone, et gardé tout l'immeuble. La voix a demandé si c'était pour elle. Le Times a envoyé quelqu'un.",
+    "survie": "Lui demander l'heure.",
+    "verite": "On accusa la bonne, sans preuve. L'immeuble a été démoli depuis ; celui qui le remplace s'appelle l'édifice Duende.",
+    "sources": "https://es.wikipedia.org/wiki/Duende_de_Zaragoza",
+    "oeuvre": "Le Kobold et la cuisinière",
+    "artiste": "Gustave Doré",
+    "annee": "1862",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saintine_%281862%29-illust-Dore-p288-Kobold%26cuisini%C3%A8re.jpg",
+    "equivalent": "le kobold, lutin des cuisines allemandes",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.885,
+     41.648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-dip",
+    "nom": "Le Dip",
+    "autres_noms": "Els dips de Pratdip",
+    "famille": "bete",
+    "icone": "hound",
+    "lieu": "Pratdip, Tarragone",
+    "commune": "Tarragone",
+    "code_insee": "",
+    "departement": "Catalogne",
+    "code_dep": "CT",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Retable de 1602",
+    "texte": "Un chien noir, velu, boiteux d'une patte. C'est un envoyé du diable. Il suce le sang du bétail, et ensuite celui des gens qui sortent de la taverne. Il a rendu un grand service : plus personne ne rentrait tard. Le village l'a gardé dans son nom et sur ses armoiries. Il en a peint un sur le retable, à côté de la sainte.",
+    "survie": "Rentrer avant la fermeture.",
+    "verite": "Des dips figurent sur le retable de Santa Marina de 1602. L'écrivain Joan Perucho les fit connaître en 1960.",
+    "sources": "https://es.wikipedia.org/wiki/Pratdip",
+    "oeuvre": "Cave canem, maison du Poète tragique, Pompéi",
+    "artiste": "photo Miguel Hermoso Cuesta",
+    "annee": "Ier siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cave_Canem_Poeta_Tr%C3%A1gico_01.jpg",
+    "equivalent": "le chien noir de Pompéi",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.8694,
+     41.0519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-estruch",
+    "nom": "Le Comte Estruch",
+    "autres_noms": "Guifred Estruch",
+    "famille": "spectre",
+    "icone": "hooded-figure",
+    "lieu": "Château de Llers, Gérone",
+    "commune": "Gérone",
+    "code_insee": "",
+    "departement": "Catalogne",
+    "code_dep": "CT",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "XIIe siècle, selon la légende",
+    "texte": "Vieux seigneur envoyé contre les païens, tué par l'un des siens. Il est revenu, et rajeuni. Il buvait le sang et laissait les femmes enceintes de bébés qui mouraient en naissant. Une vieille nonne l'a cloué dans sa tombe, ou un ermite juif lui a récité la kabbale. Le château a sauté en 1939. Cela n'avait rien à voir. On le précise.",
+    "survie": "Un pieu, et une nonne.",
+    "verite": "On le dit plus vieux que Dracula, mais le conte est surtout connu par le livre de Salvador Sáinz (1991). Le château a sauté à la fin de la guerre civile.",
+    "sources": "https://es.wikipedia.org/wiki/Conde_Estruch",
+    "oeuvre": "Le Vampire",
+    "artiste": "René de Moraine",
+    "annee": "1864",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%22Le_Vampire%22.jpg",
+    "equivalent": "un vampire de gravure",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.8786,
+     42.3514
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-santjordi",
+    "nom": "Le Dragon de Montblanc",
+    "autres_noms": "El drac de Sant Jordi",
+    "famille": "dragon",
+    "icone": "dragon-head",
+    "lieu": "Montblanc, Tarragone",
+    "commune": "Tarragone",
+    "code_insee": "",
+    "departement": "Catalogne",
+    "code_dep": "CT",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "XVe siècle",
+    "texte": "On lui a donné les moutons, puis les bœufs, puis on a tiré au sort. La princesse a été tirée. Georges est arrivé, il a tué le dragon devant la porte de la ville. Du sang est sorti un rosier. Depuis, chaque 23 avril, les Catalans s'offrent des roses et des livres. Le dragon a donc sauvé la librairie. Personne ne l'a remercié.",
+    "survie": "Offrir un livre. Au cas où.",
+    "verite": "Le recueil de Joan Amades place l'histoire à Montblanc, où l'on montre la porte de Sant Jordi.",
+    "sources": "https://ca.wikipedia.org/wiki/Sant_Jordi",
+    "oeuvre": "Saint Georges et le dragon",
+    "artiste": "Bernat Martorell",
+    "annee": "1430-1435",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bernat_Martorell_-_Saint_George_Killing_the_Dragon_-_WGA14161.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.1617,
+     41.3758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-pesanta",
+    "nom": "La Pesanta",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "flame-claws",
+    "lieu": "Catalogne, repère vers Olot",
+    "commune": "repère vers Olot",
+    "code_insee": "",
+    "departement": "Catalogne",
+    "code_dep": "CT",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un chien énorme, ou peut-être un chat, noir, avec des pattes d'acier. Il passe sous la porte et il s'assoit sur votre poitrine pendant que vous dormez. Vous rêvez que vous étouffez. Vous étouffez. Il a des trous dans les pattes : si vous mettez du millet par terre, il doit le ramasser grain par grain. Le trasgu connaît bien le problème.",
+    "survie": "Du millet, un balai devant la porte.",
+    "verite": "Cauchemar catalan. La science parle de paralysie du sommeil, et ne dit rien du millet.",
+    "sources": "https://ca.wikipedia.org/wiki/Pesanta",
+    "oeuvre": "Pesadiellu",
+    "artiste": "Eduardo Valdés-Hevia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pesadiellu_by_Eduardo_Vald%C3%A9s-Hevia.jpg",
+    "equivalent": "le Pesadiellu, le même cauchemar aux Asturies",
+    "zone": "CT"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.4,
+     42.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-donaigua",
+    "nom": "La Dame d'eau de Gualba",
+    "autres_noms": "La dona d'aigua, aloja",
+    "famille": "fee",
+    "icone": "drowning",
+    "lieu": "Gorg Negre, Gualba",
+    "commune": "Gualba",
+    "code_insee": "",
+    "departement": "Catalogne",
+    "code_dep": "CT",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "L'héritier de Can Prat a épousé une dame trouvée dans l'étang. Une seule condition : ne jamais lui rappeler d'où elle venait. Ils ont eu deux enfants, de bonnes récoltes, et une dispute. Femme d'eau, a-t-il dit. Elle est partie en courant et elle a sauté dans le Gorg Negre. La nuit, elle revenait coiffer les enfants. Le matin, il y avait des perles sur l'oreiller.",
+    "survie": "Compter jusqu'à dix avant de parler.",
+    "verite": "Conte du massif du Montseny, proche de celui de Mélusine. Le Gorg Negre est une gorge de la rivière de Gualba.",
+    "sources": "https://ca.wikipedia.org/wiki/Dona_d'aigua",
+    "oeuvre": "Ondine",
+    "artiste": "John William Waterhouse",
+    "annee": "1872",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ondine_%28Waterhouse%29.jpg",
+    "equivalent": "une ondine",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.3667,
+     41.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-martorell",
+    "nom": "Le Pont du Diable de Martorell",
+    "autres_noms": "Pont del Diable",
+    "famille": "pierre",
+    "icone": "stone-bridge",
+    "lieu": "Martorell, Barcelone",
+    "commune": "Barcelone",
+    "code_insee": "",
+    "departement": "Catalogne",
+    "code_dep": "CT",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1283, sur des piles romaines",
+    "texte": "Une vieille femme traversait la rivière chaque jour pour chercher de l'eau. Une crue a emporté le pont. Le diable en a bâti un autre dans la nuit. Prix : la première âme qui passe. Au matin, elle a lancé un chat devant elle. Le diable a gardé le chat. On ne sait pas lequel des deux a été le plus déçu.",
+    "survie": "Voyager avec un chat. Le prévenir.",
+    "verite": "Pont gothique posé sur des fondations romaines, détruit en 1939 et rebâti en 1965. L'arc romain est toujours à son bout.",
+    "sources": "https://es.wikipedia.org/wiki/Puente_del_Diablo_(Martorell)",
+    "oeuvre": "Le Pont du Diable, Martorell",
+    "artiste": "photo David Oliver",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Puente_del_Diablo%2C_Martorell%2C_Catalonia%2C_Spain._Pic_02.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9375,
+     41.4744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-cuevasalamanca",
+    "nom": "La Grotte de Salamanque",
+    "autres_noms": "Cueva de Salamanca",
+    "famille": "sacre",
+    "icone": "cave-entrance",
+    "lieu": "Salamanque",
+    "commune": "Salamanque",
+    "code_insee": "",
+    "departement": "Castille-et-León",
+    "code_dep": "CL",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "Le diable y donnait des cours. Sept élèves, sept ans, et à la fin on tirait au sort celui qui restait. Le marquis de Villena a perdu. Il a filé, mais le diable a attrapé son ombre. Il a vécu ensuite sans ombre, ce qui se remarque l'été. En Amérique du Sud, les grottes des sorciers s'appellent encore des salamancas.",
+    "survie": "Payer ses études en argent.",
+    "verite": "C'est la crypte de l'église disparue de San Cebrián, face à la vieille muraille. Cervantès en tira une farce.",
+    "sources": "https://es.wikipedia.org/wiki/Cueva_de_Salamanca",
+    "oeuvre": "La Grotte de Salamanque",
+    "artiste": "photo Superchilum",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cueva_de_Salamanca_01.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.6655,
+     40.959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-colacho",
+    "nom": "Le Colacho",
+    "autres_noms": "El Colacho",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Castrillo de Murcia, Burgos",
+    "commune": "Burgos",
+    "code_insee": "",
+    "departement": "Castille-et-León",
+    "code_dep": "CL",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "1621",
+    "texte": "Le dimanche après la Fête-Dieu, on couche les bébés de l'année sur des matelas, dans la rue. Un diable en jaune et rouge arrive en courant et saute par-dessus. Il emporte le mal avec lui. Les bébés regardent passer deux chaussures. Il n'y a jamais eu d'accident. Le diable fait très attention : c'est aussi le voisin.",
+    "survie": "Rester couché.",
+    "verite": "Fête attestée depuis 1621. L'Église préfère qu'on parle de baptême.",
+    "sources": "https://es.wikipedia.org/wiki/El_Colacho",
+    "oeuvre": "Le Colacho, Castrillo de Murcia",
+    "artiste": "photo Jtspotau",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Colacho_salto_danzantes_03250.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0618,
+     42.3588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-lagunanegra",
+    "nom": "La Lagune noire",
+    "autres_noms": "Laguna Negra de Urbión",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "Vinuesa, Soria",
+    "commune": "Soria",
+    "code_insee": "",
+    "departement": "Castille-et-León",
+    "code_dep": "CL",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1912 (Antonio Machado)",
+    "texte": "On dit qu'elle n'a pas de fond, et qu'elle est reliée à la mer. Deux frères y ont jeté leur père pour hériter de ses terres. Les terres n'ont plus rien donné. Une nuit ils sont revenus au bord, ils ont crié « père », et l'eau a répondu. Ils y sont allés. Elle fait huit mètres. Cela suffit.",
+    "survie": "Travailler sa propre terre.",
+    "verite": "C'est l'histoire d'un poème d'Antonio Machado, La Tierra de Alvargonzález. Le lac glaciaire est à 1 750 m d'altitude.",
+    "sources": "https://es.wikipedia.org/wiki/Laguna_Negra_de_Urbi%C3%B3n",
+    "oeuvre": "La Lagune noire",
+    "artiste": "photo Txo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Laguna_Negra_de_Urbi%C3%B3n_2.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.8472,
+     41.9986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-ochate",
+    "nom": "Ochate, le village maudit",
+    "autres_noms": "Ochate",
+    "famille": "ville",
+    "icone": "tombstone",
+    "lieu": "Comté de Treviño, Burgos",
+    "commune": "Burgos",
+    "code_insee": "",
+    "departement": "Castille-et-León",
+    "code_dep": "CL",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1981",
+    "texte": "Trois épidémies au XIXe siècle : la variole, le typhus, le choléra. Toujours ce village, jamais ceux d'à côté. En 1981, un promeneur a photographié une grosse boule lumineuse au-dessus de la tour. Depuis, on y vient la nuit avec des magnétophones. Une voix a dit : dehors. Les autres villages, on le répète, vont très bien.",
+    "survie": "Obéir à la voix.",
+    "verite": "Les registres ne montrent pas ces épidémies : le village s'est vidé comme bien d'autres. Il en reste la tour de l'église.",
+    "sources": "https://es.wikipedia.org/wiki/Ochate",
+    "oeuvre": "Ochate, la tour",
+    "artiste": "photo Basotxerri",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Otxate_-_Ruinas_04.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.6604,
+     42.7495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-aqueducsegovie",
+    "nom": "L'Aqueduc du diable, à Ségovie",
+    "autres_noms": "Acueducto de Segovia",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Ségovie",
+    "commune": "Ségovie",
+    "code_insee": "",
+    "departement": "Castille-et-León",
+    "code_dep": "CL",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Ier-IIe siècle",
+    "texte": "Une servante portait l'eau en haut de la ville, tous les jours. Elle a dit qu'elle donnerait son âme pour ne plus monter. Le diable a sorti un contrat et des pierres : fini avant le chant du coq. Au lever du soleil, il lui manquait une seule pierre. Dans le trou, on a mis une Vierge. Elle a gardé son âme, et la ville a eu l'eau.",
+    "survie": "Lire la dernière ligne du contrat.",
+    "verite": "Ouvrage romain de blocs posés sans mortier. Une statue du diable prenant sa photo a fait scandale en ville en 2019.",
+    "sources": "https://fr.wikipedia.org/wiki/Aqueduc_de_S%C3%A9govie",
+    "oeuvre": "L’Aqueduc de Ségovie, la nuit",
+    "artiste": "photo Malopez 21",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Acueducto_de_Segovia%2C_noche%2C_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.1179,
+     40.948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-sanabria",
+    "nom": "Le Lac de Sanabria",
+    "autres_noms": "Villaverde de Lucerna",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Zamora",
+    "commune": "Zamora",
+    "code_insee": "",
+    "departement": "Castille-et-León",
+    "code_dep": "CL",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XIIe siècle (Pseudo-Turpin)",
+    "texte": "Un mendiant a demandé du pain à Villaverde de Lucerna. Personne n'a ouvert, sauf les boulangères. Il a planté son bâton, l'eau est sortie, et la ville est au fond. Le four des boulangères fait une petite île. La nuit de la Saint-Jean, ceux qui n'ont pas de péché entendent les cloches. On n'interroge pas ceux qui n'entendent rien.",
+    "survie": "Dire qu'on les entend.",
+    "verite": "Plus grand lac glaciaire d'Espagne. Unamuno y plaça un roman. En 1959, un barrage céda et noya vraiment le village de Ribadelago.",
+    "sources": "https://es.wikipedia.org/wiki/Lago_de_Sanabria",
+    "oeuvre": "Lac de Sanabria",
+    "artiste": "photo Felipe Matilla Alonso",
+    "annee": "1998",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lago_de_Sanabria_2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7167,
+     42.122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-ratonperez",
+    "nom": "Ratoncito Pérez",
+    "autres_noms": "Le petit rat Pérez",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "8, rue Arenal, Madrid",
+    "commune": "Madrid",
+    "code_insee": "",
+    "departement": "Madrid",
+    "code_dep": "MD",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1894 (Luis Coloma)",
+    "texte": "Un rat en chapeau de paille, lunettes d'or et cartable rouge. Il habite une boîte de biscuits chez un confiseur, avec sa famille. La nuit, il prend les dents sous l'oreiller et laisse une pièce. Il l'a fait pour un roi de huit ans. Il l'a emmené voir les enfants pauvres. Puis il l'a changé de nouveau en roi, ce qui est moins amusant.",
+    "survie": "Mettre la dent sous l'oreiller. Attacher le chat.",
+    "verite": "Le père Coloma écrivit le conte pour Alphonse XIII, qui venait de perdre une dent. Une plaque marque la maison.",
+    "sources": "https://es.wikipedia.org/wiki/Ratoncito_P%C3%A9rez",
+    "oeuvre": "Ratón Pérez",
+    "artiste": "Mariano Pedrero",
+    "annee": "1911",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Raton_Perez_%28Cuento%29_pg_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.707,
+     40.4163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-linares",
+    "nom": "Le Palais de Linares",
+    "autres_noms": "Casa de América",
+    "famille": "chateau",
+    "icone": "candle-flame",
+    "lieu": "Place de Cibeles, Madrid",
+    "commune": "Madrid",
+    "code_insee": "",
+    "departement": "Madrid",
+    "code_dep": "MD",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1990",
+    "texte": "Le marquis avait épousé une jeune fille pauvre, puis il a lu une lettre de son père : elle était leur fille à tous les deux, au père. Ils ont continué à vivre là, chastement, dit-on, à des étages différents. En 1990, on a enregistré une petite voix : je n'ai jamais entendu dire maman. Le pays entier a écouté à la radio. On a repeint.",
+    "survie": "Dire maman, une fois, à voix haute.",
+    "verite": "Les voix furent jugées truquées, et rien ne prouve l'inceste. Le palais abrite la Maison de l'Amérique.",
+    "sources": "https://fr.wikipedia.org/wiki/Palais_de_Linares",
+    "oeuvre": "Le Palais de Linares",
+    "artiste": "photo Blanca García Gil",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Palacio_de_Linares_%28Madrid%29_01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.6925,
+     40.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-septcheminees",
+    "nom": "La Maison aux sept cheminées",
+    "autres_noms": "Casa de las Siete Chimeneas",
+    "famille": "ville",
+    "icone": "ghost",
+    "lieu": "Place del Rey, Madrid",
+    "commune": "Madrid",
+    "code_insee": "",
+    "departement": "Madrid",
+    "code_dep": "MD",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Elena était très belle, et le prince Philippe la connaissait un peu trop. On l'a mariée à un capitaine, qui est mort à la guerre. Puis on l'a trouvée morte dans son lit, et ensuite on ne l'a plus trouvée. La nuit elle marche sur le toit, en blanc, une torche à la main. Elle montre le palais du roi et elle se frappe la poitrine. C'est assez clair.",
+    "survie": "Lever la tête. Hocher.",
+    "verite": "Le ministère de la Culture y travaille. On raconte qu'un squelette de femme fut trouvé sous la cave au XIXe siècle.",
+    "sources": "https://es.wikipedia.org/wiki/Casa_de_las_Siete_Chimeneas",
+    "oeuvre": "La Maison aux sept cheminées",
+    "artiste": "photo Mentxuwiki",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Casa_de_las_Siete_Chimeneas.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.696,
+     40.4195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-chienescorial",
+    "nom": "Le Chien noir de l'Escurial",
+    "autres_noms": "El perro negro de El Escorial",
+    "famille": "bete",
+    "icone": "hound",
+    "lieu": "Saint-Laurent-de-l'Escurial",
+    "commune": "Saint-Laurent-de-l'Escurial",
+    "code_insee": "",
+    "departement": "Madrid",
+    "code_dep": "MD",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1577",
+    "texte": "On a bâti le monastère sur une des sept portes de l'enfer, pour la boucher. Pendant le chantier, un chien noir hurlait la nuit dans les échafaudages, en traînant des chaînes. Les moines l'ont attrapé et l'ont pendu à une fenêtre. C'était le chien d'un marquis, qui l'avait perdu. En mourant, Philippe II l'entendait encore.",
+    "survie": "Lire le collier.",
+    "verite": "Le père Sigüenza, historien du monastère, raconte l'affaire. La porte de l'enfer est une légende plus tardive.",
+    "sources": "https://es.wikipedia.org/wiki/Real_Monasterio_de_San_Lorenzo_de_El_Escorial",
+    "oeuvre": "Cerbère, L’Enfer de Dante",
+    "artiste": "Gustave Doré",
+    "annee": "1861",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Inferno_Canto_6_-_Cerberus_%28148618330%29_%28cropped%29.jpg",
+    "equivalent": "Cerbère, le chien des enfers",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.1477,
+     40.589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-geantsmoulins",
+    "nom": "Les Géants de la Manche",
+    "autres_noms": "Los gigantes de Don Quijote",
+    "famille": "geant",
+    "icone": "jawless-cyclop",
+    "lieu": "Campo de Criptana",
+    "commune": "Campo de Criptana",
+    "code_insee": "",
+    "departement": "Castille-La Manche",
+    "code_dep": "CM",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "1605 (Cervantès)",
+    "texte": "Trente ou quarante, avec des bras de deux lieues. Don Quichotte a crié, et il a chargé. Sancho a dit que c'étaient des moulins. Le premier géant l'a pris par la lance et l'a jeté au loin avec le cheval. Don Quichotte a expliqué qu'un enchanteur les avait changés en moulins au dernier moment. Depuis, ils n'ont pas osé redevenir géants.",
+    "survie": "Ne pas charger. Dire que ce sont des moulins.",
+    "verite": "Dix moulins dominent encore Campo de Criptana, dont trois du XVIe siècle.",
+    "sources": "https://es.wikipedia.org/wiki/Molinos_de_Campo_de_Criptana",
+    "oeuvre": "Don Quichotte et les moulins",
+    "artiste": "Gustave Doré",
+    "annee": "1863",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Don_Quixote_6.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.6092,
+     39.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-ciudadencantada",
+    "nom": "La Ville enchantée de Cuenca",
+    "autres_noms": "Ciudad Encantada",
+    "famille": "pierre",
+    "icone": "dolmen",
+    "lieu": "Valdecabras, Cuenca",
+    "commune": "Cuenca",
+    "code_insee": "",
+    "departement": "Castille-La Manche",
+    "code_dep": "CM",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Une ville entière en pierre : des rues, un pont, des bateaux, un ours, deux amants, et une tête d'homme en équilibre. Il n'y a personne. On dit que Viriathe s'y est caché, et que son corps y fut brûlé. On dit surtout que ses habitants sont juste sortis. Cela fait quatre-vingt-dix millions d'années. Ils ont laissé les portes ouvertes.",
+    "survie": "Suivre les flèches. Ne pas s'installer.",
+    "verite": "Calcaire sculpté par l'eau, le vent et le gel. Le Tormo Alto, une tête sur un cou étroit, en est l'emblème.",
+    "sources": "https://es.wikipedia.org/wiki/Ciudad_Encantada",
+    "oeuvre": "Le Tormo Alto",
+    "artiste": "photo Javier Perez Montes",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:El_Tormo_Alto_-_Ciudad_Encantada_-_Cuenca_01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.0056,
+     40.2067
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-coco",
+    "nom": "Le Coco",
+    "autres_noms": "El Coco, el Cuco",
+    "famille": "figure",
+    "icone": "spectre",
+    "lieu": "Toute l'Espagne, repère à Tolède",
+    "commune": "repère à Tolède",
+    "code_insee": "",
+    "departement": "Castille-La Manche",
+    "code_dep": "CM",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "XVe siècle",
+    "texte": "Dors, enfant, dors, sinon le Coco vient. Il mange les enfants qui ne dorment pas. Personne ne l'a vu, et pour une bonne raison : ceux qui le voient ne dorment pas. Il se tient sur le toit, à l'ombre de la lune. Goya l'a dessiné de dos, en drap. La mère du dessin a l'air de le connaître. La noix de coco porte son nom, à cause des trois trous.",
+    "survie": "Dormir. Ou faire semblant, très bien.",
+    "verite": "Croquemitaine de tout le monde ibérique, passé en Amérique latine. Goya le grava en 1799.",
+    "sources": "https://fr.wikipedia.org/wiki/Coco_(folklore)",
+    "oeuvre": "Que viene el Coco, Los Caprichos",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_-_Goya_-_Caprichos_-_No._03_-_Que_viene_el_Coco.jpg",
+    "equivalent": "",
+    "zone": "GA,AS,CB,PV,NC,RI,AR,CT,CL,MD,CM,EX,VC,MC,AN"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0,
+     39.86
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-hombrepalo",
+    "nom": "L'Homme de bois de Tolède",
+    "autres_noms": "El Hombre de Palo",
+    "famille": "figure",
+    "icone": "visored-helm",
+    "lieu": "Rue Hombre de Palo, Tolède",
+    "commune": "Tolède",
+    "code_insee": "",
+    "departement": "Castille-La Manche",
+    "code_dep": "CM",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "XVIe siècle",
+    "texte": "Juanelo, horloger de l'empereur, avait monté l'eau du Tage jusqu'au palais. On ne l'a pas payé. Alors il a fabriqué un homme en bois qui sortait seul, marchait jusqu'à l'archevêché, prenait son pain et sa viande, saluait, et rentrait à la maison. Toute la ville lui disait bonjour. Il est mort pauvre. Le bois, on ne sait pas.",
+    "survie": "Lui rendre son salut.",
+    "verite": "Juanelo Turriano mourut en effet ruiné à Tolède en 1585. La rue porte toujours le nom de l'automate.",
+    "sources": "https://es.wikipedia.org/wiki/Juanelo_Turriano",
+    "oeuvre": "Moine automate",
+    "artiste": "attribué à Juanelo Turriano",
+    "annee": "vers 1560",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Automaton_of_a_Friar%2C_mid-16th_century_-_Metropolitan_Museum_of_Art%2C_New_York_City.jpg",
+    "equivalent": "un moine automate de la même époque",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.0245,
+     39.858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-pozoairon",
+    "nom": "Le Pozo Airón",
+    "autres_noms": "Pozo Airón",
+    "famille": "eau",
+    "icone": "well",
+    "lieu": "La Almarcha, Cuenca",
+    "commune": "Cuenca",
+    "code_insee": "",
+    "departement": "Castille-La Manche",
+    "code_dep": "CM",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Dieu celtibère Airón",
+    "texte": "Un trou d'eau salée au milieu des champs. On dit qu'il n'a pas de fond. Un seigneur maure, Buezo, y a jeté ses vingt-quatre épouses. La dernière lui a demandé de se retourner pendant qu'elle se déshabillait. Elle l'a poussé. Airón était un dieu, avant. On lui parlait par les puits. Il a cessé de répondre à peu près à cette époque.",
+    "survie": "Se retourner poliment. Pas trop.",
+    "verite": "Une pierre d'Uclés porte une dédicace romaine au dieu Airón. Le trou d'eau est un effondrement naturel, et il a bien un fond.",
+    "sources": "https://es.wikipedia.org/wiki/La_Almarcha",
+    "oeuvre": "Le Pozo Airón, La Almarcha",
+    "artiste": "photo Miguelsalas",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pozairon_055.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.3711,
+     39.6906
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-serrana",
+    "nom": "La Serrana de la Vera",
+    "autres_noms": "Isabel de Carvajal",
+    "famille": "geant",
+    "icone": "croc-sword",
+    "lieu": "Garganta la Olla, Cáceres",
+    "commune": "Cáceres",
+    "code_insee": "",
+    "departement": "Estrémadure",
+    "code_dep": "EX",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "XVIIe siècle",
+    "texte": "Un capitaine lui avait promis le mariage, puis il est parti. Elle est montée dans la montagne avec une arbalète. Elle invitait les hommes à dîner dans sa grotte, elle faisait boire, et le lendemain il restait une croix de plus au bord du chemin. Un berger a gardé un œil ouvert. Il a vu les os dans la cheminée. Il a couru sans ses chaussures.",
+    "survie": "Refuser le dessert.",
+    "verite": "Romance ancien, porté au théâtre par Lope de Vega et par Vélez de Guevara. Une statue la montre au-dessus du village.",
+    "sources": "https://es.wikipedia.org/wiki/La_Serrana_de_la_Vera",
+    "oeuvre": "La Serrana de la Vera, Garganta la Olla",
+    "artiste": "photo Jörn Wendland",
+    "annee": "XXIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Serrana_de_la_Vera.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.6833,
+     40.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-calzadilla",
+    "nom": "Le Lézard de Calzadilla",
+    "autres_noms": "El lagarto de Calzadilla",
+    "famille": "dragon",
+    "icone": "croc-jaws",
+    "lieu": "Calzadilla, Cáceres",
+    "commune": "Cáceres",
+    "code_insee": "",
+    "departement": "Estrémadure",
+    "code_dep": "EX",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "XVIe siècle",
+    "texte": "Il mangeait le bétail, et il avait déjà regardé un berger de près. Le berger n'avait qu'un bâton. Il a prié le Christ de l'Agonie, et le bâton est devenu un fusil. Il a tiré. On a empaillé le lézard et on l'a accroché dans l'ermitage. Les savants disent que c'est un caïman offert par un voyageur. Le berger n'a rien contre les savants.",
+    "survie": "Se promener avec un bâton.",
+    "verite": "La peau est toujours visible à l'ermitage du Cristo de la Agonía. Beaucoup d'églises gardaient ainsi des crocodiles rapportés de loin.",
+    "sources": "https://es.wikipedia.org/wiki/Calzadilla_(C%C3%A1ceres)",
+    "oeuvre": "Caïman nain et serpent",
+    "artiste": "Maria Sibylla Merian",
+    "annee": "1719",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dwarf_Caiman_and_False_Coral_Snake_from_The_Insects_of_Suriname_by_Maria_Sibylla_Merian.jpg",
+    "equivalent": "un caïman, ce qu’est sans doute le lézard",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.5311,
+     40.0594
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-jarramplas",
+    "nom": "Le Jarramplas",
+    "autres_noms": "El Jarramplas",
+    "famille": "figure",
+    "icone": "horned-helm",
+    "lieu": "Piornal, Cáceres",
+    "commune": "Cáceres",
+    "code_insee": "",
+    "departement": "Estrémadure",
+    "code_dep": "EX",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Fête de saint Sébastien",
+    "texte": "C'était un voleur de bétail. Pour le punir, on lui lance des navets. Il porte un masque à cornes, un habit de rubans, et une armure dessous. Il joue du tambour et il avance. Tout le village tire. Une vingtaine de tonnes de navets en deux jours. Il y a une liste d'attente de plusieurs années pour être lui.",
+    "survie": "Viser le dos. Pleurer le lendemain, il sera votre maire.",
+    "verite": "Fête des 19 et 20 janvier. Les navets arrivent par camions, car le village n'en cultive pas assez.",
+    "sources": "https://es.wikipedia.org/wiki/Jarramplas",
+    "oeuvre": "Le Jarramplas, Piornal",
+    "artiste": "photo Discasto",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Traje_de_Jarramplas_%28Piornal%2C_C%C3%A1ceres%29_en_el_Museo_de_Artes_y_Tradiciones_Populares_%2815_de_julio_de_2016%2C_Madrid%29_01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.8422,
+     40.1189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-dracpatriarca",
+    "nom": "Le Dragon du Patriarche",
+    "autres_noms": "El Drac del Patriarca",
+    "famille": "dragon",
+    "icone": "gecko",
+    "lieu": "Collège du Patriarche, Valence",
+    "commune": "Valence",
+    "code_insee": "",
+    "departement": "Communauté valencienne",
+    "code_dep": "VC",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1606",
+    "texte": "Il vivait dans la boue du Turia et il mangeait les voisins. Un condamné a promis de le tuer contre sa liberté. Il est arrivé vêtu de miroirs. Le dragon s'est vu, il a eu peur, et on ne peut pas lui en vouloir. On l'a cloué au mur du collège. Les étudiants entrent en silence. C'est un caïman, offert à un archevêque. Il a l'air de le savoir.",
+    "survie": "Se munir d'un miroir.",
+    "verite": "Animal envoyé d'Amérique à Juan de Ribera. Empaillé, il invite au silence dans le vestibule de l'église.",
+    "sources": "https://es.wikipedia.org/wiki/Real_Colegio_Seminario_del_Corpus_Christi",
+    "oeuvre": "Le Dragon du Patriarche",
+    "artiste": "photo Ripoll531",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:El_Drag%C3%B3n_del_Patriarca.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3742,
+     39.4733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-roldan",
+    "nom": "Le Géant Roldán",
+    "autres_noms": "El tall de Roldà",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Puig Campana, Finestrat, Alicante",
+    "commune": "Alicante",
+    "code_insee": "",
+    "departement": "Communauté valencienne",
+    "code_dep": "VC",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Sa femme allait mourir au moment où le soleil se coucherait. Il est monté sur la montagne et il a donné un grand coup d'épée dans la crête, pour que la lumière passe encore un peu. Elle a eu quelques minutes. Le morceau de roche est tombé dans la mer. C'est l'île de Benidorm. Les touristes y vont en bateau, avec de la crème solaire.",
+    "survie": "Regarder le soleil passer dans l'entaille.",
+    "verite": "La brèche carrée se voit depuis toute la côte. D'autres disent que Roldán la fit en combattant un chef maure.",
+    "sources": "https://es.wikipedia.org/wiki/Puig_Campana",
+    "oeuvre": "Statue de Roland, Bramstedt",
+    "artiste": "photo Beckstet",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bramstedt_Roland.jpg",
+    "equivalent": "Roland, à Bramstedt",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.1958,
+     38.5947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-peniscola",
+    "nom": "Le Château du pape Luna",
+    "autres_noms": "Castell de Peníscola",
+    "famille": "chateau",
+    "icone": "grim-reaper",
+    "lieu": "Peñíscola, Castellón",
+    "commune": "Castellón",
+    "code_insee": "",
+    "departement": "Communauté valencienne",
+    "code_dep": "VC",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1411-1423",
+    "texte": "Benoît XIII était pape. Puis on en a élu un autre, et on l'a prié d'arrêter. Il s'est enfermé ici, il a excommunié tout le monde, et il a continué. On l'a empoisonné avec des confiseries. Il a survécu, il a vécu jusqu'à quatre-vingt-quatorze ans. L'eau souffle dans un trou du rocher, au pied des murs. C'est lui. Il n'est toujours pas d'accord.",
+    "survie": "L'appeler Votre Sainteté.",
+    "verite": "Pedro de Luna, dernier pape d'Avignon, mourut ici sans céder. « Rester sur ses treize » viendrait de son numéro, dit-on en Espagne.",
+    "sources": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Pe%C3%B1%C3%ADscola",
+    "oeuvre": "Château de Peñíscola",
+    "artiste": "photo Millars",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0 ES",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castillo_de_Pe%C3%B1%C3%ADscola_desde_el_mar.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.4081,
+     40.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-mussona",
+    "nom": "La Mussona",
+    "autres_noms": "",
+    "famille": "bete",
+    "icone": "bear-head",
+    "lieu": "Águilas",
+    "commune": "Águilas",
+    "code_insee": "",
+    "departement": "Murcie",
+    "code_dep": "MC",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Carnaval",
+    "texte": "Moitié personne, moitié bête, vêtue de sparte, de fourrure et de coquillages. Un homme la tient au bout d'une corde. Elle rugit, elle se jette sur les gens, puis elle danse avec lui. On ne sait pas s'il la dompte. On ne sait pas s'il la mène ou si elle le sort. C'est à peu près comme vous, disent les gens d'Águilas, mais en carnaval.",
+    "survie": "Danser. Se laisser flairer.",
+    "verite": "Le carnaval d'Águilas ouvre avec le lâcher de la Mussona, reprise d'une vieille mascarade de village.",
+    "sources": "https://es.wikipedia.org/wiki/Carnaval_de_%C3%81guilas",
+    "oeuvre": "La Mussona, Águilas",
+    "artiste": "photo Csruiz9o",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mussona.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.5822,
+     37.4061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-bolnuevo",
+    "nom": "Les Pierres de Bolnuevo",
+    "autres_noms": "Gredas de Bolnuevo",
+    "famille": "pierre",
+    "icone": "stone-pile",
+    "lieu": "Mazarrón",
+    "commune": "Mazarrón",
+    "code_insee": "",
+    "departement": "Murcie",
+    "code_dep": "MC",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1585 (miracle de Mazarrón)",
+    "texte": "Une nuit de novembre 1585, des pirates débarquent sur cette plage. Personne en ville n'est réveillé. Au matin, on trouve leurs drapeaux et leurs lances abandonnés dans le sable. Dans la chapelle, la Vierge transpire, sa lampe brûle toute seule. Les pierres, elles, ont des têtes et des chapeaux. Elles ont tout vu, et elles ne racontent rien.",
+    "survie": "Leur demander quand même.",
+    "verite": "Grès creusé par le vent et l'eau. Le « miracle » de la Purísima se fête chaque 17 novembre à Bolnuevo.",
+    "sources": "https://es.wikipedia.org/wiki/Gredas_de_Bolnuevo",
+    "oeuvre": "Les Gredas de Bolnuevo",
+    "artiste": "photo Ingegneriadell´elizia",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Greda_de_Bolnuevo.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.3072,
+     37.5633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-tragantia",
+    "nom": "La Tragantía",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "snake",
+    "lieu": "Château de la Yedra, Cazorla",
+    "commune": "Cazorla",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Le roi maure a caché sa fille dans un souterrain le temps de la bataille. Il est mort à la bataille. Personne ne savait. Elle a mangé les provisions, puis elle a léché les murs, puis ses jambes sont devenues une queue de serpent. La nuit de la Saint-Jean, elle chante. L'enfant qui l'entend et qui ne dort pas, elle le mange. Elle a eu très faim.",
+    "survie": "Dormir la nuit de la Saint-Jean.",
+    "verite": "Le château de la Yedra domine toujours Cazorla. La chanson de la Tragantía s'y transmet aux enfants.",
+    "sources": "https://es.wikipedia.org/wiki/La_Tragant%C3%ADa",
+    "oeuvre": "Lamia",
+    "artiste": "Herbert James Draper",
+    "annee": "1909",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Draper-Lamia.jpg",
+    "equivalent": "Lamia, la femme-serpent grecque",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.0006,
+     37.9111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-lagartojaen",
+    "nom": "Le Lézard de Jaén",
+    "autres_noms": "Lagarto de la Malena",
+    "famille": "dragon",
+    "icone": "horned-reptile",
+    "lieu": "Fontaine de la Magdalena, Jaén",
+    "commune": "Jaén",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1628",
+    "texte": "Il habitait la source, et il mangeait ceux qui venaient boire. Un prisonnier a demandé un cheval, des pains chauds et un sac de poudre. Il a semé les pains derrière lui, au galop. À la fin il a jeté la poudre. Le lézard ne regardait plus ce qu'il avalait. À Jaén, on souhaite encore aux gens d'éclater comme le lézard. C'est affectueux, parfois.",
+    "survie": "Mâcher.",
+    "verite": "La source est toujours là, avec la statue du lézard. La peau pendait autrefois dans l'église San Ildefonso, dit-on.",
+    "sources": "https://es.wikipedia.org/wiki/Lagarto_de_la_Malena",
+    "oeuvre": "Le Lézard de Jaén, fontaine de la Magdalena",
+    "artiste": "photo Kordas",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lagarto_de_la_Magdalena_%28Ja%C3%A9n%29.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.7836,
+     37.7739
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-alhambra",
+    "nom": "L'Alhambra enchantée",
+    "autres_noms": "La Alhambra",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Grenade",
+    "commune": "Grenade",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1832 (Washington Irving)",
+    "texte": "Sur la porte, il y a une main, et plus loin une clé. Quand la main prendra la clé, tout s'écroulera, et on verra les trésors des Maures. En attendant, Boabdil dort sous la montagne avec son armée. Un soldat enchanté sort tous les cent ans demander de l'aide. Un cheval sans tête descend la nuit de la tour des Sept Étages. La main n'a pas bougé. On vérifie tous les matins.",
+    "survie": "Ne pas serrer la main.",
+    "verite": "Washington Irving habita le palais en 1829 et publia ses légendes en 1832. Il y arrivait beaucoup de cigognes.",
+    "sources": "https://es.wikipedia.org/wiki/Alhambra",
+    "oeuvre": "L’Alhambra, la nuit",
+    "artiste": "photo Carlos Delgado",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Alhambra-noche.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.588,
+     37.1761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-belmez",
+    "nom": "Les Visages de Bélmez",
+    "autres_noms": "Las Caras de Bélmez",
+    "famille": "ville",
+    "icone": "spectre",
+    "lieu": "Bélmez de la Moraleda, Jaén",
+    "commune": "Jaén",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "23 août 1971",
+    "texte": "Un visage est apparu dans le ciment de la cuisine de María. Son fils l'a détruit à la pioche. On a refait le sol. Le visage est revenu, avec d'autres, des hommes, des femmes, un qui change d'expression. On a creusé : il y avait des os. On a scellé la cuisine, et les visages sont apparus quand même. María continuait à faire la soupe, en contournant.",
+    "survie": "Ne pas poser de tapis. C'est vexant.",
+    "verite": "On a soupçonné de la peinture ou un produit oxydant, sans finir la querelle. María Gómez Cámara mourut en 2004.",
+    "sources": "https://es.wikipedia.org/wiki/Caras_de_B%C3%A9lmez",
+    "oeuvre": "Un visage de Bélmez",
+    "artiste": "photo Wikimedia Commons",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cara_mujer.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.3817,
+     37.725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-susona",
+    "nom": "La Belle Susona",
+    "autres_noms": "Susana ben Susón",
+    "famille": "spectre",
+    "icone": "tombstone",
+    "lieu": "Rue Susona, Séville",
+    "commune": "Séville",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1481",
+    "texte": "Son père complotait contre l'Inquisition. Elle aimait un chevalier chrétien, et elle l'a prévenu. On a brûlé son père et ses amis. Le chevalier est parti. Elle a demandé qu'après sa mort on accroche sa tête au-dessus de la porte, pour servir d'exemple. On l'a fait. La tête est restée plus d'un siècle. Maintenant il y a un carreau de faïence.",
+    "survie": "Garder un secret, même à l'heure du dîner.",
+    "verite": "La rue s'appela longtemps rue de la Mort. Diego Susón fut bien brûlé en 1481.",
+    "sources": "https://es.wikipedia.org/wiki/Susona",
+    "oeuvre": "La Belle Susona, carreaux de faïence",
+    "artiste": "photo CarlosVdeHabsburgo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Susona.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9906,
+     37.3853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-martinico",
+    "nom": "Les Martinicos",
+    "autres_noms": "Martinico, Martinillo",
+    "famille": "lutin",
+    "icone": "jester-hat",
+    "lieu": "Andalousie, repère à Grenade",
+    "commune": "repère à Grenade",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "XVIIe siècle",
+    "texte": "De petits lutins habillés en moines, avec une grosse tête et des mains trop grandes. Ils vivent dans les vieilles maisons et déplacent la vaisselle. À Mondéjar, à Grenade, ils jetaient des cailloux. Une dame en a trouvé un qui la suivait de maison en maison, avec sa valise. Ils n'ont peur que de l'eau bénite et des bonnes sœurs. Les vraies.",
+    "survie": "Laisser une chaise de plus.",
+    "verite": "Duendes de Castille et d'Andalousie. Goya en grava plusieurs, buvant en cachette dans une cave.",
+    "sources": "https://es.wikipedia.org/wiki/Martinico",
+    "oeuvre": "Duendecitos, Los Caprichos",
+    "artiste": "Francisco de Goya",
+    "annee": "1799",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_-_Goya_-_Caprichos_-_No._49_-_Duendecitos.jpg",
+    "equivalent": "",
+    "zone": "CM,AN"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.6,
+     37.18
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-gerion",
+    "nom": "Géryon",
+    "autres_noms": "Gerión",
+    "famille": "geant",
+    "icone": "hydra",
+    "lieu": "Érythée, l'île de Cadix",
+    "commune": "l'île de Cadix",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "VIIe siècle av. J.-C.",
+    "texte": "Trois corps, six bras, un seul ventre selon certains. Il élevait des vaches rouges au bout du monde, avec un chien à deux têtes. Hercule est venu les prendre, sur ordre. Il a tué le chien, le vacher, et Géryon d'une seule flèche dans trois fronts. Puis il a ramené le troupeau à pied jusqu'en Grèce. Les vaches n'ont pas été consultées.",
+    "survie": "Se mettre d'accord avec soi-même.",
+    "verite": "Hésiode le cite déjà. Les Grecs plaçaient son île, Érythée, à côté de Gadès, l'actuelle Cadix.",
+    "sources": "https://fr.wikipedia.org/wiki/G%C3%A9ryon",
+    "oeuvre": "Héraclès contre Géryon, amphore",
+    "artiste": "photo E Group",
+    "annee": "VIe siècle av. J.-C.",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Heracles_Geryon_Louvre_F55.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.292,
+     36.529
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-cortijojurado",
+    "nom": "Le Cortijo Jurado",
+    "autres_noms": "Casa Encantada de Campanillas",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Campanillas, Málaga",
+    "commune": "Málaga",
+    "code_insee": "",
+    "departement": "Andalousie",
+    "code_dep": "AN",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Trois cent soixante-cinq fenêtres, une par jour. On dit que des jeunes filles des environs ont disparu, et qu'un souterrain menait à la maison d'une autre bonne famille. On a cherché le souterrain. On a cherché les jeunes filles. On a trouvé des graffitis et des gens qui cherchaient. Un hôtel de luxe était prévu. Il n'a pas fini non plus.",
+    "survie": "Compter les fenêtres depuis la route.",
+    "verite": "Manoir de la famille Heredia, en ruine. Aucun document ne confirme les disparitions.",
+    "sources": "https://es.wikipedia.org/wiki/Cortijo_Jurado",
+    "oeuvre": "Le Cortijo Jurado",
+    "artiste": "photo Daniel Capilla",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cortijo_Jurado_from_the_Cerro_Vallejo_Forest_Park.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.5295,
+     36.7126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-dracoca",
+    "nom": "Le Dragon de na Coca",
+    "autres_noms": "El Drac de na Coca",
+    "famille": "dragon",
+    "icone": "lizardman",
+    "lieu": "Palma, Majorque",
+    "commune": "Majorque",
+    "code_insee": "",
+    "departement": "Îles Baléares",
+    "code_dep": "IB",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1776",
+    "texte": "La nuit, dans les rues de Palma, quelque chose mangeait les bébés. Le capitaine Coch rentrait de chez sa fiancée. Il l'a vu, il l'a tué, et il est remonté lui offrir le corps. C'était sa façon de dire bonsoir. On l'a empaillé. C'est un crocodile, sans doute descendu d'un bateau. Il est petit. La fiancée a été très polie.",
+    "survie": "Apporter plutôt des fleurs.",
+    "verite": "Le crocodile embaumé est exposé au Musée d'art sacré de Majorque.",
+    "sources": "https://ca.wikipedia.org/wiki/Drac_de_na_Coca",
+    "oeuvre": "Le Dragon de na Coca",
+    "artiste": "photo Joan Gené",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Drac_de_na_Coca_%281%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.648,
+     39.567
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-fameliar",
+    "nom": "Le Fameliar",
+    "autres_noms": "Es fameliar",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Pont de Santa Eulària, Ibiza",
+    "commune": "Ibiza",
+    "code_insee": "",
+    "departement": "Îles Baléares",
+    "code_dep": "IB",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "La nuit de la Saint-Jean, sous le vieux pont, on cueille une herbe qui ne pousse que ce soir-là. On la met dans une bouteille noire. Quand on ouvre, un petit être sort, très maigre, et il crie : du travail ou à manger ! Il bâtit un mur en une heure. Il mange tout l'hiver. Il faut vite lui donner autre chose à faire. Lui demander de blanchir de la laine noire, par exemple.",
+    "survie": "Ne pas déboucher.",
+    "verite": "Lutin des Pityuses. À Ibiza, on lui attribue les murs trop bien faits.",
+    "sources": "https://ca.wikipedia.org/wiki/Fameliar",
+    "oeuvre": "Kobold",
+    "artiste": "JNL",
+    "annee": "XXIe siècle",
+    "licence": "FAL",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kobold_artlibre_jnl.jpg",
+    "equivalent": "un kobold allemand",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.44,
+     38.985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-dimonis",
+    "nom": "Les Dimonis",
+    "autres_noms": "Els dimonis de Sant Antoni",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Sa Pobla, Majorque",
+    "commune": "Majorque",
+    "code_insee": "",
+    "departement": "Îles Baléares",
+    "code_dep": "IB",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "1365",
+    "texte": "Le 16 janvier, on allume des feux dans les rues et les démons dansent autour. Ils sont venus tenter saint Antoine, qui lisait. Ils ont essayé tout. L'or, les femmes, le bruit. Il lisait. Aujourd'hui ils ont des cornes, des peaux, des pétards, et on mange des tourtes à l'anguille. Le saint lit toujours. Il doit bien aimer ce livre.",
+    "survie": "Sauter le feu. Prendre de la tourte.",
+    "verite": "Fête connue à Sa Pobla depuis 1365. Plusieurs villages de l'île ont leurs propres démons.",
+    "sources": "https://ca.wikipedia.org/wiki/Cultura_del_foc_a_Mallorca",
+    "oeuvre": "Dimoni de Sant Joan",
+    "artiste": "photo Antoni Picornell",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:20190829_-_Dimoni_de_Sant_Joan.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.0211,
+     39.7689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-comtemal",
+    "nom": "Le Comte Mal",
+    "autres_noms": "El Comte Mal",
+    "famille": "cheval",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Galatzó, Majorque",
+    "commune": "Majorque",
+    "code_insee": "",
+    "departement": "Îles Baléares",
+    "code_dep": "IB",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Ramon Burgues Safortesa était un mauvais seigneur, et sa mère elle-même l'a maudit. Il galope la nuit autour du Galatzó sur un cheval noir en flammes vertes. Il cherche une bergère qui lui a échappé. Le domaine appartient maintenant à la commune, et l'entrée est gratuite. Il ne s'y habitue pas.",
+    "survie": "Laisser passer. Ne pas demander l'addition.",
+    "verite": "Le deuxième comte de Santa Maria de Formiguera (1627-1694) fut un vrai tyran, en procès avec tous ses villages.",
+    "sources": "https://ca.wikipedia.org/wiki/Ramon_Burgues_Safortesa_i_Pacs_Fuster",
+    "oeuvre": "Lenore",
+    "artiste": "Frank Kirchbach",
+    "annee": "1896",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lenore-Kirchbach.jpg",
+    "equivalent": "le cavalier de Lenore",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.5,
+     39.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-esvedra",
+    "nom": "Es Vedrà",
+    "autres_noms": "",
+    "famille": "pierre",
+    "icone": "island",
+    "lieu": "Sant Josep de sa Talaia, Ibiza",
+    "commune": "Ibiza",
+    "code_insee": "",
+    "departement": "Îles Baléares",
+    "code_dep": "IB",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1855 (Francesc Palau)",
+    "texte": "Un rocher de quatre cents mètres, seul dans la mer. Un géant y vivait et mangeait les pêcheurs. Deux frères lui ont offert un oursin vivant. Un moine y passait ses journées à voir des dames de lumière. On dit que les boussoles s'y trompent, que les sirènes d'Ulysse y chantaient. Il y a des chèvres. Elles sont au courant de tout.",
+    "survie": "Regarder d'en face, au coucher du soleil.",
+    "verite": "Le père Palau, carme béatifié en 1988, a raconté ses visions sur l'îlot. L'anomalie magnétique n'a jamais été mesurée.",
+    "sources": "https://es.wikipedia.org/wiki/Isla_de_Es_Vedr%C3%A1",
+    "oeuvre": "Es Vedrà",
+    "artiste": "photo A.Savin",
+    "annee": "XXIe siècle",
+    "licence": "FAL",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ibiza_sunset_at_Es_Vedr%C3%A0_asv2023-04_img2.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.1972,
+     38.8664
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-xoroi",
+    "nom": "La Grotte d'en Xoroi",
+    "autres_noms": "Cova d'en Xoroi",
+    "famille": "sacre",
+    "icone": "cave-entrance",
+    "lieu": "Cala en Porter, Minorque",
+    "commune": "Minorque",
+    "code_insee": "",
+    "departement": "Îles Baléares",
+    "code_dep": "IB",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Xoroi, l'homme sans oreilles, venait de la mer. Il a enlevé une jeune fille la veille de ses noces et il a disparu. Un jour il a neigé. Il neige très peu à Minorque, et il n'y avait pas pensé. On a suivi ses pas jusqu'à la falaise. Ils avaient trois enfants. Il a sauté dans la mer. Elle a pleuré, on n'a pas su pour qui. C'est une discothèque.",
+    "survie": "Consulter la météo.",
+    "verite": "La grotte s'ouvre à vingt-cinq mètres au-dessus de l'eau. Le bar y est ouvert depuis les années 1960.",
+    "sources": "https://ca.wikipedia.org/wiki/Cova_d'en_Xoroi",
+    "oeuvre": "Cova d’en Xoroi",
+    "artiste": "photo Paul Lakin",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Caves_of_Xoroi%2C_Cala_en_Porter_IMG_4205_-_panoramio.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.13,
+     39.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-guayota",
+    "nom": "Guayota",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "dragon-breath",
+    "lieu": "Teide, Tenerife",
+    "commune": "Tenerife",
+    "code_insee": "",
+    "departement": "Îles Canaries",
+    "code_dep": "ICA",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Tradition guanche",
+    "texte": "Il a volé le soleil et il l'a mis dans le volcan. Il a fait nuit. Les Guanches ont supplié Achamán, qui s'est battu avec lui, a repris le soleil, et a bouché le trou avec Guayota dedans. Le bouchon est clair, en haut : c'est la petite pointe du sommet. De temps en temps il souffle. On surveille le bouchon depuis l'observatoire.",
+    "survie": "Allumer un feu, qu'il vous croie déjà en enfer.",
+    "verite": "Récit des anciens habitants de Tenerife. On allumait des feux pendant les éruptions pour qu'il passe son chemin.",
+    "sources": "https://fr.wikipedia.org/wiki/Guayota",
+    "oeuvre": "Lucifer",
+    "artiste": "G. H. Frezza",
+    "annee": "1704",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lucifer_%28the_morning_star%29._Engraving_by_G.H._Frezza%2C_1704%2C_Wellcome_V0035916.jpg",
+    "equivalent": "Lucifer",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.6424,
+     28.2724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-tibicena",
+    "nom": "Les Tibicenas",
+    "autres_noms": "Tibicenas, guacanchas",
+    "famille": "bete",
+    "icone": "direwolf",
+    "lieu": "Grande Canarie, repère au centre",
+    "commune": "repère au centre",
+    "code_insee": "",
+    "departement": "Îles Canaries",
+    "code_dep": "ICA",
+    "region": "Espagne",
+    "precision": "indicatif",
+    "attestation": "XVe siècle",
+    "texte": "De grands chiens laineux, noirs, aux yeux rouges, qui sortent de grottes profondes. Ce sont les enfants de Guayota. Ils attaquent les troupeaux, et les gens la nuit. Il y a une montagne du nom de Tibicena, avec un village creusé dedans. Les habitants connaissaient l'adresse et ils y vivaient tout de même. Le loyer devait être intéressant.",
+    "survie": "Rentrer les chèvres. Et soi-même.",
+    "verite": "Le mont des Tibicenas, à Telde, garde un village troglodyte des anciens Canariens.",
+    "sources": "https://fr.wikipedia.org/wiki/Tibicena",
+    "oeuvre": "Anubis",
+    "artiste": "photo Gary Todd",
+    "annee": "IIIe-Ier siècle av. J.-C.",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dog-god_Anubis%2C_silver%2C_3rd-1st_century_BC_%2828345634831%29.jpg",
+    "equivalent": "Anubis, dieu chien d’Égypte",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.6,
+     27.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-mafasca",
+    "nom": "La Lumière de Mafasca",
+    "autres_noms": "La Luz de Mafasca",
+    "famille": "spectre",
+    "icone": "candle-flame",
+    "lieu": "Plaine de Mafasca, Fuerteventura",
+    "commune": "Fuerteventura",
+    "code_insee": "",
+    "departement": "Îles Canaries",
+    "code_dep": "ICA",
+    "region": "Espagne",
+    "precision": "commune",
+    "attestation": "XIXe siècle",
+    "texte": "Deux bergers avaient faim et pas de bois. Ils ont pris une croix au bord du chemin pour griller un mouton. Une petite lumière est sortie des braises. Elle suit les voyageurs depuis. Elle grandit, elle rétrécit, elle se pose sur l'épaule des chameaux. Elle ne fait aucun mal. On jure qu'elle attend qu'on lui rende sa croix.",
+    "survie": "Marcher. Ne pas chanter de moqueries.",
+    "verite": "Feu follet de la plaine d'Antigua. Beaucoup d'habitants de l'île disent l'avoir vu.",
+    "sources": "https://es.wikipedia.org/wiki/Luz_de_Mafasca",
+    "oeuvre": "Irrlicht",
+    "artiste": "Georg Janny",
+    "annee": "1922",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Georg_Janny_Irrlicht_1922.jpg",
+    "equivalent": "un feu follet",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -14.05,
+     28.39
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-garoe",
+    "nom": "Le Garoé, l'arbre fontaine",
+    "autres_noms": "El Árbol Santo",
+    "famille": "foret",
+    "icone": "willow-tree",
+    "lieu": "San Andrés, El Hierro",
+    "commune": "El Hierro",
+    "code_insee": "",
+    "departement": "Îles Canaries",
+    "code_dep": "ICA",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Une île sans source, et un arbre qui pleuvait. L'eau du brouillard coulait des feuilles dans des trous creusés au pied. Quand les Espagnols ont débarqué, les habitants ont caché l'arbre sous des branches. L'ennemi avait soif. Une jeune fille amoureuse, Agarfa, a dit où il était. On l'a punie. L'arbre est tombé en 1610, pendant une tempête. Un autre a été replanté. Il fait de son mieux.",
+    "survie": "Boire. Ne rien dire.",
+    "verite": "Un laurier planté en 1957 capte toujours la brume et remplit les vieux bassins.",
+    "sources": "https://es.wikipedia.org/wiki/Garo%C3%A9",
+    "oeuvre": "Le Garoé, El Hierro",
+    "artiste": "photo Alzur000",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0 ES",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%C3%81rbol_Garo%C3%A9.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.9439,
+     27.7986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-lercaro",
+    "nom": "La Maison Lercaro",
+    "autres_noms": "Casa Lercaro",
+    "famille": "ville",
+    "icone": "ghost",
+    "lieu": "San Cristóbal de La Laguna, Tenerife",
+    "commune": "Tenerife",
+    "code_insee": "",
+    "departement": "Îles Canaries",
+    "code_dep": "ICA",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "XVIe siècle",
+    "texte": "Catalina devait épouser un vieil homme riche. Le jour du mariage, en robe, elle s'est jetée dans le puits de la cour. On n'a pas voulu l'enterrer à l'église, alors on l'a mise dans une chambre. La maison est un musée. Les gardiens ferment une porte, elle est ouverte. Elle ne dérange jamais les collections. C'est la meilleure employée.",
+    "survie": "La saluer en sortant.",
+    "verite": "Belle maison de 1593, aujourd'hui Musée d'histoire de Tenerife. Aucun document ne parle de cette Catalina.",
+    "sources": "https://es.wikipedia.org/wiki/Museo_de_Historia_y_Antropolog%C3%ADa_de_Tenerife",
+    "oeuvre": "La Maison Lercaro, La Laguna",
+    "artiste": "photo Mélanie Huguet",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0 ES",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:San_Crist%C3%B3bal_de_La_Laguna_-_fa%C3%A7ade_du_Palacio_de_Lercaro.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.3147,
+     28.4886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-ceuta",
+    "nom": "La Colonne d'Hercule, à Ceuta",
+    "autres_noms": "Abyla, le mont Hacho",
+    "famille": "pierre",
+    "icone": "giant",
+    "lieu": "Mont Hacho, Ceuta",
+    "commune": "Ceuta",
+    "code_insee": "",
+    "departement": "Ceuta",
+    "code_dep": "CEU",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "Antiquité",
+    "texte": "L'Europe et l'Afrique se touchaient. Hercule passait par là avec des vaches et il était pressé. Il a écarté les deux montagnes à la main, et la mer est entrée. Il a écrit : rien au-delà. C'était pour rendre service. Tout le monde est allé voir quand même. Une colonne ici, l'autre à Gibraltar. Il n'est pas revenu les chercher.",
+    "survie": "Aller voir au-delà. Prévenir quelqu'un.",
+    "verite": "L'antique Abyla est le mont Hacho ou, selon d'autres, le djebel Moussa voisin, au Maroc.",
+    "sources": "https://es.wikipedia.org/wiki/Monte_Hacho",
+    "oeuvre": "Les Colonnes d’Hercule, Ceuta",
+    "artiste": "photo This file is a work by Takashi kurita . Plea",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ceuta-20140920-00333.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.2867,
+     35.8969
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "es-melilla",
+    "nom": "Les Grottes du Conventico",
+    "autres_noms": "Cuevas del Conventico",
+    "famille": "sacre",
+    "icone": "stalagtite",
+    "lieu": "Melilla la Vieja",
+    "commune": "Melilla la Vieja",
+    "code_insee": "",
+    "departement": "Melilla",
+    "code_dep": "MEL",
+    "region": "Espagne",
+    "precision": "site",
+    "attestation": "1774-1775 (siège)",
+    "texte": "Cent jours de siège, et le sultan du Maroc dehors, avec ses canons. Toute la ville est descendue dans les grottes, sous le couvent. On a dormi là, on a eu peur, des enfants y sont nés. Quand les gens sont remontés, il ne restait plus grand-chose à habiter. Une sortie donne sur une petite crique. L'eau y est très bleue. Elle n'avait rien remarqué.",
+    "survie": "Compter les marches en descendant.",
+    "verite": "Grottes agrandies par l'homme sur trois niveaux, avec sortie sur la crique des Galápagos. Le siège dura de décembre 1774 à mars 1775.",
+    "sources": "https://es.wikipedia.org/wiki/Cuevas_del_Conventico",
+    "oeuvre": "Melilla la Vieja, la crique",
+    "artiste": "photo Miguel González Novo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Frente_de_Tr%C3%A1pana_desde_el_baluarte_de_la_Concepci%C3%B3n.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.9345,
+     35.2945
+    ]
+   }
+  }
+ ]
+}

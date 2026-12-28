@@ -1,0 +1,377 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>d’Espagne</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>d’Espagne</span></small>",
+   "Tous les départements": "Toutes les régions",
+   "Choisissez un département": "Choisissez une région",
+   "Aucun département ne correspond.": "Aucune région ne correspond.",
+   "Département, créature, lieu": "Région, créature, lieu",
+   "Départements": "Régions",
+   "Département": "Région",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par région : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Régions » : choisissez-en une, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Spain</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Spain</span></small>",
+   "Tous les départements": "All regions",
+   "Choisissez un département": "Choose a region",
+   "Aucun département ne correspond.": "No region matches.",
+   "Département, créature, lieu": "Region, creature, place",
+   "Départements": "Regions",
+   "Département": "Region",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per region: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Regions”: pick one, and night falls on the others.",
+   "Galice": "Galicia",
+   "Asturies": "Asturias",
+   "Cantabrie": "Cantabria",
+   "Pays basque": "Basque Country",
+   "Navarre": "Navarre",
+   "La Rioja": "La Rioja",
+   "Aragon": "Aragon",
+   "Catalogne": "Catalonia",
+   "Castille-et-León": "Castile and León",
+   "Madrid": "Madrid",
+   "Castille-La Manche": "Castilla–La Mancha",
+   "Estrémadure": "Extremadura",
+   "Communauté valencienne": "Valencian Community",
+   "Murcie": "Murcia",
+   "Andalousie": "Andalusia",
+   "Îles Baléares": "Balearic Islands",
+   "Îles Canaries": "Canary Islands",
+   "Ceuta": "Ceuta",
+   "Melilla": "Melilla",
+   "1 à 3": "1 to 3",
+   "4 à 6": "4 to 6",
+   "7 et plus": "7 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "es-santacompana": [
+   "spectre1",
+   "spectre3"
+  ],
+  "es-cocaredondela": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-romasanta": [
+   "loup2",
+   "loup3"
+  ],
+  "es-meiga": [
+   "spectre4",
+   "chat2"
+  ],
+  "es-torrehercule": [
+   "chateau1",
+   "chateau3"
+  ],
+  "es-teixido": [
+   "spectre3",
+   "fee2"
+  ],
+  "es-cuelebre": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-nuberu": [
+   "geant2",
+   "geant4"
+  ],
+  "es-xana": [
+   "fee1",
+   "fee3"
+  ],
+  "es-trasgu": [
+   "lutin3",
+   "lutin1"
+  ],
+  "es-busgosu": [
+   "chevre1",
+   "chevre2"
+  ],
+  "es-ojancanu": [
+   "geant2",
+   "geant4"
+  ],
+  "es-anjana": [
+   "fee1",
+   "fee3"
+  ],
+  "es-lierganes": [
+   "baveux1",
+   "dragon_eau2"
+  ],
+  "es-trenti": [
+   "dragon_feu",
+   "foret3"
+  ],
+  "es-mari": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "es-olentzero": [
+   "spectre4",
+   "spectre2"
+  ],
+  "es-gaueko": [
+   "loup1",
+   "meute"
+  ],
+  "es-zugarramurdi": [
+   "spectre4",
+   "chat2"
+  ],
+  "es-mielotxin": [
+   "geant1",
+   "geant3"
+  ],
+  "es-gallina": [
+   "fauve1",
+   "fauve2"
+  ],
+  "es-clavijo": [
+   "cheval3",
+   "chasse1"
+  ],
+  "es-belchite": [
+   "ville1",
+   "ville3"
+  ],
+  "es-trasmoz": [
+   "chateau1",
+   "chateau3"
+  ],
+  "es-duendezaragoza": [
+   "lutin4",
+   "lutin3"
+  ],
+  "es-dip": [
+   "loup1",
+   "meute"
+  ],
+  "es-estruch": [
+   "spectre1",
+   "spectre3"
+  ],
+  "es-santjordi": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-pesanta": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "es-donaigua": [
+   "noyade",
+   "spectre3"
+  ],
+  "es-martorell": [
+   "pierre2",
+   "pierre1"
+  ],
+  "es-cuevasalamanca": [
+   "sacre1",
+   "sacre2"
+  ],
+  "es-colacho": [
+   "diable",
+   "spectre4"
+  ],
+  "es-lagunanegra": [
+   "eau2",
+   "noyade"
+  ],
+  "es-ochate": [
+   "sacre3",
+   "spectre1"
+  ],
+  "es-aqueducsegovie": [
+   "pierre2",
+   "pierre1"
+  ],
+  "es-sanabria": [
+   "eau3",
+   "noyade"
+  ],
+  "es-ratonperez": [
+   "lutin2",
+   "pierre1"
+  ],
+  "es-linares": [
+   "spectre3",
+   "fee2"
+  ],
+  "es-septcheminees": [
+   "spectre1",
+   "spectre2"
+  ],
+  "es-chienescorial": [
+   "loup1",
+   "meute"
+  ],
+  "es-geantsmoulins": [
+   "geant2",
+   "geant4"
+  ],
+  "es-ciudadencantada": [
+   "pierre2",
+   "pierre1"
+  ],
+  "es-coco": [
+   "spectre2",
+   "spectre4"
+  ],
+  "es-hombrepalo": [
+   "spectre4",
+   "spectre2"
+  ],
+  "es-pozoairon": [
+   "eau2",
+   "noyade"
+  ],
+  "es-serrana": [
+   "geant2",
+   "geant4"
+  ],
+  "es-calzadilla": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-jarramplas": [
+   "spectre4",
+   "spectre2"
+  ],
+  "es-dracpatriarca": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-roldan": [
+   "ogre1",
+   "ogre2"
+  ],
+  "es-peniscola": [
+   "ankou",
+   "spectre3"
+  ],
+  "es-mussona": [
+   "fauve1",
+   "foret2"
+  ],
+  "es-bolnuevo": [
+   "pierre2",
+   "pierre1"
+  ],
+  "es-tragantia": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-lagartojaen": [
+   "serpent2",
+   "dragon4"
+  ],
+  "es-alhambra": [
+   "chateau1",
+   "chateau3"
+  ],
+  "es-belmez": [
+   "spectre2",
+   "spectre4"
+  ],
+  "es-susona": [
+   "sacre3",
+   "spectre1"
+  ],
+  "es-martinico": [
+   "lutin1",
+   "ville2"
+  ],
+  "es-gerion": [
+   "geant2",
+   "geant4"
+  ],
+  "es-cortijojurado": [
+   "ville1",
+   "ville3"
+  ],
+  "es-dracoca": [
+   "dragon1",
+   "dragon4"
+  ],
+  "es-fameliar": [
+   "lutin4",
+   "lutin3"
+  ],
+  "es-dimonis": [
+   "diable",
+   "spectre4"
+  ],
+  "es-comtemal": [
+   "cheval3",
+   "chasse1"
+  ],
+  "es-esvedra": [
+   "pierre2",
+   "pierre1"
+  ],
+  "es-xoroi": [
+   "sacre1",
+   "sacre2"
+  ],
+  "es-guayota": [
+   "dragon_feu",
+   "dragon2"
+  ],
+  "es-tibicena": [
+   "loup3",
+   "loup2"
+  ],
+  "es-mafasca": [
+   "spectre3",
+   "fee2"
+  ],
+  "es-garoe": [
+   "foret1",
+   "foret3"
+  ],
+  "es-lercaro": [
+   "spectre1",
+   "spectre2"
+  ],
+  "es-ceuta": [
+   "geant1",
+   "geant3"
+  ],
+  "es-melilla": [
+   "sacre1",
+   "sacre2"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1 à 3"
+  ],
+  [
+   4,
+   "#a5482a",
+   "4 à 6"
+  ],
+  [
+   7,
+   "#e2602c",
+   "7 et plus"
+  ]
+ ]
+}

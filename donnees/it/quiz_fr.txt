@@ -1,0 +1,28 @@
+it-pontsaintmartin|Qui a traversé le premier le pont de saint Martin ?|Un petit chien|Le diable|Un évêque|Une charrette de foin|Il a eu le pain.
+it-orta|Sur quoi Jules a-t-il traversé le lac d'Orta ?|Sur son manteau|Sur un dragon|À la nage|Sur une planche|Il ramait avec son bâton.
+it-tarantasio|Quelle entreprise a trouvé du gaz là où vivait Tarantasio ?|Celle au chien à six pattes|Une boulangerie|Une usine de pianos|La poste|L'odeur, c'était donc cela.
+it-badalisc|Que raconte le Badalisc sur la place ?|Ce que les gens ont fait dans l'année|Le temps qu'il fera|Sa vie|Une recette|En vers. Avec les détails.
+it-laurin|Quel moment Laurin a-t-il oublié dans sa malédiction ?|Le soir|Noël|L'heure du thé|Le lundi|À six heures, tout devient rose.
+it-resia|Qu'entend-on sonner l'hiver au lac de Resia ?|Des cloches retirées en 1950|Un téléphone|Un réveil|Des grelots|Elles ne sont pas au courant.
+it-torcello|Qui attend sur le pont de Torcello le 24 décembre ?|Un chat noir|Le Père Noël|Un officier|Un notaire|Il n'y a pas de parapet.
+it-benandanti|Avec quoi se battent les Benandanti ?|Du fenouil|Des épées|Des fourches|Des arguments|Les sorciers ont du sorgho.
+it-azzurrina|Pourquoi l'appelait-on Azzurrina ?|Ses cheveux teints devenaient bleus|Elle avait froid|Elle aimait la mer|Elle portait un chapeau|On entend encore la balle.
+it-chimere|Qu'a-t-on remis à l'envers sur la Chimère d'Arezzo ?|La queue|La tête|Une patte|L'étiquette|Le serpent mord la chèvre.
+it-galgano|Qu'a planté Galgano dans le rocher ?|Son épée|Un drapeau|Un clou|Un olivier|Comme dans du beurre.
+it-loupgubbio|Quel accord François a-t-il passé avec le loup ?|La ville le nourrit, il ne mange personne|Il garde les moutons|Il part à la mer|Il chante le dimanche|Il a mis sa patte dans la main.
+it-befana|Pourquoi la Befana n'a-t-elle pas suivi les Rois mages ?|Elle avait du ménage|Elle dormait|Elle avait mal aux pieds|Il pleuvait|Elle le regrette encore.
+it-loreto|Comment la maison de Nazareth est-elle arrivée à Lorette ?|Portée par des anges|Par le train|En kit|À dos d'âne|Elle s'est posée au milieu de la route.
+it-pasquin|Que fait la statue de Pasquin ?|Elle se moque du pape|Elle pleure|Elle donne l'heure|Elle tourne|Elle n'a plus de nez et dit ce qu'elle pense.
+it-veritabocca|Pourquoi la Bouche de la Vérité est-elle vexée ?|Une femme l'a trompée sans mentir|Elle a faim|Elle a perdu une dent|On l'a peinte|Elle ne mord plus personne.
+it-casteldellovo|Que tient debout le Castel dell'Ovo ?|Un œuf|Un géant|La reine|L'habitude|Personne ne l'a revu. On marche doucement.
+it-crocodilenaples|Que faisait le crocodile du Castel Nuovo ?|Il faisait disparaître les prisonniers|Il gardait la porte|Il amusait la cour|Il pondait|Le roi a trouvé cela pratique.
+it-colapesce|Que fait Colapesce au fond de la mer ?|Il tient la Sicile|Il dort|Il cherche la couronne|Il élève des thons|Quand il change d'épaule, l'île tremble.
+it-polypheme|Quel nom Ulysse a-t-il donné à Polyphème ?|Personne|Hercule|Le facteur|Ulysse|Les voisins se sont recouchés.
+it-mamuthones|Que portent les Mamuthones sur le dos ?|Trente kilos de cloches|Des ailes|Un mouton vivant|Leurs enfants|Ils sautent en même temps. Personne ne parle.
+it-montprama|Sur quoi a buté la charrue d'un paysan sarde en 1974 ?|La tête d'un géant|Un trésor|Une mine|Un œuf|Elle avait des cercles à la place des yeux.
+=|10|La Bouche de la Vérité vous rend la main|Dix doigts. Elle a vérifié.
+=|8|Le munaciello a laissé des pièces dans votre poche|N'en parlez pas.
+=|6|Vous êtes à mi-chemin entre Charybde et Scylla|Elles ont toutes les deux un créneau.
+=|4|Circé vous ressert du vin|Vous avez une jolie petite queue.
+=|2|Quelqu'un est assis sur votre poitrine|Il compte les brins du balai. Il en est à deux.
+=|0|Personne vous a aidé|Il s'appelait Ulysse. Il a pris le fromage.

@@ -1,0 +1,92 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>du Vatican</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>du Vatican</span></small>",
+   "Tous les départements": "Tous les quartiers",
+   "Choisissez un département": "Choisissez un quartier",
+   "Aucun département ne correspond.": "Aucun quartier ne correspond.",
+   "Département, créature, lieu": "Quartier, créature, lieu",
+   "Départements": "Quartiers",
+   "Département": "Quartier",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par quartier : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Quartiers » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Vatican City</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Vatican City</span></small>",
+   "Tous les départements": "All quarters",
+   "Choisissez un département": "Choose a quarter",
+   "Aucun département ne correspond.": "No quarter matches.",
+   "Département, créature, lieu": "Quarter, creature, place",
+   "Départements": "Quarters",
+   "Département": "Quarter",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per quarter: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Quarters”: pick one, and night falls on the others.",
+   "Place Saint-Pierre": "Saint Peter’s Square",
+   "Basilique Saint-Pierre": "Saint Peter’s Basilica",
+   "Palais et musées": "Palace and Museums",
+   "Jardins du Vatican": "Vatican Gardens",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "va-hanno": [
+   "fauve1",
+   "fauve2"
+  ],
+  "va-boavatican": [
+   "dragon1",
+   "dragon4"
+  ],
+  "va-dragongregoire": [
+   "dragon1",
+   "dragon4"
+  ],
+  "va-papesse": [
+   "spectre4",
+   "spectre2"
+  ],
+  "va-laocoon": [
+   "dragon_eau1",
+   "eau3"
+  ],
+  "va-obelisque": [
+   "pierre2",
+   "pierre1"
+  ],
+  "va-necropole": [
+   "sacre3",
+   "spectre1"
+  ],
+  "va-chronoviseur": [
+   "ville1",
+   "ville3"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

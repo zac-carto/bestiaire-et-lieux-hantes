@@ -1,0 +1,232 @@
+{
+ "ui": {
+  "fr": {
+   "titre-seuil": "Bestiaire <small>et lieux hantés<br>du Portugal</small>",
+   "titre-carte": "Bestiaire <small>et lieux hantés <span>du Portugal</span></small>",
+   "Tous les départements": "Tous les districts",
+   "Choisissez un département": "Choisissez un district",
+   "Aucun département ne correspond.": "Aucun district ne correspond.",
+   "Département, créature, lieu": "District, créature, lieu",
+   "Départements": "Districts",
+   "Département": "District",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Nombre de légendes par district : créatures et lieux",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "« Districts » : choisissez-en un, la nuit tombe sur les autres."
+  },
+  "en": {
+   "titre-seuil": "Bestiary <small>and haunted places<br>of Portugal</small>",
+   "titre-carte": "Bestiary <small>and haunted places <span>of Portugal</span></small>",
+   "Tous les départements": "All districts",
+   "Choisissez un département": "Choose a district",
+   "Aucun département ne correspond.": "No district matches.",
+   "Département, créature, lieu": "District, creature, place",
+   "Départements": "Districts",
+   "Département": "District",
+   "Nombre de légendes par département : créatures (régionales comprises) et lieux": "Number of legends per district: creatures and places",
+   "« Départements » : choisissez le vôtre, la nuit tombe sur les autres.": "“Districts”: pick one, and night falls on the others.",
+   "Viana do Castelo": "Viana do Castelo",
+   "Braga": "Braga",
+   "Vila Real": "Vila Real",
+   "Bragance": "Bragança",
+   "Porto": "Porto",
+   "Aveiro": "Aveiro",
+   "Viseu": "Viseu",
+   "Guarda": "Guarda",
+   "Coimbra": "Coimbra",
+   "Castelo Branco": "Castelo Branco",
+   "Leiria": "Leiria",
+   "Santarém": "Santarém",
+   "Lisbonne": "Lisbon",
+   "Portalegre": "Portalegre",
+   "Setúbal": "Setúbal",
+   "Évora": "Évora",
+   "Beja": "Beja",
+   "Faro (Algarve)": "Faro (Algarve)",
+   "Açores": "Azores",
+   "Madère": "Madeira",
+   "3 et plus": "3 and more"
+  }
+ },
+ "mots": {
+  "en": {}
+ },
+ "cris": {
+  "pt-cocamoncao": [
+   "dragon1",
+   "dragon4"
+  ],
+  "pt-lethes": [
+   "eau1",
+   "eau2"
+  ],
+  "pt-barcelos": [
+   "fauve1",
+   "fauve2"
+  ],
+  "pt-farricoco": [
+   "spectre1",
+   "spectre3"
+  ],
+  "pt-misarela": [
+   "pierre2",
+   "pierre1"
+  ],
+  "pt-montalegre": [
+   "spectre4",
+   "chat2"
+  ],
+  "pt-trasgopt": [
+   "lutin3",
+   "lutin1"
+  ],
+  "pt-caretos": [
+   "diable",
+   "spectre4"
+  ],
+  "pt-olharapo": [
+   "geant2",
+   "geant4"
+  ],
+  "pt-alminhas": [
+   "spectre3",
+   "fee2"
+  ],
+  "pt-pedrocem": [
+   "chateau1",
+   "chateau3"
+  ],
+  "pt-bucaco": [
+   "foret2",
+   "foret3"
+  ],
+  "pt-papao": [
+   "ogre2",
+   "baveux2"
+  ],
+  "pt-damapecabra": [
+   "chevre1",
+   "chevre2"
+  ],
+  "pt-lagoaescura": [
+   "eau2",
+   "noyade"
+  ],
+  "pt-inesdecastro": [
+   "spectre2",
+   "spectre4"
+  ],
+  "pt-monsanto": [
+   "pierre2",
+   "pierre1"
+  ],
+  "pt-marafona": [
+   "lavoir",
+   "spectre1"
+  ],
+  "pt-nazare": [
+   "cheval2",
+   "cheval3"
+  ],
+  "pt-almourol": [
+   "chateau1",
+   "chateau3"
+  ],
+  "pt-ofiussa": [
+   "serpent1",
+   "serpent3"
+  ],
+  "pt-corbeaux": [
+   "corbeau1",
+   "corbeau2"
+  ],
+  "pt-sebastiao": [
+   "spectre2",
+   "spectre1"
+  ],
+  "pt-triton": [
+   "dragon_eau1",
+   "eau2"
+  ],
+  "pt-mafra": [
+   "dragon_feu",
+   "spectre4"
+  ],
+  "pt-regaleira": [
+   "eau2",
+   "noyade"
+  ],
+  "pt-beausejour": [
+   "spectre1",
+   "spectre2"
+  ],
+  "pt-lobisomem": [
+   "loup2",
+   "loup3"
+  ],
+  "pt-espichel": [
+   "pierre2",
+   "pierre1"
+  ],
+  "pt-capeladosossos": [
+   "sacre3",
+   "spectre1"
+  ],
+  "pt-geraldo": [
+   "spectre4",
+   "spectre2"
+  ],
+  "pt-saluquia": [
+   "spectre1",
+   "spectre2"
+  ],
+  "pt-cobrabeja": [
+   "dragon_eau2",
+   "eau1"
+  ],
+  "pt-moura": [
+   "eau2",
+   "noyade"
+  ],
+  "pt-sagres": [
+   "eau3",
+   "noyade"
+  ],
+  "pt-setecidades": [
+   "noyade",
+   "spectre3"
+  ],
+  "pt-botelho": [
+   "sacre1",
+   "sacre2"
+  ],
+  "pt-machim": [
+   "spectre4",
+   "spectre2"
+  ],
+  "pt-cavalum": [
+   "cheval1",
+   "cheval4"
+  ]
+ },
+ "classes": [
+  [
+   0,
+   "#171d1d",
+   "aucune"
+  ],
+  [
+   1,
+   "#6b3825",
+   "1"
+  ],
+  [
+   2,
+   "#a5482a",
+   "2"
+  ],
+  [
+   3,
+   "#e2602c",
+   "3 et plus"
+  ]
+ ]
+}

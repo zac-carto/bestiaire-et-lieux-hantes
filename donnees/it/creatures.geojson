@@ -1,0 +1,2957 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-pontsaintmartin",
+    "nom": "Le Pont de saint Martin",
+    "autres_noms": "Pont-Saint-Martin",
+    "famille": "pierre",
+    "icone": "stone-bridge",
+    "lieu": "Pont-Saint-Martin",
+    "commune": "Pont-Saint-Martin",
+    "code_insee": "",
+    "departement": "Vallée d’Aoste",
+    "code_dep": "VA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Ier siècle av. J.-C.",
+    "texte": "Martin rentrait à Tours et la rivière avait pris le pont. Le diable en a proposé un neuf, contre la première âme. Au matin, Martin a jeté un morceau de pain de l'autre côté, et un petit chien a couru. Le diable a disparu dans une odeur de soufre. Chaque carnaval, on pend un diable sous l'arche et on le brûle. Le chien, lui, a eu le pain.",
+    "survie": "Garder du pain sur soi.",
+    "verite": "Arche romaine de trente-six mètres. Le carnaval rejoue la scène, avec la nymphe du Lys et une course de chars.",
+    "sources": "https://fr.wikipedia.org/wiki/Pont-Saint-Martin_(Italie)",
+    "oeuvre": "Le Pont de saint Martin",
+    "artiste": "photo b.roveran",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castelli_valle_d%27Aosta%2C_Pont_Saint_Martin1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.799,
+     45.599
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-masca",
+    "nom": "Les Masche",
+    "autres_noms": "Masca",
+    "famille": "figure",
+    "icone": "witch-face",
+    "lieu": "Langhe, repère à Pocapaglia",
+    "commune": "repère à Pocapaglia",
+    "code_insee": "",
+    "departement": "Piémont",
+    "code_dep": "PI",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "Tradition orale",
+    "texte": "Des femmes ordinaires, avec un livre qu'on ne prête pas. Elles deviennent chat, chèvre ou feuille morte. Elles ne sont pas toujours méchantes, elles sont vexées. Pour mourir, une masca doit donner son pouvoir à quelqu'un. Si personne ne tend la main, elle souffre des jours. On lui a parfois tendu le balai. Il y a des balais qui savent des choses.",
+    "survie": "Saluer. Ne pas prendre ce qu'elle vous tend.",
+    "verite": "Micilina de Pocapaglia fut brûlée, dit-on, au bric d'la masca Micilina. On montre des taches rouges sur la terre.",
+    "sources": "https://it.wikipedia.org/wiki/Masca",
+    "oeuvre": "Sabbat de sorcières",
+    "artiste": "Hans Baldung",
+    "annee": "1508",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Baldung_Hexen_1508_kol.JPG",
+    "equivalent": "des sorcières allemandes",
+    "zone": "PI"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.05,
+     44.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-orta",
+    "nom": "Le Dragon de l'île San Giulio",
+    "autres_noms": "Il drago di Orta",
+    "famille": "dragon",
+    "icone": "sea-serpent",
+    "lieu": "Lac d'Orta",
+    "commune": "Lac d'Orta",
+    "code_insee": "",
+    "departement": "Piémont",
+    "code_dep": "PI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "IVe siècle, selon la légende",
+    "texte": "L'île appartenait aux serpents. Aucun batelier ne voulait y aller. Jules a étendu son manteau sur l'eau, il est monté dessus et il a ramé avec son bâton. Il a dit aux dragons de partir, et ils sont partis. C'est tout. Il a construit sa centième église à la place. Dans la sacristie, on garde une vertèbre énorme. Quelqu'un n'était pas parti.",
+    "survie": "Demander poliment.",
+    "verite": "L'os vient sans doute d'une baleine. Jules, prêtre grec, aurait bâti cent églises avec son frère Julien.",
+    "sources": "https://it.wikipedia.org/wiki/Giulio_di_Orta",
+    "oeuvre": "Dragon ailé, Mundus subterraneus",
+    "artiste": "Athanasius Kircher",
+    "annee": "1665",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Kircher%2C_Athanasius_%E2%80%94_Mundus_Subterraneus_%E2%80%94_Winged_dragon_%28on_the_ground%29_%E2%80%94_1665.jpg",
+    "equivalent": "un dragon de lac, en Suisse",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.3992,
+     45.7964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-sacra",
+    "nom": "La Sacra di San Michele",
+    "autres_noms": "Torre della Bell'Alda",
+    "famille": "sacre",
+    "icone": "spooky-house",
+    "lieu": "Sant'Ambrogio di Torino",
+    "commune": "Sant'Ambrogio di Torino",
+    "code_insee": "",
+    "departement": "Piémont",
+    "code_dep": "PI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Xe siècle",
+    "texte": "Des soldats poursuivaient la belle Alda. Elle a sauté de la tour en priant, et les anges l'ont posée en bas. Au village, personne n'a voulu la croire. Elle est remontée et elle a sauté encore, pour montrer. Les anges n'aiment pas les démonstrations. Le plus gros morceau, dit une vieille plaque, était l'oreille.",
+    "survie": "Ne sauter qu'une fois. Et encore.",
+    "verite": "Abbaye perchée à 962 m, l'une des sources d'Umberto Eco pour Le Nom de la rose. Un escalier y gardait des squelettes de moines.",
+    "sources": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Michel-de-la-Cluse",
+    "oeuvre": "La Sacra di San Michele",
+    "artiste": "photo Federico_Milesi",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sant%27Ambrogio_di_Torino_-_Sacra_di_San_Michele_-_2025-09-29_15-35-04_001.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.3433,
+     45.0978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-turin",
+    "nom": "Turin, ville de magie",
+    "autres_noms": "Gran Madre di Dio",
+    "famille": "ville",
+    "icone": "duality-mask",
+    "lieu": "Turin",
+    "commune": "Turin",
+    "code_insee": "",
+    "departement": "Piémont",
+    "code_dep": "PI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Turin est dans deux triangles : la magie blanche avec Lyon et Prague, la noire avec Londres et San Francisco. On ne sait pas qui a pris la règle. Devant la Gran Madre, une statue tient une coupe et regarde quelque part. C'est là qu'est le Graal. Elle a les yeux vides, on ne voit pas bien où. Les gens du quartier ont creusé un peu.",
+    "survie": "Suivre le regard. Rentrer dîner.",
+    "verite": "Les triangles sont une invention du XXe siècle, dont la ville a fait des visites guidées. L'église date de 1818-1831.",
+    "sources": "https://fr.wikipedia.org/wiki/%C3%89glise_Gran_Madre_di_Dio_de_Turin",
+    "oeuvre": "Gran Madre di Dio, Turin",
+    "artiste": "photo Livioandronico2013",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Chiesa_della_Gran_Madre_di_Dio_%28Torino%29.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.698,
+     45.0625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-triora",
+    "nom": "Triora et la Cabotina",
+    "autres_noms": "La Ca' Botina",
+    "famille": "ville",
+    "icone": "witch-face",
+    "lieu": "Triora, Imperia",
+    "commune": "Imperia",
+    "code_insee": "",
+    "departement": "Ligurie",
+    "code_dep": "LG",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1587-1589",
+    "texte": "Il n'y avait plus de pain, donc il y avait des sorcières. On en a cherché, et on en a trouvé plus de trente, d'abord les pauvres, puis des dames. Quand on est arrivé aux dames, le conseil a trouvé que l'inquisiteur exagérait. Une femme de soixante ans est morte de la torture, une autre est tombée d'une fenêtre. Le village vend maintenant des petites sorcières en peluche. Elles sourient.",
+    "survie": "Partager le pain.",
+    "verite": "La Cabotina est la masure où elles se seraient réunies. Plusieurs des accusées moururent en prison.",
+    "sources": "https://fr.wikipedia.org/wiki/Triora",
+    "oeuvre": "Triora",
+    "artiste": "photo Eric Borda",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://www.flickr.com/photos/eric81/48313337212",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7633,
+     43.9925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-basilicgenes",
+    "nom": "Le Basilic de Gênes",
+    "autres_noms": "Il basilisco di San Siro",
+    "famille": "dragon",
+    "icone": "spiked-dragon-head",
+    "lieu": "Vico San Pietro della Porta, Gênes",
+    "commune": "Gênes",
+    "code_insee": "",
+    "departement": "Ligurie",
+    "code_dep": "LG",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "IVe siècle, selon la légende",
+    "texte": "Il vivait dans le puits de l'église et il tuait par l'haleine. L'évêque Siro a prié trois jours, puis il a descendu un seau. Le basilic est monté dedans. Siro lui a montré la mer avec son bâton, et la bête y est allée toute seule. Les Génois se méfient encore : c'était la première fois que quelqu'un sortait quelque chose de leur ville sans payer.",
+    "survie": "Ne pas se pencher. Descendre le seau.",
+    "verite": "Un relief et une plaque de 1580 rappellent l'histoire dans la vieille ville. On y a vu une image de l'hérésie arienne.",
+    "sources": "https://it.wikipedia.org/wiki/Siro_di_Genova",
+    "oeuvre": "Saint Syr et le basilic",
+    "artiste": "Pierfrancesco Sacchi, photo Bbruno",
+    "annee": "1516",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Polittico_S_Siro_01.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.9307,
+     44.4112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-tarantasio",
+    "nom": "Tarantasio",
+    "autres_noms": "Il drago Tarantasio",
+    "famille": "dragon",
+    "icone": "sea-dragon",
+    "lieu": "Ancien lac Gerundo, vers Lodi",
+    "commune": "vers Lodi",
+    "code_insee": "",
+    "departement": "Lombardie",
+    "code_dep": "LM",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "XIIe-XIIIe siècle",
+    "texte": "Il y avait un lac entre Lodi et Crémone, et un dragon dedans, qui sentait mauvais et mangeait les enfants. On a asséché le lac. Il n'y avait plus de dragon. On a gardé une côte dans une église, longue de plus d'un mètre. La boîte de pétrole ENI a trouvé du gaz juste là et a pris pour emblème un chien à six pattes. Un hasard, sans doute.",
+    "survie": "Ouvrir la fenêtre.",
+    "verite": "Le lac Gerundo, vaste marais, fut drainé au Moyen Âge. L'odeur était celle du méthane. Le lien avec le chien d'Agip se raconte beaucoup.",
+    "sources": "https://it.wikipedia.org/wiki/Tarantasio",
+    "oeuvre": "Le Biscione des Visconti",
+    "artiste": "photo G.dallorto",
+    "annee": "XXIe siècle",
+    "licence": "Attribution",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:IMG_3734_-_Milano_-_Stemma_visconteo-_sull%27Arcivescovado_-_Foto_di_Giovanni_Dall%27Orto_-_15-jan-2007.jpg",
+    "equivalent": "le serpent des Visconti, né de lui selon la légende",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5,
+     45.315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-badalisc",
+    "nom": "Le Badalisc",
+    "autres_noms": "Il Badalisc",
+    "famille": "bete",
+    "icone": "horned-reptile",
+    "lieu": "Andrista, Cevo",
+    "commune": "Cevo",
+    "code_insee": "",
+    "departement": "Lombardie",
+    "code_dep": "LM",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "5 janvier",
+    "texte": "Une grosse tête de chèvre, une grande bouche, des yeux de feu. Le 5 janvier, on le capture dans le bois et on le traîne sur la place. Là, il lit un discours : tout ce que les gens du village ont fait dans l'année, en vers, avec les détails. Il ne parle pas, quelqu'un lit pour lui. Puis on mange de la polenta. Certains n'ont pas très faim.",
+    "survie": "Se tenir bien dès février.",
+    "verite": "Fête du val Camonica. Le deuxième jour, la bête est relâchée dans la forêt.",
+    "sources": "https://it.wikipedia.org/wiki/Badalisc",
+    "oeuvre": "Le Badalisc, Andrista",
+    "artiste": "photo Luca Giarelli",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Maschera_del_Badalisc_-_Andrista_-_Cevo_%28Foto_Luca_Giarelli%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.372,
+     46.083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-homosalvadego",
+    "nom": "L'Homo Salvadego",
+    "autres_noms": "L'uomo selvatico",
+    "famille": "geant",
+    "icone": "sasquatch",
+    "lieu": "Sacco, Cosio Valtellino",
+    "commune": "Cosio Valtellino",
+    "code_insee": "",
+    "departement": "Lombardie",
+    "code_dep": "LM",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1464",
+    "texte": "Il est peint sur le mur d'une chambre, poilu jusqu'aux genoux, un gourdin à la main. À côté il y a écrit : je suis un homme sauvage par nature, qui m'offense, je lui fais peur. Il a appris aux gens à faire le fromage. Il voulait leur apprendre encore une chose, avec le petit-lait. On s'est moqué de lui. Il est reparti sans le dire. On cherche encore.",
+    "survie": "Le laisser finir sa phrase.",
+    "verite": "Fresque de 1464 dans une maison devenue musée. Dans beaucoup de vallées alpines, c'est lui qui donna le secret du fromage.",
+    "sources": "https://it.wikipedia.org/wiki/Uomo_selvatico",
+    "oeuvre": "L’Homo Salvadego, Sacco",
+    "artiste": "photo RePennacchio - Romeri M",
+    "annee": "1464",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sacco_-_Homo_Selvadego_%288%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.548,
+     46.107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-villadevecchi",
+    "nom": "La Villa De Vecchi",
+    "autres_noms": "Casa Rossa",
+    "famille": "ville",
+    "icone": "ghost",
+    "lieu": "Cortenova, Lecco",
+    "commune": "Lecco",
+    "code_insee": "",
+    "departement": "Lombardie",
+    "code_dep": "LM",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1854-1858",
+    "texte": "Le comte Felice avait une maison parfaite, avec de l'eau chaude, un jet d'eau et un piano. Un jour, dit-on, il a trouvé sa femme morte et sa fille disparue. Il a cherché un an. Le piano joue encore la nuit. Il est cassé, on l'a jeté, et il joue. En 2002, un éboulement a emporté des maisons autour. Elle a contourné celle-là.",
+    "survie": "Ne pas demander un morceau.",
+    "verite": "Rien ne confirme le drame. L'éboulement de 2002 détruisit bien des maisons de Cortenova et épargna la villa.",
+    "sources": "https://it.wikipedia.org/wiki/Villa_De_Vecchi",
+    "oeuvre": "La Villa De Vecchi",
+    "artiste": "photo Ysogo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cortenova_-_Villa_de_Vecchi_-_2026-09-13_22-45-30_004.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.3877,
+     46.0035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-crocodilegrazie",
+    "nom": "Le Crocodile des Grazie",
+    "autres_noms": "Il coccodrillo delle Grazie",
+    "famille": "bete",
+    "icone": "croc-jaws",
+    "lieu": "Grazie, Curtatone",
+    "commune": "Curtatone",
+    "code_insee": "",
+    "departement": "Lombardie",
+    "code_dep": "LM",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XVe-XVIe siècle",
+    "texte": "Il est pendu au plafond de l'église, au-dessus des bancs, la bouche ouverte. Deux frères bateliers se reposaient au bord du Mincio. Il en a mangé un. L'autre a prié et l'a tué au couteau. Autour de lui, il y a des statues de cire, des condamnés sauvés de la hache, un boulet reçu dans le ventre. Tous sont reconnaissants. Lui regarde la messe depuis cinq siècles.",
+    "survie": "S'asseoir au premier rang, pas au milieu.",
+    "verite": "C'est l'un des plus vieux animaux empaillés connus. Il fut restauré en 2001 ; il venait peut-être d'une ménagerie.",
+    "sources": "https://fr.wikipedia.org/wiki/Sanctuaire_de_la_Bienheureuse-Vierge-des-Gr%C3%A2ces_de_Curtatone",
+    "oeuvre": "Le Crocodile des Grazie",
+    "artiste": "photo Giovanni Bufalo",
+    "annee": "",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Santuariococcodrillo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6948,
+     45.1574
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-laurin",
+    "nom": "Laurin et la Roseraie",
+    "autres_noms": "König Laurin, Re Laurino",
+    "famille": "lutin",
+    "icone": "dwarf-king",
+    "lieu": "Catinaccio (Rosengarten)",
+    "commune": "Catinaccio (Rosengarten)",
+    "code_insee": "",
+    "departement": "Trentin-Haut-Adige",
+    "code_dep": "TA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIIIe siècle",
+    "texte": "Le roi des nains avait un jardin de roses en haut des Dolomites, fermé par un fil de soie. Il a enlevé une princesse, et on est venu la chercher. Il avait un manteau qui le rendait invisible, mais les roses bougeaient. On l'a pris. Il a maudit le jardin : personne ne le verra, ni le jour, ni la nuit. Il a oublié le soir. À six heures, toute la montagne devient rose.",
+    "survie": "Venir au crépuscule. Regarder les fleurs, pas le nain.",
+    "verite": "L'« enrosadira » colore les Dolomites au soleil couchant. Le conte vient d'un poème allemand du XIIIe siècle.",
+    "sources": "https://it.wikipedia.org/wiki/Re_Laurino",
+    "oeuvre": "Laurin et Dietrich, fontaine de Bolzano",
+    "artiste": "photo Herbert Ortner , Vienna, Austria",
+    "annee": "1907",
+    "licence": "CC BY 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bozen_Laurin.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.62,
+     46.455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-resia",
+    "nom": "Le Clocher du lac de Resia",
+    "autres_noms": "Campanile di Curon",
+    "famille": "eau",
+    "icone": "drowning",
+    "lieu": "Curon Venosta",
+    "commune": "Curon Venosta",
+    "code_insee": "",
+    "departement": "Trentin-Haut-Adige",
+    "code_dep": "TA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1950",
+    "texte": "On a fait un barrage. Cent soixante-trois maisons ont disparu sous l'eau, et l'on a gardé le clocher parce qu'il était classé. Il est tout seul au milieu du lac. L'hiver, quand la glace est là, on entend sonner les cloches. On a retiré les cloches en 1950, une semaine avant. Elles ne sont pas au courant.",
+    "survie": "Venir à pied, l'hiver, si la glace est d'accord.",
+    "verite": "Clocher du XIVe siècle de l'ancien Graun. Le lac fut mis en eau malgré l'opposition des habitants.",
+    "sources": "https://fr.wikipedia.org/wiki/Lac_de_Resia",
+    "oeuvre": "Le Clocher du lac de Resia",
+    "artiste": "photo Caba2011",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Curon_Venosta_-_Campanile_di_Santa_Caterina_-_2025-09-30_18-31-27_004.jpeg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.53,
+     46.81
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-carezza",
+    "nom": "L'Ondine du lac de Carezza",
+    "autres_noms": "Die Wasserfee vom Karersee",
+    "famille": "fee",
+    "icone": "mermaid",
+    "lieu": "Nova Levante",
+    "commune": "Nova Levante",
+    "code_insee": "",
+    "departement": "Trentin-Haut-Adige",
+    "code_dep": "TA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Un sorcier l'aimait. Une amie lui a conseillé de tendre un arc-en-ciel au-dessus du lac pour l'attirer. Elle est venue voir. Il était si content qu'il a oublié de se déguiser. Elle a plongé pour toujours. De rage, il a cassé l'arc-en-ciel et jeté les morceaux dans l'eau. C'est pour cela qu'elle a toutes ces couleurs. Il a perdu la nymphe et l'arc-en-ciel le même jour.",
+    "survie": "S'habiller avant d'appeler.",
+    "verite": "Petit lac au pied du Latemar. Une ondine de bronze est assise dans l'eau.",
+    "sources": "https://it.wikipedia.org/wiki/Lago_di_Carezza",
+    "oeuvre": "The Water Nymph",
+    "artiste": "Herbert James Draper",
+    "annee": "1908",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Draper-The_Water_Nymph.jpg",
+    "equivalent": "une nymphe des eaux",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.575,
+     46.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-anguane",
+    "nom": "Les Anguane",
+    "autres_noms": "Anguana, longana",
+    "famille": "fee",
+    "icone": "goat",
+    "lieu": "Alpes vénitiennes, repère vers le Grappa",
+    "commune": "repère vers le Grappa",
+    "code_insee": "",
+    "departement": "Vénétie",
+    "code_dep": "VE",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Belles, longs cheveux, elles lavent le linge la nuit dans les torrents. Elles ont des pieds de chèvre, ou les pieds à l'envers, ou le dos creux comme un arbre. Elles le disent d'elles-mêmes, elles sont honnêtes. Elles épousent un paysan à une condition. La condition est toujours la même : ne le dis jamais. Le paysan est toujours le même aussi.",
+    "survie": "Ne pas mentionner les pieds.",
+    "verite": "Esprits des eaux de Vénétie, du Trentin et du Frioul. On les entendait crier de colline en colline.",
+    "sources": "https://it.wikipedia.org/wiki/Anguana",
+    "oeuvre": "Nymphe",
+    "artiste": "Luis Ricardo Falero",
+    "annee": "1892",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Nymphe%2C_by_Luis_Ricardo_Falero.jpg",
+    "equivalent": "une nymphe",
+    "zone": "TA,VE,FV"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.73,
+     45.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-massariol",
+    "nom": "Le Massariol",
+    "autres_noms": "Mazzariol",
+    "famille": "lutin",
+    "icone": "jester-hat",
+    "lieu": "Venise et la Vénétie, repère au Rialto",
+    "commune": "repère au Rialto",
+    "code_insee": "",
+    "departement": "Vénétie",
+    "code_dep": "VE",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Tout petit, habit rouge, bonnet rouge. Il se fait passer pour un bébé abandonné. Une bonne âme le ramasse, le réchauffe, le nourrit. Alors il grandit d'un coup et il s'en va en riant à travers la fenêtre. Il tresse aussi la crinière des chevaux, très bien. Qui marche dans ses pas oublie sa maison et devient fromager.",
+    "survie": "Vérifier si le bébé a de la barbe.",
+    "verite": "Lutin vénitien, cousin des follets. En montagne, il garde des troupeaux et connaît la recette du fromage.",
+    "sources": "https://it.wikipedia.org/wiki/Mazar%C3%B2l",
+    "oeuvre": "Le Kobold",
+    "artiste": "Gustave Doré",
+    "annee": "1862",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Saintine_%281862%29-illust-Dore-p288-Kobold.jpg",
+    "equivalent": "un kobold, lui aussi trouvé comme un enfant",
+    "zone": "VE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.33,
+     45.438
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-poveglia",
+    "nom": "Poveglia",
+    "autres_noms": "",
+    "famille": "ile",
+    "icone": "island",
+    "lieu": "Lagune de Venise",
+    "commune": "Lagune de Venise",
+    "code_insee": "",
+    "departement": "Vénétie",
+    "code_dep": "VE",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XVIIIe siècle",
+    "texte": "On y mettait les bateaux où il y avait la peste. Plus tard, une maison de retraite. On raconte qu'un médecin s'est jeté du clocher et qu'une brume l'a étouffé en bas, par sécurité. La moitié du sol serait faite de cendres humaines. On n'a pas le droit d'y aller. En 2014, l'État a voulu la vendre. Les gens d'en face se sont cotisés, à quatre-vingt-dix-neuf euros chacun.",
+    "survie": "La regarder du Lido.",
+    "verite": "Lazaret en 1793, puis hospice jusqu'en 1968. Le médecin fou est une invention récente de la télévision.",
+    "sources": "https://fr.wikipedia.org/wiki/Poveglia",
+    "oeuvre": "Poveglia et son ancien hôpital",
+    "artiste": "photo Wikimedia Commons",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Poveglia_Closeup_of_Hospital.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3311,
+     45.3819
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-cadario",
+    "nom": "La Ca' Dario",
+    "autres_noms": "Ca' Dario",
+    "famille": "chateau",
+    "icone": "spooky-house",
+    "lieu": "Grand Canal, Venise",
+    "commune": "Venise",
+    "code_insee": "",
+    "departement": "Vénétie",
+    "code_dep": "VE",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1487",
+    "texte": "Elle est belle, et elle penche un peu. Les propriétaires se ruinent, se tuent, ou se font tuer. Un ténor a eu un accident en y pensant. Un musicien de rock l'a louée, il est mort une semaine après. Woody Allen a réfléchi. Sur la façade, il y a écrit : au génie de la ville. En changeant les lettres, on obtient : je prépare une ruine perfide. On n'aurait pas dû changer les lettres.",
+    "survie": "La photographier. Refuser les clés.",
+    "verite": "Giovanni Dario la fit bâtir en 1487. Beaucoup de ses habitants ont aussi vécu très bien, ce qui se raconte moins.",
+    "sources": "https://fr.wikipedia.org/wiki/Palais_Dario",
+    "oeuvre": "Ca’ Dario",
+    "artiste": "photo Wikimedia Commons",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:C%C3%A0_Dario%2C_Venice.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3297,
+     45.4312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-torcello",
+    "nom": "Le Pont du Diable de Torcello",
+    "autres_noms": "Ponte del Diavolo",
+    "famille": "pierre",
+    "icone": "feline",
+    "lieu": "Torcello, Venise",
+    "commune": "Venise",
+    "code_insee": "",
+    "departement": "Vénétie",
+    "code_dep": "VE",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIXe siècle",
+    "texte": "Une Vénitienne aimait un officier autrichien mort. Une sorcière a demandé au diable de le rendre. Prix : sept enfants, le 24 décembre, sur ce pont. L'officier est revenu, les amoureux sont partis. La sorcière est morte avant de payer. Chaque 24 décembre, un chat noir s'assoit sur le pont et il attend. Il n'a pas de parapet, le pont. Le chat ne s'en plaint pas.",
+    "survie": "Ne rien promettre à un chat.",
+    "verite": "L'un des deux derniers ponts sans parapet de la lagune. Son nom viendrait d'une famille surnommée Diavolo.",
+    "sources": "https://it.wikipedia.org/wiki/Ponte_del_Diavolo_(Torcello)",
+    "oeuvre": "Le Pont du Diable, Torcello",
+    "artiste": "photo Godromil",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Torcello_-_Ponte_del_diavolo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.418,
+     45.4978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-orcolat",
+    "nom": "L'Orcolat",
+    "autres_noms": "",
+    "famille": "geant",
+    "icone": "ogre",
+    "lieu": "Monts de Carnie, repère à Gemona",
+    "commune": "repère à Gemona",
+    "code_insee": "",
+    "departement": "Frioul-Vénétie Julienne",
+    "code_dep": "FV",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale ; 6 mai 1976",
+    "texte": "Un ogre enfermé dans la montagne. Quand il se retourne dans son lit, la terre tremble. Le 6 mai 1976, à neuf heures du soir, il s'est retourné longtemps. Il y a eu presque mille morts. Les gens ont reconstruit les villages pierre par pierre, avec des numéros sur les pierres. Ils disent son nom à voix normale. C'est un voisin difficile.",
+    "survie": "Parler doucement dans la montagne.",
+    "verite": "Le séisme du Frioul fit 990 victimes. Venzone et Gemona furent rebâtis à l'identique.",
+    "sources": "https://it.wikipedia.org/wiki/Orcolat",
+    "oeuvre": "Le Colosse de l’Apennin",
+    "artiste": "Jean Bologne, photo Hari Seldon",
+    "annee": "1580",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Appennino2.jpg",
+    "equivalent": "le Colosse de l’Apennin, en Toscane",
+    "zone": "FV"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.1,
+     46.285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-benandanti",
+    "nom": "Les Benandanti",
+    "autres_noms": "I Benandanti",
+    "famille": "figure",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Cividale del Friuli",
+    "commune": "Cividale del Friuli",
+    "code_insee": "",
+    "departement": "Frioul-Vénétie Julienne",
+    "code_dep": "FV",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "1575-1675",
+    "texte": "Nés coiffés, avec un morceau de peau sur la tête. Quatre jeudis par an, leur esprit sort du lit à cheval sur un lièvre ou un chat. Ils se battent dans les champs contre les sorciers, avec des bâtons de fenouil. Les autres ont du sorgho. S'ils gagnent, la récolte est bonne. Ils l'ont expliqué à l'Inquisition avec fierté. L'Inquisition a tout noté, puis elle a mal compris.",
+    "survie": "Ne pas les retourner dans leur lit.",
+    "verite": "L'historien Carlo Ginzburg retrouva les procès et en tira un livre célèbre, en 1966.",
+    "sources": "https://fr.wikipedia.org/wiki/Benandante",
+    "oeuvre": "Le Vol des sorcières",
+    "artiste": "Francisco de Goya",
+    "annee": "1798",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Witches_in_the_Air_-_WGA10028.jpg",
+    "equivalent": "un vol de sorciers",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.43,
+     46.095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-cividale",
+    "nom": "Le Pont du Diable de Cividale",
+    "autres_noms": "Ponte del Diavolo",
+    "famille": "pierre",
+    "icone": "stone-bridge",
+    "lieu": "Cividale del Friuli",
+    "commune": "Cividale del Friuli",
+    "code_insee": "",
+    "departement": "Frioul-Vénétie Julienne",
+    "code_dep": "FV",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1442",
+    "texte": "Le diable l'a construit en une nuit. Sa grand-mère lui a apporté le rocher du milieu dans son tablier. Elle est très peu citée. En échange, il voulait la première âme. On lui a envoyé un chien, ou un chat, selon la maison où l'on vous le raconte. C'est la quatrième fois qu'on lui fait le coup dans la région. Il continue à faire de très bons ponts.",
+    "survie": "Remercier la grand-mère.",
+    "verite": "Pont du XVe siècle sur le Natisone, dynamité en 1917 pendant la retraite de Caporetto et rebâti par les Autrichiens.",
+    "sources": "https://it.wikipedia.org/wiki/Ponte_del_Diavolo_(Cividale_del_Friuli)",
+    "oeuvre": "Le Pont du Diable, Cividale",
+    "artiste": "photo Aconcagua",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cividale_0904_Duomo_and_Ponte_del_Diavolo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.432,
+     46.092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-azzurrina",
+    "nom": "Azzurrina",
+    "autres_noms": "Guendalina Malatesta",
+    "famille": "chateau",
+    "icone": "ghost",
+    "lieu": "Château de Montebello, Poggio Torriana",
+    "commune": "Poggio Torriana",
+    "code_insee": "",
+    "departement": "Émilie-Romagne",
+    "code_dep": "ER",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "21 juin 1375",
+    "texte": "Elle avait les cheveux blancs, et on avait peur des voisins. Sa mère les teignait, et cela devenait bleu. Elle vivait enfermée avec deux gardes et une balle en chiffon. Un jour d'orage, la balle a roulé dans la glacière. Elle est descendue. On a entendu un cri. On n'a trouvé ni l'enfant, ni la balle. Tous les cinq ans, à la Saint-Jean, on l'enregistre. Elle rit.",
+    "survie": "Rendre la balle.",
+    "verite": "L'histoire ne s'appuie sur aucune chronique connue : on la connaît surtout depuis l'ouverture du château au public, en 1989.",
+    "sources": "https://it.wikipedia.org/wiki/Azzurrina",
+    "oeuvre": "Château de Montebello",
+    "artiste": "photo Lamberto Zannotti",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castello_di_Montebello%2CTorriana_%28Rimini%29_Maggio_2006_-_panoramio.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.389,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-mazapegul",
+    "nom": "Le Mazapégul",
+    "autres_noms": "Mazapégul",
+    "famille": "lutin",
+    "icone": "imp-laugh",
+    "lieu": "Romagne, repère vers Forlì",
+    "commune": "repère vers Forlì",
+    "code_insee": "",
+    "departement": "Émilie-Romagne",
+    "code_dep": "ER",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Moitié chat, moitié singe, gris, bonnet rouge. Il tombe amoureux des filles et il s'assoit sur leur poitrine la nuit. Le matin, si elle est gentille, il fait le ménage. Si elle est fiancée, il casse tout. Pour s'en débarrasser, elle doit s'asseoir sur le pot et manger du pain avec du fromage en même temps. Il est écœuré, il s'en va. Il est romantique, au fond.",
+    "survie": "Voir plus haut. Fermer la porte.",
+    "verite": "Follet de Romagne, porteur du cauchemar. Lui prendre son bonnet et le jeter dans un puits marche aussi.",
+    "sources": "https://it.wikipedia.org/wiki/Mazap%C3%A9gul",
+    "oeuvre": "Le Cauchemar",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1790-1791",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_Nightmare_%281790-1791%29_-_Johann_Heinrich_F%C3%BCssli.jpg",
+    "equivalent": "un incube",
+    "zone": "ER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.04,
+     44.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-borda",
+    "nom": "La Borda",
+    "autres_noms": "",
+    "famille": "spectre",
+    "icone": "drowning",
+    "lieu": "Marais de Romagne, repère vers Argenta",
+    "commune": "repère vers Argenta",
+    "code_insee": "",
+    "departement": "Émilie-Romagne",
+    "code_dep": "ER",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Elle sort des canaux au crépuscule, un bandeau sur les yeux. Elle étrangle avec une corde ceux qui traînent au bord. Les mères la chantaient en berceuse, avec la corde. On avait très peur, on dormait, et on ne tombait pas dans l'eau. C'était le but. Elle a sauvé beaucoup d'enfants. Ils ne sont pas venus la remercier.",
+    "survie": "Rentrer avant le brouillard.",
+    "verite": "Peur des marais de la plaine du Pô. Son nom vient peut-être d'un vieux dieu celte, Borvo.",
+    "sources": "https://it.wikipedia.org/wiki/Folletto",
+    "oeuvre": "La mère de Grendel",
+    "artiste": "Henry Justice Ford",
+    "annee": "1899",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:The_red_animal_story_book_-_plate_facing_page_038.png",
+    "equivalent": "la mère de Grendel, ogresse des marais",
+    "zone": "ER"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.95,
+     44.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-dragobologna",
+    "nom": "Le Dragon de Bologne",
+    "autres_noms": "Draco bononiensis",
+    "famille": "dragon",
+    "icone": "wyvern",
+    "lieu": "Malavolta, près de Bologne",
+    "commune": "près de Bologne",
+    "code_insee": "",
+    "departement": "Émilie-Romagne",
+    "code_dep": "ER",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "13 mai 1572",
+    "texte": "Un bouvier, Battista, a vu un dragon à deux pattes sur la route. Les bœufs ne voulaient plus avancer. Il l'a frappé sur la tête avec son bâton. C'était un petit dragon. On l'a porté au savant Aldrovandi, qui l'a mesuré, dessiné, et gardé dans son musée. Le même jour, un pape de Bologne montait sur le trône, avec un dragon sur ses armes. Le bouvier ne savait pas.",
+    "survie": "Contourner. Laisser décider les bœufs.",
+    "verite": "L'aquarelle existe toujours. Le corps a disparu : c'était sans doute une couleuvre avec des pattes de crapaud ajoutées.",
+    "sources": "https://it.wikipedia.org/wiki/Ulisse_Aldrovandi",
+    "oeuvre": "Draco, Serpentum et draconum historia",
+    "artiste": "Ulisse Aldrovandi",
+    "annee": "1640",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ulyssis_Aldrovandi_BHL41765473.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.29,
+     44.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-chimere",
+    "nom": "La Chimère d'Arezzo",
+    "autres_noms": "La Chimera",
+    "famille": "bete",
+    "icone": "double-dragon",
+    "lieu": "Arezzo",
+    "commune": "Arezzo",
+    "code_insee": "",
+    "departement": "Toscane",
+    "code_dep": "TO",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Ve siècle av. J.-C. ; 1553",
+    "texte": "Un lion devant, une chèvre au milieu, un serpent derrière. Des ouvriers l'ont sortie de terre en refaisant les murs, sans la queue. Cosme de Médicis l'a prise pour son bureau et passait ses soirées à la nettoyer avec Cellini. La queue était restée à Arezzo. On l'a remise au XVIIIe siècle, à l'envers : le serpent mord la chèvre. La chèvre n'avait rien dit.",
+    "survie": "Rester du côté de la chèvre.",
+    "verite": "Bronze étrusque, aujourd'hui au Musée archéologique de Florence. Une copie est à Arezzo.",
+    "sources": "https://fr.wikipedia.org/wiki/Chim%C3%A8re_d'Arezzo",
+    "oeuvre": "La Chimère d’Arezzo",
+    "artiste": "photo Lucarelli",
+    "annee": "Ve siècle av. J.-C.",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Chimera_di_Arezzo.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.882,
+     43.464
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-linchetto",
+    "nom": "Le Linchetto",
+    "autres_noms": "Linchetto, Buffardello",
+    "famille": "lutin",
+    "icone": "pointy-hat",
+    "lieu": "Garfagnana, repère vers Lucques",
+    "commune": "repère vers Lucques",
+    "code_insee": "",
+    "departement": "Toscane",
+    "code_dep": "TO",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Il aime le désordre dans les maisons et l'ordre dans les écuries. Il tresse la crinière des chevaux, il retourne les paillasses, il tire les couvertures. Il déteste les vieilles femmes. Pour l'occuper, on accroche un cheveu frisé de femme et on lui demande de le lisser. Il n'y arrive pas. Il s'énerve toute la nuit, et vous dormez.",
+    "survie": "Un cheveu frisé, bien choisi.",
+    "verite": "Follet de Lucques et de sa montagne. On pendait aussi une branche de genévrier : il doit en compter toutes les aiguilles.",
+    "sources": "https://it.wikipedia.org/wiki/Linchetto",
+    "oeuvre": "Buffardello",
+    "artiste": "Sabrina Cinotti, photo Warnefredo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Buffardello-lunigiana-sabrina-cinotti.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.45,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-lucidamansi",
+    "nom": "Lucida Mansi",
+    "autres_noms": "Lucida Samminiati",
+    "famille": "spectre",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Lucques",
+    "commune": "Lucques",
+    "code_insee": "",
+    "departement": "Toscane",
+    "code_dep": "TO",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XVIIe siècle",
+    "texte": "Elle était très belle et très occupée. Un matin, elle a trouvé une ride. Un jeune homme lui a proposé trente ans de plus, exactement pareils. Elle a signé. Au bout de trente ans, elle est montée dans la tour des Heures pour retenir la cloche. Il l'attendait en bas avec un carrosse en feu. Le carrosse fait le tour des murs, puis plonge dans l'étang du jardin botanique.",
+    "survie": "Aimer sa ride.",
+    "verite": "Lucida Samminiati mourut de la peste en 1649. On montre encore, à la villa de Segromigno, la chambre aux miroirs.",
+    "sources": "https://it.wikipedia.org/wiki/Lucida_Mansi",
+    "oeuvre": "La Femme au miroir",
+    "artiste": "Titien",
+    "annee": "vers 1515",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Portrait_d%27une_Femme_%C3%A0_sa_Toilette%2C_by_Titian%2C_from_C2RMF_retouched.jpg",
+    "equivalent": "une femme au miroir",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.511,
+     43.8428
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-mozzano",
+    "nom": "Le Pont du Diable de Borgo a Mozzano",
+    "autres_noms": "Ponte della Maddalena",
+    "famille": "pierre",
+    "icone": "stone-bridge",
+    "lieu": "Borgo a Mozzano",
+    "commune": "Borgo a Mozzano",
+    "code_insee": "",
+    "departement": "Toscane",
+    "code_dep": "TO",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIe-XIVe siècle",
+    "texte": "Le maçon était en retard, et le diable était libre ce soir-là. Il a fini avant le jour. L'arche est si haute que l'autre rive ne se voit pas. Le premier à passer fut un cochon, ou un chien de berger blanc. Le diable, vexé, a sauté dans le Serchio. Fin octobre, la nuit, le chien repasse. Il cherche encore le bout de pain.",
+    "survie": "Regarder aussi le reflet : le pont y est rond.",
+    "verite": "On l'attribue à la comtesse Mathilde. Une arche fut ajoutée vers 1900 pour laisser passer le train.",
+    "sources": "https://it.wikipedia.org/wiki/Ponte_della_Maddalena_(Borgo_a_Mozzano)",
+    "oeuvre": "Le Pont du Diable, Borgo a Mozzano",
+    "artiste": "photo Myrabella",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Borgo_a_Mozzano_Ponte_della_Maddalena.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5533,
+     43.9857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-galgano",
+    "nom": "L'Épée de San Galgano",
+    "autres_noms": "La spada nella roccia",
+    "famille": "sacre",
+    "icone": "croc-sword",
+    "lieu": "Montesiepi, Chiusdino",
+    "commune": "Chiusdino",
+    "code_insee": "",
+    "departement": "Toscane",
+    "code_dep": "TO",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1180",
+    "texte": "Galgano était chevalier et se conduisait mal. L'archange Michel lui a dit de renoncer aux choses du monde. Aussi facile que de fendre une pierre, a-t-il répondu. Il a poussé son épée dans le rocher, elle est entrée comme dans du beurre. Elle y est encore. Des gens ont voulu l'arracher. À côté, dans une vitrine, il y a deux mains, mangées par un loup.",
+    "survie": "Garder les mains dans les poches.",
+    "verite": "L'épée est du XIIe siècle, d'après des analyses. L'abbaye sans toit est juste en bas.",
+    "sources": "https://fr.wikipedia.org/wiki/Abbaye_de_San_Galgano",
+    "oeuvre": "L’Épée de San Galgano",
+    "artiste": "photo Adrian Michael",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Galgano_Sword.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.155,
+     43.152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-loupgubbio",
+    "nom": "Le Loup de Gubbio",
+    "autres_noms": "Il lupo di Gubbio",
+    "famille": "bete",
+    "icone": "direwolf",
+    "lieu": "Gubbio",
+    "commune": "Gubbio",
+    "code_insee": "",
+    "departement": "Ombrie",
+    "code_dep": "OM",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1220 environ",
+    "texte": "Il mangeait les bêtes et les gens. François est sorti lui parler. Frère loup, tu as fait beaucoup de mal, mais c'est parce que tu as faim. Il lui a proposé un contrat : la ville te nourrit, tu ne manges personne. Le loup a mis sa patte dans sa main. Il a vécu deux ans de porte en porte, et aucun chien n'aboyait. Quand il est mort, la ville a pleuré.",
+    "survie": "Lui parler. Avoir quelque chose dans le frigo.",
+    "verite": "Raconté dans les Fioretti. En 1872, on trouva un squelette de loup sous la petite église de San Francesco della Pace.",
+    "sources": "https://en.wikipedia.org/wiki/Wolf_of_Gubbio",
+    "oeuvre": "Saint François et le loup, Gubbio",
+    "artiste": "photo Albarubescens",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Love_for_nature_in_the_broadest_sense._St._Francis_and_the_wolf._Gubbio%2C_Italy.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.579,
+     43.353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-thyrus",
+    "nom": "Le Thyrus",
+    "autres_noms": "Il drago di Terni",
+    "famille": "dragon",
+    "icone": "wyvern",
+    "lieu": "Terni",
+    "commune": "Terni",
+    "code_insee": "",
+    "departement": "Ombrie",
+    "code_dep": "OM",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "Moyen Âge",
+    "texte": "Il vivait dans le marais autour de Terni et son souffle rendait les gens malades. Un jeune homme de la famille Cittadini en a eu assez. Il a poli son armure. Le dragon a été ébloui, il n'a pas vu la lance. Le marais a été asséché, la fièvre est partie. Terni a mis le dragon sur ses armes, avec le nom de la rivière. C'est rare d'être tué puis nommé citoyen.",
+    "survie": "Lustrer ses chaussures.",
+    "verite": "Le Thyrus représente le Nera et le paludisme. Il figure sur les armes de la ville depuis le Moyen Âge.",
+    "sources": "https://it.wikipedia.org/wiki/Terni",
+    "oeuvre": "Le Thyrus, armes de Terni",
+    "artiste": "Giosuè Tacconi",
+    "annee": "",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Stemma_di_Terni_%28libeo_comune%29%2C_1300-1400.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.646,
+     42.5636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-sibylle",
+    "nom": "La Sibylle des Apennins",
+    "autres_noms": "Sibilla Appenninica",
+    "famille": "fee",
+    "icone": "cave-entrance",
+    "lieu": "Mont Sibilla, Montemonaco",
+    "commune": "Montemonaco",
+    "code_insee": "",
+    "departement": "Marches",
+    "code_dep": "MA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Il y a une grotte au sommet, et en bas un royaume, des dames très belles et de la musique. On peut rester neuf jours, trente jours, ou trois cent trente. Après, on reste. Le vendredi soir, les dames deviennent serpents jusqu'au dimanche. Elles descendaient aussi danser au village, et oubliaient l'heure. L'entrée s'est effondrée. Quelqu'un à l'intérieur compte peut-être les jours.",
+    "survie": "Regarder le calendrier. Éviter les vendredis.",
+    "verite": "Antoine de La Sale y monta en 1420 et dessina la grotte. L'éboulement fut aggravé par des explosifs au XXe siècle.",
+    "sources": "https://it.wikipedia.org/wiki/Sibilla_Appenninica",
+    "oeuvre": "Sibylle Apennine",
+    "artiste": "Adolfo De Carolis",
+    "annee": "XXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Sibillla_Appenninica_di_Adolfo_de_Carolis.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.265,
+     42.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-pilate",
+    "nom": "Le Lac de Pilate",
+    "autres_noms": "Lago di Pilato",
+    "famille": "eau",
+    "icone": "big-wave",
+    "lieu": "Monts Sibyllins, Montemonaco",
+    "commune": "Montemonaco",
+    "code_insee": "",
+    "departement": "Marches",
+    "code_dep": "MA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "On a mis le corps de Pilate sur un char, et on a laissé les buffles choisir. Ils sont montés jusqu'ici et ils ont plongé avec lui. L'eau devient rouge l'été. Les magiciens venaient y faire bénir leurs livres par le diable. On a construit un mur et une potence. Le rouge est un tout petit crustacé, qui n'existe nulle part ailleurs. Il n'a pas demandé cette réputation.",
+    "survie": "Laisser son livre au refuge.",
+    "verite": "Lac glaciaire en forme de lunettes. Le crustacé est le Chirocephalus marchesonii, long d'un centimètre.",
+    "sources": "https://fr.wikipedia.org/wiki/Lac_de_Pilate",
+    "oeuvre": "Lac de Pilate",
+    "artiste": "photo Sashimov",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Il_lago_di_pilato.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.264,
+     42.826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-befana",
+    "nom": "La Befana",
+    "autres_noms": "",
+    "famille": "figure",
+    "icone": "pointy-hat",
+    "lieu": "Urbania",
+    "commune": "Urbania",
+    "code_insee": "",
+    "departement": "Marches",
+    "code_dep": "MA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "6 janvier",
+    "texte": "Les Rois mages lui ont demandé le chemin. Ils l'ont invitée à venir. Elle a dit qu'elle avait du ménage. Le soir elle a regretté, elle a pris son balai et un sac de bonbons, et elle les cherche encore. Elle descend dans chaque maison, au cas où le bébé y serait. Elle laisse des bonbons, ou du charbon. Le charbon est en sucre. Elle passe un coup de balai avant de partir.",
+    "survie": "Laisser un verre de vin. Accepter les invitations.",
+    "verite": "Fête du 6 janvier dans toute l'Italie. Urbania se dit sa ville et lui a donné une maison.",
+    "sources": "https://fr.wikipedia.org/wiki/Befana",
+    "oeuvre": "La Befana",
+    "artiste": "Bartolomeo Pinelli",
+    "annee": "1821",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:La_Befana_%28detail%29%2C_by_Bartolomeo_Pinelli.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.522,
+     43.668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-loreto",
+    "nom": "La Maison volante de Lorette",
+    "autres_noms": "La Santa Casa",
+    "famille": "sacre",
+    "icone": "spooky-house",
+    "lieu": "Loreto",
+    "commune": "Loreto",
+    "code_insee": "",
+    "departement": "Marches",
+    "code_dep": "MA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1294",
+    "texte": "Une petite maison de Nazareth, trois murs. Des anges l'ont prise en 1291 et l'ont posée sur une colline de Croatie. Puis ils l'ont reprise. Un bois près de la mer : trop de voleurs. Un champ : les deux frères propriétaires se disputaient. Enfin au milieu de la route, qui n'est à personne. Elle y est. En 1920, elle est devenue la patronne des aviateurs.",
+    "survie": "Vérifier ses fondations.",
+    "verite": "Une famille byzantine nommée Angeli a peut-être fait transporter les pierres. La maçonnerie rappelle celle de Galilée.",
+    "sources": "https://fr.wikipedia.org/wiki/Sainte_Maison_de_Lorette",
+    "oeuvre": "Basilique de Lorette",
+    "artiste": "photo Terragio67",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Loreto_-_Basilica_della_Santa_Casa_di_Loreto_-_2023-09-09_21-13-50_001.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6106,
+     43.4411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-louve",
+    "nom": "La Louve de Rome",
+    "autres_noms": "La lupa",
+    "famille": "bete",
+    "icone": "wolf-head",
+    "lieu": "Capitole, Rome",
+    "commune": "Rome",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "753 av. J.-C., selon la légende",
+    "texte": "Un roi avait fait jeter les jumeaux dans le Tibre. Le panier s'est arrêté sous un figuier. Une louve est venue boire, elle les a entendus, elle s'est couchée. Un pivert apportait le reste. Plus tard, l'un a tué l'autre pour une histoire de mur, et il a fait une ville. Elle n'avait pas d'avis sur l'urbanisme. En latin, louve voulait dire aussi autre chose. On ne le dit pas aux enfants.",
+    "survie": "Ne pas sauter par-dessus un mur.",
+    "verite": "Le bronze du Capitole passait pour étrusque ; des analyses le datent plutôt du Moyen Âge. Les jumeaux sont de la Renaissance.",
+    "sources": "https://fr.wikipedia.org/wiki/Louve_capitoline",
+    "oeuvre": "La Louve capitoline",
+    "artiste": "photo Merulana",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lupa_Capitolina_con_sfondo_nero.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.483,
+     41.8932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-circe",
+    "nom": "Circé",
+    "autres_noms": "Circe, la maga",
+    "famille": "figure",
+    "icone": "gluttony",
+    "lieu": "Mont Circé, San Felice Circeo",
+    "commune": "San Felice Circeo",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "VIIIe siècle av. J.-C.",
+    "texte": "Elle recevait bien. Du fromage, du miel, du vin, et un petit coup de baguette. Les compagnons d'Ulysse sont devenus des cochons. Ils ont gardé leur esprit, et on n'a pas vu tout de suite la différence. Ulysse avait mangé une herbe, il est resté Ulysse. Il a passé un an chez elle. Il ne l'a pas raconté à sa femme dans le bon ordre.",
+    "survie": "Demander ce qu'il y a dans le vin.",
+    "verite": "Les Romains reconnurent son île dans ce mont, une île autrefois. En 1939, on y trouva un crâne de Néandertal.",
+    "sources": "https://fr.wikipedia.org/wiki/Circ%C3%A9",
+    "oeuvre": "Circé et ses amants",
+    "artiste": "Dosso Dossi",
+    "annee": "vers 1514",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dosso_Dossi_003.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.053,
+     41.233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-pasquin",
+    "nom": "Pasquin, la statue qui parle",
+    "autres_noms": "Pasquino",
+    "famille": "figure",
+    "icone": "jester-hat",
+    "lieu": "Place Pasquino, Rome",
+    "commune": "Rome",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1501",
+    "texte": "Il n'a plus de nez, plus de bras, et il dit ce qu'il pense. La nuit, il se couvre de papiers où l'on se moque du pape. Un pape a voulu le jeter dans le Tibre. On lui a expliqué que les grenouilles y chantent encore plus fort. Une autre statue, Marforio, lui pose des questions à l'autre bout de la ville. Il répond le lendemain. Il a toujours du courrier.",
+    "survie": "Écrire en vers. Signer du nom d'un autre.",
+    "verite": "Marbre antique, d'où vient le mot « pasquinade ». Le conseil des grenouilles est attribué au Tasse, ou à un ambassadeur.",
+    "sources": "https://fr.wikipedia.org/wiki/Pasquin",
+    "oeuvre": "Pasquin",
+    "artiste": "photo José Luiz",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Pasquino_-_Rome_2015.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4722,
+     41.898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-beatricecenci",
+    "nom": "Beatrice Cenci",
+    "autres_noms": "La bella parricida",
+    "famille": "spectre",
+    "icone": "meat-cleaver",
+    "lieu": "Pont Saint-Ange, Rome",
+    "commune": "Rome",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "11 septembre 1599",
+    "texte": "Son père était un monstre, et tout Rome le savait. Elle l'a fait tuer, avec un marteau. Tout Rome a demandé sa grâce. Le pape a refusé, et il a gardé les biens de la famille. On lui a coupé la tête devant le château. Elle avait vingt-deux ans. Chaque nuit du 10 au 11 septembre, elle revient sur le pont, la tête sous le bras. La foule, elle, est à la même place.",
+    "survie": "S'écarter. Baisser les yeux, c'est à nous de le faire.",
+    "verite": "Shelley, Stendhal et Dumas ont écrit sur elle. Le portrait célèbre n'est sans doute ni d'elle, ni de Guido Reni.",
+    "sources": "https://fr.wikipedia.org/wiki/Beatrice_Cenci",
+    "oeuvre": "Beatrice Cenci, dit-on",
+    "artiste": "d’après Guido Reni, photo Sailko",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Andrea_pozzi%2C_ritratto_di_beatrice_cenci_%28da_scuola_di_guido_reni%29%2C_1800-37_ca.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4664,
+     41.9014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-veritabocca",
+    "nom": "La Bouche de la Vérité",
+    "autres_noms": "Bocca della Verità",
+    "famille": "pierre",
+    "icone": "gluttony",
+    "lieu": "Santa Maria in Cosmedin, Rome",
+    "commune": "Rome",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIe siècle",
+    "texte": "On met la main dedans, on dit quelque chose, et si c'est faux elle mord. Une femme accusée par son mari est venue avec la foule. Un fou l'a embrassée au passage. Elle a juré : personne ne m'a touchée, sauf mon mari et ce fou. La bouche n'a pas mordu. C'était l'amant déguisé. Depuis, la bouche est vexée. Elle ne mord plus personne.",
+    "survie": "Choisir ses mots. Compter ses doigts.",
+    "verite": "Grand disque de marbre romain, peut-être une plaque d'égout, avec une tête de dieu marin.",
+    "sources": "https://fr.wikipedia.org/wiki/Bocca_della_Verit%C3%A0",
+    "oeuvre": "La Bouche de la Vérité",
+    "artiste": "photo Antonella Nigro",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Bocca_della_Verit%C3%A0.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4815,
+     41.8881
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-bomarzo",
+    "nom": "Les Monstres de Bomarzo",
+    "autres_noms": "Sacro Bosco",
+    "famille": "foret",
+    "icone": "ogre",
+    "lieu": "Bomarzo",
+    "commune": "Bomarzo",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1552",
+    "texte": "Le prince Orsini venait de perdre sa femme. Il a fait sculpter dans les rochers du bois un ogre, un géant, un éléphant, une tortue et une maison penchée. Dans la bouche de l'ogre, il y a une table et des bancs. Dessus est écrit : toute pensée s'envole. Personne n'a jamais su ce que cela voulait dire. Lui a seulement écrit que c'était pour soulager son cœur.",
+    "survie": "Déjeuner dans l'ogre.",
+    "verite": "Vicino Orsini y travailla plus de trente ans. Dalí vint le voir en 1948 et le remit à la mode.",
+    "sources": "https://it.wikipedia.org/wiki/Parco_dei_Mostri",
+    "oeuvre": "L’Ogre de Bomarzo",
+    "artiste": "photo Livioandronico2013",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Monster_in_Parco_dei_Mostri_%28Bomarzo%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2475,
+     42.4917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-olimpia",
+    "nom": "La Pimpaccia",
+    "autres_noms": "Donna Olimpia",
+    "famille": "cheval",
+    "icone": "flame-claws",
+    "lieu": "Ponte Sisto, Rome",
+    "commune": "Rome",
+    "code_insee": "",
+    "departement": "Latium",
+    "code_dep": "LA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "7 janvier 1655",
+    "texte": "Elle gouvernait le pape, son beau-frère. Quand il est mort, elle a tiré deux caisses d'or de sous son lit et elle est partie. On lui a demandé de payer le cercueil. Je suis une pauvre veuve, a-t-elle dit. La nuit du 7 janvier, un carrosse noir traverse le pont au galop, en flammes, avec elle dedans et l'or. Le pape a attendu trois jours dans une remise, avec les rats.",
+    "survie": "Ne pas demander de monnaie.",
+    "verite": "Olimpia Maidalchini mourut de la peste en 1657, avec deux millions d'écus. Le surnom Pimpaccia vient d'une comédie.",
+    "sources": "https://it.wikipedia.org/wiki/Olimpia_Maidalchini",
+    "oeuvre": "Olimpia Maidalchini",
+    "artiste": "photo Diego Velázquez",
+    "annee": "1650",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Portrait_of_Olimpia_Maidalchini_Pamphilj_by_Diego_Vel%C3%A1zquez.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.47,
+     41.892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-maja",
+    "nom": "Maja, la géante endormie",
+    "autres_noms": "La Bella Addormentata d'Abruzzo",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Gran Sasso et Majella",
+    "commune": "Gran Sasso et Majella",
+    "code_insee": "",
+    "departement": "Abruzzes",
+    "code_dep": "AB",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Géante venue de loin, elle portait son fils blessé. Elle cherchait une herbe sur la montagne. C'était l'hiver, l'herbe était sous la neige. Il est mort, et il est devenu le Gran Sasso : on voit son profil, couché. Elle est morte de chagrin en face. Cette montagne s'appelle la Majella. Les bergers entendent le vent dans les gorges. Ils disent que c'est elle, et ils baissent le chapeau.",
+    "survie": "Ôter son chapeau.",
+    "verite": "Du côté de Teramo, le Corno Piccolo dessine un profil de femme allongée. Les deux légendes se mêlent.",
+    "sources": "https://it.wikipedia.org/wiki/Gran_Sasso",
+    "oeuvre": "Hermès et Maïa, amphore",
+    "artiste": "photo Nikoxenos Painter",
+    "annee": "vers 500 av. J.-C.",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hermes_Maia_Staatliche_Antikensammlungen_2304.jpg",
+    "equivalent": "Maïa, la mère d’Hermès, qui lui a donné son nom",
+    "zone": "AB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.565,
+     42.469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-cocullo",
+    "nom": "Les Serpents de Cocullo",
+    "autres_noms": "La festa dei serpari",
+    "famille": "dragon",
+    "icone": "snake-spiral",
+    "lieu": "Cocullo",
+    "commune": "Cocullo",
+    "code_insee": "",
+    "departement": "Abruzzes",
+    "code_dep": "AB",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1er mai",
+    "texte": "Le 1er mai, on sort saint Dominique de l'église et on le couvre de serpents vivants. Ils grimpent sur sa tête, ils regardent la foule. S'ils lui couvrent les yeux, c'est mauvais signe. Avant lui, c'était la déesse Angitia, et les mêmes serpents, à peu près. Dedans, on tire une corde avec les dents pour ne plus avoir mal. Le soir, chaque serpent est rapporté chez lui.",
+    "survie": "Laisser passer les serpents. Ils ont rendez-vous.",
+    "verite": "Des couleuvres sans venin, prises en mars et relâchées là où on les a trouvées. Le saint a laissé au village une dent.",
+    "sources": "https://it.wikipedia.org/wiki/Festa_dei_serpari",
+    "oeuvre": "Saint Dominique couvert de serpents",
+    "artiste": "photo AngeloSinuello",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Statua_di_San_Domenico_ricoperta_di_serpenti.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.776,
+     42.033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-pantafa",
+    "nom": "La Pandafeche",
+    "autres_noms": "Pantafa, Pantafica",
+    "famille": "spectre",
+    "icone": "ghost",
+    "lieu": "Abruzzes, repère vers Pescara",
+    "commune": "repère vers Pescara",
+    "code_insee": "",
+    "departement": "Abruzzes",
+    "code_dep": "AB",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Une forme blanche, ou un chat, ou une voisine. Elle s'assoit sur votre poitrine, elle vous ferme la bouche, et vous êtes réveillé. On ne peut pas bouger, on la voit. Pour l'arrêter, on laisse un balai près du lit : elle doit compter les brins. Ou un sac de sable. Elle compte très bien, mais le matin arrive toujours avant. Elle recommence à un.",
+    "survie": "Un balai fourni.",
+    "verite": "Des chercheurs l'ont étudiée en 2014 : une bonne part des Abruzzais y reliaient leur paralysie du sommeil.",
+    "sources": "https://it.wikipedia.org/wiki/Pantafica",
+    "oeuvre": "Le Rêve de la comtesse Marguerite",
+    "artiste": "Vincenz Georg Kininger",
+    "annee": "1795",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Incubus_%28cropped%29.jpg",
+    "equivalent": "un incube",
+    "zone": "MA,AB"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2,
+     42.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-cervo",
+    "nom": "L'Homme-cerf",
+    "autres_noms": "Gl' Cierv",
+    "famille": "bete",
+    "icone": "ram-profile",
+    "lieu": "Castelnuovo al Volturno",
+    "commune": "Castelnuovo al Volturno",
+    "code_insee": "",
+    "departement": "Molise",
+    "code_dep": "MO",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "Dernier dimanche de carnaval",
+    "texte": "Le cerf arrive en courant avec sa biche, des clochettes, et il casse tout sur la place. Des sorcières ont dansé avant. On lui offre de la polenta, il la renverse. Martin essaie de l'attraper. Un chasseur tire, et les deux tombent. Alors le chasseur se penche et leur souffle dans l'oreille. Ils se relèvent, doux, et ils s'en vont. Personne ne demande ce qu'il a soufflé.",
+    "survie": "Tenir son assiette.",
+    "verite": "Rite de carnaval d'un hameau de Rocchetta a Volturno. Il se termine par un grand feu.",
+    "sources": "https://it.wikipedia.org/wiki/Castelnuovo_al_Volturno",
+    "oeuvre": "Les Cerfs de Castelnuovo al Volturno",
+    "artiste": "photo Topo Giggione",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:CerviCastelnuovo2025.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.044,
+     41.6222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-munaciello",
+    "nom": "Le Munaciello",
+    "autres_noms": "'O munaciello",
+    "famille": "lutin",
+    "icone": "hooded-figure",
+    "lieu": "Naples",
+    "commune": "Naples",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "XVe siècle",
+    "texte": "Un tout petit moine avec des boucles d'argent aux souliers. S'il vous aime, il laisse des pièces dans vos poches. S'il ne vous aime pas, il casse la vaisselle et souffle dans les oreilles. Il ne faut parler à personne de l'argent. Les puisatiers entraient par les puits, en capuchon, et connaissaient bien les dames. On a donc beaucoup vu le petit moine. Les maris trouvaient des pièces.",
+    "survie": "Dire merci tout bas.",
+    "verite": "On l'explique par les puisatiers de la Naples souterraine. Matilde Serao en fit l'enfant d'un amour malheureux de 1445.",
+    "sources": "https://it.wikipedia.org/wiki/Munaciello",
+    "oeuvre": "Le Munaciello",
+    "artiste": "Daniela Matarazzo, photo Lady of a times",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Illustrazione_del_Munaciello_di_Daniela_Matarazzo_.tif",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.255,
+     40.851
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-janara",
+    "nom": "Les Janare et le noyer de Bénévent",
+    "autres_noms": "Le streghe di Benevento",
+    "famille": "figure",
+    "icone": "burning-tree",
+    "lieu": "Bénévent",
+    "commune": "Bénévent",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "VIIe siècle",
+    "texte": "Sous l'eau et sous le vent, sous le noyer de Bénévent : avec un peu d'onguent, elles arrivent. Un évêque a coupé l'arbre au VIIe siècle. Il a repoussé. Le jour, ce sont des voisines. La nuit, elles tressent les crinières et s'assoient sur les dormeurs. Laissez un balai ou du sel devant la porte. En 1860, on leur a dédié une liqueur jaune. Elles ont touché quelque chose, on espère.",
+    "survie": "Une poignée de sel. Un petit verre.",
+    "verite": "La liqueur Strega date de 1860. Le noyer aurait servi aux rites des Lombards, et saint Barbat l'aurait fait abattre.",
+    "sources": "https://it.wikipedia.org/wiki/Janara",
+    "oeuvre": "Le Noyer de Bénévent",
+    "artiste": "livre d’Enrico Isernia",
+    "annee": "1895",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Noce_di_Benevento.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.781,
+     41.131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-partenope",
+    "nom": "La Sirène Parthénope",
+    "autres_noms": "Partenope",
+    "famille": "marin",
+    "icone": "mermaid",
+    "lieu": "Mégaride, Naples",
+    "commune": "Naples",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "VIIIe siècle av. J.-C.",
+    "texte": "Elle chantait, et personne ne lui résistait. Ulysse est passé attaché à son mât, il a écouté, il a continué. Elle en est morte. La mer l'a portée jusqu'à un îlot. On lui a fait un tombeau, puis une course aux flambeaux, puis une ville. Naples est donc bâtie sur une chanteuse vexée. Cela explique beaucoup de choses, disent les Napolitains, et ils chantent.",
+    "survie": "Applaudir jusqu'au bout.",
+    "verite": "Les premières sirènes avaient un corps d'oiseau. Via Mezzocannone, une fontaine la montre éteignant le Vésuve avec ses seins.",
+    "sources": "https://fr.wikipedia.org/wiki/Parth%C3%A9nope_(sir%C3%A8ne)",
+    "oeuvre": "La Sirène Parthénope, fontaine de la Spinacorona",
+    "artiste": "photo Carlo Raso",
+    "annee": "XVIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:%22The_Parthenope_Siren_with_viola_on_Vesuvius_and_Spain_coat-of-arms%22_-_The_%22Spinacorona%22_fountain_%2816th_century%29_in_Naples_%2831638291822%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.247,
+     40.828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-casteldellovo",
+    "nom": "Le Château de l'Œuf",
+    "autres_noms": "Castel dell'Ovo",
+    "famille": "chateau",
+    "icone": "castle",
+    "lieu": "Naples",
+    "commune": "Naples",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "Le poète Virgile était aussi magicien. Il a mis un œuf dans une carafe, la carafe dans une cage de fer, et la cage dans les fondations. Tant que l'œuf tient, la ville tient. Un jour, une arche s'est écroulée et la foule a couru. La reine Jeanne a dû jurer qu'elle avait remplacé l'œuf. Personne n'a revu l'œuf. On marche doucement, dans les couloirs.",
+    "survie": "Ne pas sauter à pieds joints.",
+    "verite": "Le nom viendrait aussi de la forme ovale. Au Moyen Âge, Naples faisait vraiment de Virgile son protecteur.",
+    "sources": "https://fr.wikipedia.org/wiki/Castel_dell'Ovo",
+    "oeuvre": "Castel dell’Ovo",
+    "artiste": "photo Diego Delso",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castillo_del_Huevo%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_234-236_HDR.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2476,
+     40.8283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-averne",
+    "nom": "Le Lac Averne",
+    "autres_noms": "Lago d'Averno",
+    "famille": "eau",
+    "icone": "cave-entrance",
+    "lieu": "Pouzzoles",
+    "commune": "Pouzzoles",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Antiquité (Virgile)",
+    "texte": "C'est l'entrée des enfers. Les oiseaux qui passaient au-dessus tombaient. Énée y est descendu avec un rameau d'or et une Sibylle, pour parler à son père. Descendre est facile, disait-elle. C'est remonter. Un général y a installé la flotte romaine, qui n'a rien vu. Aujourd'hui il y a des vignes et des joggeurs. Ils font le tour. Ils remontent tous.",
+    "survie": "Garder son billet de retour.",
+    "verite": "Lac de cratère des Champs Phlégréens. Les gaz du volcan pouvaient bien tuer les oiseaux.",
+    "sources": "https://fr.wikipedia.org/wiki/Lac_Averne",
+    "oeuvre": "Lac Averne",
+    "artiste": "photo Mentnafunangann",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Lago_d%27Averno_3.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.075,
+     40.839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-crocodilenaples",
+    "nom": "Le Crocodile du Castel Nuovo",
+    "autres_noms": "Il coccodrillo del Maschio Angioino",
+    "famille": "bete",
+    "icone": "croc-jaws",
+    "lieu": "Castel Nuovo, Naples",
+    "commune": "Naples",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XVe siècle",
+    "texte": "Dans les cachots, les prisonniers disparaissaient. On a cru aux évasions. C'était un crocodile, venu d'Égypte derrière un bateau, qui passait par un trou. Le roi a trouvé cela pratique. On lui a envoyé des condamnés, sans procès, sans bruit. Quand il n'a plus servi, on lui a donné une cuisse de cheval empoisonnée. Il a fini au-dessus de la porte, empaillé, comme un concierge.",
+    "survie": "Demander une cellule à l'étage.",
+    "verite": "Récit rapporté par Benedetto Croce. En 2004, on trouva des cercueils dans la « fosse du crocodile ».",
+    "sources": "https://it.wikipedia.org/wiki/Maschio_Angioino",
+    "oeuvre": "Le Crocodile et le pluvian",
+    "artiste": "photo Henry Scherren",
+    "annee": "XIXe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:PloverCrocodileSymbiosis.jpg",
+    "equivalent": "un crocodile du Nil",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2527,
+     40.8385
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-sansevero",
+    "nom": "Le Prince de Sansevero",
+    "autres_noms": "Raimondo di Sangro",
+    "famille": "figure",
+    "icone": "hooded-figure",
+    "lieu": "Chapelle Sansevero, Naples",
+    "commune": "Naples",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1710-1771",
+    "texte": "Il inventait des feux d'artifice verts, une lampe éternelle et une voiture qui flottait. On disait qu'il avait fait injecter ses domestiques pour voir leurs veines. Deux squelettes sont dans la crypte, avec tous leurs vaisseaux. Le voile de marbre de son Christ est si fin qu'on l'a cru vrai, puis changé en pierre. Avant de mourir, il s'est fait couper en morceaux pour renaître. On a ouvert trop tôt.",
+    "survie": "Ne pas ouvrir la caisse.",
+    "verite": "Les vaisseaux sont en fil de fer, cire et soie, d'après l'analyse de 2008. Le Christ voilé, de Sanmartino, est d'un seul bloc de marbre.",
+    "sources": "https://fr.wikipedia.org/wiki/Raimondo_di_Sangro",
+    "oeuvre": "Raimondo di Sangro",
+    "artiste": "Francesco De Mura",
+    "annee": "XVIIIe siècle",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Francesco_de_Mura_-_Raimondo_di_Sangro.png",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2549,
+     40.8494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-fontanelle",
+    "nom": "Le Cimetière des Fontanelle",
+    "autres_noms": "Cimitero delle Fontanelle",
+    "famille": "sacre",
+    "icone": "tombstone",
+    "lieu": "Sanità, Naples",
+    "commune": "Naples",
+    "code_insee": "",
+    "departement": "Campanie",
+    "code_dep": "CA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1656 ; 1872",
+    "texte": "Quarante mille morts sans nom. Les femmes du quartier en choisissaient un. On lavait le crâne, on lui faisait une petite maison, on priait pour lui. En rêve, il disait son nom, et parfois les numéros du loto. Le crâne de donna Concetta transpire : si votre main est mouillée, le vœu marche. En 1969, l'Église a interdit l'affaire. Les crânes sont toujours propres.",
+    "survie": "Toucher donna Concetta. Jouer petit.",
+    "verite": "Ossuaire de la peste de 1656 et du choléra de 1836-1837. Le culte des « âmes du purgatoire » y était très vif.",
+    "sources": "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_des_Fontanelle",
+    "oeuvre": "Crânes des Fontanelle",
+    "artiste": "photo Mentnafunangann",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cimitero_delle_Fontanelle_003.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2388,
+     40.859
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-tarentule",
+    "nom": "La Tarentule de Galatina",
+    "autres_noms": "La taranta",
+    "famille": "bete",
+    "icone": "fish-monster",
+    "lieu": "Galatina",
+    "commune": "Galatina",
+    "code_insee": "",
+    "departement": "Pouilles",
+    "code_dep": "PU",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIVe siècle",
+    "texte": "Une araignée mord une femme dans les blés. Elle ne parle plus, elle tombe. On fait venir un violon et un tambourin, et on joue jusqu'à trouver l'air de l'araignée. Alors elle danse, des jours. À la fin de juin, on va chez saint Paul, à Galatina, boire l'eau du puits. Les hommes étaient mordus aussi, mais moins souvent. L'araignée aimait celles qui n'avaient pas le droit de crier.",
+    "survie": "Un tambourin. Et la laisser danser.",
+    "verite": "L'ethnologue Ernesto De Martino l'étudia en 1959. L'été, la Nuit de la Taranta réunit maintenant des foules à Melpignano.",
+    "sources": "https://fr.wikipedia.org/wiki/Tarentisme",
+    "oeuvre": "Tarentules et leur musique",
+    "artiste": "Athanasius Kircher",
+    "annee": "1641",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Tarantella_%28Athanasius_Kircher%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.171,
+     40.174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-laurieddhu",
+    "nom": "Le Lauru",
+    "autres_noms": "Laurieddhu, Scazzamurrieddhu",
+    "famille": "lutin",
+    "icone": "dwarf-face",
+    "lieu": "Salento, repère à Lecce",
+    "commune": "repère à Lecce",
+    "code_insee": "",
+    "departement": "Pouilles",
+    "code_dep": "PU",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Trente centimètres, brun, chapeau à larges bords. Il chatouille les pieds et il s'assoit sur les ventres. Si vous lui prenez son chapeau, il pleure et il promet un trésor. Il donne d'abord des tessons, puis de l'or. Une famille a déménagé pour le fuir. En route, une amie a demandé où ils allaient. Une petite voix sur la charrette a répondu : on change de maison.",
+    "survie": "Prendre le chapeau. Attendre le deuxième sac.",
+    "verite": "Follet du Salento, aux noms innombrables. L'histoire du déménagement est la même que celle du trasgu asturien.",
+    "sources": "https://it.wikipedia.org/wiki/Laurieddhu",
+    "oeuvre": "Robin Goodfellow",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1787-1790",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:F%C3%BCssli_Robin_Goodfellow-Puck_1787-1790.jpg",
+    "equivalent": "Robin Goodfellow, lutin anglais",
+    "zone": "PU"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.172,
+     40.353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-casteldelmonte",
+    "nom": "Castel del Monte",
+    "autres_noms": "",
+    "famille": "chateau",
+    "icone": "visored-helm",
+    "lieu": "Andria",
+    "commune": "Andria",
+    "code_insee": "",
+    "departement": "Pouilles",
+    "code_dep": "PU",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1240",
+    "texte": "Huit côtés, huit tours, huit pièces en bas, huit en haut. Pas de fossé, pas d'écurie, pas de cuisine. Frédéric II n'y a peut-être jamais dormi. On a dit : un calendrier, un temple, une boîte pour le Graal, un bain. L'architecte n'avait que l'ordre de l'empereur, et l'empereur n'a pas expliqué. Il parlait six langues. Il ne l'a dit dans aucune.",
+    "survie": "Compter jusqu'à huit. Recommencer.",
+    "verite": "Classé à l'Unesco en 1996, le château figure sur la pièce italienne d'un centime.",
+    "sources": "https://it.wikipedia.org/wiki/Castel_del_Monte_(Andria)",
+    "oeuvre": "Castel del Monte",
+    "artiste": "photo Anitacarof",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Andria_-_Castel_del_Monte_-_202209012102.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.271,
+     41.085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-pizzomunno",
+    "nom": "Le Pizzomunno",
+    "autres_noms": "Pizzomunno",
+    "famille": "pierre",
+    "icone": "giant",
+    "lieu": "Vieste",
+    "commune": "Vieste",
+    "code_insee": "",
+    "departement": "Pouilles",
+    "code_dep": "PU",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Pizzomunno était pêcheur et il aimait Cristalda. Les sirènes lui offraient d'être leur roi, chaque soir, et il disait non. Elles ont pris Cristalda et l'ont tirée au fond de la mer. Le lendemain on l'a trouvé debout sur la plage, tout en pierre. Il fait vingt-cinq mètres. Tous les cent ans, elle remonte pour une nuit. Le reste du temps, il y a des parasols à ses pieds.",
+    "survie": "Lui laisser un peu d'ombre.",
+    "verite": "Monolithe de calcaire blanc au bout de la plage du Castello, au Gargano.",
+    "sources": "https://it.wikipedia.org/wiki/Pizzomunno",
+    "oeuvre": "Le Pizzomunno",
+    "artiste": "photo Infouma",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:PIZZOMUNNO_3.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.172,
+     41.877
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-monachicchio",
+    "nom": "Le Monachicchio",
+    "autres_noms": "Monacidd'",
+    "famille": "lutin",
+    "icone": "elf-helmet",
+    "lieu": "Aliano",
+    "commune": "Aliano",
+    "code_insee": "",
+    "departement": "Basilicate",
+    "code_dep": "BA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "1945 (Carlo Levi)",
+    "texte": "C'est l'esprit d'un enfant mort sans baptême. Il a un grand bonnet rouge, plus grand que lui, et il y tient par-dessus tout. Il tire les draps, il chatouille les dormeurs. Si vous attrapez le bonnet, il se met à vos genoux et vous montre un trésor. Ne rendez pas le bonnet avant. Il s'en va en sautant. C'est un enfant. Il voulait surtout jouer.",
+    "survie": "Jouer avec lui.",
+    "verite": "Carlo Levi le décrit dans Le Christ s'est arrêté à Eboli, écrit après son exil à Aliano en 1935-1936.",
+    "sources": "https://it.wikipedia.org/wiki/Monachicchio",
+    "oeuvre": "Le Lutin de Töreby",
+    "artiste": "Harald Toksvig",
+    "annee": "1922",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Hobgoblin_of_T%C3%B6reby.jpg",
+    "equivalent": "un lutin danois",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.228,
+     40.416
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-craco",
+    "nom": "Craco",
+    "autres_noms": "Craco Vecchia",
+    "famille": "ville",
+    "icone": "spooky-house",
+    "lieu": "Craco",
+    "commune": "Craco",
+    "code_insee": "",
+    "departement": "Basilicate",
+    "code_dep": "BA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1963",
+    "texte": "Le village a glissé. D'abord un peu, en 1963, puis on a demandé aux gens de partir, puis la terre a tremblé en 1980 et les derniers ont compris. La tour est restée. On y a tourné la mort de Judas, avec beaucoup de lumière. Des vaches sont entrées dans le palais. Les fenêtres sont ouvertes et on voit le ciel à travers. Personne n'a fermé en partant.",
+    "survie": "Porter un casque. On vous en prête un.",
+    "verite": "Glissements de terrain, aggravés par des travaux de canalisation. Mel Gibson y filma une scène de La Passion du Christ.",
+    "sources": "https://fr.wikipedia.org/wiki/Craco",
+    "oeuvre": "Craco",
+    "artiste": "photo Martin de Lusenet",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Craco0010.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.44,
+     40.378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-scylla",
+    "nom": "Scylla",
+    "autres_noms": "Scilla",
+    "famille": "marin",
+    "icone": "hydra",
+    "lieu": "Scilla",
+    "commune": "Scilla",
+    "code_insee": "",
+    "departement": "Calabre",
+    "code_dep": "CL",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "VIIIe siècle av. J.-C.",
+    "texte": "Elle était belle, et Circé était jalouse. Elle est entrée dans l'eau, et des chiens lui ont poussé à la taille. Elle a six têtes, douze pattes, et trois rangées de dents. Elle a pris six marins à Ulysse, un par tête, sans se disputer. Elle habite le rocher, en face de Charybde. Entre les deux, il y a trois kilomètres de mer et un projet de pont.",
+    "survie": "Passer vite. Ne pas être six.",
+    "verite": "Homère les met aux deux bords d'un détroit, reconnu dès l'Antiquité comme celui de Messine. Le village porte son nom.",
+    "sources": "https://fr.wikipedia.org/wiki/Scylla",
+    "oeuvre": "Scylla, cratère",
+    "artiste": "anonyme",
+    "annee": "Ve siècle av. J.-C.",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Scylla_Louvre_CA1341.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.715,
+     38.256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-morgana",
+    "nom": "La Fée Morgane du détroit",
+    "autres_noms": "Fata Morgana",
+    "famille": "fee",
+    "icone": "fairy",
+    "lieu": "Reggio de Calabre",
+    "commune": "Reggio de Calabre",
+    "code_insee": "",
+    "departement": "Calabre",
+    "code_dep": "CL",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "XIIe siècle",
+    "texte": "La sœur du roi Arthur a pris sa retraite en Sicile. Un roi barbare voulait l'île et n'avait pas de bateau. Elle lui a montré la côte tout près, avec les maisons et les gens dans les rues. Il a sauté. L'eau était plus large que cela. Certains matins d'été, on voit encore Messine flotter au-dessus de la mer, à portée de la main. Elle est très aimable.",
+    "survie": "Prendre le ferry.",
+    "verite": "Mirage dû aux couches d'air chaud et froid, qui étire et dédouble la côte. Son nom vient d'ici.",
+    "sources": "https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)",
+    "oeuvre": "La Fée Morgane et Excalibur",
+    "artiste": "Dora Curtis",
+    "annee": "1905",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Dora_Curtis_-_Morgan_le_Fay_with_Excalibur%2C_1905.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.64,
+     38.11
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-alaric",
+    "nom": "Le Trésor d'Alaric",
+    "autres_noms": "Alarico e il Busento",
+    "famille": "eau",
+    "icone": "viking-helmet",
+    "lieu": "Confluence du Busento et du Crati, Cosenza",
+    "commune": "Cosenza",
+    "code_insee": "",
+    "departement": "Calabre",
+    "code_dep": "CL",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "410",
+    "texte": "Il avait pillé Rome pendant trois jours. Il est mort ici, de fièvre. On a détourné la rivière, on a creusé, on l'a mis dedans à cheval, avec l'or. Puis on a remis la rivière. On a tué ceux qui avaient creusé. Himmler a envoyé des gens chercher en 1937. La ville cherche aussi, avec des drones. La rivière fait vingt centimètres de profondeur. Elle ne dit rien.",
+    "survie": "Regarder ses pieds. Garder l'air de rien.",
+    "verite": "L'historien Jordanès raconte la scène au VIe siècle. Ni tombe ni trésor n'ont été trouvés.",
+    "sources": "https://fr.wikipedia.org/wiki/Alaric_Ier",
+    "oeuvre": "Le Busento à Cosenza",
+    "artiste": "photo Pianopera",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Cosenza20237.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.26,
+     39.288
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-charybde",
+    "nom": "Charybde",
+    "autres_noms": "Cariddi",
+    "famille": "marin",
+    "icone": "big-wave",
+    "lieu": "Détroit de Messine",
+    "commune": "Détroit de Messine",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "VIIIe siècle av. J.-C.",
+    "texte": "Fille de la mer et de la terre, toujours affamée. Elle a volé des bœufs à Hercule, et Jupiter l'a jetée au fond. Trois fois par jour elle avale la mer, trois fois elle la recrache. Ulysse est resté accroché à un figuier en attendant que son radeau remonte. Il est remonté. Aujourd'hui les tourbillons retournent les barques des pêcheurs d'espadon. Elle mange plus léger.",
+    "survie": "S'accrocher au figuier.",
+    "verite": "Les courants du détroit s'inversent toutes les six heures et font de vrais tourbillons, surtout dangereux pour de petits bateaux.",
+    "sources": "https://fr.wikipedia.org/wiki/Charybde",
+    "oeuvre": "Ulysse entre Charybde et Scylla",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1794-1796",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_054.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.635,
+     38.265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-colapesce",
+    "nom": "Colapesce",
+    "autres_noms": "Cola Pesci",
+    "famille": "marin",
+    "icone": "sea-creature",
+    "lieu": "Messine",
+    "commune": "Messine",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "XIIe siècle",
+    "texte": "Nicolas passait son temps dans l'eau. Sa mère l'a maudit : deviens poisson. L'empereur Frédéric a jeté une coupe, puis sa couronne, pour voir. Il a tout rapporté. Il a dit aussi que la Sicile tenait sur trois colonnes, et que l'une était fendue. Il est redescendu. Il n'est pas remonté. Il tient la colonne. Quand il change d'épaule, l'île tremble un peu.",
+    "survie": "Marcher doucement. Il fatigue.",
+    "verite": "Récit connu dès le XIIe siècle ; Schiller en tira une ballade, Le Plongeur. Renato Guttuso le peignit au plafond du théâtre de Messine.",
+    "sources": "https://it.wikipedia.org/wiki/Colapesce",
+    "oeuvre": "Le Seggio di Porto",
+    "artiste": "photo Scipione Mazzella Napolitano",
+    "annee": "1586",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Seggio_di_Porto.PNG",
+    "equivalent": "le relief napolitain où l’on reconnaît Cola Pesce",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.558,
+     38.193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-polypheme",
+    "nom": "Polyphème",
+    "autres_noms": "Polifemo",
+    "famille": "geant",
+    "icone": "cyclops",
+    "lieu": "Aci Trezza",
+    "commune": "Aci Trezza",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "VIIIe siècle av. J.-C.",
+    "texte": "Un œil, beaucoup de moutons, et une grotte bien rangée avec des fromages. Des inconnus sont entrés et se sont servis. Il en a mangé six. Comment t'appelles-tu, a-t-il demandé. Personne, a dit Ulysse. La nuit, on lui a planté un pieu dans l'œil. Il a crié que Personne l'attaquait, et les voisins se sont recouchés. Il a jeté des rochers sur le bateau. Ils sont là, dans le port.",
+    "survie": "Donner son vrai nom. Ne pas toucher au fromage.",
+    "verite": "Les faraglioni, colonnes de lave noire, seraient ces rochers. Des crânes d'éléphants nains ont peut-être inspiré l'œil unique.",
+    "sources": "https://fr.wikipedia.org/wiki/Polyph%C3%A8me",
+    "oeuvre": "Ulysse aveugle Polyphème, amphore d’Éleusis",
+    "artiste": "photo Deiadameian",
+    "annee": "VIIe siècle av. J.-C.",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Amphora_of_Polyphemus_detail_05.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.165,
+     37.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-encelade",
+    "nom": "Encelade sous l'Etna",
+    "autres_noms": "Encelado",
+    "famille": "geant",
+    "icone": "dragon-breath",
+    "lieu": "Etna",
+    "commune": "Etna",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Antiquité",
+    "texte": "Il s'est battu contre les dieux. Athéna l'a poursuivi, et comme il courait vite elle lui a jeté une île. C'était la Sicile. Il est couché dessous, la bouche sous l'Etna. Quand il respire, il y a du feu. Quand il se retourne, il y a des dégâts. On a planté des vignes et des pistaches sur lui. C'est de la très bonne terre.",
+    "survie": "Goûter les pistaches. Regarder la fumée.",
+    "verite": "Virgile le raconte dans l'Énéide. D'autres auteurs mettent Typhon sous le volcan.",
+    "sources": "https://en.wikipedia.org/wiki/Enceladus_(Giant)",
+    "oeuvre": "Encelade, jardins de Versailles",
+    "artiste": "Gaspard Marsy, photo Coyau",
+    "annee": "1675",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Parc_de_Versailles%2C_Bosquet_de_l%27Encelade%2C_bassin_03.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.995,
+     37.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-biddrina",
+    "nom": "La Biddrina",
+    "autres_noms": "",
+    "famille": "dragon",
+    "icone": "lizardman",
+    "lieu": "Marais de l'intérieur, repère à Caltanissetta",
+    "commune": "repère à Caltanissetta",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un serpent vert, énorme, avec une tête de crocodile et des yeux rouges. C'est une couleuvre qui a vécu sept ans sous terre et qui est devenue grosse. Elle attend près des abreuvoirs, elle regarde les gens, et ils avancent tout seuls. On disait aux enfants de ne pas jouer près de l'eau. Plus il y avait de canalisations, moins on l'a vue. Elle doit chercher un robinet.",
+    "survie": "Ne pas la regarder. Boire en bouteille.",
+    "verite": "Serpent géant des provinces de Caltanissetta et d'Enna. Des témoins en parlaient encore au XXe siècle.",
+    "sources": "https://it.wikipedia.org/wiki/Biddrina",
+    "oeuvre": "Serpent",
+    "artiste": "photo Wikimedia Commons",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:A_serpent._Woodcut_after_C._Gessner._Wellcome_V0021194.jpg",
+    "equivalent": "un serpent de bestiaire",
+    "zone": "SI"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.06,
+     37.49
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-liotru",
+    "nom": "U Liotru, l'éléphant de Catane",
+    "autres_noms": "U Liotru",
+    "famille": "bete",
+    "icone": "elephant-head",
+    "lieu": "Place du Duomo, Catane",
+    "commune": "Catane",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "VIIIe siècle",
+    "texte": "Le magicien Héliodore l'a taillé dans la lave et il montait dessus pour aller à Constantinople. L'aller-retour prenait une journée. L'évêque l'a trouvé insupportable et l'a brûlé en se mettant dans le feu avec lui, sans se brûler. L'éléphant est resté. Il porte un obélisque. Les gens de Catane trouvaient qu'il lui manquait quelque chose, et on le lui a ajouté. C'est visible.",
+    "survie": "Ne pas vérifier devant les Catanais.",
+    "verite": "Pierre de lave antique, montée en fontaine par Vaccarini en 1735-1737. Son nom vient d'Héliodore.",
+    "sources": "https://it.wikipedia.org/wiki/Fontana_dell'Elefante",
+    "oeuvre": "U Liotru, Catane",
+    "artiste": "photo Luca Aless",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Catania_-_Fontana_dell%27Elefante%2C_dettaglio.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.087,
+     37.5025
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-carini",
+    "nom": "La Main du château de Carini",
+    "autres_noms": "La baronessa di Carini",
+    "famille": "chateau",
+    "icone": "spectre",
+    "lieu": "Carini, Palerme",
+    "commune": "Palerme",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "4 décembre 1563",
+    "texte": "Laura parlait trop avec un cousin. Son père est arrivé à cheval et il l'a tuée. En tombant, elle a mis sa main sur le mur, et la main est restée. On a peint par-dessus, elle est revenue. La pièce s'est écroulée. On dit que la main se voit encore, le 4 décembre. Le père a écrit au roi pour expliquer. Le roi a trouvé cela très bien expliqué.",
+    "survie": "Frapper avant d'entrer, même chez sa fille.",
+    "verite": "Laura Lanza fut bien tuée avec Ludovico Vernagallo. Un poème sicilien anonyme en garde la mémoire.",
+    "sources": "https://it.wikipedia.org/wiki/Castello_di_Carini",
+    "oeuvre": "Château de Carini",
+    "artiste": "photo Marù1956",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Castello_di_Carini%22_La_Grua_Talamanca_%22.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.18,
+     38.133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-palagonia",
+    "nom": "La Villa des monstres",
+    "autres_noms": "Villa Palagonia",
+    "famille": "ville",
+    "icone": "goblin-head",
+    "lieu": "Bagheria",
+    "commune": "Bagheria",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1749",
+    "texte": "Le prince était laid, dit-on. Il a mis sur les murs six cents monstres : des musiciens à tête de cheval, des nains, des dames sans menton. C'étaient les amants de sa femme, disent les voisins. Dedans, les chaises avaient un pied trop court et des épines sous le velours. Les miroirs vous faisaient petit et nombreux. Goethe est venu. Il est reparti fâché. Il en reste soixante-deux.",
+    "survie": "Rester debout.",
+    "verite": "Goethe la visita en 1787 et en fit un modèle de mauvais goût. Dalí voulut l'acheter.",
+    "sources": "https://fr.wikipedia.org/wiki/Villa_Palagonia",
+    "oeuvre": "Un monstre de la villa Palagonia",
+    "artiste": "photo Effems",
+    "annee": "XXIe siècle",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Villa_Palagonia_%28Bagheria%29_24_11_2024_09.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.509,
+     38.079
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-capucins",
+    "nom": "Les Catacombes des Capucins",
+    "autres_noms": "Catacombe dei Cappuccini",
+    "famille": "sacre",
+    "icone": "grim-reaper",
+    "lieu": "Palerme",
+    "commune": "Palerme",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "1599",
+    "texte": "Huit mille personnes debout le long des couloirs, en habit du dimanche. Il y a le couloir des prêtres, celui des femmes, celui des avocats. Les familles venaient les voir, leur donnaient la main, changeaient la chemise. Si on ne payait plus, on mettait le mort sur une étagère. Ils ont l'air de parler entre eux et de s'être arrêtés quand vous êtes entré.",
+    "survie": "Dire bonjour à l'entrée. Ne pas photographier.",
+    "verite": "Le premier fut frère Silvestro da Gubbio, en 1599. Les photos y sont interdites.",
+    "sources": "https://it.wikipedia.org/wiki/Convento_e_Catacombe_dei_Cappuccini_(Palermo)",
+    "oeuvre": "Les Catacombes des Capucins",
+    "artiste": "photo Wikimedia Commons",
+    "annee": "1834",
+    "licence": "CC0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Palermo_-_Catacombe_dei_Cappuccini_%28acquaforte%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3393,
+     38.1117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-marabecca",
+    "nom": "La Marabbecca",
+    "autres_noms": "A Marabbecca",
+    "famille": "figure",
+    "icone": "well",
+    "lieu": "Sicile, repère dans l'intérieur",
+    "commune": "repère dans l'intérieur",
+    "code_insee": "",
+    "departement": "Sicile",
+    "code_dep": "SI",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Personne ne l'a vue, parce qu'elle est dans le puits. Elle a de très longs bras. Si un enfant se penche, elle le tire. Dans certaines maisons, elle a des yeux ; dans d'autres, on n'en parle pas. Toutes les mères de Sicile l'ont vue une fois, très exactement, et elles la décrivent chacune à sa manière. Aucun enfant n'a demandé à vérifier. C'est ce qu'on voulait.",
+    "survie": "S'éloigner du puits. Demander une paille.",
+    "verite": "Croquemitaine de l'eau, fait pour tenir les petits loin des puits et des citernes.",
+    "sources": "https://it.wikipedia.org/wiki/Marabbecca",
+    "oeuvre": "Roussalka",
+    "artiste": "Ivan Bilibine",
+    "annee": "1934",
+    "licence": "Domaine public",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Rusalka_Bilibin.jpg",
+    "equivalent": "une roussalka, esprit des eaux russe",
+    "zone": "SI"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.64,
+     37.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-janas",
+    "nom": "Les Maisons des fées",
+    "autres_noms": "Domus de janas",
+    "famille": "sacre",
+    "icone": "cave-entrance",
+    "lieu": "Sardaigne, repère à Bonorva",
+    "commune": "repère à Bonorva",
+    "code_insee": "",
+    "departement": "Sardaigne",
+    "code_dep": "SA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "IVe millénaire av. J.-C.",
+    "texte": "De petites portes dans la roche, trop basses pour nous. Dedans, des chambres, un foyer, des cornes de taureau sculptées. Les janas y habitent. Elles sont minuscules, elles tissent de l'or, et elles ne sortent que la nuit, car le soleil abîmerait leur peau. Ce sont des tombes, disent les archéologues. Les fées n'ont pas fait de commentaire. Il y a deux mille quatre cents maisons, et pas une facture.",
+    "survie": "Frapper bas.",
+    "verite": "Tombes creusées au Néolithique, inscrites à l'Unesco en 2025. Beaucoup portent des cornes et des fausses portes.",
+    "sources": "https://it.wikipedia.org/wiki/Domus_de_janas",
+    "oeuvre": "Domus de janas",
+    "artiste": "photo Gianderiu",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Domus_de_janas_San_Marco_-_Ingresso.JPG",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.75,
+     40.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-mamuthones",
+    "nom": "Les Mamuthones",
+    "autres_noms": "Mamuthones e Issohadores",
+    "famille": "figure",
+    "icone": "devil-mask",
+    "lieu": "Mamoiada",
+    "commune": "Mamoiada",
+    "code_insee": "",
+    "departement": "Sardaigne",
+    "code_dep": "SA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "Carnaval ; 17 janvier",
+    "texte": "Masque noir en bois, peau de mouton noir, trente kilos de cloches sur le dos. Ils sont douze, sur deux rangs, et ils sautent en même temps. Cela fait un seul bruit. Personne ne parle. À côté, des hommes en rouge lancent des cordes et attrapent les dames. On ne sait pas si ce sont des bêtes, des prisonniers ou des morts. On a demandé. Ils ont sauté.",
+    "survie": "Se laisser prendre au lasso.",
+    "verite": "Ils sortent pour la première fois aux feux de saint Antoine, le 17 janvier. Leur origine reste discutée.",
+    "sources": "https://fr.wikipedia.org/wiki/Carnaval_de_Mamoiada",
+    "oeuvre": "Un mamuthone, Mamoiada",
+    "artiste": "photo Rafael Brix",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.5",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Mamoiada_Mamuthone_1.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.279,
+     40.189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-erchitu",
+    "nom": "Su Boe Erchitu",
+    "autres_noms": "Su Boe Muliache",
+    "famille": "bete",
+    "icone": "cow",
+    "lieu": "Nuoro et la Barbagia",
+    "commune": "Nuoro et la Barbagia",
+    "code_insee": "",
+    "departement": "Sardaigne",
+    "code_dep": "SA",
+    "region": "Italie",
+    "precision": "indicatif",
+    "attestation": "Tradition orale",
+    "texte": "Un homme qui a commis un crime devient bœuf les nuits de pleine lune. Il a des cornes de fer, ou des bougies allumées dessus. Il s'arrête devant une maison et il mugit trois fois. Dans l'année, quelqu'un y mourra. Il n'est pas méchant, c'est un messager. Pour le délivrer, il faut éteindre toutes les bougies d'un coup. Il ne tient pas en place, ce n'est pas de la mauvaise volonté.",
+    "survie": "Souffler fort. Ou déménager.",
+    "verite": "Le bœuf-garou de Sardaigne. À Ottana, tout près, le carnaval a ses Boes, aux masques de bœuf.",
+    "sources": "https://it.wikipedia.org/wiki/Erchitu",
+    "oeuvre": "Masque de Boe, Ottana",
+    "artiste": "photo Gianni Careddu",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 3.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Ottana_-_Boes_e_Merdules_%2816%29.JPG",
+    "equivalent": "les Boes du carnaval d’Ottana",
+    "zone": "SA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.32,
+     40.32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-accabadora",
+    "nom": "L'Accabadora",
+    "autres_noms": "S'accabadora",
+    "famille": "figure",
+    "icone": "cloaked-figure-on-horseback",
+    "lieu": "Luras",
+    "commune": "Luras",
+    "code_insee": "",
+    "departement": "Sardaigne",
+    "code_dep": "SA",
+    "region": "Italie",
+    "precision": "commune",
+    "attestation": "XVIIIe-XIXe siècle",
+    "texte": "Quand quelqu'un n'arrivait pas à mourir, la famille l'envoyait chercher. Une femme en noir. Elle venait la nuit, on laissait la porte ouverte, et on sortait. On enlevait d'abord les médailles. On ne lui donnait pas d'argent. Souvent, c'était elle aussi qui avait mis au monde. Les historiens doutent. Dans le petit musée de Luras, on montre un maillet d'olivier. Il est usé d'un côté.",
+    "survie": "Lui offrir du café. Lui dire que tout le monde va bien.",
+    "verite": "Aucun document sûr ne prouve le rite. L'écrivaine Michela Murgia en fit un roman en 2009.",
+    "sources": "https://fr.wikipedia.org/wiki/Accabadora",
+    "oeuvre": "L’Accabadora, reconstitution",
+    "artiste": "photo Marrasvalentina11",
+    "annee": "XXIe siècle",
+    "licence": "CC BY-SA 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Vestito_de_S%27Accabadora.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.105,
+     40.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-montprama",
+    "nom": "Les Géants de Mont'e Prama",
+    "autres_noms": "Sos zigantes",
+    "famille": "geant",
+    "icone": "giant",
+    "lieu": "Cabras",
+    "commune": "Cabras",
+    "code_insee": "",
+    "departement": "Sardaigne",
+    "code_dep": "SA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "IXe-VIIIe siècle av. J.-C.",
+    "texte": "Un paysan labourait en mars 1974, et la charrue a buté sur une tête. Elle avait deux cercles à la place des yeux. On a creusé. Il y avait cinq mille morceaux, des boxeurs, des archers, des guerriers, plus de deux mètres chacun. On les a mis en cave pendant trente ans. Ils ont l'habitude. Maintenant ils sont debout, et ils regardent les visiteurs sans cligner. On ne connaît pas l'entraîneur.",
+    "survie": "Garder sa garde.",
+    "verite": "Statues nuragiques, parmi les plus anciennes grandes statues de la Méditerranée. De nouvelles sont encore sorties de terre en 2014 et 2022.",
+    "sources": "https://fr.wikipedia.org/wiki/G%C3%A9ants_de_Mont-Prama",
+    "oeuvre": "Un géant de Mont’e Prama",
+    "artiste": "photo Ángel M. Felicísimo",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 2.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Gigante_de_Mont%27e_Parma_%2852531969518%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.449,
+     39.962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "it-golgo",
+    "nom": "Le Gouffre de Golgo et la Scultone",
+    "autres_noms": "Su Sterru, s'Iscultone",
+    "famille": "eau",
+    "icone": "snake",
+    "lieu": "Baunei",
+    "commune": "Baunei",
+    "code_insee": "",
+    "departement": "Sardaigne",
+    "code_dep": "SA",
+    "region": "Italie",
+    "precision": "site",
+    "attestation": "Tradition orale",
+    "texte": "Presque trois cents mètres, tout droit. Le serpent Scultone y vivait et demandait sept jeunes filles par an. Saint Pierre est monté le voir. Il l'a pris par la queue et l'a frappé contre terre si fort que cela a fait le trou. Les gens ont construit une église à saint Pierre. Un âne regarde les voitures. On a envoyé une corde, elle n'a rien rapporté.",
+    "survie": "Rester derrière la barrière.",
+    "verite": "C'est l'un des plus profonds gouffres d'Europe d'un seul jet. L'église de San Pietro date du XVIIe siècle.",
+    "sources": "https://it.wikipedia.org/wiki/Monumento_naturale_Su_Sterru",
+    "oeuvre": "Su Sterru, Golgo",
+    "artiste": "photo Unukorno",
+    "annee": "XXIe siècle",
+    "licence": "CC BY 4.0",
+    "lien_oeuvre": "https://commons.wikimedia.org/wiki/File:Voragine_di_Golgo_%28Su_Sterru%29.jpg",
+    "equivalent": "",
+    "zone": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.6736,
+     40.0825
+    ]
+   }
+  }
+ ]
+}

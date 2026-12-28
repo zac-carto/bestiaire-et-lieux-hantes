@@ -1,0 +1,20 @@
+pt-cocamoncao|À Monção, que se passe-t-il si saint Georges tombe de cheval ?|La récolte sera mauvaise|On recommence lundi|La Coca devient maire|Il pleut|Il y a des hommes dans le dragon. Ils poussent.
+pt-lethes|Comment le général a-t-il prouvé qu'il n'avait rien oublié ?|Il a appelé ses soldats par leur nom|Il a récité un poème|Il a donné l'heure|Il a chanté|Un par un, depuis l'autre rive.
+pt-farricoco|Que criaient autrefois les Farricocos aux fenêtres ?|Les péchés des habitants|Le prix du poisson|La météo|Bonne nuit|Avec le nom.
+pt-bucaco|Que risquait-on à couper un arbre à Buçaco ?|L'excommunication|Une amende|Rien|Un arbre sur la tête|Les moines sont partis, les arbres sont restés.
+pt-damapecabra|Que ne fallait-il jamais faire devant la Dame au pied de chèvre ?|Le signe de croix|La vaisselle|Parler de fromage|Siffler|Il a oublié, à table.
+pt-inesdecastro|Qu'a dû faire la cour devant Inês, morte ?|Lui baiser la main|Danser|Se taire un an|Lui couper les cheveux|Elle portait la couronne très droite.
+pt-monsanto|Qu'a-t-on jeté par-dessus les murs de Monsanto ?|Un veau bien nourri|Un traître|De l'huile|Une lettre|L'ennemi est parti, découragé.
+pt-marafona|Pourquoi met-on la Marafona sous le lit des mariés ?|Elle ne voit et n'entend rien|Elle chasse les souris|Elle chante|Elle compte les moutons|Elle n'a pas de visage. C'est la meilleure des invitées.
+pt-sebastiao|Quand doit revenir le roi Sébastien ?|Un matin de brouillard|À Noël|En l'an 2000|Quand on l'appellera|On regarde, sans en avoir l'air.
+pt-mafra|Qui protège les livres de Mafra ?|Des chauves-souris|Des moines|Des rats géants|Un chat|Les rats, eux, sont en bas.
+pt-espichel|Qui a vraiment laissé les pas de la Mule du cap Espichel ?|Des dinosaures|Des chevaux|Un sculpteur|Une mule|En troupeau.
+pt-capeladosossos|Qu'attendent les os d'Évora ?|Les vôtres|Le printemps|Un chien|Des excuses|C'est écrit sur la porte.
+pt-sagres|Quel bruit faisait le soleil en se couchant à Sagres ?|Un sifflement de fer rouge|Un gong|Un soupir|Aucun|Les dieux dormaient là. On partait avant.
+pt-setecidades|D'où viennent les deux couleurs du lac des Sept Cités ?|Des larmes de deux amoureux|De la peinture|De deux dragons|Du vin|Yeux bleus, yeux verts.
+=|10|Le coq a chanté pour vous|Vous êtes innocent. Le juge n'a plus faim.
+=|8|Très bien. Les corbeaux montent à bord avec vous.|Un devant, un derrière.
+=|6|Vous avez traversé le fleuve de l'oubli|Vous vous souvenez encore de la moitié.
+=|4|Vous criez dans la marmite de Pedro Botelho|Il a répondu.
+=|2|On vous a vu avec un pied de chèvre|Personne n'a rien dit. Tout le monde a regardé.
+=|0|Le brouillard se lève. Vous êtes toujours là.|Ce n'était pas vous qu'on attendait.

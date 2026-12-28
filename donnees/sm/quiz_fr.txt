@@ -1,0 +1,7 @@
+sm-marin|Qu'a dû faire l'ours qui avait mangé l'âne de saint Marin ?|Porter les pierres à sa place|Demander pardon|Quitter le pays|Jeûner|On ne parle presque jamais de lui.
+sm-sorcieres|Que croyaient les gardes en entendant les sorcières ?|Que c'était l'autre tour|Que c'était un ours|Que c'était l'heure|Que c'était un cardinal|C'était peut-être le vent.
+sm-guaita|Jusqu'à quand a-t-on gardé des prisonniers dans la Guaita ?|1970|1300|1739|Hier|Ils dessinaient sur les murs.
+sm-verissimo|Qu'est-il arrivé à Verissimo quand il a visé Marin ?|Il n'a plus pu bouger|Il a raté|L'arc a pris feu|Il est devenu ours|Sa mère a donné la montagne.
+=|10|Vous êtes libre|C'est le saint qui l'a dit.
+=|5|L'ours porte la moitié de vos réponses|Vous portez le reste.
+=|0|Vous ne pouvez plus lever le petit doigt|Demandez à votre mère d'offrir une montagne.
